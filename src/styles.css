@@ -1667,7 +1667,7 @@ h1 {
   }
 }
 @media (max-width: 900px) {
-  :is(.weapon-slots, .armor-slots) .modifier-button {
+  :is(.weapon-slots, .armor-slots) .modifier-button.effect {
     flex: 1 1 0;
     width: auto;
     min-width: 0;
