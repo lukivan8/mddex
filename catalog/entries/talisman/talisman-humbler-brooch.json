@@ -73,7 +73,15 @@
     "summons": null,
     "base": null,
     "uniqueVariant": null,
-    "sources": []
+    "sources": [
+      {
+        "type": "quest",
+        "name": "A Maze of Rifts",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-maze-of-rifts",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/humbler-brooch",
+        "condition": "Reward for the first completion of A Maze of Rifts."
+      }
+    ]
   },
   "artwork": {
     "icon": "images/972cf5bfc4e98518eaf7f0f7a484ce34fdff92c36ec76dd67f97ef7be519691b.png"

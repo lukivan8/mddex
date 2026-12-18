@@ -58,7 +58,14 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Burrow Bruiser Boots",
         "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Burrow Bruiser Boots"
       }
     ],
     "rollable_effects": {

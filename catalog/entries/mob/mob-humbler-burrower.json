@@ -46,6 +46,23 @@
         "element": null,
         "cooldown": null
       }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 0.05
+      },
+      {
+        "type": "Ranged",
+        "multiplier": 0.8
+      }
+    ],
+    "minions": [
+      {
+        "name": "Humbler Mite",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-mite",
+        "catalog_slug": "mob-humbler-mite"
+      }
     ]
   },
   "artwork": {

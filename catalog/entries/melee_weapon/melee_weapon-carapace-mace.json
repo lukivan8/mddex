@@ -263,7 +263,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.0b26f84d"
       },
-      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Looter, Raider, Brawler, Reaper and Pack Leader. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Looter, Raider, Brawler, Reaper, Pack Leader, Leeching Melee and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": "1 rolled",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

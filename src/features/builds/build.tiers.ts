@@ -70,6 +70,14 @@ export function availableTiers(item: CatalogItem, gearCategory?: string) {
     );
 }
 
+// Weekly Trial Gilded enchantments only drop at level II or III.
+const GILDED_TIERS: readonly ModifierTier[] = ["II", "III"];
+export function gildedTiers(item: CatalogItem, gearCategory?: string) {
+  return availableTiers(item, gearCategory).filter((entry) =>
+    GILDED_TIERS.includes(entry.tier),
+  );
+}
+
 export function selectedTier(
   item: CatalogItem,
   tier?: ModifierTier | null,

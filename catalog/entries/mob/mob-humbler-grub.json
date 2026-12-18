@@ -46,6 +46,12 @@
         "element": null,
         "cooldown": null
       }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
     ]
   },
   "artwork": {

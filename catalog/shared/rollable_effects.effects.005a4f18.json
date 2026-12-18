@@ -82,5 +82,11 @@
     "catalog_slug": "gear-effect-leeching-melee",
     "title": "Leeching Melee",
     "name": "Leeching Melee"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+    "catalog_slug": "gear-effect-taunter",
+    "title": "Taunter",
+    "name": "Taunter"
   }
 ]

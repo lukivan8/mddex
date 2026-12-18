@@ -84,11 +84,11 @@
       "jump": {
         "damage": 22,
         "stagger": 35,
-        "splash": null,
+        "splash": 0.3,
         "range": 250,
         "weight": "Heavy"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -96,7 +96,7 @@
     "summons": null,
     "base": null,
     "uniqueVariant": {
-      "name": "Safekeeper Unique melee weapon · hit 26",
+      "name": "Safekeeper",
       "href": "https://www.dungeons.tools/2/weapons/safekeeper",
       "catalog_slug": "melee_weapon-safekeeper"
     },
@@ -105,6 +105,7 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
         "catalog_slug": "location-fungal-sporefields"
       }
     ],

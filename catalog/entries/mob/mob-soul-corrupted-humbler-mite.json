@@ -46,6 +46,16 @@
         "element": "blast",
         "cooldown": 10
       }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 2
+      },
+      {
+        "type": "Melee",
+        "multiplier": 1.2
+      }
     ]
   },
   "artwork": {

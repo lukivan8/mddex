@@ -84,11 +84,11 @@
       "jump": {
         "damage": 20,
         "stagger": 37,
-        "splash": null,
+        "splash": 0.3,
         "range": 200,
         "weight": "Light"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -96,7 +96,7 @@
     "summons": null,
     "base": null,
     "uniqueVariant": {
-      "name": "Leech Needle Unique melee weapon · hit 24",
+      "name": "Leech Needle",
       "href": "https://www.dungeons.tools/2/weapons/leech-needle",
       "catalog_slug": "melee_weapon-leech-needle"
     },
@@ -105,6 +105,7 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
         "catalog_slug": "location-fungal-sporefields"
       }
     ],

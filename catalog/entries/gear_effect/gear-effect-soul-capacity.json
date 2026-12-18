@@ -96,6 +96,11 @@
           "artwork_key": "carriers.3.icon"
         },
         "catalog_slug": "talisman-soul-chip"
+      },
+      {
+        "name": "Soulwhisperer Breeches",
+        "href": "https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
+        "catalog_slug": "armor-soulwhisperer-breeches"
       }
     ],
     "wikily": {

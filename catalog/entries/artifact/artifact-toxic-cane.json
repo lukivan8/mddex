@@ -27,7 +27,7 @@
     ],
     "archetype": "Mage",
     "weight": null,
-    "element": null,
+    "element": "poison",
     "slot": null,
     "set": null,
     "baseSet": null,
@@ -49,7 +49,15 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
         "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "quest",
+        "name": "The Humblers Awaken",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-humblers-awaken",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/toxic-cane",
+        "condition": "Reward for the first completion of The Humblers Awaken (Special rarity)."
       }
     ],
     "rollable_effects": {

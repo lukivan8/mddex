@@ -17,7 +17,7 @@ import {
 } from "./build.types";
 import { isCompatible } from "./build.compatibility";
 import { uniqueEffect, withUniqueEffects } from "./build.unique";
-import { availableTiers, selectedTier } from "./build.tiers";
+import { availableTiers, gildedTiers, selectedTier } from "./build.tiers";
 export function emptyBuild(name = "Untitled loadout", id = randomId()): Build {
   const now = new Date().toISOString();
   return {
@@ -242,14 +242,21 @@ export function compose(
       throw new Error("This enchantment is already equipped on this item.");
     modifiers[target.index] = item?.slug ?? null;
     const gearCategory = catalog.get(gear.itemSlug)?.category;
-    if (
-      tier &&
-      item &&
-      !availableTiers(item, gearCategory).some((entry) => entry.tier === tier)
-    )
+    const gilded = target.kind === "enchantment" && target.index === 1;
+    const allowedTiers = item
+      ? gilded
+        ? gildedTiers(item, gearCategory)
+        : availableTiers(item, gearCategory)
+      : [];
+    if (tier && item && !allowedTiers.some((entry) => entry.tier === tier))
       throw new Error("This tier is not available for the selected modifier.");
     const chosenTier = item
-      ? selectedTier(item, tier, gearCategory)?.tier
+      ? gilded
+        ? (
+            allowedTiers.find((entry) => entry.tier === tier) ??
+            allowedTiers.at(-1)
+          )?.tier
+        : selectedTier(item, tier, gearCategory)?.tier
       : null;
     if (target.kind === "effect" && (chosenTier || gear.effectTiers)) {
       gear.effectTiers ??= Array(EFFECT_COUNT).fill(null);

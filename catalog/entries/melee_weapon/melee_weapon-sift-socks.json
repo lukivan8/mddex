@@ -51,7 +51,7 @@
           "range": 220,
           "cone": null,
           "speed": 2.326,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 600,
           "cooldown": null,
           "repeat": null,
@@ -66,7 +66,7 @@
           "range": 220,
           "cone": null,
           "speed": 1.562,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 600,
           "cooldown": null,
           "repeat": null,
@@ -81,7 +81,7 @@
           "range": 280,
           "cone": null,
           "speed": 1.25,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 800,
           "cooldown": null,
           "repeat": null,
@@ -93,11 +93,11 @@
       "jump": {
         "damage": 18,
         "stagger": 37,
-        "splash": null,
+        "splash": 0.3,
         "range": 250,
-        "weight": "Medium"
+        "weight": "Light"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -109,7 +109,14 @@
       "catalog_slug": "melee_weapon-wit-wraps"
     },
     "uniqueVariant": null,
-    "sources": [],
+    "sources": [
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Wit Wraps"
+      }
+    ],
     "rollable_effects": {
       "source_url": "https://www.dungeons.tools/2/weapons/sift-socks",
       "effects": [

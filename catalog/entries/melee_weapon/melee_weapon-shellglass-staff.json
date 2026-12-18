@@ -51,7 +51,7 @@
           "range": 300,
           "cone": null,
           "speed": 1.923,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 500,
           "cooldown": null,
           "repeat": null,
@@ -66,7 +66,7 @@
           "range": 300,
           "cone": null,
           "speed": 1.724,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 500,
           "cooldown": null,
           "repeat": null,
@@ -81,7 +81,7 @@
           "range": 420,
           "cone": null,
           "speed": 1.25,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 800,
           "cooldown": null,
           "repeat": null,
@@ -93,11 +93,11 @@
       "jump": {
         "damage": 24,
         "stagger": 60,
-        "splash": null,
+        "splash": 0.3,
         "range": 250,
-        "weight": "Medium"
+        "weight": "Light"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -114,7 +114,21 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Staff",
         "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Staff"
+      },
+      {
+        "type": "quest",
+        "name": "A Maze of Rifts",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-maze-of-rifts",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/shellglass-staff",
+        "condition": "Reward for the first completion of A Maze of Rifts."
       }
     ],
     "rollable_effects": {

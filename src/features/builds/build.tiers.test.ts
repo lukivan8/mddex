@@ -2,7 +2,7 @@ import { expect, it } from "vitest";
 import type { CatalogItem } from "../catalog/catalog.types";
 import { compose, emptyBuild } from "./build.service";
 import { composeSelection } from "./build.selection";
-import { availableTiers, selectedTier } from "./build.tiers";
+import { availableTiers, gildedTiers, selectedTier } from "./build.tiers";
 import { buildSummary } from "./build.summary";
 import { uniqueEffectCatalog, withUniqueEffects } from "./build.unique";
 import { encodeBuildLink, decodeBuildLink } from "./build.link";
@@ -354,4 +354,28 @@ it("keeps both manual effect tiers when adding or repairing an innate effect", (
   expect(repaired.slots.melee?.effectTiers).toEqual(
     changed.slots.melee?.effectTiers,
   );
+});
+
+it("limits the Weekly Trial gilded enchantment to tiers II and III", () => {
+  const gilded = { kind: "enchantment", slot: "melee", index: 1 } as const;
+  expect(gildedTiers(enchantment).map((entry) => entry.tier)).toEqual([
+    "II",
+    "III",
+  ]);
+  expect(() =>
+    compose(equipWeapon(), gilded, enchantment, catalog, "I"),
+  ).toThrow("This tier is not available");
+  const chosen = compose(equipWeapon(), gilded, enchantment, catalog, "II");
+  expect(chosen.slots.melee?.enchantmentTiers?.[1]).toBe("II");
+  const defaulted = compose(equipWeapon(), gilded, enchantment, catalog);
+  expect(defaulted.slots.melee?.enchantmentTiers?.[1]).toBe("III");
+  // The ordinary enchantment slot still accepts tier I.
+  const ordinary = compose(
+    equipWeapon(),
+    { kind: "enchantment", slot: "melee", index: 0 },
+    enchantment,
+    catalog,
+    "I",
+  );
+  expect(ordinary.slots.melee?.enchantmentTier).toBe("I");
 });

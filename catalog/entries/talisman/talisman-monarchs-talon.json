@@ -38,7 +38,7 @@
         "xp": 18480,
         "effects": [
           {
-            "text": "Converts a small amount of melee damage dealt into health.",
+            "text": "Converts 5% amount of melee damage dealt into health.",
             "name": "Leeching Melee",
             "href": "https://www.dungeons.tools/2/effects/leeching-melee",
             "catalog_slug": "gear-effect-leeching-melee"
@@ -50,7 +50,7 @@
         "xp": 73920,
         "effects": [
           {
-            "text": "Converts a moderate amount of melee damage dealt into health.",
+            "text": "Converts 10% amount of melee damage dealt into health.",
             "name": "Leeching Melee",
             "href": "https://www.dungeons.tools/2/effects/leeching-melee",
             "catalog_slug": "gear-effect-leeching-melee"
@@ -62,7 +62,7 @@
         "xp": null,
         "effects": [
           {
-            "text": "Converts a large amount of melee damage dealt into health.",
+            "text": "Converts 15% amount of melee damage dealt into health.",
             "name": "Leeching Melee",
             "href": "https://www.dungeons.tools/2/effects/leeching-melee",
             "catalog_slug": "gear-effect-leeching-melee"
@@ -73,7 +73,15 @@
     "summons": null,
     "base": null,
     "uniqueVariant": null,
-    "sources": []
+    "sources": [
+      {
+        "type": "quest",
+        "name": "The Humblers Awaken",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-humblers-awaken",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/monarchs-talon",
+        "condition": "Reward for the first completion of The Humblers Awaken."
+      }
+    ]
   },
   "artwork": {
     "icon": "images/bae3787065d05050d118fbad29bd5c9a51dfa9bcd03d666f10ff342f095c9267.png"

@@ -5,11 +5,11 @@
   "variation": "Leeching Melee",
   "image": "images/4ab38c4793b95c49831b3bb98112cd10adf308a6676ac0b747636c04c9ef6004.png",
   "source_url": "https://www.dungeons.tools/2/effects/leeching-melee",
-  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/leeching-melee",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/leeching-melee Tier percentages from https://metabot.gg/en/minecraft-dungeons-2/effects/leeching-melee (game files v1.2.2.0); Unique 20% also on https://wikily.gg/minecraft-dungeons-2/gear-effects/leeching-melee.",
   "applicable_categories": [
     "melee_weapon"
   ],
-  "description": "Converts a small amount of melee damage dealt into health.",
+  "description": "Converts 1% amount of melee damage dealt into health.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -21,7 +21,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Converts a small amount of melee damage dealt into health.",
+    "description": "Converts 1% amount of melee damage dealt into health.",
     "category": "offensive",
     "gear": [
       "Melee"
@@ -30,37 +30,37 @@
       {
         "tier": "I",
         "talisman": false,
-        "text": "Converts a small amount of melee damage dealt into health."
+        "text": "Converts 1% amount of melee damage dealt into health."
       },
       {
         "tier": "II",
         "talisman": false,
-        "text": "Converts a moderate amount of melee damage dealt into health."
+        "text": "Converts 5% amount of melee damage dealt into health."
       },
       {
         "tier": "III",
         "talisman": false,
-        "text": "Converts a large amount of melee damage dealt into health."
+        "text": "Converts 10% amount of melee damage dealt into health."
       },
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Converts a significant amount of melee damage dealt into health."
+        "text": "Converts 20% amount of melee damage dealt into health."
       },
       {
         "tier": "I",
         "talisman": true,
-        "text": "Converts a small amount of melee damage dealt into health."
+        "text": "Converts 5% amount of melee damage dealt into health."
       },
       {
         "tier": "II",
         "talisman": true,
-        "text": "Converts a moderate amount of melee damage dealt into health."
+        "text": "Converts 10% amount of melee damage dealt into health."
       },
       {
         "tier": "III",
         "talisman": true,
-        "text": "Converts a large amount of melee damage dealt into health."
+        "text": "Converts 15% amount of melee damage dealt into health."
       }
     ],
     "carriers": [
@@ -68,6 +68,11 @@
         "name": "Leech Needle",
         "href": "https://www.dungeons.tools/2/weapons/leech-needle",
         "catalog_slug": "melee_weapon-leech-needle"
+      },
+      {
+        "name": "Imago Visor",
+        "href": "https://www.dungeons.tools/2/armor/imago-visor",
+        "catalog_slug": "armor-imago-visor"
       },
       {
         "name": "Monarch's Talon",

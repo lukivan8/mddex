@@ -73,7 +73,15 @@
     "summons": null,
     "base": null,
     "uniqueVariant": null,
-    "sources": []
+    "sources": [
+      {
+        "type": "quest",
+        "name": "Yawn of the Behemoth",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/yawn-of-the-behemoth",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/wick-of-redstone",
+        "condition": "Reward for the first completion of Yawn of the Behemoth."
+      }
+    ]
   },
   "artwork": {
     "icon": "images/74ab43cd287a254cc3e81c22254dfa907fb099a75e05d098b888eecb4d0137a0.png"

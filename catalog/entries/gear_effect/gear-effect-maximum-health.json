@@ -61,6 +61,11 @@
           "artwork_key": "carriers.1.icon"
         },
         "catalog_slug": "talisman-sigil-of-beeswax"
+      },
+      {
+        "name": "Imago Boots",
+        "href": "https://www.dungeons.tools/2/armor/imago-boots",
+        "catalog_slug": "armor-imago-boots"
       }
     ],
     "wikily": {

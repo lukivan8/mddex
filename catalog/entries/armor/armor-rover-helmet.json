@@ -258,9 +258,15 @@
           "catalog_slug": "gear_effect-luck",
           "title": "Luck",
           "name": "Luck"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+          "catalog_slug": "gear-effect-taunter",
+          "title": "Taunter",
+          "name": "Taunter"
         }
       ],
-      "rules": "Can roll Protection, Swiftness, Projectile Protection, Prospector and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Protection, Swiftness, Projectile Protection, Prospector, Luck and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

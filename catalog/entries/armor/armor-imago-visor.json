@@ -33,7 +33,7 @@
     "effects": [
       {
         "name": "Leeching Melee",
-        "text": "Converts a significant amount of melee damage dealt into health.",
+        "text": "Converts 20% amount of melee damage dealt into health.",
         "tier": "unique",
         "href": "https://www.dungeons.tools/2/effects/leeching-melee",
         "catalog_slug": "gear-effect-leeching-melee",
@@ -58,7 +58,14 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Burrow Bruiser Helmet",
         "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Burrow Bruiser Helmet"
       }
     ],
     "rollable_effects": {

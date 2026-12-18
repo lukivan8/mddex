@@ -84,11 +84,11 @@
       "jump": {
         "damage": 24,
         "stagger": 60,
-        "splash": null,
+        "splash": 0.3,
         "range": 250,
         "weight": "Light"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -96,7 +96,7 @@
     "summons": null,
     "base": null,
     "uniqueVariant": {
-      "name": "Shellglass Staff Unique melee weapon · hit 26",
+      "name": "Shellglass Staff",
       "href": "https://www.dungeons.tools/2/weapons/shellglass-staff",
       "catalog_slug": "melee_weapon-shellglass-staff"
     },
@@ -105,7 +105,14 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
         "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": null
       }
     ],
     "rollable_effects": {

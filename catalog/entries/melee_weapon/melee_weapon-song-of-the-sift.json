@@ -51,7 +51,7 @@
           "range": 500,
           "cone": null,
           "speed": 3.125,
-          "weight": "Medium",
+          "weight": "Heavy",
           "knockback": 650,
           "cooldown": null,
           "repeat": null,
@@ -66,7 +66,7 @@
           "range": 520,
           "cone": null,
           "speed": 0.98,
-          "weight": "Medium",
+          "weight": "Heavy",
           "knockback": 800,
           "cooldown": null,
           "repeat": null,
@@ -78,11 +78,11 @@
       "jump": {
         "damage": 24,
         "stagger": 37,
-        "splash": null,
+        "splash": 0.3,
         "range": 230,
-        "weight": "Medium"
+        "weight": "Heavy"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -94,7 +94,77 @@
       "catalog_slug": "melee_weapon-lance"
     },
     "uniqueVariant": null,
-    "sources": [],
+    "sources": [
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Lance"
+      },
+      {
+        "type": "quest",
+        "name": "Yawn of the Behemoth",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/yawn-of-the-behemoth",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Reward for the first completion of Yawn of the Behemoth."
+      },
+      {
+        "type": "quest",
+        "name": "The Prime Enchanter Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Prime Enchanter Revived (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Witch Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Witch Revived (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Twisted Warden Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-twisted-warden-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Twisted Warden Revived (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Copper Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Copper Monstrosity Revived (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Sculk Monstrosity Revived (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Redstone Monstrosity Revived (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Final Souldown Encore (1 of 9 at random, every replay)."
+      },
+      {
+        "type": "quest",
+        "name": "The Humbler Imago Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-humbler-imago-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/song-of-the-sift",
+        "condition": "Possible reward for completing The Humbler Imago Revived (1 of 9 at random, every replay)."
+      }
+    ],
     "rollable_effects": {
       "source_url": "https://www.dungeons.tools/2/weapons/song-of-the-sift",
       "effects": [

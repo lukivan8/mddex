@@ -89,11 +89,28 @@
         "cooldown": null
       },
       {
-        "attack": "Toxic sky middle",
-        "damage": 5,
+        "attack": "Toxic sky middle (5% of max health)",
+        "damage": null,
         "splash": null,
         "element": "poison",
         "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 0.4
+      },
+      {
+        "type": "Ranged",
+        "multiplier": 0.7
+      }
+    ],
+    "minions": [
+      {
+        "name": "Humbler Mite",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-mite",
+        "catalog_slug": "mob-humbler-mite"
       }
     ]
   },

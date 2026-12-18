@@ -61,6 +61,20 @@
         "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
         "via": null,
         "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
+        "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Brave Haven",
+        "href": "https://www.dungeons.tools/2/locations/brave-haven",
+        "via": null,
+        "catalog_slug": "location-brave-haven"
       }
     ],
     "wikily": {

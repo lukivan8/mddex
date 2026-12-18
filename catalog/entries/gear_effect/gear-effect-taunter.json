@@ -20,7 +20,11 @@
     "render": null,
     "description": "Attacks have a 15% chance to inflict the Taunted status on hit, causing enemies to target you instead of your friends.",
     "category": "utility",
-    "gear": [],
+    "gear": [
+      "weapon",
+      "armor",
+      "artifact"
+    ],
     "tiers": [
       {
         "tier": "I",
@@ -45,24 +49,9 @@
     ],
     "carriers": [
       {
-        "name": "Imago Visor",
-        "href": "https://www.dungeons.tools/2/armor/imago-visor",
-        "catalog_slug": "armor-imago-visor"
-      },
-      {
         "name": "Imago Armor",
         "href": "https://www.dungeons.tools/2/armor/imago-armor",
         "catalog_slug": "armor-imago-armor"
-      },
-      {
-        "name": "Imago Greaves",
-        "href": "https://www.dungeons.tools/2/armor/imago-greaves",
-        "catalog_slug": "armor-imago-greaves"
-      },
-      {
-        "name": "Imago Boots",
-        "href": "https://www.dungeons.tools/2/armor/imago-boots",
-        "catalog_slug": "armor-imago-boots"
       }
     ]
   },
@@ -70,6 +59,8 @@
     "icon": "images/a3e20fe4de393198dc088da5f0abe6bae3c8bfc184d453fa95ad3f63bfa03b42.png"
   },
   "applicable_categories": [
+    "melee_weapon",
+    "ranged_weapon",
     "armor"
   ]
 }

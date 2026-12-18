@@ -133,10 +133,93 @@
     },
     "rollable_effects": {
       "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/battle-banner",
-      "effects": {
-        "$shared": "rollable_effects.effects.artifact"
-      },
-      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Totem Radius, Cryomancer, Spiritual, Ally, Healer, Shepherd and Veterinarian. The Rare rarity rolls 1 effect, Special 2.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction",
+          "title": "Cooldown",
+          "name": "Cooldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage",
+          "title": "Pyromancer",
+          "name": "Pyromancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage",
+          "title": "Sorcerer",
+          "name": "Sorcerer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage",
+          "title": "Electromancer",
+          "name": "Electromancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage",
+          "title": "Soulmancer",
+          "name": "Soulmancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage",
+          "title": "Venomancer",
+          "name": "Venomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+          "catalog_slug": "gear_effect-totem-radius",
+          "title": "Totem Radius",
+          "name": "Totem Radius"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage",
+          "title": "Cryomancer",
+          "name": "Cryomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity",
+          "title": "Spiritual",
+          "name": "Spiritual"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally",
+          "name": "Ally"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer",
+          "name": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shepherd",
+          "catalog_slug": "gear-effect-companion-damage-reduction",
+          "title": "Shepherd",
+          "name": "Shepherd"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/veterinarian",
+          "catalog_slug": "gear-effect-companion-revival-speed",
+          "title": "Veterinarian",
+          "name": "Veterinarian"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+          "catalog_slug": "gear-effect-taunter",
+          "title": "Taunter",
+          "name": "Taunter"
+        }
+      ],
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Totem Radius, Cryomancer, Spiritual, Ally, Healer, Shepherd, Veterinarian and Taunter. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

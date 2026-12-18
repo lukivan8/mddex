@@ -69,11 +69,11 @@
       "jump": {
         "damage": 24,
         "stagger": 37,
-        "splash": null,
+        "splash": 0.3,
         "range": 230,
         "weight": "Heavy"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -81,11 +81,18 @@
     "summons": null,
     "base": null,
     "uniqueVariant": {
-      "name": "Song of the Sift Unique melee weapon · hit 30",
+      "name": "Song of the Sift",
       "href": "https://www.dungeons.tools/2/weapons/song-of-the-sift",
       "catalog_slug": "melee_weapon-song-of-the-sift"
     },
-    "sources": [],
+    "sources": [
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": null
+      }
+    ],
     "rollable_effects": {
       "source_url": "https://www.dungeons.tools/2/weapons/lance",
       "effects": [

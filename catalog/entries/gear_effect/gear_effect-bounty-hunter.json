@@ -54,6 +54,11 @@
           "artwork_key": "carriers.0.icon"
         },
         "catalog_slug": "armor-sage-tunic"
+      },
+      {
+        "name": "Sift Socks",
+        "href": "https://www.dungeons.tools/2/weapons/sift-socks",
+        "catalog_slug": "melee_weapon-sift-socks"
       }
     ],
     "wikily": {

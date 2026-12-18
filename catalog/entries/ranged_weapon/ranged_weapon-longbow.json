@@ -327,9 +327,21 @@
           "catalog_slug": "gear-effect-additional-projectile-chance",
           "title": "Ranger",
           "name": "Ranger"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+          "catalog_slug": "gear-effect-taunter",
+          "title": "Taunter",
+          "name": "Taunter"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/leeching-ranged",
+          "catalog_slug": "gear-effect-leeching-ranged",
+          "title": "Leeching Ranged",
+          "name": "Leeching Ranged"
         }
       ],
-      "rules": "Can roll Impact, Critical Hit, Critical Edge, Aim, Marksman, Knockback, Persistence, Sharpshooter, Looter, Raider, Sniper and Ranger. The Rare rarity rolls 1 effect, Special 2.",
+      "rules": "Can roll Impact, Critical Hit, Critical Edge, Aim, Marksman, Knockback, Persistence, Sharpshooter, Looter, Raider, Sniper, Ranger, Taunter and Leeching Ranged. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": "Rare 1, Special 2",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

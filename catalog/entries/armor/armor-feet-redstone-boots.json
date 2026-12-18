@@ -204,7 +204,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.1ffb2243"
       },
-      "rules": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience and Luck. The Rare rarity rolls 1 effect, Special 2.",
+      "rules": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience, Luck and Taunter. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

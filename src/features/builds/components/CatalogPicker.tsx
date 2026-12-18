@@ -15,7 +15,12 @@ import {
   type BuildTarget,
   type ModifierTier,
 } from "../build.types";
-import { availableTiers, selectedTier, tierDescription } from "../build.tiers";
+import {
+  availableTiers,
+  gildedTiers,
+  selectedTier,
+  tierDescription,
+} from "../build.tiers";
 import { ItemArtwork } from "./ItemArtwork";
 import { slotRules } from "../build.compatibility";
 import { uniqueEffect } from "../build.unique";
@@ -32,6 +37,7 @@ const PickerResult = memo(function PickerResult({
   builtInEffect,
   comparison,
   filter = false,
+  gilded = false,
 }: {
   item: CatalogItem;
   selected: boolean;
@@ -44,6 +50,7 @@ const PickerResult = memo(function PickerResult({
   builtInEffect?: CatalogItem;
   comparison: boolean;
   filter?: boolean;
+  gilded?: boolean;
   onSelect: (item: CatalogItem, tier?: ModifierTier) => void;
 }) {
   const [hoveredTier, setHoveredTier] = useState<ModifierTier>();
@@ -53,9 +60,13 @@ const PickerResult = memo(function PickerResult({
     (item.category === "gear_effect" ||
       item.category === "enchantment" ||
       item.category === "talisman")
-      ? availableTiers(item, gearCategory)
+      ? gilded
+        ? gildedTiers(item, gearCategory)
+        : availableTiers(item, gearCategory)
       : [];
-  const chosen = selectedTier(item, tier, gearCategory);
+  const chosen = gilded
+    ? (tiers.find((entry) => entry.tier === tier) ?? tiers.at(-1))
+    : selectedTier(item, tier, gearCategory);
   const description = filter
     ? item.description
     : locked
@@ -327,6 +338,11 @@ export function CatalogPicker({
             builtInEffect={uniqueEffects.get(item.slug)}
             comparison={mode === "compare"}
             filter={mode === "filter"}
+            gilded={
+              mode === "build" &&
+              target.kind === "enchantment" &&
+              target.index === 1
+            }
             effect={target.kind === "effect"}
             gearCategory={slotRules[target.slot].category}
             selected={

@@ -228,7 +228,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.57e40158"
       },
-      "rules": "Can roll Protection, Recovery, Evasion, Regeneration, Projectile Protection, Deflection, Prowler, Assassin, Potion Maker, Prospector, Prickly, Acrobat, Resilience, Stealth and Luck. The Rare rarity rolls 1 effect, Special 2.",
+      "rules": "Can roll Protection, Recovery, Evasion, Regeneration, Projectile Protection, Deflection, Prowler, Assassin, Potion Maker, Prospector, Prickly, Acrobat, Resilience, Stealth, Luck and Taunter. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

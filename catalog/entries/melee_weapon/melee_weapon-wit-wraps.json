@@ -26,7 +26,7 @@
       "special"
     ],
     "archetype": "Fighter + Trickster",
-    "weight": null,
+    "weight": "light",
     "element": null,
     "slot": null,
     "set": null,
@@ -42,7 +42,7 @@
           "range": 220,
           "cone": null,
           "speed": 2.778,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 600,
           "cooldown": null,
           "repeat": null,
@@ -57,7 +57,7 @@
           "range": 220,
           "cone": null,
           "speed": 1.639,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 600,
           "cooldown": null,
           "repeat": null,
@@ -72,7 +72,7 @@
           "range": 280,
           "cone": null,
           "speed": 1.25,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 800,
           "cooldown": null,
           "repeat": null,
@@ -84,11 +84,11 @@
       "jump": {
         "damage": 18,
         "stagger": 27,
-        "splash": null,
+        "splash": 0.3,
         "range": 250,
-        "weight": "Medium"
+        "weight": "Light"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -96,11 +96,18 @@
     "summons": null,
     "base": null,
     "uniqueVariant": {
-      "name": "Sift Socks Unique melee weapon · hit 16",
+      "name": "Sift Socks",
       "href": "https://www.dungeons.tools/2/weapons/sift-socks",
       "catalog_slug": "melee_weapon-sift-socks"
     },
-    "sources": [],
+    "sources": [
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": null
+      }
+    ],
     "rollable_effects": {
       "source_url": "https://www.dungeons.tools/2/weapons/wit-wraps",
       "effects": [

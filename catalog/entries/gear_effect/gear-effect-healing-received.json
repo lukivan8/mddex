@@ -57,6 +57,11 @@
           "artwork_key": "carriers.0.icon"
         },
         "catalog_slug": "armor-humbler-carapace"
+      },
+      {
+        "name": "Imago Greaves",
+        "href": "https://www.dungeons.tools/2/armor/imago-greaves",
+        "catalog_slug": "armor-imago-greaves"
       }
     ],
     "data_quality": [

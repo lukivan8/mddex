@@ -44,7 +44,14 @@
     "summons": null,
     "base": null,
     "uniqueVariant": null,
-    "sources": [],
+    "sources": [
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": null
+      }
+    ],
     "rollable_effects": {
       "source_url": "https://www.dungeons.tools/2/artifacts/bucket-of-larva",
       "effects": [

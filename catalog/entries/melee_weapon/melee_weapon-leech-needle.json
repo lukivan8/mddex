@@ -33,7 +33,7 @@
     "effects": [
       {
         "name": "Leeching Melee",
-        "text": "Converts a significant amount of melee damage dealt into health.",
+        "text": "Converts 20% amount of melee damage dealt into health.",
         "tier": "unique",
         "href": "https://www.dungeons.tools/2/effects/leeching-melee",
         "catalog_slug": "gear-effect-leeching-melee",
@@ -51,7 +51,7 @@
           "range": 300,
           "cone": null,
           "speed": 4,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 500,
           "cooldown": null,
           "repeat": null,
@@ -66,7 +66,7 @@
           "range": 300,
           "cone": null,
           "speed": 3.571,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 500,
           "cooldown": null,
           "repeat": null,
@@ -81,7 +81,7 @@
           "range": 350,
           "cone": null,
           "speed": 1.724,
-          "weight": "Medium",
+          "weight": "Light",
           "knockback": 800,
           "cooldown": null,
           "repeat": null,
@@ -93,11 +93,11 @@
       "jump": {
         "damage": 20,
         "stagger": 37,
-        "splash": null,
+        "splash": 0.3,
         "range": 200,
-        "weight": "Medium"
+        "weight": "Light"
       },
-      "combo_reset": null
+      "combo_reset": 1.15
     },
     "ranged": null,
     "artifact": null,
@@ -114,6 +114,7 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Needle Knife",
         "catalog_slug": "location-fungal-sporefields"
       }
     ],

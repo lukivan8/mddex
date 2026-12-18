@@ -38,7 +38,7 @@
         "xp": 18480,
         "effects": [
           {
-            "text": "Converts a small amount of ranged damage dealt into health.",
+            "text": "Converts 5% amount of ranged damage dealt into health.",
             "name": "Leeching Ranged",
             "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
             "catalog_slug": "gear-effect-leeching-ranged"
@@ -50,7 +50,7 @@
         "xp": 73920,
         "effects": [
           {
-            "text": "Converts a moderate amount of ranged damage dealt into health.",
+            "text": "Converts 10% amount of ranged damage dealt into health.",
             "name": "Leeching Ranged",
             "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
             "catalog_slug": "gear-effect-leeching-ranged"
@@ -62,7 +62,7 @@
         "xp": null,
         "effects": [
           {
-            "text": "Converts a large amount of ranged damage dealt into health.",
+            "text": "Converts 15% amount of ranged damage dealt into health.",
             "name": "Leeching Ranged",
             "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
             "catalog_slug": "gear-effect-leeching-ranged"
@@ -73,7 +73,15 @@
     "summons": null,
     "base": null,
     "uniqueVariant": null,
-    "sources": []
+    "sources": [
+      {
+        "type": "quest",
+        "name": "A Choir of Singers",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-choir-of-singers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/branch-of-bristlecap",
+        "condition": "Reward for the first completion of A Choir of Singers."
+      }
+    ]
   },
   "artwork": {
     "icon": "images/280eb18168000ca103ec73d1e2ce61076e7f7d850d01f9ee2d08ac982e1782d9.png"

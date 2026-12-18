@@ -304,7 +304,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.6777c31a"
       },
-      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider and Reaper. The Rare rarity rolls 1 effect, Special 2.",
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider, Reaper, Leeching Melee and Taunter. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": "Rare 1, Special 2",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

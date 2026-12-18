@@ -5,7 +5,7 @@
   "variation": "Decoy Dummy",
   "image": "images/e46ed24fc7a3c757fb7a51c76835fccc8339f6942cc2a8b14f20d05b35847a40.png",
   "source_url": "https://www.dungeons.tools/2/artifacts/decoy-dummy",
-  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/decoy-dummy",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/decoy-dummy Cooldown and soul cost from https://metabot.gg/en/minecraft-dungeons-2/artifacts/decoy-dummy (game files v1.2.2.0).",
   "description": "Draws the attention of enemies as you escape or ambush. The dummy has its own pool of health, but none of your charisma.",
   "game_data": {
     "schema_version": 1,
@@ -35,7 +35,11 @@
     "effects": [],
     "melee": null,
     "ranged": null,
-    "artifact": {},
+    "artifact": {
+      "cooldown": 15,
+      "soul_cost": 10,
+      "input": "Instant"
+    },
     "levels": null,
     "summons": null,
     "base": null,
@@ -45,7 +49,15 @@
         "type": "area",
         "name": "Fungal Sporefields",
         "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
         "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "quest",
+        "name": "A Choir of Singers",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-choir-of-singers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/decoy-dummy",
+        "condition": "Reward for the first completion of A Choir of Singers (Special rarity)."
       }
     ],
     "rollable_effects": {

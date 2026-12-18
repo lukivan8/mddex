@@ -297,7 +297,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.c1c4755f"
       },
-      "rules": "Can roll Impact, Critical Hit, Critical Edge, Marksman, Knockback, Persistence, Looter, Raider and Bounty Hunter. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Impact, Critical Hit, Critical Edge, Marksman, Knockback, Persistence, Looter, Raider, Bounty Hunter, Taunter and Leeching Ranged. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": "1 rolled",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },
