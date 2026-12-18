@@ -13,4 +13,4 @@ Cold Build should acquire the compact index without shard fanout. Cached session
 
 Run relevant catalog/session/shard tests and inspect HTTP caching/compression/CORS when delivery is suspect. Treat 128-entry memory eviction as insertion order and disposable IndexedDB details as currently unbounded. Do not misdiagnose them as user-data storage.
 
-Return cause, evidence and a scoped fix if requested. Content corrections/publication belong to the separate `mddb-cdn` runbook and require that task's scope; no CMS edits, release uploads, global cache purge or build-save deletion belongs here.
+Return cause, evidence and a scoped fix if requested. Content corrections are edits under `catalog/` (see the `mddex-catalog` skill); publishing them is the maintainer's manual workflow. No release uploads, global cache purge or build-save deletion belongs here.

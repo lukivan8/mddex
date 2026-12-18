@@ -2,16 +2,19 @@
   "name": "mddex",
   "version": "2.4.1",
   "description": "Local-first Minecraft Dungeons 2 build maker and equipment catalog",
-  "main": "index.js",
   "scripts": {
-    "dev": "vite dev",
+    "dev": "node scripts/dev.mjs",
+    "dev:cdn": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "check": "npm run typecheck && npm run lint && npm test",
+    "check": "npm run typecheck && npm run lint && npm test && npm run catalog:check",
+    "verify": "npm run doctor && npm run check && CI=true npm run test:e2e -- --workers=1 && npm run build",
+    "catalog:check": "node tools/catalog/build.mjs --check",
+    "catalog:build": "node tools/catalog/build.mjs",
     "ci:build": "npm run check && npm run build",
     "deploy": "npm run ci:build && wrangler deploy",
     "analytics:report": "node --experimental-strip-types scripts/analytics-report.ts",
@@ -22,11 +25,13 @@
     "db:migrate:local": "wrangler d1 migrations apply mddex-builds --local",
     "db:migrate:remote": "wrangler d1 migrations apply mddex-builds --remote",
     "setup": "npm run db:migrate:local",
-    "doctor": "node scripts/doctor.mjs"
+    "doctor": "node scripts/doctor.mjs",
+    "submit": "node scripts/submit.mjs",
+    "review-level": "node tools/review/classify.mjs"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Ivan Lukov",
+  "license": "MIT",
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.0",
     "@heroui/react": "^3.2.6",
@@ -65,5 +70,9 @@
   "private": true,
   "engines": {
     "node": ">=22.22.3 <23"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukivan8/mddex.git"
   }
 }

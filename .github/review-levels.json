@@ -1,0 +1,19 @@
+{
+  "careful": [
+    {
+      "name": "Server, sharing and community",
+      "why": "This code runs on the server or defines what is stored and shared between people. A mistake here can break links people already shared or expose data.",
+      "paths": ["src/server.ts", "src/**/*.server.ts", "src/features/sharing/**", "src/features/community/**", "src/features/analytics/**", "src/lib/https.ts", "migrations/**", "wrangler.jsonc"]
+    },
+    {
+      "name": "Saved loadouts",
+      "why": "This code reads and writes loadouts saved in people's browsers. A mistake here can lose their saved builds.",
+      "paths": ["src/features/builds/build.db.ts", "src/features/builds/build.link.ts", "src/features/builds/build.types.ts", "src/features/builds/build.backup.ts", "src/features/resources/item-tracker.ts", "src/features/resources/item-tracker-share.ts"]
+    },
+    {
+      "name": "Automation, publishing and project rules",
+      "why": "These files control checks, publishing, dependencies and the rules contributors and agents follow.",
+      "paths": [".github/**", "tools/review/**", "tools/catalog/publish.mjs", "tools/catalog/r2.mjs", "scripts/submit.mjs", "package.json", "package-lock.json", ".nvmrc", "AGENTS.md", "CLAUDE.md", ".agents/**", ".claude/**", "LICENSE", "NOTICE.md"]
+    }
+  ]
+}

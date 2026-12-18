@@ -1,0 +1,13 @@
+name: Wrong or missing game data
+description: An item, stat, effect, drop or image is wrong or missing
+labels: ["catalog"]
+body:
+  - type: input
+    attributes: { label: Which item or page?, placeholder: "Name or link on mddex.net" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What is wrong, and what should it be? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: How do you know?, description: "A link, a screenshot from the game, or the game version you saw it in." }
+    validations: { required: true }
