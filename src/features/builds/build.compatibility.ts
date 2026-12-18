@@ -127,6 +127,16 @@ export function incompatibleModifiers(
           (kind === "effect" && index === 0 && slug === fixed?.slug)
         )
           return;
+        if (
+          kind === "enchantment" &&
+          index > 0 &&
+          slugs.slice(0, index).includes(slug)
+        ) {
+          issues.push(
+            `${modifier.variation} cannot be equipped twice on ${equipment.variation}.`,
+          );
+          return;
+        }
         const target = { kind, slot, index } as BuildTarget;
         if (!isCompatible(modifier, target, equipment))
           issues.push(

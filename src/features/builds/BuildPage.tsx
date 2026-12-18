@@ -213,12 +213,22 @@ function BuildLoadingLayout({ build }: { build: Build }) {
         <div className="build-view-controls">
           <div className="build-view-actions">
             <Skeleton className="build-loading-share" />
-            <BuildVariants
-              build={build}
-              disabled
-              onSelect={() => {}}
-              onAdd={() => {}}
-            />
+            <div className="build-variants-row">
+              <BuildVariants
+                build={build}
+                disabled
+                onSelect={() => {}}
+                onAdd={() => {}}
+              />
+              <button
+                type="button"
+                disabled
+                className={`${buttonVariants({ isIconOnly: true, size: "sm", variant: "secondary" })} build-display-options-button`}
+                aria-label="Trial slot visibility"
+              >
+                <Eye size={16} />
+              </button>
+            </div>
           </div>
           <div className="build-loading-tabs">
             <span>Catalog</span>
@@ -626,6 +636,13 @@ function BuildWorkspace({
       .map((position) => selectedSlug(build, position))
       .filter((slug): slug is string => !!slug),
     lockedSlugs: effectiveTarget.kind === "effect" && fixed ? [fixed.slug] : [],
+    disabledSlugs:
+      effectiveTarget.kind === "enchantment" && equipped
+        ? equipped.enchantments.filter(
+            (slug, index): slug is string =>
+              index !== effectiveTarget.index && Boolean(slug),
+          )
+        : [],
     lockedEffect: effectiveTarget.kind === "effect" ? fixed : undefined,
     selectedTiers: Object.fromEntries(
       groupTargets.flatMap((position) => {

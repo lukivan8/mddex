@@ -165,6 +165,7 @@ export type PickerProps = {
   selected?: string | null;
   selectedSlugs: string[];
   lockedSlugs: string[];
+  disabledSlugs?: string[];
   lockedEffect?: CatalogItem;
   selectedTiers: Record<string, ModifierTier | null | undefined>;
   multiple: boolean;
@@ -185,6 +186,7 @@ export function CatalogPicker({
   selected,
   selectedSlugs,
   lockedSlugs,
+  disabledSlugs = [],
   lockedEffect,
   selectedTiers,
   multiple,
@@ -337,6 +339,7 @@ export function CatalogPicker({
             tier={selectedTiers[item.slug]}
             disabled={
               lockedSlugs.includes(item.slug) ||
+              disabledSlugs.includes(item.slug) ||
               (multiple &&
                 selectedSlugs.length >= limit &&
                 !selectedSlugs.includes(item.slug))

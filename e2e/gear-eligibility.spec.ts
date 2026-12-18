@@ -103,7 +103,7 @@ for (const mobile of [false, true])
     await page.goto("/build");
     await expect(
       page.locator(".gear-modifiers .modifier-button.effect"),
-    ).toHaveCount(27);
+    ).toHaveCount(36);
     if (mobile)
       await page
         .getByRole("button", { name: "Choose Melee weapon", exact: true })
@@ -128,7 +128,7 @@ for (const mobile of [false, true])
       .click();
     await expect(
       page.locator(".gear-modifiers .modifier-button.effect"),
-    ).toHaveCount(27);
+    ).toHaveCount(36);
     await expect(
       page.getByRole("button", { name: /Melee weapon effect 3: Sharpness/ }),
     ).toBeVisible();

@@ -7,7 +7,7 @@ import {
   LEGACY_BUILDS_STORAGE_KEY,
   PREVIOUS_BUILDS_STORAGE_KEY,
 } from "./build.db";
-import { isCompatible } from "./build.compatibility";
+import { isCompatible, incompatibleModifiers } from "./build.compatibility";
 import { buildSchema } from "./build.types";
 import type { CatalogItem } from "../catalog/catalog.types";
 const weapon: CatalogItem = {
@@ -114,6 +114,31 @@ describe("gear modifiers", () => {
       "enchant",
       "gilded-enchant",
     ]);
+    expect(() =>
+      compose(
+        build,
+        { kind: "enchantment", slot: "melee", index: 1 },
+        enchantment,
+      ),
+    ).toThrow("already equipped");
+    expect(() =>
+      compose(
+        build,
+        { kind: "enchantment", slot: "melee", index: 0 },
+        gilded,
+      ),
+    ).toThrow("already equipped");
+    const duplicated = structuredClone(build);
+    duplicated.slots.melee!.enchantments = ["enchant", "enchant"];
+    expect(
+      incompatibleModifiers(
+        duplicated,
+        new Map([
+          [weapon.slug, weapon],
+          [enchantment.slug, enchantment],
+        ]),
+      ),
+    ).toEqual(["enchant cannot be equipped twice on Weapon."]);
     expect(() =>
       compose(
         build,

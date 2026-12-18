@@ -1239,8 +1239,8 @@ h1 {
   display: flex;
   align-items: center;
   gap: 8px;
-  min-width: 196px;
-  flex: 1 1 220px;
+  min-width: 0;
+  flex: 1 1 auto;
 }
 .build-variants-row > .build-variants {
   margin: 0;
@@ -1475,12 +1475,15 @@ h1 {
     border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
   }
   .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .gear-effects {
+    width: 100%;
     gap: 4px;
   }
   .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .modifier-button.effect {
-    width: 30px;
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    max-width: 30px;
     height: 30px;
-    min-width: 30px;
     padding: 3px;
   }
 }

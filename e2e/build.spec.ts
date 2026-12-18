@@ -62,13 +62,14 @@ const catalog = [
   })),
   ...["enchantment", "artifact", "talisman", "gear_effect"].flatMap(
     (category) =>
-      [1, 2, 3, 4].map((number) => ({
+      (category === "gear_effect" ? [1, 2, 3, 4, 5] : [1, 2, 3, 4]).map(
+        (number) => ({
         slug: `${category}-${number}`,
         variation: `${category} ${number}`,
         category,
         type:
           category === "gear_effect"
-            ? ["attack", "defense", "utility", "attack"][number - 1]
+            ? ["attack", "defense", "utility", "attack", "utility"][number - 1]
             : category,
         ...(category === "gear_effect"
           ? { description: `Effect ${number} description with X% roll value.` }
@@ -510,60 +511,60 @@ test("effect and equipment groups supports toggling, limits, filtering and persi
   });
   await expect(effects).toHaveCount(3);
   for (const category of ["gear_effect", "talisman"]) {
+    const isEffect = category === "gear_effect";
+    const limit = isEffect ? 4 : 3;
+    const fillNumbers = isEffect ? [1, 2, 3, 4] : [1, 2, 3];
+    const overflowNumber = limit + 1;
     await page
       .getByRole("button", {
-        name:
-          category === "gear_effect"
-            ? "Melee weapon effect 2: Empty effect"
-            : `Choose ${category === "artifact" ? "Artifact" : "Talisman"} 2`,
+        name: isEffect
+          ? "Melee weapon effect 2: Empty effect"
+          : `Choose ${category === "artifact" ? "Artifact" : "Talisman"} 2`,
         exact: true,
       })
       .click();
-    for (const number of [1, 2, 3]) {
+    for (const number of fillNumbers) {
       await page
         .getByRole("button", {
-          name: `${category === "gear_effect" ? "Add effect" : "Equip"} ${category} ${number}`,
+          name: `${isEffect ? "Add effect" : "Equip"} ${category} ${number}`,
           exact: true,
         })
         .click();
-      if (category === "gear_effect") await expect(effects).toHaveCount(3);
+      if (isEffect) await expect(effects).toHaveCount(3);
     }
     await expect(
-      page.getByText("3 / 3 selected.", { exact: false }),
+      page.getByText(`${limit} / ${limit} selected.`, { exact: false }),
     ).toBeVisible();
     await expect(
       page.getByRole("button", {
-        name: `${category === "gear_effect" ? "Add effect" : "Equip"} ${category} 4`,
+        name: `${isEffect ? "Add effect" : "Equip"} ${category} ${overflowNumber}`,
         exact: true,
       }),
     ).toBeDisabled();
     await page
       .getByRole("button", {
-        name: `${category === "gear_effect" ? "Add effect" : "Equip"} ${category} 2`,
+        name: `${isEffect ? "Add effect" : "Equip"} ${category} 2`,
         exact: true,
       })
       .click();
-    if (category === "gear_effect") await expect(effects).toHaveCount(3);
+    if (isEffect) await expect(effects).toHaveCount(3);
     await page
       .getByRole("button", {
-        name: `${category === "gear_effect" ? "Add effect" : "Equip"} ${category} 4`,
+        name: `${isEffect ? "Add effect" : "Equip"} ${category} ${overflowNumber}`,
         exact: true,
       })
       .click();
     await page
       .getByRole("searchbox", {
-        name:
-          category === "gear_effect"
-            ? "Search effects"
-            : "Search compatible items",
+        name: isEffect ? "Search effects" : "Search compatible items",
       })
       .fill(`${category} 1`);
     await expect(
-      page.getByText("3 / 3 selected.", { exact: false }),
+      page.getByText(`${limit} / ${limit} selected.`, { exact: false }),
     ).toBeVisible();
     await expect(
       page.getByRole("button", {
-        name: `${category === "gear_effect" ? "Add effect" : "Equip"} ${category} 1`,
+        name: `${isEffect ? "Add effect" : "Equip"} ${category} 1`,
         exact: true,
       }),
     ).toHaveAttribute("aria-pressed", "true");
@@ -598,7 +599,7 @@ test("effect and equipment groups supports toggling, limits, filtering and persi
     })
     .click();
   await expect(
-    page.getByText("3 / 3 selected.", { exact: false }),
+    page.getByText("4 / 4 selected.", { exact: false }),
   ).toBeVisible();
 });
 
@@ -799,7 +800,7 @@ test("one enchantment and effects have separate selectors and persist", async ({
     .click();
   await expect(
     page.getByRole("heading", {
-      name: "Choose up to 3 Effects for Battle Hammer",
+      name: "Choose up to 4 Effects for Battle Hammer",
       exact: true,
     }),
   ).toBeVisible();
@@ -813,6 +814,7 @@ test("one enchantment and effects have separate selectors and persist", async ({
     [1, 9],
     [2, 12],
     [3, 12],
+    [4, 12],
   ]) {
     await page
       .getByRole("button", {
@@ -828,7 +830,7 @@ test("one enchantment and effects have separate selectors and persist", async ({
   await expect(page.getByLabel("Build enchantment cost")).toBeVisible();
   await page.getByRole("radio", { name: "Catalog", exact: true }).click();
   await expect(
-    page.getByRole("button", { name: "Add effect gear_effect 4", exact: true }),
+    page.getByRole("button", { name: "Add effect gear_effect 5", exact: true }),
   ).toBeDisabled();
   await page.getByRole("radio", { name: "Defense", exact: true }).click();
   await expect(
@@ -1012,7 +1014,7 @@ test("bottom bar whitespace opens item selection while modifiers keep their acti
     .click();
   await expect(
     page.getByRole("heading", {
-      name: "Choose up to 3 Effects for Battle Hammer",
+      name: "Choose up to 4 Effects for Battle Hammer",
       exact: true,
     }),
   ).toBeVisible();
@@ -1275,7 +1277,7 @@ test("unique equipment automatically locks its effect while the remaining effect
   await page.keyboard.press("Enter");
   await expect(
     page.getByRole("heading", {
-      name: "Choose up to 3 Effects for Unique Sword",
+      name: "Choose up to 4 Effects for Unique Sword",
       exact: true,
     }),
   ).toBeVisible();
@@ -1293,7 +1295,7 @@ test("unique equipment automatically locks its effect while the remaining effect
   await expect(fixedResult).toBeDisabled();
   await page
     .getByRole("heading", {
-      name: "Choose up to 3 Effects for Unique Sword",
+      name: "Choose up to 4 Effects for Unique Sword",
       exact: true,
     })
     .click();
@@ -1404,7 +1406,7 @@ test("old shared unique builds acquire their locked effect and save it locally",
         .map((row) => row.data)
         .find((row) => row.name === name)?.slots.melee?.effects;
     }, build.name),
-  ).toEqual(["gear_effect-1", "gear_effect-3", null]);
+  ).toEqual(["gear_effect-1", "gear_effect-3", null, null]);
 });
 
 for (const mobile of [false, true]) {

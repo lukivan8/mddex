@@ -232,6 +232,14 @@ export function compose(
       (target.index === 0 || item?.slug === fixed.slug)
     )
       throw new Error("The unique effect is locked to this equipment.");
+    if (
+      target.kind === "enchantment" &&
+      item &&
+      gear.enchantments.some(
+        (slug, index) => index !== target.index && slug === item.slug,
+      )
+    )
+      throw new Error("This enchantment is already equipped on this item.");
     modifiers[target.index] = item?.slug ?? null;
     const gearCategory = catalog.get(gear.itemSlug)?.category;
     if (
