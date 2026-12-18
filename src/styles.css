@@ -1229,10 +1229,30 @@ h1 {
 }
 .build-view-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 10px 12px;
   min-width: 0;
   flex: 1;
+}
+.build-variants-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 196px;
+  flex: 1 1 220px;
+}
+.build-variants-row > .build-variants {
+  margin: 0;
+  min-width: 0;
+}
+.build-display-options-button {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+.build-display-options-button.filtered {
+  border-color: color-mix(in oklch, var(--accent) 55%, var(--border));
+  color: var(--accent);
 }
 .build-view-actions > .build-share-control,
 .build-view-actions > button,
@@ -1410,12 +1430,23 @@ h1 {
 .modifier-button.refined-slot {
   border-style: dashed;
 }
-.build-trial-toggles {
+.build-display-options-list {
+  display: grid;
+  gap: 14px;
+}
+.build-display-option {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  margin: 0 0 14px;
+  justify-content: space-between;
+  gap: 16px;
+}
+.build-display-option p {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+}
+.build-display-options-note {
+  margin: 14px 0 0;
+  font-size: 0.82rem;
 }
 .build-trial-toggle.gilded[data-selected="true"] {
   border-color: color-mix(in srgb, #f5b544 65%, var(--border));

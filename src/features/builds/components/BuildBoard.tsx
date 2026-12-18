@@ -27,8 +27,8 @@ function GearSlotCard({
   onClear,
   readOnly,
   catalogPending,
-  showGilded = false,
-  showRefined = false,
+  showGilded = true,
+  showRefined = true,
 }: BoardProps & { slot: BuildSlot }) {
   const equipped = build.slots[slot];
   const item = equipped ? catalog.get(equipped.itemSlug) : undefined;
