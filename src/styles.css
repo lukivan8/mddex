@@ -1248,7 +1248,11 @@ h1 {
 }
 .build-display-options-button {
   flex-shrink: 0;
-  margin-left: auto;
+}
+@media (max-width: 900px) {
+  .build-display-options-button {
+    margin-left: auto;
+  }
 }
 .build-display-options-button.filtered {
   border-color: color-mix(in oklch, var(--accent) 55%, var(--border));
