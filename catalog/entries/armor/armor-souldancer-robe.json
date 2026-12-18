@@ -6,7 +6,7 @@
   "image": "images/d3e4acdcb35f30327a58089f7d7ab9a48670e4d6d5ded39a24eaf6860d301d00.png",
   "source_url": "https://www.dungeons.tools/2/armor/souldancer-robe",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/souldancer-robe",
-  "description": "Souldancer Robe",
+  "description": "When you dance with death, the souls of the Sift dance with you.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Robe",
+    "description": "When you dance with death, the souls of the Sift dance with you.",
     "unique": false,
     "rarities": [
       "common",

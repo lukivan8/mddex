@@ -6,7 +6,7 @@
   "image": "images/78e723c8a5129d45c3f5d1b80b9be9eb12c00223cc58aca14927920c72095e70.png",
   "source_url": "https://www.dungeons.tools/2/weapons/sift-socks",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/sift-socks",
-  "description": "Wit Wraps",
+  "description": "A comfy pair of socks made from Sift materials, for kicking the wits out of Illagers.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Wit Wraps",
+    "description": "A comfy pair of socks made from Sift materials, for kicking the wits out of Illagers.",
     "unique": true,
     "rarities": [
       "unique"

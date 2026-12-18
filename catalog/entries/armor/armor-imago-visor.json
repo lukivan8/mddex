@@ -6,7 +6,7 @@
   "image": "images/bf78b37e026e31586bfcbdf8c8957fff53cfbecf713d82ee3a5f2090dc44bde4.png",
   "source_url": "https://www.dungeons.tools/2/armor/imago-visor",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/imago-visor",
-  "description": "Burrow Bruiser Helmet",
+  "description": "A humbler husk helmet with a perforated visor that makes your enemies look like tiny bugs.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Burrow Bruiser Helmet",
+    "description": "A humbler husk helmet with a perforated visor that makes your enemies look like tiny bugs.",
     "unique": true,
     "rarities": [
       "unique"

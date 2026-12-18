@@ -6,7 +6,7 @@
   "image": "images/df272abf07f961aaf18cdfd1497ecfa17d73429824bf3dc2529065a46f2ce603.png",
   "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
-  "description": "Effect",
+  "description": "Boots made of thick humbler husk and padded with Sift materials to stomp through the burrows like a behemoth.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Effect",
+    "description": "Boots made of thick humbler husk and padded with Sift materials to stomp through the burrows like a behemoth.",
     "unique": false,
     "rarities": [
       "common",

@@ -6,7 +6,7 @@
   "image": "images/5730de4c9875948caf506b6f28bbf01d9cde78585522cbcf2ca2599745a7ca3e.png",
   "source_url": "https://www.dungeons.tools/2/weapons/leech-needle",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/leech-needle",
-  "description": "Needle Knife",
+  "description": "A knife that not only takes life, but steals it.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Needle Knife",
+    "description": "A knife that not only takes life, but steals it.",
     "unique": true,
     "rarities": [
       "unique"
@@ -50,7 +50,7 @@
           "splash": null,
           "range": 300,
           "cone": null,
-          "speed": 4.0,
+          "speed": 4,
           "weight": "Medium",
           "knockback": 500,
           "cooldown": null,

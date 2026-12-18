@@ -6,7 +6,7 @@
   "image": "images/d0e05a3e77d39bb73aaf65bdf715d7095e7e64270852794aef29969d3142dd13.png",
   "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
-  "description": "Effect",
+  "description": "A helmet made of thick humbler husk and padded with Sift materials to storm headfirst into swarming burrows.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Effect",
+    "description": "A helmet made of thick humbler husk and padded with Sift materials to storm headfirst into swarming burrows.",
     "unique": false,
     "rarities": [
       "common",

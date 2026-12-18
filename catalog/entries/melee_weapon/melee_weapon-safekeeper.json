@@ -6,7 +6,7 @@
   "image": "images/92cc821bec74e0cfb55096beec9efa64d1f1be5dc194b5418e19b990bfeffd20.png",
   "source_url": "https://www.dungeons.tools/2/weapons/safekeeper",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/safekeeper",
-  "description": "Halberd",
+  "description": "An enchanted halberd with the power to conjure shields around all who need protection.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Halberd",
+    "description": "An enchanted halberd with the power to conjure shields around all who need protection.",
     "unique": true,
     "rarities": [
       "unique"

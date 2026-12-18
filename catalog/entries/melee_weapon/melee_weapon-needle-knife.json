@@ -6,7 +6,7 @@
   "image": "images/ebe7c2dd6bdabe0feeb870257db054737ddecbc028843703713c98665f705828.png",
   "source_url": "https://www.dungeons.tools/2/weapons/needle-knife",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/needle-knife",
-  "description": "Bounty Hunter",
+  "description": "A knife as thin as a needle, but as sharp as a... as a needle.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Bounty Hunter",
+    "description": "A knife as thin as a needle, but as sharp as a... as a needle.",
     "unique": false,
     "rarities": [
       "common",
@@ -41,7 +41,7 @@
           "splash": null,
           "range": 300,
           "cone": null,
-          "speed": 4.0,
+          "speed": 4,
           "weight": "Light",
           "knockback": 500,
           "cooldown": null,

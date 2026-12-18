@@ -6,7 +6,7 @@
   "image": "images/2a0de6a2bdc28f27b974672be643b43ad2392720385ef391c2d64c600b6325a3.png",
   "source_url": "https://www.dungeons.tools/2/artifacts/toxic-cane",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/toxic-cane",
-  "description": "Cooldown",
+  "description": "Hold this Toxic Cane to charge it up with souls, then release the venomous humbler gas on your enemies.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Cooldown",
+    "description": "Hold this Toxic Cane to charge it up with souls, then release the venomous humbler gas on your enemies.",
     "unique": false,
     "rarities": [
       "common",

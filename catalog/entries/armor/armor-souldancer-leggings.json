@@ -6,7 +6,7 @@
   "image": "images/465ff75f50d0aae418d269dbb9421908ac5eaac94e65e57ffabc18b8b9e6e214.png",
   "source_url": "https://www.dungeons.tools/2/armor/souldancer-leggings",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/souldancer-leggings",
-  "description": "Souldancer Robe",
+  "description": "A pair of stretchy leggings for dancing with the enemy.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Robe",
+    "description": "A pair of stretchy leggings for dancing with the enemy.",
     "unique": false,
     "rarities": [
       "common",

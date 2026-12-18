@@ -6,7 +6,6 @@
   "image": "images/2936fc542e3ad90940a233dd4660f762cfdf6511a6fbf9f69f890e0579550092.png",
   "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-grub",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-grub",
-  "description": "Humbler Grub",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -19,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Humbler Grub",
+    "description": null,
     "health": 200,
     "speed": 550,
     "poise": 150,

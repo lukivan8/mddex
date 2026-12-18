@@ -6,7 +6,7 @@
   "image": "images/7a715c7981225aa510f4bf609fd6c02ee183743c053f941919a2a2420ce05f97.png",
   "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
-  "description": "Souldancer Robe",
+  "description": "A haunting cloak coated with ichor. ...hear the...",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Robe",
+    "description": "A haunting cloak coated with ichor. ...hear the...",
     "unique": true,
     "rarities": [
       "unique"

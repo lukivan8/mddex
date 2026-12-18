@@ -6,7 +6,7 @@
   "image": "images/5950093b827e31a19756d9ea8abb6b22af0674c51699560edf860402310cc6e8.png",
   "source_url": "https://www.dungeons.tools/2/weapons/song-of-the-sift",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/song-of-the-sift",
-  "description": "Lance",
+  "description": "A lance that grants a true defender of the Sift unstoppable powers.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Lance",
+    "description": "A lance that grants a true defender of the Sift unstoppable powers.",
     "unique": true,
     "rarities": [
       "unique"

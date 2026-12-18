@@ -6,7 +6,7 @@
   "image": "images/e67d1ed43dbdba6df3cb17e55f3ace5b9e37107106f7d1d74bdbb742b1aa9532.png",
   "source_url": "https://www.dungeons.tools/2/effects/successive-hits",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/successive-hits",
-  "description": "Humbler Brooch",
+  "description": "Melee hits increase melee damage by 5%, up to a maximum of 80%. The bonus is lost if no melee damage is dealt for 1 seconds.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Humbler Brooch",
+    "description": "Melee hits increase melee damage by 5%, up to a maximum of 80%. The bonus is lost if no melee damage is dealt for 1 seconds.",
     "category": "offensive",
     "gear": [],
     "tiers": [

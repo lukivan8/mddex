@@ -6,7 +6,6 @@
   "image": "images/ce203b27956171f43a9197a2f4f660265bbe03ba6c92c16b8b6cca9938057a2d.png",
   "source_url": "https://www.dungeons.tools/2/enemies/humbler-burrower",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/humbler-burrower",
-  "description": "Fungal Sporefields",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -19,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Fungal Sporefields",
+    "description": null,
     "health": 800,
     "speed": 300,
     "poise": 700,

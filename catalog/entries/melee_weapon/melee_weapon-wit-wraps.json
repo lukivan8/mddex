@@ -6,7 +6,7 @@
   "image": "images/ac52769b3e4353da33e659f5ad6d436d45ef86ed8a0a328885650a0ff4925ebf.png",
   "source_url": "https://www.dungeons.tools/2/weapons/wit-wraps",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/wit-wraps",
-  "description": "Bounty Hunter",
+  "description": "Foot wraps from a forgotten art of defense, knitted for kicking the wits out of Illagers.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Bounty Hunter",
+    "description": "Foot wraps from a forgotten art of defense, knitted for kicking the wits out of Illagers.",
     "unique": false,
     "rarities": [
       "common",

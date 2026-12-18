@@ -6,7 +6,7 @@
   "image": "images/e46ed24fc7a3c757fb7a51c76835fccc8339f6942cc2a8b14f20d05b35847a40.png",
   "source_url": "https://www.dungeons.tools/2/artifacts/decoy-dummy",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/decoy-dummy",
-  "description": "Cooldown",
+  "description": "Draws the attention of enemies as you escape or ambush. The dummy has its own pool of health, but none of your charisma.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Cooldown",
+    "description": "Draws the attention of enemies as you escape or ambush. The dummy has its own pool of health, but none of your charisma.",
     "unique": false,
     "rarities": [
       "common",

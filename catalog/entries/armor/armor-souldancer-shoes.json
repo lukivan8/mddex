@@ -6,7 +6,7 @@
   "image": "images/955e97f436198cbf6aa898a24217eb37bcb6c597a932a3a34cb6d512816f1d95.png",
   "source_url": "https://www.dungeons.tools/2/armor/souldancer-shoes",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/souldancer-shoes",
-  "description": "Souldancer Robe",
+  "description": "A pair of dancing shoes for moving to music only you can hear.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Robe",
+    "description": "A pair of dancing shoes for moving to music only you can hear.",
     "unique": false,
     "rarities": [
       "common",

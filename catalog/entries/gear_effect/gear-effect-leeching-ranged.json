@@ -6,10 +6,10 @@
   "image": "images/f2e7255b3e2d3580a3259fbbd2407fe165bbca6a0f2c30d7ab8fca062e29bc45.png",
   "source_url": "https://www.dungeons.tools/2/effects/leeching-ranged",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/leeching-ranged",
-  "description": "Branch of Bristlecap",
   "applicable_categories": [
     "ranged_weapon"
   ],
+  "description": "Converts a small amount of ranged damage dealt into health.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -21,7 +21,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Branch of Bristlecap",
+    "description": "Converts a small amount of ranged damage dealt into health.",
     "category": "offensive",
     "gear": [
       "Ranged"

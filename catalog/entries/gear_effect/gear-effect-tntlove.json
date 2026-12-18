@@ -6,7 +6,7 @@
   "image": "images/d5226d4641fb2c4134a18116ca75727cc88aba2221ae064745a4d7615c7f4148.png",
   "source_url": "https://www.dungeons.tools/2/effects/tntlove",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/tntlove",
-  "description": "Wick of Redstone",
+  "description": "Grants a 25% chance to drop double TNTs and all blast damage dealt is increased by 15%.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Wick of Redstone",
+    "description": "Grants a 25% chance to drop double TNTs and all blast damage dealt is increased by 15%.",
     "category": "offensive",
     "gear": [],
     "tiers": [

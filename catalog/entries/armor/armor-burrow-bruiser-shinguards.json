@@ -6,7 +6,7 @@
   "image": "images/a1b91218c948a32c40b1b9ad200f97413bcc1c4358a3ae0150a4874d10f87cf3.png",
   "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-shinguards",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-shinguards",
-  "description": "Effect",
+  "description": "Shinguards made of thick humbler husk and padded with Sift materials to push through swarming burrows.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Effect",
+    "description": "Shinguards made of thick humbler husk and padded with Sift materials to push through swarming burrows.",
     "unique": false,
     "rarities": [
       "common",

@@ -161,15 +161,19 @@ it("soul variants satisfy Special or Unique and migrate older soul saves", () =>
 
 it("cycles cards through cumulative rarities then clears only that item", () => {
   let saved = new Set([markKey(unique, "unique")]);
-  for (const mark of [
+  const baseOrder = [
     "common",
     "rare",
     "special",
     "soul_special",
     "refined",
     "gilded",
-  ] as const) {
+  ] as const;
+  for (const [step, mark] of baseOrder.entries()) {
     saved = cycleTrackerItem(saved, base);
+    for (const expected of baseOrder.slice(0, step + 1)) {
+      expect(saved.has(markKey(base, expected))).toBe(true);
+    }
     expect(saved.has(markKey(base, mark))).toBe(true);
     expect(saved.has(markKey(unique, "unique"))).toBe(true);
   }
@@ -177,8 +181,12 @@ it("cycles cards through cumulative rarities then clears only that item", () => 
   expect(
     trackerMarks(base).every((mark) => !saved.has(markKey(base, mark))),
   ).toBe(true);
-  for (const mark of ["soul_unique", "refined", "gilded"] as const) {
+  const uniqueOrder = ["unique", "soul_unique", "refined", "gilded"] as const;
+  for (const [step, mark] of uniqueOrder.slice(1).entries()) {
     saved = cycleTrackerItem(saved, unique);
+    for (const expected of uniqueOrder.slice(0, step + 2)) {
+      expect(saved.has(markKey(unique, expected))).toBe(true);
+    }
     expect(saved.has(markKey(unique, mark))).toBe(true);
   }
   saved = cycleTrackerItem(saved, unique);

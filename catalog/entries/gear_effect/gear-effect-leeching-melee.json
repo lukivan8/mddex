@@ -6,10 +6,10 @@
   "image": "images/4ab38c4793b95c49831b3bb98112cd10adf308a6676ac0b747636c04c9ef6004.png",
   "source_url": "https://www.dungeons.tools/2/effects/leeching-melee",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/leeching-melee",
-  "description": "Leech Needle",
   "applicable_categories": [
     "melee_weapon"
   ],
+  "description": "Converts a small amount of melee damage dealt into health.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -21,7 +21,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Leech Needle",
+    "description": "Converts a small amount of melee damage dealt into health.",
     "category": "offensive",
     "gear": [
       "Melee"

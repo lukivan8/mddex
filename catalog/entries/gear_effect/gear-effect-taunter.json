@@ -6,7 +6,7 @@
   "image": "images/a3e20fe4de393198dc088da5f0abe6bae3c8bfc184d453fa95ad3f63bfa03b42.png",
   "source_url": "https://www.dungeons.tools/2/effects/taunter",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/taunter",
-  "description": "Imago Armor",
+  "description": "Attacks have a 15% chance to inflict the Taunted status on hit, causing enemies to target you instead of your friends.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Imago Armor",
+    "description": "Attacks have a 15% chance to inflict the Taunted status on hit, causing enemies to target you instead of your friends.",
     "category": "utility",
     "gear": [],
     "tiers": [

@@ -6,7 +6,7 @@
   "image": "images/09ddfa66af944d8fbd3f5dc142fc7fc71b71b9c3a1936c46d3ee54f32dde18a7.png",
   "source_url": "https://www.dungeons.tools/2/weapons/halberd",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/halberd",
-  "description": "Bounty Hunter",
+  "description": "For enemies just out of range and itches in hard-to-reach places.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Bounty Hunter",
+    "description": "For enemies just out of range and itches in hard-to-reach places.",
     "unique": false,
     "rarities": [
       "common",

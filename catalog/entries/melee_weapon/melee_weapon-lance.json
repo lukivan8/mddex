@@ -6,7 +6,7 @@
   "image": "images/943ba5d1bce8a051c1b33362b40ff8826a87124d0eeb44674d97cd2937f09428.png",
   "source_url": "https://www.dungeons.tools/2/weapons/lance",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/lance",
-  "description": "Bounty Hunter",
+  "description": "Always points to your true north, in a world without cardinal directions.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Bounty Hunter",
+    "description": "Always points to your true north, in a world without cardinal directions.",
     "unique": false,
     "rarities": [
       "common",

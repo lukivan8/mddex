@@ -6,7 +6,7 @@
   "image": "images/661a321c38a11fc890f0857790a4b612784521fe792b7a504a99baf6e2349626.png",
   "source_url": "https://www.dungeons.tools/2/weapons/staff",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/staff",
-  "description": "Bounty Hunter",
+  "description": "A lighter quarterstaff for swift takedowns in close quarters.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Bounty Hunter",
+    "description": "A lighter quarterstaff for swift takedowns in close quarters.",
     "unique": false,
     "rarities": [
       "common",

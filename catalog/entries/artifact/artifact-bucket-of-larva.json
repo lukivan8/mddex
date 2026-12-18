@@ -6,7 +6,7 @@
   "image": "images/936e7e5f502e7c275c7a604eecf08d162fd4fdd4b246e8ff390ae97f32d4f43f.png",
   "source_url": "https://www.dungeons.tools/2/artifacts/bucket-of-larva",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/bucket-of-larva",
-  "description": "Cooldown",
+  "description": "Your humbler larva friend will attack anyone who tries to harm you. Deadly AND adorable!",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Cooldown",
+    "description": "Your humbler larva friend will attack anyone who tries to harm you. Deadly AND adorable!",
     "unique": false,
     "rarities": [
       "common",

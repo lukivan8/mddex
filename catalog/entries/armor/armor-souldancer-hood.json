@@ -6,7 +6,7 @@
   "image": "images/1dc880cbb95c7c5aa9c31cf24a5dde5b038e3c34183425fcfc62c3454a06b6c3.png",
   "source_url": "https://www.dungeons.tools/2/armor/souldancer-hood",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/souldancer-hood",
-  "description": "Souldancer Robe",
+  "description": "Hood with a tattered veil that sways in the breeze whenever danger is close.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Robe",
+    "description": "Hood with a tattered veil that sways in the breeze whenever danger is close.",
     "unique": false,
     "rarities": [
       "common",

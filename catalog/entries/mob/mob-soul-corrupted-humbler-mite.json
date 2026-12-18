@@ -6,7 +6,6 @@
   "image": "images/cdeb886a8f6686c92ee074a404ba41e736755ec8557cade0e94d951fe8b54886.png",
   "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-mite",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-mite",
-  "description": "Humbler Mite",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -19,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Humbler Mite",
+    "description": null,
     "health": 50,
     "speed": 900,
     "poise": 40,

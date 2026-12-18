@@ -6,7 +6,7 @@
   "image": "images/cee988f3bbedc64f6fee4b5a9af2ddbaacc5d40f46cdff00f12a7f5a98eba807.png",
   "source_url": "https://www.dungeons.tools/2/armor/imago-armor",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/imago-armor",
-  "description": "Burrow Bruiser Chestplate",
+  "description": "Humbler husk armor so magnificent your enemies will see red and be drawn to you like moths to a flame.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Burrow Bruiser Chestplate",
+    "description": "Humbler husk armor so magnificent your enemies will see red and be drawn to you like moths to a flame.",
     "unique": true,
     "rarities": [
       "unique"

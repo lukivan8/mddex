@@ -6,7 +6,7 @@
   "image": "images/a64884165602cadae97f3338acc26eeb28a1410aabc190515993ed6aa5edd94b.png",
   "source_url": "https://www.dungeons.tools/2/armor/imago-boots",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/imago-boots",
-  "description": "Burrow Bruiser Boots",
+  "description": "A pair of humbler husk boots that act like protective cocoons, letting your feet float like butterflies through the burrows.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Burrow Bruiser Boots",
+    "description": "A pair of humbler husk boots that act like protective cocoons, letting your feet float like butterflies through the burrows.",
     "unique": true,
     "rarities": [
       "unique"

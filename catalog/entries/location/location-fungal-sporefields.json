@@ -6,7 +6,6 @@
   "image": "images/459db5f47ca8051510900cfa9a4885a18542e50e62539d98144b0960eaaaee0f.png",
   "source_url": "https://www.dungeons.tools/2/locations/fungal-sporefields",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/locations/fungal-sporefields",
-  "description": "Humbler Nymph",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +17,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Humbler Nymph",
+    "description": null,
     "level": 36,
     "subAreas": [],
     "mobs": [

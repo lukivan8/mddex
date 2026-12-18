@@ -6,6 +6,7 @@
   "image": "images/1cdbd7e1137a870c3f4a8d61a7c64a0cedd0e202de0edd4c220c0fee9364481d.png",
   "source_url": "https://www.dungeons.tools/2/cosmetics/snow-golem-cape",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/cosmetics/snow-golem-cape",
+  "description": "Representing the classic construct.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -17,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": null,
+    "description": "Representing the classic construct.",
     "unique": false,
     "rarities": [],
     "archetype": null,

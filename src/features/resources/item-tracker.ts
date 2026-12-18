@@ -216,7 +216,10 @@ export function cycleTrackerItem(
   );
   const next = new Set(collected);
   for (const mark of marks) next.delete(markKey(item, mark));
-  return highest + 1 < marks.length
-    ? setTrackerMark(next, item, marks[highest + 1], true)
-    : next;
+  if (highest + 1 < marks.length) {
+    for (const mark of marks.slice(0, highest + 2)) {
+      next.add(markKey(item, mark));
+    }
+  }
+  return next;
 }

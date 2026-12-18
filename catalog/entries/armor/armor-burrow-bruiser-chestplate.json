@@ -6,7 +6,7 @@
   "image": "images/6921dd3bf3c66cd3fe97e536ba3a73d57a6c8d755ecec2506f94a727911ffbb3.png",
   "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
-  "description": "Effect",
+  "description": "A chestplate made of thick humbler husk and padded with Sift materials to shrug off attacking swarms like you just don't care.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Effect",
+    "description": "A chestplate made of thick humbler husk and padded with Sift materials to shrug off attacking swarms like you just don't care.",
     "unique": false,
     "rarities": [
       "common",

@@ -6,7 +6,7 @@
   "image": "images/3ffb9150af02f148fb1baec05b83415f01c53038aa49f6efc8f1727c90714101.png",
   "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
-  "description": "Souldancer Leggings",
+  "description": "An eerie pair of breeches infused with ichor. ...whispers, you...",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Leggings",
+    "description": "An eerie pair of breeches infused with ichor. ...whispers, you...",
     "unique": true,
     "rarities": [
       "unique"

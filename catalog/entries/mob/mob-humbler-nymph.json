@@ -6,7 +6,6 @@
   "image": "images/08c80d3a09bbe352fd52e127ba7077a7fb1069d8adbea2ce6fc9c8e0e8558afe.png",
   "source_url": "https://www.dungeons.tools/2/enemies/humbler-nymph",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/humbler-nymph",
-  "description": "Fungal Sporefields",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -19,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Fungal Sporefields",
+    "description": null,
     "health": 25,
     "speed": 700,
     "poise": 15,

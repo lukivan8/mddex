@@ -6,7 +6,7 @@
   "image": "images/af62e118e136bcffc64eb4a3804a2a35fc5a80cc1bd1a9fe65c7c375bc153972.png",
   "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-veil",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-veil",
-  "description": "Souldancer Hood",
+  "description": "An elusive veil weaved with ichor. If you can't...",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Hood",
+    "description": "An elusive veil weaved with ichor. If you can't...",
     "unique": true,
     "rarities": [
       "unique"

@@ -6,7 +6,7 @@
   "image": "images/b7af31012b95b618ddc26b0f0f767c5de1592b79e4df868e46e76a3682dbe499.png",
   "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-sandals",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-sandals",
-  "description": "Souldancer Shoes",
+  "description": "A mysterious pair of sandals greased with ichor. ...aren't listening.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Souldancer Shoes",
+    "description": "A mysterious pair of sandals greased with ichor. ...aren't listening.",
     "unique": true,
     "rarities": [
       "unique"

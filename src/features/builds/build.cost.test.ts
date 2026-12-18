@@ -86,10 +86,17 @@ it("excludes Weekly Trial gilded enchantments from point and shard costs", () =>
     overLimit: false,
   });
   // Gilded enchantment (index 1) comes built-in from Weekly Trials and costs 0 points/shards.
-  build.slots.melee!.enchantments.push(enchantment.slug);
+  build.slots.melee!.enchantments[1] = enchantment.slug;
   expect(buildEnchantmentCost(build, catalog)).toEqual({
     points: 90,
     shards: 18,
     overLimit: false,
+  });
+  // An extra non-gilded selection represents future loadouts exceeding 99 points.
+  build.slots.melee!.enchantments.push(enchantment.slug);
+  expect(buildEnchantmentCost(build, catalog)).toEqual({
+    points: 105,
+    shards: 21,
+    overLimit: true,
   });
 });

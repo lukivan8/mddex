@@ -6,7 +6,7 @@
   "image": "images/ba7b3eef2b01874ca248b1a85f73567bf8243d77dac2ff4d697e3370b215a838.png",
   "source_url": "https://www.dungeons.tools/2/armor/imago-greaves",
   "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/imago-greaves",
-  "description": "Burrow Bruiser Shinguards",
+  "description": "A pair of humbler husk greaves that will keep you standing tall as you evolve into your full potential.",
   "game_data": {
     "schema_version": 1,
     "availability": "available",
@@ -18,7 +18,7 @@
       "artwork_key": "icon"
     },
     "render": null,
-    "description": "Burrow Bruiser Shinguards",
+    "description": "A pair of humbler husk greaves that will keep you standing tall as you evolve into your full potential.",
     "unique": true,
     "rarities": [
       "unique"
