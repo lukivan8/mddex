@@ -1517,8 +1517,61 @@ h1 {
   height: 22px;
 }
 .modifier-button.enchantment {
-  border-color: color-mix(in oklch, var(--accent) 45%, var(--border));
-  margin-right: 4px;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  padding: 0;
+  margin-right: 0;
+  border: 0;
+  background: transparent;
+}
+.modifier-button.enchantment::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  transform: rotate(45deg);
+  border: 1px solid color-mix(in oklch, var(--accent) 45%, var(--border));
+  border-radius: 2px;
+  background: var(--surface);
+  transition:
+    border-color 140ms,
+    background-color 140ms;
+  pointer-events: none;
+}
+.modifier-button.enchantment.gilded-slot::before {
+  border-color: color-mix(in srgb, #f5b544 65%, var(--border));
+  background: color-mix(in srgb, #f5b544 8%, var(--surface));
+}
+.modifier-button.enchantment:hover,
+.modifier-button.enchantment.active {
+  border-color: transparent;
+  background: transparent;
+}
+.modifier-button.enchantment:hover::before,
+.modifier-button.enchantment.active::before {
+  border-color: var(--accent);
+  background: var(--surface-secondary);
+}
+.modifier-button.enchantment.gilded-slot:hover::before,
+.modifier-button.enchantment.gilded-slot.active::before {
+  border-color: #f5b544;
+  background: color-mix(in srgb, #f5b544 16%, var(--surface));
+}
+.modifier-button.enchantment .modifier-art {
+  position: relative;
+  z-index: 1;
+  width: 32px;
+  height: 32px;
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+.modifier-button.enchantment .modifier-art img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+}
+.modifier-button.enchantment .modifier-tier {
+  z-index: 2;
 }
 .modifier-button:hover,
 .modifier-button.active {
@@ -1592,7 +1645,16 @@ h1 {
     max-height: 100%;
   }
   .modifier-button.enchantment {
-    margin-right: 2px;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    margin-right: 0;
+  }
+  .modifier-button.enchantment .modifier-art,
+  .modifier-button.enchantment .modifier-art img {
+    width: 30px;
+    height: 30px;
   }
   .trinket-slots .gear-modifiers {
     gap: 3px;
