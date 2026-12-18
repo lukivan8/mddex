@@ -1,0 +1,1461 @@
+{
+  "slug": "melee_weapon-redstone-club",
+  "category": "melee_weapon",
+  "type": "other",
+  "variation": "Redstone Wrecker",
+  "image": "images/92836bb28b68edc30f400aef38d84ae620270a1029ca249e838cf3489561809c.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/redstone-wrecker",
+  "evidence_note": "Wiki completeness baseline; page revision 3793212; checked 2026-09-28T06:25:19.189Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Redstone_Club\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/redstone-wrecker\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+  "description": "A piece of a Monstrosity repurposed for wrecking with some resourceful fire engineering.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "redstone-wrecker",
+    "name": "Redstone Wrecker",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A piece of a Monstrosity repurposed for wrecking with some resourceful fire engineering.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Fire Aspect",
+        "text": "Wave deals 80% of weapon damage and sets mobs on fire for a short time.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/enchantments/fire-aspect",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "enchantment-fire-aspect"
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 35,
+          "stagger": 80,
+          "splash": 0.3,
+          "range": 400,
+          "cone": 100,
+          "speed": 0.8,
+          "weight": "Heavy",
+          "knockback": 1000,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        }
+      ],
+      "jump": {
+        "damage": 28,
+        "stagger": 85,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Clobberer",
+      "href": "https://www.dungeons.tools/2/weapons/clobberer",
+      "catalog_slug": "melee_weapon-club"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Clobberer",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Cinder Crags",
+        "href": "https://www.dungeons.tools/2/locations/cinder-crags",
+        "via": "Clobberer",
+        "catalog_slug": "location-cinder-crags"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Clobberer",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": "Clobberer",
+        "catalog_slug": "location-ravines"
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+        "condition": "When Clobberer drops with the Unique rarity, it drops as Redstone Wrecker. Reward for the first completion of The Redstone Monstrosity Revived."
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+          "catalog_slug": "melee_weapon-redstone-club",
+          "title": "Redstone Wrecker",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 7",
+            "subtitle": "Redstone Mine Launcher, Flaming Quiver, Cinder Scepter, Pouch of Ember, Firework Arrow, Blaze Bangle and Creeper Candle"
+          },
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Monstrosity Stompers, Monstrosity Armor, Monstrosity Greaves and Monstrosity Horns"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Clobberer",
+        "href": "https://www.dungeons.tools/2/weapons/clobberer",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 35,
+        "catalog_slug": "melee_weapon-club"
+      },
+      {
+        "name": "Redstone Wrecker",
+        "href": "https://www.dungeons.tools/2/weapons/redstone-wrecker",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 35,
+        "catalog_slug": "melee_weapon-redstone-club"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:redstone-wrecker",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique melee weapon",
+      "lead": "Redstone Wrecker is the Unique version of the Clobberer. Its fixed effect is Fire Aspect: Wave deals 80% of weapon damage and sets mobs on fire for a short time.",
+      "name": "Redstone Wrecker",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+          "catalog_slug": "melee_weapon-redstone-club",
+          "title": "Redstone Wrecker"
+        }
+      ],
+      "slug": "redstone-wrecker",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "title": "The Redstone Monstrosity Revived"
+        }
+      ],
+      "where": "When Clobberer drops with the Unique rarity, it drops as Redstone Wrecker. Reward for the first completion of The Redstone Monstrosity Revived.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/fire-aspect",
+          "catalog_slug": "enchantment-fire-aspect",
+          "title": "Fire Aspect",
+          "subtitle": "Wave deals 80% of weapon damage and sets mobs on fire for a short time."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "catalog_slug": "melee_weapon-club",
+          "title": "Clobberer",
+          "subtitle": "Base melee weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "catalog_slug": "melee_weapon-club",
+          "title": "Clobberer"
+        }
+      ],
+      "listLine": "Fire Aspect: Wave deals 80% of weapon damage and sets mobs on fire for a short time.",
+      "rarities": "Unique",
+      "rollText": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Looter, Raider and Brawler. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Melee",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6caa37d1"
+      },
+      "baseWeapon": "Clobberer",
+      "effectLink": [
+        {
+          "title": "Fire Aspect"
+        }
+      ],
+      "effectName": "Fire Aspect",
+      "peersLabel": "More Unique melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Clobberer",
+      "attackFacts": [],
+      "attackLinks": [],
+      "attacksText": "",
+      "bannerChips": [
+        {
+          "title": "Fire Aspect"
+        }
+      ],
+      "description": "A piece of a Monstrosity repurposed for wrecking with some resourceful fire engineering.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "title": "Redstone Monstrosity",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Side Quest, repeatable",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "title": "The Redstone Monstrosity Revived",
+          "subtitle": "The runes on the stone seem to be some kind of incantation that could revive the Redstone Monstrosity.\n\nIf you read the incantation aloud, the Redstone Monstrosity will be revived. Would you like to fight the Redstone Monstrosity again?"
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "catalog_slug": "melee_weapon-club",
+          "title": "Clobberer",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+          "catalog_slug": "melee_weapon-redstone-club",
+          "title": "Redstone Wrecker",
+          "subtitle": "Unique only, fixed effect Fire Aspect"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+      "effects": {
+        "$shared": "rollable_effects.effects.aa6efa44"
+      },
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Looter, Raider and Brawler. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+      "source_text": "When Clobberer drops with the Unique rarity, it drops as Redstone Wrecker. Reward for the first completion of The Redstone Monstrosity Revived.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "via_base": "melee_weapon-club",
+          "condition": "When Clobberer drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "via_base": "melee_weapon-club",
+          "condition": "When Clobberer drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "via_base": "melee_weapon-club",
+          "condition": "When Clobberer drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines",
+          "via_base": "melee_weapon-club",
+          "inherited": true,
+          "condition": "Unique rarity variant of Clobberer"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines",
+          "via_base": "melee_weapon-club",
+          "inherited": true,
+          "condition": "Unique rarity variant of Clobberer"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines",
+          "via_base": "melee_weapon-club",
+          "inherited": true,
+          "condition": "Unique rarity variant of Clobberer"
+        },
+        {
+          "type": "quest",
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+          "condition": "When Clobberer drops with the Unique rarity, it drops as Redstone Wrecker. Reward for the first completion of The Redstone Monstrosity Revived."
+        },
+        {
+          "type": "quest",
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+            "catalog_slug": "melee_weapon-redstone-club",
+            "title": "Redstone Wrecker",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 7",
+              "subtitle": "Redstone Mine Launcher, Flaming Quiver, Cinder Scepter, Pouch of Ember, Firework Arrow, Blaze Bangle and Creeper Candle"
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Monstrosity Stompers, Monstrosity Armor, Monstrosity Greaves and Monstrosity Horns"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Redstone Monstrosity",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "condition": "First-clear reward of The Redstone Monstrosity Revived",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.26a94e3c"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": [
+      {
+        "id": "redstone-monstrosity",
+        "ordinal": 0,
+        "name": "Redstone Monstrosity",
+        "category": "boss",
+        "description": "Boss arena in Lullaby Hills, fought in The Final Souldown.",
+        "x": 5332.5,
+        "y": 2567.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+        "catalog_slug": "mob-redstone-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "redstone-monstrosity",
+        "ordinal": 2,
+        "name": "Redstone Monstrosity",
+        "category": "boss",
+        "description": "Boss arena in Lullaby Hills, fought in The Redstone Monstrosity Revived.",
+        "x": 5332.5,
+        "y": 2576.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+        "catalog_slug": "mob-redstone-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 0,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 2624,
+        "y": 3028.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 2,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3115.5,
+        "y": 2967,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 3,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3422.7,
+        "y": 3059.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 4,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3745.3,
+        "y": 2680.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 5,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3366.4,
+        "y": 2465.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 6,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4733.4,
+        "y": 2378.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 7,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4303.4,
+        "y": 2173.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 8,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4339.2,
+        "y": 2019.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 9,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 5035.5,
+        "y": 1922.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 10,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 6003.2,
+        "y": 2173.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 11,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4702.7,
+        "y": 2501.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 12,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 6018.6,
+        "y": 2880,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 13,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 243.2,
+        "y": 2844.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 14,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 775.7,
+        "y": 3033.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 15,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 448,
+        "y": 3453.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 16,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 1272.3,
+        "y": 2352.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 17,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 729.6,
+        "y": 1651.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 18,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 606.7,
+        "y": 1477.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 19,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 366.1,
+        "y": 2071,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 20,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 1600,
+        "y": 2890.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 21,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 1769,
+        "y": 2311.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 22,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 529.9,
+        "y": 2014.6999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "the-redstone-monstrosity-revived",
+        "ordinal": 0,
+        "name": "The Redstone Monstrosity Revived",
+        "category": "side-quest",
+        "description": "Side Quest, given by the Boss Totem in Lullaby Hills.",
+        "x": 5235.2,
+        "y": 2588.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-redstone-club",
+      "variant": "unique",
+      "base_catalog_slug": "melee_weapon-club",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Cinder Crags",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/cinder-crags",
+          "catalog_slug": "location-cinder-crags",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Clobberer",
+            "catalog_slug": "melee_weapon-club"
+          },
+          "pool_share": {
+            "probability": 0.1429,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.007145,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0095743,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.01429,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.01429,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Clobberer",
+            "catalog_slug": "melee_weapon-club"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002085,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0027939,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Clobberer",
+            "catalog_slug": "melee_weapon-club"
+          },
+          "pool_share": {
+            "probability": 0.04,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00268,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Clobberer",
+            "catalog_slug": "melee_weapon-club"
+          },
+          "pool_share": {
+            "probability": 0.0256,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00128,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0017152000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "quest_key": "quests:the-redstone-monstrosity-revived",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/92836bb28b68edc30f400aef38d84ae620270a1029ca249e838cf3489561809c.png",
+    "effects.0.icon": "images/2b3e2d005a6e04ae08fdf85073d681436d318900d547aa0a82bdf58090633efb.png",
+    "pair.0.icon": "images/c2f4abfb4b2f90b8e6d9f7b65bb848c96a11e820fbce03045dde65ad1470ecae.png",
+    "pair.1.icon": "images/92836bb28b68edc30f400aef38d84ae620270a1029ca249e838cf3489561809c.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:redstone-wrecker",
+    "source_url": "https://www.dungeons.tools/2/weapons/redstone-wrecker",
+    "content_sha256": "e38c362699bf67598c4949829773508d1e82392fe92a5755158ca290e0e36dc5",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Redstone Club"
+    ],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Redstone_Club"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:redstone-wrecker",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+        "content_sha256": "be167c81b94ad2300c069d6b714840313174e5d8a4a41e9efc125081a371066d",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a50e459932ae03acc2414076cd0a88016abfea5b72e05c8e75faffaa9cb066a0",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "8848fba1170327c89a6ac31d4640007dd050275782c5495aab953c3dc970c724",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Redstone Monstrosity",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+              "catalog_slug": "mob-redstone-monstrosity",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+              "condition": "First-clear reward of The Redstone Monstrosity Revived",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

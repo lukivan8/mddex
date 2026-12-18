@@ -1,0 +1,344 @@
+{
+  "slug": "mob-pillager",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Pillager",
+  "image": "images/8131f6bc3ba3e82b35b2b189b03543a51eeeed1a0c55ec6b906b33ff4f4c6f45.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/pillager",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/pillager\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/pillager\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/pillager | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "pillager",
+    "name": "Pillager",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 20,
+    "speed": 450,
+    "poise": 30,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 6.5,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Soul",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 20,
+        "speed": 450,
+        "poise": 30,
+        "souls": 4,
+        "damage": 6.5,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Variant I",
+        "health": 33,
+        "speed": 450,
+        "poise": 85,
+        "souls": 4,
+        "damage": 7.5,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Variant II",
+        "health": 52,
+        "speed": 450,
+        "poise": 95,
+        "souls": 4,
+        "damage": 8,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": {
+      "$shared": "areas.ed5e7dbd"
+    },
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:pillager",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Soul damage. Appears in 9 areas.",
+      "name": "Pillager",
+      "slug": "pillager",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Soul",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.32e62b9e"
+      },
+      "quests": [],
+      "weakTo": [
+        "Soul"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage. Not every form has it."
+        },
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, 3 projectiles in a 20 degree spread. Not every form has it."
+        },
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, 3 projectiles in a 30 degree spread. Not every form has it."
+        }
+      ],
+      "regions": [
+        "Camp",
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-pillager",
+          "catalog_slug": "mob-soul-corrupted-pillager",
+          "title": "Soul Corrupted Pillager",
+          "subtitle": "Soul Corrupted form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+          "catalog_slug": "mob-the-prime-enchanter",
+          "title": "The Prime Enchanter",
+          "subtitle": "Summons it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "title": "The Supreme Evoker",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Soul x1.5",
+      "placeLinks": {
+        "$shared": "wikily.placeLinks"
+      },
+      "regionText": "Camp, Overworld and The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Camp"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+      "regions": [
+        "Camp",
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.32e62b9e"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.7f2dfd72"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.eec6029f"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/8131f6bc3ba3e82b35b2b189b03543a51eeeed1a0c55ec6b906b33ff4f4c6f45.png",
+    "render": "images/987635e78cc830f92010a6f5da10195fb28a02ebba9591c825fb2d0ce7928167.png",
+    "forms.0.render": "images/8131f6bc3ba3e82b35b2b189b03543a51eeeed1a0c55ec6b906b33ff4f4c6f45.png",
+    "forms.1.render": "images/e9db6e3a1ef6c66793a12cb7cae9fe7f34b344773c36760a3d085c2cf3bbee41.png",
+    "forms.2.render": "images/c84f6418b766c00712b7d1a153c9092b4257c8bef72c9eb6b1f6b1902daca40c.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.5.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.6.icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png",
+    "areas.7.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.8.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:pillager",
+    "source_url": "https://www.dungeons.tools/2/enemies/pillager",
+    "content_sha256": "13cb582f5d73f3cb547f8fcc6a4c564d172d4727a6b7954334ac0411887eab1d",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:pillager",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+        "content_sha256": "9724a7695e82d0d8dd8b3829a59318689813e2bf0136490f1f85c3352d331b28",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

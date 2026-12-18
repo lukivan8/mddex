@@ -1,0 +1,296 @@
+{
+  "slug": "mob-fusefly",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Fusefly",
+  "image": "images/ed25ef6e3e02ac816064f343e7462857ebc7b9e96f84860d999ba53936022fef.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/fusefly",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/fusefly\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/fusefly\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/fusefly | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "fusefly",
+    "name": "Fusefly",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 45,
+    "speed": 450,
+    "poise": 30,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 10,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Melee",
+        "multiplier": 1.2
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:fusefly",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/fusefly",
+      "kind": "Mob",
+      "lead": "Takes x1.2 Melee damage. Appears in 7 areas.",
+      "name": "Fusefly",
+      "slug": "fusefly",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Melee",
+          "taken": "x1.2",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.6eccb156"
+      },
+      "quests": [],
+      "weakTo": [
+        "Melee"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+          "catalog_slug": "mob-soul-corrupted-fusefly",
+          "title": "Soul Corrupted Fusefly",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Melee x1.2",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.2",
+          "subtitle": "Melee damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/fusefly",
+      "regions": [
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.6eccb156"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.mob"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/fusefly",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/ed25ef6e3e02ac816064f343e7462857ebc7b9e96f84860d999ba53936022fef.png",
+    "render": "images/6db9cf590402de10d95f5f0ca318df4fb8ac124e4a2d1eee516c5f3c8126df95.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.2.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:fusefly",
+    "source_url": "https://www.dungeons.tools/2/enemies/fusefly",
+    "content_sha256": "c1639a4ced15a481e0e92ef4ed98987332cf02d9c760e567ca6194be8759baef",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:fusefly",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/fusefly",
+        "content_sha256": "8a1c1875bd78fa5d118fdcff76be33051f7a9b68f2d4dcbc342ff072eaa065e5",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

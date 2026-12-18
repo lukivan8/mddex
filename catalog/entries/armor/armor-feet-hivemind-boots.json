@@ -1,0 +1,671 @@
+{
+  "slug": "armor-feet-hivemind-boots",
+  "category": "armor",
+  "type": "feet",
+  "variation": "Hivemind Stingers",
+  "image": "images/c45fad1fe18b5148b26f118e194e45ec354318edcbbca2b34de87affbf7b5854.png",
+  "source_url": "https://www.dungeons.tools/2/armor/hivemind-stingers",
+  "evidence_note": "Wiki completeness baseline; page revision 3798184; checked 2026-09-28T06:25:43.070Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Hivemind_Boots\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/hivemind-stingers\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+  "description": "Boots greased with magical beeswax to make your artifacts run as smooth as honey.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "hivemind-stingers",
+    "name": "Hivemind Stingers",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Boots greased with magical beeswax to make your artifacts run as smooth as honey.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Support",
+    "weight": "heavy",
+    "element": null,
+    "slot": "boots",
+    "set": "Hivemind",
+    "baseSet": "Beekeeper",
+    "family": null,
+    "effects": [
+      {
+        "name": "Cooldown",
+        "text": "Reduces artifact cooldown time by 30%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/cooldown",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-artifact-cooldown-reduction"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Beekeeper Boots",
+      "href": "https://www.dungeons.tools/2/armor/beekeeper-boots",
+      "catalog_slug": "armor-beekeeper-boots"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": "Beekeeper Boots",
+        "catalog_slug": "location-honeycomb-fields"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Beekeeper Boots",
+        "href": "https://www.dungeons.tools/2/armor/beekeeper-boots",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-beekeeper-boots"
+      },
+      {
+        "name": "Hivemind Stingers",
+        "href": "https://www.dungeons.tools/2/armor/hivemind-stingers",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-feet-hivemind-boots"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:hivemind-stingers",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique boots",
+      "lead": "Hivemind Stingers is the Unique version of Beekeeper Boots. Its fixed effect is Cooldown: Reduces artifact cooldown time by 30%.",
+      "name": "Hivemind Stingers",
+      "slot": "Boots",
+      "slug": "hivemind-stingers",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots"
+        }
+      ],
+      "where": "When Beekeeper Boots drops with the Unique rarity, it drops as Hivemind Stingers.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction",
+          "title": "Cooldown",
+          "subtitle": "Reduces artifact cooldown time by 30%."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots"
+        }
+      ],
+      "baseName": "Beekeeper Boots",
+      "category": "Unique armor",
+      "listLine": "Cooldown: Reduces artifact cooldown time by 30%.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+          "catalog_slug": "armor-head-hivemind-hardhat",
+          "title": "Hivemind Hardhat",
+          "subtitle": "Unique helmet, the Unique version of Beekeeper Veil"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-thorax",
+          "catalog_slug": "armor-torso-hivemind-chestplate",
+          "title": "Hivemind Thorax",
+          "subtitle": "Unique chest, the Unique version of Beekeeper Suit"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-trousers",
+          "catalog_slug": "armor-legs-hivemind-leggings",
+          "title": "Hivemind Trousers",
+          "subtitle": "Unique leggings, the Unique version of Beekeeper Leggings"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Totem Radius, Potion Maker, Prospector, Ally, Tainted, Healer and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots",
+          "subtitle": "Base boots"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Beekeeper Boots.",
+      "rarityTag": "Unique",
+      "rollLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+          "catalog_slug": "gear_effect-totem-radius",
+          "title": "Totem Radius"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+          "catalog_slug": "gear-effect-negative-status-duration",
+          "title": "Tainted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck"
+        }
+      ],
+      "effectLink": [
+        {
+          "title": "Cooldown"
+        }
+      ],
+      "effectName": "Cooldown",
+      "peersLabel": "More Unique boots",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Beekeeper Boots",
+      "bannerChips": [
+        {
+          "title": "Cooldown"
+        }
+      ],
+      "description": "Boots greased with magical beeswax to make your artifacts run as smooth as honey.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+      "effects": {
+        "$shared": "rollable_effects.effects.8d8ab4ea"
+      },
+      "rules": "Can roll Totem Radius, Potion Maker, Prospector, Ally, Tainted, Healer and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+      "source_text": "When Beekeeper Boots drops with the Unique rarity, it drops as Hivemind Stingers.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "via_base": "armor-beekeeper-boots",
+          "condition": "When Beekeeper Boots drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-feet-hivemind-boots",
+      "variant": "unique",
+      "base_catalog_slug": "armor-beekeeper-boots",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Beekeeper Boots",
+            "catalog_slug": "armor-beekeeper-boots"
+          },
+          "pool_share": {
+            "probability": 0.0119,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.000595,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0007973000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00119,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00119,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/c45fad1fe18b5148b26f118e194e45ec354318edcbbca2b34de87affbf7b5854.png",
+    "effects.0.icon": "images/021cdc3011134df131dcc18482a1fd9f71ab6600b55c83a4b0d651ebb91172eb.png",
+    "pair.0.icon": "images/1c00861c59cbc587543fec8906831bcb4ba105fb54e2416cab8cb252d0bc770b.png",
+    "pair.1.icon": "images/c45fad1fe18b5148b26f118e194e45ec354318edcbbca2b34de87affbf7b5854.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:hivemind-stingers",
+    "source_url": "https://www.dungeons.tools/2/armor/hivemind-stingers",
+    "content_sha256": "320825c960c07fe5db4fbcd36cf450ad263364ae0686a4139958656109cc2d7c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Hivemind Boots"
+    ],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Hivemind_Boots"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:hivemind-stingers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+        "content_sha256": "7ce57117437e7c8b055b5778bc9b2b228317d2be8520de7ccd11d707dd054db6",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "19277e27c7d2ecd87f50596aad2ec2151e8387e2b517097a183695bef22d1367",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": "Beekeeper Boots",
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+              "via_base": "armor-beekeeper-boots",
+              "condition": "When Beekeeper Boots drops with Unique rarity",
+              "inherited": true
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Beekeeper Boots",
+                "catalog_slug": "armor-beekeeper-boots"
+              },
+              "pool_share": {
+                "probability": 0.0125,
+                "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+                "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+                "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "unique",
+                  "probability": 0.0006250000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.05,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "unique",
+                  "probability": 0.0008375000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.067,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "unique",
+                  "probability": 0.0012500000000000002,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "unique",
+                  "probability": 0.0012500000000000002,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

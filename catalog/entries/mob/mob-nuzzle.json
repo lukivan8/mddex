@@ -1,0 +1,107 @@
+{
+  "slug": "mob-nuzzle",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Nuzzle",
+  "image": "images/46bc09e50c1e5c465ffe81e85e7aab0809b6e1d1f1140be8b3f133bec83f7f4f.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/nuzzle",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/nuzzle\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "nuzzle",
+    "name": "Nuzzle",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 500,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Nuzzle",
+        "text": "Found in Humbler Huskland, Lullaby Hills and Singer's Meadow.",
+        "links": [
+          {
+            "name": "Humbler Huskland",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/46bc09e50c1e5c465ffe81e85e7aab0809b6e1d1f1140be8b3f133bec83f7f4f.png",
+    "render": "images/1232d656fc0ab5b534d0fa2c3a58f6f0a63aa1aa89ba1d1a72e2925b181e82ed.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:nuzzle",
+    "source_url": "https://www.dungeons.tools/2/enemies/nuzzle",
+    "content_sha256": "ed733b92605d8f3e27cbb4cddb4c1be920f4b97d089c544417b21128747c7418",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "8d284bfd7996abc91d0d845c74852eda52d263379e3ac9c93460958dcbf4635d",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

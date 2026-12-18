@@ -1,0 +1,455 @@
+{
+  "slug": "mob-harmonizer",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Harmonizer",
+  "image": "images/b030eeb5d54d485d49600979d13437f951df369934b7082c00c0069ab4a1e3db.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/harmonizer",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/harmonizer\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "harmonizer",
+    "name": "Harmonizer",
+    "kind": "mob",
+    "mobKind": "miniboss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "side",
+        "quest": "Rage of the Sifters",
+        "questId": "MEa1_S05_A",
+        "step": 3631,
+        "place": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "regions": [],
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "kind": "soul-storm",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": null,
+        "href": null,
+        "regions": [
+          {
+            "name": "Howling Woods",
+            "href": "https://www.dungeons.tools/2/locations/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          },
+          {
+            "name": "Humbler Huskland",
+            "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Frozen Highlands",
+            "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ]
+      }
+    ],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 620,
+    "speed": 450,
+    "poise": 650,
+    "souls": 75,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 20,
+        "splash": null,
+        "element": null,
+        "cooldown": 1
+      },
+      {
+        "attack": "Area slam",
+        "damage": 30,
+        "splash": 5,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.25
+      },
+      {
+        "type": "Soul",
+        "multiplier": 0.75
+      },
+      {
+        "type": "Melee",
+        "multiplier": 1.1
+      },
+      {
+        "type": "Ranged",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": {
+      "$shared": "areas.mob"
+    },
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:harmonizer",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+      "kind": "Mob",
+      "lead": "Takes x1.25 Explosion and x1.1 Melee damage. Takes only x0.8 Ranged and x0.75 Soul damage. Appears in 7 areas.",
+      "name": "Harmonizer",
+      "slug": "harmonizer",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.25",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Melee",
+          "taken": "x1.1",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Ranged",
+          "taken": "x0.8",
+          "effect": "Takes less damage"
+        },
+        {
+          "type": "Soul",
+          "taken": "x0.75",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.a10fcd20"
+      },
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/rage-of-the-sifters",
+          "title": "Rage of the Sifters",
+          "subtitle": "Side Quest"
+        }
+      ],
+      "weakTo": [
+        "Explosion",
+        "Melee"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/seedling",
+          "catalog_slug": "mob-seedling",
+          "title": "Seedling",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sentinel",
+          "catalog_slug": "mob-sentinel",
+          "title": "Sentinel",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/pollinator",
+          "catalog_slug": "mob-pollinator",
+          "title": "Pollinator",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/nester",
+          "catalog_slug": "mob-nester",
+          "title": "Nester",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-harmonizer",
+          "catalog_slug": "mob-soul-corrupted-harmonizer",
+          "title": "Soul Corrupted Harmonizer",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Explosion x1.25 and Melee x1.1",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/rage-of-the-sifters",
+          "title": "Rage of the Sifters"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Ranged x0.8 and Soul x0.75",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.25",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.1",
+          "subtitle": "Melee damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.8",
+          "subtitle": "Ranged damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.75",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.a10fcd20"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.886516ba"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.4b927dc3"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/b030eeb5d54d485d49600979d13437f951df369934b7082c00c0069ab4a1e3db.png",
+    "render": "images/7b3de80004b628075294d684e1dc72277242f86acd91355e664ed2909b93cd11.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.2.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.5.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.6.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.7.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:harmonizer",
+    "source_url": "https://www.dungeons.tools/2/enemies/harmonizer",
+    "content_sha256": "27ea0ac6063c0e948e8a4483e0896f2dad1057b448fda5dd07d512914e03315e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:harmonizer",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+        "content_sha256": "4d635e94626dcb4aac1abd3b89881a8642071d830e88249da3c5c3bc32d8de49",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

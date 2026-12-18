@@ -1,0 +1,117 @@
+{
+  "slug": "mob-iron-golem",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Iron Golem",
+  "image": "images/d805fc26c3dfd4552bdefb2b50efb28b6724a07075ecd1b9851eb2d0f7402a48.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/iron-golem",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/iron-golem\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "iron-golem",
+    "name": "Iron Golem",
+    "kind": "mob",
+    "mobKind": "companion",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 220,
+    "speed": 400,
+    "poise": null,
+    "souls": null,
+    "attacks": [
+      {
+        "attack": "Area slam",
+        "damage": 5,
+        "splash": 40,
+        "element": null,
+        "cooldown": 6
+      },
+      {
+        "attack": "Melee attack",
+        "damage": 9,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.25
+      }
+    ],
+    "resist": [
+      {
+        "type": "TNT",
+        "multiplier": 0.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Iron Golem",
+        "text": "Summoned by the Golem Kit talisman.",
+        "links": [
+          {
+            "name": "Golem Kit",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/golem-kit",
+            "catalog_slug": "talisman-golem-kit"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+        "kind": "companions"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/d805fc26c3dfd4552bdefb2b50efb28b6724a07075ecd1b9851eb2d0f7402a48.png",
+    "render": "images/4ca3e5ac67b3ebe31c111e096b15b3c21a8a9b4d3c18f97f8f32237e3786ccb3.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:iron-golem",
+    "source_url": "https://www.dungeons.tools/2/enemies/iron-golem",
+    "content_sha256": "2148b74b06514ffc818d5e0b5d808ad42fef9a02f23de8054c6d19a221fd6094",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "fedd72fe2c8c79fb1c652aaa551f04b68b75b96add9aad6baa925fb663878370",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

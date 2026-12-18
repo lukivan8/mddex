@@ -1,0 +1,155 @@
+{
+  "slug": "mob-soul-corrupted-excavator",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Excavator",
+  "image": "images/eca22ea804af95e1d9b4861ed1d3656b06c74a2c800e759d02396724c2575aaf.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-excavator",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-excavator\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-excavator",
+    "name": "Soul Corrupted Excavator",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 300,
+    "speed": 500,
+    "poise": 350,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 9,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      },
+      {
+        "attack": "Area slam",
+        "damage": 16,
+        "splash": 5,
+        "element": null,
+        "cooldown": 4
+      }
+    ],
+    "resist": [
+      {
+        "type": "Soul",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 300,
+        "speed": 500,
+        "poise": 350,
+        "souls": 50,
+        "damage": 16,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Base",
+        "health": 300,
+        "speed": 500,
+        "poise": 300,
+        "souls": 50,
+        "damage": 18,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Excavator",
+      "href": "https://www.dungeons.tools/2/enemies/excavator",
+      "catalog_slug": "mob-excavator"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/eca22ea804af95e1d9b4861ed1d3656b06c74a2c800e759d02396724c2575aaf.png",
+    "render": "images/b2942c22c78f7c872e9eb53f812003813be8da64e716135bf7d22925cc4134a8.png",
+    "forms.0.render": "images/eca22ea804af95e1d9b4861ed1d3656b06c74a2c800e759d02396724c2575aaf.png",
+    "forms.1.render": "images/31c542dd16587e6aca593b1204c8fe5a30c645183de394817453a86fb04cdf15.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-excavator",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-excavator",
+    "content_sha256": "d237bd5e9f1057192ecf54baf6693b69e08eebb615535ab38cd0422fd08f6929",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

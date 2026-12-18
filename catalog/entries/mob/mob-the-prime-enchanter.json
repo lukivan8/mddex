@@ -1,0 +1,2049 @@
+{
+  "slug": "mob-the-prime-enchanter",
+  "category": "mob",
+  "type": "mob",
+  "variation": "The Prime Enchanter",
+  "image": "images/58db28dc377d647f47f9be95f44bfb7cde998bd27a0634a5adc64ce2bf8cf37e.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/the-prime-enchanter",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/the-prime-enchanter\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "the-prime-enchanter",
+    "name": "The Prime Enchanter",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "Hiking Frozen Highlands",
+        "questId": "CA05",
+        "step": 9285,
+        "place": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "regions": [],
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Prime Enchanter Revived",
+        "questId": "CA05_BR",
+        "step": 1754,
+        "place": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "regions": [],
+        "catalog_slug": "location-frozen-highlands"
+      }
+    ],
+    "minions": [
+      {
+        "name": "Vindicator",
+        "href": "https://www.dungeons.tools/2/enemies/vindicator",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-vindicator"
+      },
+      {
+        "name": "Pillager",
+        "href": "https://www.dungeons.tools/2/enemies/pillager",
+        "icon": {
+          "artwork_key": "minions.1.icon"
+        },
+        "catalog_slug": "mob-pillager"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 1500,
+    "speed": 700,
+    "poise": 700,
+    "souls": 200,
+    "attacks": [],
+    "resist": [
+      {
+        "type": "Lightning",
+        "multiplier": 0.5
+      },
+      {
+        "type": "Ranged",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      }
+    ],
+    "drops": [
+      {
+        "name": "Gauntlets",
+        "href": "https://www.dungeons.tools/2/weapons/gauntlets",
+        "icon": {
+          "artwork_key": "drops.0.icon"
+        },
+        "catalog_slug": "melee_weapon-gauntlets"
+      }
+    ],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:the-prime-enchanter",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+      "kind": "Boss",
+      "lead": "Takes only x0.8 Ranged and x0.5 Lightning damage. Fought as a boss in Frozen Fortress.",
+      "name": "The Prime Enchanter",
+      "slug": "the-prime-enchanter",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/gauntlets",
+          "catalog_slug": "melee_weapon-gauntlets",
+          "title": "Gauntlets",
+          "subtitle": "Melee weapon"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Ranged",
+          "taken": "x0.8",
+          "effect": "Takes less damage"
+        },
+        {
+          "type": "Lightning",
+          "taken": "x0.5",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress (in the quests Hiking Frozen Highlands and The Prime Enchanter Revived)."
+        }
+      ],
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "title": "Hiking Frozen Highlands",
+          "subtitle": "Core Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "title": "The Prime Enchanter Revived",
+          "subtitle": "Side Quest"
+        }
+      ],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [],
+          "title": "Teleport",
+          "subtitle": ""
+        },
+        {
+          "chips": [
+            "Melee",
+            "Frost",
+            "Frozen"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee and Frost damage and apply Frozen."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+          "catalog_slug": "mob-pillager",
+          "title": "Pillager",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/royal-guard",
+          "catalog_slug": "mob-royal-guard",
+          "title": "Royal Guard",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+          "catalog_slug": "mob-vindicator",
+          "title": "Vindicator",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+          "catalog_slug": "status-frozen",
+          "title": "Frozen",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "",
+      "bossWhere": "Frozen Fortress",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "title": "Hiking Frozen Highlands"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "title": "The Prime Enchanter Revived"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Ranged x0.8 and Lightning x0.5",
+      "appliesText": "Frozen",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.8",
+          "subtitle": "Ranged damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.5",
+          "subtitle": "Lightning damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress (in the quests Hiking Frozen Highlands and The Prime Enchanter Revived)."
+        }
+      ],
+      "conditions": "Frozen Fortress",
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/gauntlets",
+          "catalog_slug": "melee_weapon-gauntlets",
+          "title": "Gauntlets",
+          "subtitle": "Melee weapon"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "name": "Hiking Frozen Highlands",
+        "type": "Core Quest",
+        "giver": null,
+        "giver_note": null,
+        "area": "Rainy Plains",
+        "repeatable": false,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "title": "Wading Rainy Plains",
+            "subtitle": "Core Quest 9 of 15, in Brave Haven",
+            "quest_key": "quests:wading-rainy-plains"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains",
+            "title": "Rainy Plains",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "rewards": {
+          "first_completion": [],
+          "repeat_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:hiking-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ],
+          "each": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ],
+          "lead": "The villagers of the Frozen Highlands need your help. The Prime Enchanter, a member of the Illager High Council, terrorizes the highlands from some hidden base.\n\nMaybe that is where they are hiding the second note block?",
+          "name": "Hiking Frozen Highlands",
+          "slug": "hiking-frozen-highlands",
+          "after": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+              "title": "Returning the Note Blocks",
+              "subtitle": "Core Quest 11 of 15, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+              "title": "The Prime Enchanter Revived",
+              "subtitle": "Side Quest, given by the Boss Totem, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+              "title": "Illager Intelligence",
+              "subtitle": "Side Quest, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+              "title": "The Fight at the End of the Tunnel",
+              "subtitle": "Side Quest, given by the Miner, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+              "title": "Gone Fishing",
+              "subtitle": "Side Quest, given by the Fisher, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem",
+              "title": "The Freezing Golem",
+              "subtitle": "Side Quest, in Frozen Highlands"
+            }
+          ],
+          "first": [],
+          "giver": "",
+          "order": 10,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+              "title": "Wading Rainy Plains",
+              "subtitle": "Core Quest 9 of 15, in Brave Haven"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+              "catalog_slug": "mob-the-prime-enchanter",
+              "title": "The Prime Enchanter",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+                "label": "Hiking Frozen Highlands",
+                "points": "4452,5679",
+                "category": "Core Quests",
+                "description": "Core Quest in Rainy Plains."
+              }
+            ]
+          },
+          "repeat": "No",
+          "unlocks": "New Quests and New Area.",
+          "areaText": "Rainy Plains",
+          "completed": "After discovering the Prime Enchanter's hidden lair deep inside the Frozen Fortress, you defeated the ice-knuckled tyrant and helped the villagers take shelter inside.\n\nNow you have both note blocks needed to activate the ancient portal and help your echo golem friend home to its own dimension. Not to mention that the Illager High Council is one member short. Nice work!",
+          "giverNote": "",
+          "mapRegion": "overworld",
+          "typeLabel": "Core Quest",
+          "objectives": [
+            {
+              "title": "Return to the Woodcutter's Outpost",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Frozen Highlands Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Reach Frostrime Village",
+              "subtitle": ""
+            },
+            {
+              "title": "Search for survivors",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the big shipwreck",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the shipwreck for materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Leave the shipwreck",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the illagers",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the small shipwreck",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the shipwreck for materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Return to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Meet up with the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the fishing huts",
+              "subtitle": ""
+            },
+            {
+              "title": "Meet the survivors at the fortress",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Look for the hidden entrance",
+              "subtitle": ""
+            },
+            {
+              "title": "Navigate the fortress",
+              "subtitle": ""
+            },
+            {
+              "title": "Activate the bridge",
+              "subtitle": ""
+            },
+            {
+              "title": "Cross the bridge",
+              "subtitle": ""
+            },
+            {
+              "title": "Navigate the fortress",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the fortress entrance",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Prime Enchanter",
+              "subtitle": ""
+            },
+            {
+              "title": "Search for the note block",
+              "subtitle": ""
+            },
+            {
+              "title": "Collect the note block",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the fortress entrance",
+              "subtitle": ""
+            },
+            {
+              "title": "Open the fortress doors",
+              "subtitle": ""
+            },
+            {
+              "title": "Unlock the fortress doors",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+              "catalog_slug": "location-rainy-plains",
+              "title": "Rainy Plains",
+              "subtitle": "Area of the Overworld"
+            }
+          ],
+          "nObjectives": "31",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "After discovering the Prime Enchanter's hidden lair deep inside the Frozen Fortress, you defeated the ice-knuckled tyrant and helped the villagers take shelter inside.\n\nNow you have both note blocks needed to activate the ancient portal and help your echo golem friend home to its own dimension. Not to mention that the Illager High Council is one member short. Nice work!"
+        },
+        "objectives": [
+          {
+            "title": "Return to the Woodcutter's Outpost",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Frozen Highlands Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Reach Frostrime Village",
+            "subtitle": ""
+          },
+          {
+            "title": "Search for survivors",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the big shipwreck",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the shipwreck for materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Leave the shipwreck",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the illagers",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the small shipwreck",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the shipwreck for materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Return to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Meet up with the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the fishing huts",
+            "subtitle": ""
+          },
+          {
+            "title": "Meet the survivors at the fortress",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Look for the hidden entrance",
+            "subtitle": ""
+          },
+          {
+            "title": "Navigate the fortress",
+            "subtitle": ""
+          },
+          {
+            "title": "Activate the bridge",
+            "subtitle": ""
+          },
+          {
+            "title": "Cross the bridge",
+            "subtitle": ""
+          },
+          {
+            "title": "Navigate the fortress",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the fortress entrance",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Prime Enchanter",
+            "subtitle": ""
+          },
+          {
+            "title": "Search for the note block",
+            "subtitle": ""
+          },
+          {
+            "title": "Collect the note block",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the fortress entrance",
+            "subtitle": ""
+          },
+          {
+            "title": "Open the fortress doors",
+            "subtitle": ""
+          },
+          {
+            "title": "Unlock the fortress doors",
+            "subtitle": ""
+          }
+        ],
+        "completion": "After discovering the Prime Enchanter's hidden lair deep inside the Frozen Fortress, you defeated the ice-knuckled tyrant and helped the villagers take shelter inside.\n\nNow you have both note blocks needed to activate the ancient portal and help your echo golem friend home to its own dimension. Not to mention that the Illager High Council is one member short. Nice work!",
+        "unlocks": "New Quests and New Area.",
+        "follow_up_quests": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+            "title": "Returning the Note Blocks",
+            "subtitle": "Core Quest 11 of 15, in Frozen Highlands",
+            "quest_key": "quests:returning-the-note-blocks"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+            "title": "The Prime Enchanter Revived",
+            "subtitle": "Side Quest, given by the Boss Totem, in Frozen Highlands",
+            "quest_key": "quests:the-prime-enchanter-revived"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+            "title": "Illager Intelligence",
+            "subtitle": "Side Quest, in Frozen Highlands",
+            "quest_key": "quests:illager-intelligence"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+            "title": "The Fight at the End of the Tunnel",
+            "subtitle": "Side Quest, given by the Miner, in Frozen Highlands",
+            "quest_key": "quests:the-fight-at-the-end-of-the-tunnel"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+            "title": "Gone Fishing",
+            "subtitle": "Side Quest, given by the Fisher, in Frozen Highlands",
+            "quest_key": "quests:gone-fishing"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem",
+            "title": "The Freezing Golem",
+            "subtitle": "Side Quest, in Frozen Highlands",
+            "quest_key": "quests:the-freezing-golem"
+          }
+        ],
+        "order": 10,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+            "catalog_slug": "mob-the-prime-enchanter",
+            "title": "The Prime Enchanter",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": "overworld",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+              "label": "Hiking Frozen Highlands",
+              "points": "4452,5679",
+              "category": "Core Quests",
+              "description": "Core Quest in Rainy Plains."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Frozen Fortress",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+          "catalog_slug": null
+        },
+        "supplemental_evidence": {
+          "key": "hiking-frozen-highlands",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "content_sha256": "a378ea98af7046ed9c10477d9b475993552b734b8e3b0a80804f3149ba6d7502",
+          "name": "Hiking Frozen Highlands",
+          "recommended_level": 26,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Frozen Fortress",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+            "catalog_slug": null
+          },
+          "prerequisites": [
+            {
+              "name": "Wading Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/wading-rainy-plains"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Return to the Woodcutter's Outpost",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Speak to the Frozen Highlands Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 3,
+              "text": "Reach Frostrime Village",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 4,
+              "text": "Search for survivors",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 5,
+              "text": "Find the big shipwreck",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 6,
+              "text": "Search the shipwreck for materials",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 7,
+              "text": "Leave the shipwreck",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 8,
+              "text": "Defeat the illagers",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 9,
+              "text": "Find the small shipwreck",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 10,
+              "text": "Search the shipwreck for materials",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 11,
+              "text": "Find the materials",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 12,
+              "text": "Return to the Villager",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 13,
+              "text": "Speak to the Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 14,
+              "text": "Meet up with the Villager",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 15,
+              "text": "Speak to the Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 16,
+              "text": "Meet the survivors at the fortress",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 17,
+              "text": "Speak to the Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 18,
+              "text": "Speak to the Villager",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 19,
+              "text": "Look for the hidden entrance",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 20,
+              "text": "Navigate the fortress",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 21,
+              "text": "Cross the bridge",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 22,
+              "text": "Navigate the fortress",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 23,
+              "text": "Find the fortress entrance",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 24,
+              "text": "Defeat the Prime Enchanter",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 25,
+              "text": "Search for the note block",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 26,
+              "text": "Collect the note block",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 27,
+              "text": "Collect the note block",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 28,
+              "text": "Find the fortress entrance",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 29,
+              "text": "Open the fortress doors",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 30,
+              "text": "Unlock the fortress doors",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 31,
+              "text": "Unlock the fortress doors",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "Objective spots of Hiking Frozen Highlands with a fixed position in the game data (6). Each opens on the interactive map.",
+            "links": [
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E10"
+              },
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E08"
+              },
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E18"
+              },
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E09"
+              },
+              {
+                "name": "Search the shipwreck for materials",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E05"
+              },
+              {
+                "name": "Search the shipwreck for materials",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E03"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "5771d4178a30e0f293f17502ee011b8f0f686fbeaf4c477363c927d49f5ef0f5",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "content_sha256": "a378ea98af7046ed9c10477d9b475993552b734b8e3b0a80804f3149ba6d7502",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:wading-rainy-plains"
+        ],
+        "follow_up_keys": [
+          "quests:gone-fishing",
+          "quests:illager-intelligence",
+          "quests:returning-the-note-blocks",
+          "quests:the-fight-at-the-end-of-the-tunnel",
+          "quests:the-freezing-golem",
+          "quests:the-prime-enchanter-revived"
+        ],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:wading-rainy-plains"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:hiking-frozen-highlands",
+            "field": "location_role",
+            "wikily": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "metabot": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+          }
+        ]
+      },
+      {
+        "source_key": "quests:the-prime-enchanter-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+        "name": "The Prime Enchanter Revived",
+        "type": "Side Quest",
+        "giver": "Boss Totem",
+        "giver_note": "The Boss Totem stands in a boss arena, in Frozen Highlands.",
+        "area": "Frozen Highlands",
+        "repeatable": true,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "title": "Hiking Frozen Highlands",
+            "subtitle": "Core Quest 10 of 15, in Rainy Plains",
+            "quest_key": "quests:hiking-frozen-highlands"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands",
+            "title": "Frozen Highlands",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "rewards": {
+          "first_completion": [],
+          "repeat_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:the-prime-enchanter-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ],
+          "each": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ],
+          "lead": "The runes on the stone seem to be some kind of incantation that could revive the Prime Enchanter.\n\nIf you read the incantation aloud, the Prime Enchanter will be revived. Would you like to fight the Prime Enchanter again?",
+          "name": "The Prime Enchanter Revived",
+          "slug": "the-prime-enchanter-revived",
+          "after": [],
+          "first": [],
+          "giver": "Boss Totem",
+          "order": 112,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+              "title": "Hiking Frozen Highlands",
+              "subtitle": "Core Quest 10 of 15, in Rainy Plains"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+              "catalog_slug": "mob-the-prime-enchanter",
+              "title": "The Prime Enchanter",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": "",
+          "repeat": "Yes",
+          "unlocks": "",
+          "areaText": "Frozen Highlands",
+          "completed": "You fought the Prime Enchanter again! Nice.",
+          "giverNote": "The Boss Totem stands in a boss arena, in Frozen Highlands.",
+          "mapRegion": "",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Enter the arena",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Prime Enchanter",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+              "catalog_slug": "location-frozen-highlands",
+              "title": "Frozen Highlands",
+              "subtitle": "Area of the Overworld"
+            }
+          ],
+          "nObjectives": "2",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "You fought the Prime Enchanter again! Nice."
+        },
+        "objectives": [
+          {
+            "title": "Enter the arena",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Prime Enchanter",
+            "subtitle": ""
+          }
+        ],
+        "completion": "You fought the Prime Enchanter again! Nice.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 112,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+            "catalog_slug": "mob-the-prime-enchanter",
+            "title": "The Prime Enchanter",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": null,
+        "map_points": null,
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Frozen Fortress",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+          "catalog_slug": null
+        },
+        "supplemental_evidence": {
+          "key": "the-prime-enchanter-revived",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "content_sha256": "d8ca7866fdc0e50d342dd8dcc0eda55fb5a6f882419582a20b35cce19d64701f",
+          "name": "The Prime Enchanter Revived",
+          "recommended_level": 26,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Frozen Fortress",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+            "catalog_slug": null
+          },
+          "prerequisites": [
+            {
+              "name": "Hiking Frozen Highlands",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Enter the arena",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the Prime Enchanter",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Frozen Fortress.",
+            "links": [
+              {
+                "name": "Show Frozen Fortress on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=area:frozen-fortress"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "a72cc783b90466023288ecf829b01a7957d3e761120c72fc58962b6758960e41",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+            "content_sha256": "d8ca7866fdc0e50d342dd8dcc0eda55fb5a6f882419582a20b35cce19d64701f",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:hiking-frozen-highlands"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:hiking-frozen-highlands"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": "The Boss Totem stands in a boss arena, in Frozen Highlands.",
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:the-prime-enchanter-revived",
+            "field": "location_role",
+            "wikily": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+                "catalog_slug": "location-frozen-highlands",
+                "title": "Frozen Highlands",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "metabot": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/6b3e95f8e59716e2d4d758e7fcc251882886956dadb0ade93cf251230be78379.png",
+    "minions.1.icon": "images/8131f6bc3ba3e82b35b2b189b03543a51eeeed1a0c55ec6b906b33ff4f4c6f45.png",
+    "icon": "images/58db28dc377d647f47f9be95f44bfb7cde998bd27a0634a5adc64ce2bf8cf37e.png",
+    "render": "images/3c3f7c1d64d4c5f8ac4c4389db628e87beeee1a85d572b71fd614c49768babf1.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "drops.0.icon": "images/8091743012efa921524893982a7c3a40cf3cd3e062cdade52ca1b198f43941b6.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:the-prime-enchanter",
+    "source_url": "https://www.dungeons.tools/2/enemies/the-prime-enchanter",
+    "content_sha256": "a06ff738c451c97740eb8056c2962e8f03881cab84aaa2ea86d92c14d267d44b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:the-prime-enchanter",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+        "content_sha256": "57ef3763c4fcfa9a9820699833258f5bd9fe78f5cbfd53f767c0eefe8506190f",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

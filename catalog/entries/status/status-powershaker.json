@@ -1,0 +1,109 @@
+{
+  "slug": "status-powershaker",
+  "category": "status",
+  "type": "status",
+  "variation": "Powershaker",
+  "image": "images/14e926072e0cb1e542e40a58840cb5e23da161084ee8109d6d0ef090e3ee5c6e.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/powershaker",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/powershaker\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/powershaker | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Melee attacks cause tiny explosions on hit.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "powershaker",
+    "name": "Powershaker",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Melee attacks cause tiny explosions on hit.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:powershaker",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/powershaker",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/powershaker",
+          "catalog_slug": "artifact-powershaker",
+          "title": "Powershaker",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Powershaker",
+      "slug": "powershaker",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Melee attacks cause tiny explosions on hit.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/14e926072e0cb1e542e40a58840cb5e23da161084ee8109d6d0ef090e3ee5c6e.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:powershaker",
+    "source_url": "https://www.dungeons.tools/2/enchantments/powershaker",
+    "content_sha256": "b34414b4e3ef35a3862da6081c52809ab79fa3e04026fbe55a7db31333076db4",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:powershaker",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/powershaker",
+        "content_sha256": "a40297b90cb0bebb3702f044168f42a3f4f85545ca8e5510ce39915cc6ab208a",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

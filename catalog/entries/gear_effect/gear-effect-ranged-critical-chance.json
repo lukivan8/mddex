@@ -1,0 +1,222 @@
+{
+  "slug": "gear-effect-ranged-critical-chance",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Aim",
+  "image": "images/a3ba779f688718d05f8883cc8184efbc564a8e5e2826c2f0f776f9662f4ac66f.png",
+  "source_url": "https://www.dungeons.tools/2/effects/aim",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/aim\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/aim\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/aim | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases chance of critical hits from ranged attacks by 10%.",
+  "applicable_categories": [
+    "ranged_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "aim",
+    "name": "Aim",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases chance of critical hits from ranged attacks by 10%.",
+    "category": "offensive",
+    "gear": [
+      "ranged"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases chance of critical hits from ranged attacks by 10%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases chance of critical hits from ranged attacks by 15%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases chance of critical hits from ranged attacks by 20%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases chance of critical hits from ranged attacks by 25%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Ranger's Promise",
+        "href": "https://www.dungeons.tools/2/weapons/rangers-promise",
+        "kind": "ranged",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "ranged_weapon-rangers-promise"
+      },
+      {
+        "name": "Soul Corruptor Sandals",
+        "href": "https://www.dungeons.tools/2/armor/soul-corruptor-sandals",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-feet-soul-fire-boots"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:aim",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/aim",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Aim is an attack gear effect (Tiers I, II, III).",
+      "name": "Aim",
+      "slug": "aim",
+      "links": {
+        "$shared": "wikily.links.75a3f57f"
+      },
+      "tiers": [
+        {
+          "title": "Aim I",
+          "subtitle": "Increases chance of critical hits from ranged attacks by 10%."
+        },
+        {
+          "title": "Aim II",
+          "subtitle": "Increases chance of critical hits from ranged attacks by 15%."
+        },
+        {
+          "title": "Aim III",
+          "subtitle": "Increases chance of critical hits from ranged attacks by 20%."
+        }
+      ],
+      "where": "Can roll on 10 ranged weapons (Shortbow, Longbow, Powerbow, Rapid Crossbow and Greatbow and their Unique versions) and 5 artifacts (Firework Arrow, Flaming Quiver, Venomous Quiver, Freezing Quiver and Conductive Quiver).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/rangers-promise",
+          "catalog_slug": "ranged_weapon-rangers-promise",
+          "title": "Ranger's Promise",
+          "subtitle": "Increases chance of critical hits from ranged attacks by 25%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sandals",
+          "catalog_slug": "armor-feet-soul-fire-boots",
+          "title": "Soul Corruptor Sandals",
+          "subtitle": "Increases chance of critical hits from ranged attacks by 25%."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Increases chance of critical hits from ranged attacks by 10%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Increases chance of critical hits from ranged attacks by 10%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/a3ba779f688718d05f8883cc8184efbc564a8e5e2826c2f0f776f9662f4ac66f.png",
+    "carriers.0.icon": "images/837320b8f8ecbb27db4de18de05b2701e4ccf2243d641557664891cf4ffbe337.png",
+    "carriers.1.icon": "images/85917232884c818932ff308bfb559c6cf1c6fac2afcebe052b67db8639271f86.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:aim",
+    "source_url": "https://www.dungeons.tools/2/effects/aim",
+    "content_sha256": "7a7a193db81709241f4dbf9de240dee802024218b412759d23459ddd7c147bb8",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Ranged critical chance"
+    ],
+    "prior_descriptions": [
+      "Increases chance of critical hits from ranged attacks by X%."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:aim",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/aim",
+        "content_sha256": "2d208a5a0943e4272c9ce5345796c3e322a8ca9cd3608fb074330275d77b53af",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

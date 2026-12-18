@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Harmonizer",
+    "href": "https://www.dungeons.tools/2/enemies/harmonizer",
+    "icon": {
+      "artwork_key": "minibosses.0.icon"
+    },
+    "catalog_slug": "mob-harmonizer"
+  },
+  {
+    "name": "Enderman",
+    "href": "https://www.dungeons.tools/2/enemies/enderman",
+    "icon": {
+      "artwork_key": "minibosses.1.icon"
+    },
+    "catalog_slug": "mob-enderman"
+  },
+  {
+    "name": "Dartback",
+    "href": "https://www.dungeons.tools/2/enemies/dartback",
+    "icon": {
+      "artwork_key": "minibosses.2.icon"
+    },
+    "catalog_slug": "mob-dartback"
+  },
+  {
+    "name": "Evoker",
+    "href": "https://www.dungeons.tools/2/enemies/evoker",
+    "icon": {
+      "artwork_key": "minibosses.3.icon"
+    },
+    "catalog_slug": "mob-evoker"
+  },
+  {
+    "name": "Soul Corrupted Harmonizer",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-harmonizer",
+    "icon": {
+      "artwork_key": "minibosses.4.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-harmonizer"
+  },
+  {
+    "name": "Soul Corrupted Enderman",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-enderman",
+    "icon": {
+      "artwork_key": "minibosses.5.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-enderman"
+  },
+  {
+    "name": "Soul Corrupted Dartback",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-dartback",
+    "icon": {
+      "artwork_key": "minibosses.6.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-dartback"
+  },
+  {
+    "name": "Soul Corrupted Evoker",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-evoker",
+    "icon": {
+      "artwork_key": "minibosses.7.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-evoker"
+  }
+]

@@ -2,16 +2,16 @@
 
 MDDEX is a local-first Minecraft Dungeons 2 build maker with a published game catalog, reference pages, resource tools, and public community builds. Its main performance advantage is that ordinary equipment selection, filtering, build calculations, and autosave happen in the browser. Network requests supply catalog definitions and support explicit sharing and community actions.
 
-The architecture has three independently operated parts: a private content authoring and publishing system, a public R2 content CDN, and the MDDEX application on Cloudflare Workers. Keeping these boundaries intact lets content updates ship without rebuilding the application and lets users continue editing when server features are unavailable.
+The architecture has three independently operated parts: catalog source files in this repository with a manually triggered publishing workflow, a public R2 content CDN, and the MDDEX application on Cloudflare Workers. Keeping these boundaries intact lets content updates ship without rebuilding the application and lets users continue editing when server features are unavailable.
 
-This describes application release 2.1.0 and the adjacent `mddb-cdn` project as of 8 October 2026. Repository configuration and publishing runbooks describe the deployment setup; they are not a fresh audit of production. Sections titled “Proposed” describe work to do. Timing budgets are acceptance targets, not measured results.
+The application sections describe release 2.1.0 as of 8 October 2026; the catalog authoring sections were updated in December 2026 when the catalog moved into this repository. Repository configuration and runbooks describe the deployment setup; they are not a fresh audit of production. Sections titled “Proposed” describe work to do. Timing budgets are acceptance targets, not measured results.
 
 ## System topology
 
 ```mermaid
 flowchart LR
-  Evidence[Source research and owner corrections] --> CMS[Private Directus catalog]
-  CMS --> Export[Validate and export immutable release]
+  Evidence[Contributor pull requests with sources] --> CMS[catalog/ files on main]
+  CMS --> Export[Validate and build immutable release]
   Export --> Publish[Upload and verify every object]
   Publish --> R2[R2 catalog bucket]
   Publish --> Pointer[Advance latest.json last]
@@ -27,11 +27,11 @@ flowchart LR
   API --> Events[Workers Analytics Engine]
 ```
 
-The public application never queries Directus. Browsers fetch published catalog JSON and artwork directly from the CDN. Server-rendered catalog routes also read that feed. D1 stores application identities and deliberately published snapshots; it is not the game catalog database or an automatic replica of browser loadouts.
+The public application never reads the repository's catalog files at runtime. Browsers fetch published catalog JSON and artwork directly from the CDN. Server-rendered catalog routes also read that feed. D1 stores application identities and deliberately published snapshots; it is not the game catalog database or an automatic replica of browser loadouts.
 
 | Component | Responsibility | Persistent state |
 | --- | --- | --- |
-| `mddb-cdn` private project | Research, owner overrides, CMS editing, export validation, publication | Directus SQLite database, controlled uploads, maintenance and provenance records |
+| `catalog/` and `tools/catalog` | Catalog source, validation, release build, publication | JSON entries, shared blocks and images in Git |
 | R2 bucket `mddb-catalog` | Immutable catalog release JSON and shared artwork | Historical releases, image objects, mutable release pointer |
 | CDN `cdn.mddex.net` | Public delivery, compression, CORS, edge caching | Cloudflare caches in front of R2 |
 | Worker `mddex` at `mddex.net` | HTML rendering, routing, sitemap, application APIs | Runtime bindings; in-process caches are disposable |
@@ -62,15 +62,15 @@ The build service enforces the same eligibility rules used by the picker. UI fil
 
 ## Content authoring and publication
 
-### Private authoring setup
+### Source files
 
-The adjacent `../mddb-cdn` project runs Directus `12.4.1` in Docker, with a SQLite database and uploads/extensions mounted under private `.data` directories. Directus binds to `127.0.0.1:8055`; a local editor binds to `127.0.0.1:3000` and proxies CMS access. Neither service participates in public page requests.
+The catalog is authored as plain files under [`catalog/`](../catalog/README.md): one JSON file per entry, shared blocks referenced with `{"$shared": "<name>"}`, and images. `tools/catalog/lib.mjs` loads and validates them and builds the release in memory; the same code serves local development (`npm run dev`), the pull-request check (`npm run catalog:check`) and publication. There is no database. Stable slugs and per-field provenance must survive edits.
 
-Directus `catalog_entries` is canonical. The current owner scope fixes catalog membership to the dungeons.tools launch dataset; Wikily supplies primary detailed gear and mob evidence. Other evidence enriches those identities. Stable IDs/slugs, owner overrides, and per-field provenance must survive source refreshes.
+The source was imported from the last release authored in the earlier private Directus system and rebuilds to the identical release version.
 
 ### Release contract
 
-An export generates the following logical objects:
+A build generates the following logical objects:
 
 ```text
 latest.json
@@ -90,16 +90,15 @@ The manifest records counts, hashes, byte sizes, and content types. Version gene
 
 ### Publication flow
 
-1. Read canonical CMS records and controlled artwork; apply the export contract without changing identities.
+1. The maintainer starts the Publish catalog workflow on `main`. It reads the catalog source files and artwork and applies the release contract without changing identities.
 2. Validate the compact projection, complete shards, references, counts, and hashes.
 3. Upload release JSON. Reuse shared images only after confirming their bytes match; upload missing images and read them back.
 4. Read back and verify every required object. A corrupt immutable image blocks publication.
 5. Advance `latest.json` only after complete verification succeeds.
-6. Run the public CDN verifier for compression, caching, CORS, pointer freshness and decoded content hashes.
 
-The pointer is the commit boundary. Partial uploads do not expose a partial release. An interrupted run can resume verification of its pinned export without blindly re-uploading everything. REST requests are paced, with rate-limit retry handling, so expanding the shard count does not create uncontrolled upload bursts.
+The pointer is the commit boundary. Partial uploads do not expose a partial release. An interrupted run can simply be started again: matching images are reused and release objects are immutable. REST requests are paced, with rate-limit retry handling, so expanding the shard count does not create uncontrolled upload bursts.
 
-See the adjacent project's [shard contract](../../mddb-cdn/docs/catalog-shards.md) and [CDN runbook](../../mddb-cdn/docs/cdn.md).
+See [`tools/catalog/lib.mjs`](../tools/catalog/lib.mjs) for the shard contract, [`tools/catalog/publish.mjs`](../tools/catalog/publish.mjs) for publication and [maintaining.md](maintaining.md) for the procedure.
 
 ## CDN delivery and freshness
 
@@ -456,6 +455,5 @@ These constraints make the next performance steps concrete: repair duplicate war
 | Sharing | [`sharing.md`](sharing.md), [`sharing.browser.ts`](../src/features/sharing/sharing.browser.ts), [`sharing.server.ts`](../src/features/sharing/sharing.server.ts), [`BuildSharing.tsx`](../src/features/builds/components/BuildSharing.tsx) |
 | Community reads and ownership | [`community-builds.md`](community-builds.md), [`community.server.ts`](../src/features/community/community.server.ts), [`community.auth.server.ts`](../src/features/community/community.auth.server.ts), [`migrations`](../migrations) |
 | Event pipeline | [`analytics.browser.ts`](../src/features/analytics/analytics.browser.ts), [`analytics.queue.ts`](../src/features/analytics/analytics.queue.ts), [`analytics.db.ts`](../src/features/analytics/analytics.db.ts), [`analytics.server.ts`](../src/features/analytics/analytics.server.ts) |
-| Content publication and delivery | Adjacent [`catalog-shards.md`](../../mddb-cdn/docs/catalog-shards.md), [`cdn.md`](../../mddb-cdn/docs/cdn.md), [`new-machine.md`](../../mddb-cdn/docs/new-machine.md), [`catalog-shards.mjs`](../../mddb-cdn/scripts/catalog-shards.mjs) |
+| Content publication and delivery | [`catalog/README.md`](../catalog/README.md), [`tools/catalog/lib.mjs`](../tools/catalog/lib.mjs), [`tools/catalog/publish.mjs`](../tools/catalog/publish.mjs), [`maintaining.md`](maintaining.md) |
 
-The adjacent-project links require `mddb-client` and `mddb-cdn` as sibling directories. The content repository retains the canonical publishing implementation and operational runbooks.

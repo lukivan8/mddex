@@ -1,0 +1,353 @@
+{
+  "slug": "talisman-armadillo-amulet",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Armadillo Amulet",
+  "image": "images/1ca5f0aec208ad88a1bb32d2cba69fbdc165e2e3852cf25765c7f72a67029b4a.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/armadillo-amulet",
+  "evidence_note": "Community preview-footage candidate from Beebom; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/armadillo-amulet\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "armadillo-amulet",
+    "name": "Armadillo Amulet",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": "Acrobat",
+            "text": "Reduces rolling cooldown time by 20%.",
+            "href": "https://www.dungeons.tools/2/effects/acrobat",
+            "catalog_slug": "gear_effect-acrobat"
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": "Acrobat",
+            "text": "Reduces rolling cooldown time by 25%.",
+            "href": "https://www.dungeons.tools/2/effects/acrobat",
+            "catalog_slug": "gear_effect-acrobat"
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": "Acrobat",
+            "text": "Reduces rolling cooldown time by 45%.",
+            "href": "https://www.dungeons.tools/2/effects/acrobat",
+            "catalog_slug": "gear_effect-acrobat"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "Illegal Illager Trials",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+        "condition": "Reward for completing Illegal Illager Trials."
+      },
+      {
+        "type": "quest",
+        "name": "Illegal Illager Trials",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+        "trigger": "repeat_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+          "catalog_slug": "talisman-armadillo-amulet",
+          "title": "Armadillo Amulet",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:armadillo-amulet",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+      "how": "Quest reward",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Gear effect"
+        }
+      ],
+      "kind": "Talisman",
+      "lead": "Armadillo Amulet is a talisman that levels up to III.",
+      "name": "Armadillo Amulet",
+      "slug": "armadillo-amulet",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+          "title": "Illegal Illager Trials"
+        }
+      ],
+      "where": "Reward for completing Illegal Illager Trials.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Reduces rolling cooldown time by 20%. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Reduces rolling cooldown time by 25%. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Reduces rolling cooldown time by 45%. Max Level"
+        }
+      ],
+      "listLine": "Acrobat",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "Acrobat",
+      "peersLabel": "More talismans",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/acrobat",
+          "catalog_slug": "gear_effect-acrobat",
+          "title": "Acrobat"
+        }
+      ],
+      "description": "",
+      "effectLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/acrobat",
+          "catalog_slug": "gear_effect-acrobat",
+          "title": "Acrobat",
+          "subtitle": ""
+        }
+      ],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+      "source_text": "Reward for completing Illegal Illager Trials.",
+      "sources": [
+        {
+          "type": "quest",
+          "name": "Illegal Illager Trials",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+          "condition": "Reward for completing Illegal Illager Trials."
+        },
+        {
+          "type": "quest",
+          "name": "Illegal Illager Trials",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+            "catalog_slug": "talisman-armadillo-amulet",
+            "title": "Armadillo Amulet",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.bec2eb4b"
+    },
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "map_context": [
+      {
+        "id": "illegal-illager-trials",
+        "ordinal": 0,
+        "name": "Illegal Illager Trials",
+        "category": "side-quest",
+        "description": "Side Quest in Rainy Plains.",
+        "x": 4449.3,
+        "y": 2602,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/1ca5f0aec208ad88a1bb32d2cba69fbdc165e2e3852cf25765c7f72a67029b4a.png",
+    "levels.0.icon": "images/1ca5f0aec208ad88a1bb32d2cba69fbdc165e2e3852cf25765c7f72a67029b4a.png",
+    "levels.1.icon": "images/ebb259dd5a1005066febcce97618a794382e108f311597dcdf0185e9862165d8.png",
+    "levels.2.icon": "images/65ef8e294c419d6bb00e061e8ec40062133727d3374b0a90af4d69bcb0dc98d6.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:armadillo-amulet",
+    "source_url": "https://www.dungeons.tools/2/artifacts/armadillo-amulet",
+    "content_sha256": "581352a3db3c4826070316d75cf23210a7c42fb28949aa2d90263ff2fc1b9b1d",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://beebom.com/minecraft-dungeons-2-talismans-list/"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:armadillo-amulet",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+        "content_sha256": "8624de0d3b4e10cf51f2a1ade0923dfbc096477dc29478e0dfb74810a5d32354",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "23dff97e97cb81230da982766b997bbdc1f90e2b423547510a5f548b24bc653a",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+    "catalog_slug": "gear-effect-damage-reduction",
+    "title": "Protection",
+    "name": "Protection"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cooldown",
+    "catalog_slug": "gear-effect-artifact-cooldown-reduction",
+    "title": "Cooldown",
+    "name": "Cooldown"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/recovery",
+    "catalog_slug": "gear-effect-healing-received",
+    "title": "Recovery",
+    "name": "Recovery"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration",
+    "catalog_slug": "gear-effect-out-of-combat-regeneration",
+    "title": "Regeneration",
+    "name": "Regeneration"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+    "catalog_slug": "gear-effect-fire-damage",
+    "title": "Pyromancer",
+    "name": "Pyromancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/projectile-protection",
+    "catalog_slug": "gear-effect-ranged-damage-reduction",
+    "title": "Projectile Protection",
+    "name": "Projectile Protection"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sorcerer",
+    "catalog_slug": "gear-effect-artifact-damage",
+    "title": "Sorcerer",
+    "name": "Sorcerer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+    "catalog_slug": "gear-effect-lightning-damage",
+    "title": "Electromancer",
+    "name": "Electromancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/soulmancer",
+    "catalog_slug": "gear-effect-soul-damage",
+    "title": "Soulmancer",
+    "name": "Soulmancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/venomancer",
+    "catalog_slug": "gear-effect-poison-damage",
+    "title": "Venomancer",
+    "name": "Venomancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/elemental-protection",
+    "catalog_slug": "gear_effect-elemental-protection",
+    "title": "Elemental Protection",
+    "name": "Elemental Protection"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+    "catalog_slug": "gear-effect-potion-cooldown-reduction",
+    "title": "Potion Maker",
+    "name": "Potion Maker"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+    "catalog_slug": "gear-effect-additional-emerald-chance",
+    "title": "Prospector",
+    "name": "Prospector"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prickly",
+    "catalog_slug": "gear-effect-damage-reflection",
+    "title": "Prickly",
+    "name": "Prickly"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cryomancer",
+    "catalog_slug": "gear-effect-frost-damage",
+    "title": "Cryomancer",
+    "name": "Cryomancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/spiritual",
+    "catalog_slug": "gear-effect-soul-capacity",
+    "title": "Spiritual",
+    "name": "Spiritual"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/resilience",
+    "catalog_slug": "gear-effect-negative-status-recovery",
+    "title": "Resilience",
+    "name": "Resilience"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+    "catalog_slug": "gear_effect-luck",
+    "title": "Luck",
+    "name": "Luck"
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "town-merchant-brave-haven",
+    "ordinal": 0,
+    "name": "Town Merchant (Brave Haven)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after The Lost Merchant.",
+    "x": 498.7,
+    "y": 3824.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-frozen-fortress",
+    "ordinal": 0,
+    "name": "Town Merchant (Frozen Fortress)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after Hiking Frozen Highlands.",
+    "x": 6909.4,
+    "y": 4121.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-little-howl-hamlet",
+    "ordinal": 0,
+    "name": "Town Merchant (Little Howl Hamlet)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here from the objective \"Return to the Overworld\" of The Silence in Little Howl on.",
+    "x": 3912.7,
+    "y": 3815.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-puddle-pond",
+    "ordinal": 0,
+    "name": "Town Merchant (Puddle Pond)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after Wading Rainy Plains.",
+    "x": 4448.8,
+    "y": 2573.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-woodcutter-s-outpost",
+    "ordinal": 0,
+    "name": "Town Merchant (Woodcutter's Outpost)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after The Missing Note Blocks.",
+    "x": 5135.4,
+    "y": 3893.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "the-redstone-monstrosity-revived",
+    "ordinal": 0,
+    "name": "The Redstone Monstrosity Revived",
+    "category": "side-quest",
+    "description": "Side Quest, given by the Boss Totem in Lullaby Hills.",
+    "x": 5235.2,
+    "y": 2588.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  }
+]

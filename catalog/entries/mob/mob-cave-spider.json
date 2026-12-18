@@ -1,0 +1,316 @@
+{
+  "slug": "mob-cave-spider",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Cave Spider",
+  "image": "images/85e97a4e893f4154aa56fafd4da993117b1e2b2000dec3b2bebee19f76bd9fce.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/cave-spider",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/cave-spider\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "cave-spider",
+    "name": "Cave Spider",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 15,
+    "speed": 750,
+    "poise": 40,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 8,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.8
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 0.5
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 2
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:cave-spider",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider",
+      "kind": "Mob",
+      "lead": "Takes x2 Lightning damage. Takes only x0.5 Poison damage. Appears in 2 areas.",
+      "name": "Cave Spider",
+      "slug": "cave-spider",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Lightning",
+          "taken": "x2",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Poison",
+          "taken": "x0.5",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Ice Cave."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Outdoors in the quests Corruption in the Woods and The Witch Revived. Inside Spider Caves."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee",
+            "Poisoned"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage, applies Poisoned."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-cave-spider",
+          "catalog_slug": "mob-soul-corrupted-cave-spider",
+          "title": "Soul Corrupted Cave Spider",
+          "subtitle": "Soul Corrupted form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+          "catalog_slug": "mob-soul-corrupted-witch",
+          "title": "Soul Corrupted Witch",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+          "catalog_slug": "status-poisoned",
+          "title": "Poisoned",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Lightning x2",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+          "title": "Corruption in the Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived",
+          "title": "The Witch Revived"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Poison x0.5",
+      "appliesText": "Poisoned",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x2",
+          "subtitle": "Lightning damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.5",
+          "subtitle": "Poison damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Ice Cave."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Outdoors in the quests Corruption in the Woods and The Witch Revived. Inside Spider Caves."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.mob"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/85e97a4e893f4154aa56fafd4da993117b1e2b2000dec3b2bebee19f76bd9fce.png",
+    "render": "images/1051a39cd0c2158169cced5e6130d40919fcd180a60d9a1ded26c54053ce05db.png",
+    "areas.0.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.1.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:cave-spider",
+    "source_url": "https://www.dungeons.tools/2/enemies/cave-spider",
+    "content_sha256": "7a77075582cc553408a54e0007c4e5d6aa87981429c04de36be802c724fb608f",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:cave-spider",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider",
+        "content_sha256": "c2dec8e321239606b9f2ad4dc91ff44c7ad94c3e211f227e492ec80fea2d31c1",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

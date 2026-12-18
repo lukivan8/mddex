@@ -1,0 +1,286 @@
+{
+  "slug": "mob-copper-cube",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Copper Cube",
+  "image": "images/31c31cc777e641be9901e40796ee4bcd81de7b48eab6172d2dc6898158129302.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/copper-cube",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/copper-cube\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "copper-cube",
+    "name": "Copper Cube",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": {
+      "name": "Copper Monstrosity",
+      "href": "https://www.dungeons.tools/2/enemies/copper-monstrosity",
+      "catalog_slug": "mob-copper-monstrosity"
+    },
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 20,
+    "speed": 430,
+    "poise": 50,
+    "souls": 0,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 7,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.5
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 0.65
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:copper-cube",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Poison damage. Takes only x0.65 Lightning damage. Appears in 7 areas.",
+      "name": "Copper Cube",
+      "slug": "copper-cube",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Poison",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Lightning",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Zapped",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.d00fac53"
+      },
+      "quests": [],
+      "weakTo": [
+        "Poison"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "catalog_slug": "mob-copper-monstrosity",
+          "title": "Copper Monstrosity",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Poison x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps",
+          "title": "Breaking Camps"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+          "title": "Wading Rainy Plains"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "title": "The Copper Monstrosity Revived"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Lightning x0.65",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Poison damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Lightning damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.d00fac53"
+      },
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.9ae88410"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/31c31cc777e641be9901e40796ee4bcd81de7b48eab6172d2dc6898158129302.png",
+    "render": "images/4d13bb7e78bafcda4a7230bde26562844e3e603f1af347eb9985a36024b9748f.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:copper-cube",
+    "source_url": "https://www.dungeons.tools/2/enemies/copper-cube",
+    "content_sha256": "ec3f1225b6a033f0ac46b1623f57dc1cbd3e95ada4cc794d385ced3be2a2c25b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:copper-cube",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube",
+        "content_sha256": "0d641839cbe0761545b3bb343e0a5ece567ea4c6bf64afd05a3367b391612f10",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "mob-prickle",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Prickle",
+  "image": "images/5f8855b8125d005bde5998e275d53bbb88bb02597370fafb82140f42c74c47ed.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/prickle",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/prickle\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "prickle",
+    "name": "Prickle",
+    "kind": "mob",
+    "mobKind": "companion",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 115,
+    "speed": 400,
+    "poise": null,
+    "souls": null,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 3,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "TNT",
+        "multiplier": 0.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Prickle",
+        "text": "Summoned by the Prickle's Mark talisman.",
+        "links": [
+          {
+            "name": "Prickle's Mark",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/prickles-mark",
+            "catalog_slug": "talisman-prickle-s-mark"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+        "kind": "companions"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/5f8855b8125d005bde5998e275d53bbb88bb02597370fafb82140f42c74c47ed.png",
+    "render": "images/6dce42669f8094e79f6b074f92be2b825c6f504089101ea58548535ac3b9c5f1.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:prickle",
+    "source_url": "https://www.dungeons.tools/2/enemies/prickle",
+    "content_sha256": "73d22c35d761f1e4babc16d36b0ed7c1c1bbf8726eaa578ba83ffda3af4c4a69",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "3ee611b1b9b4af034c29eb120e0e22bcd9634fe477b67bad14ad90140a26ccd5",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

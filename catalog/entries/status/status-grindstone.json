@@ -1,0 +1,109 @@
+{
+  "slug": "status-grindstone",
+  "category": "status",
+  "type": "status",
+  "variation": "Grindstone",
+  "image": "images/d93d787111680e7156da9e8fc5e7e8da891d5b672080d35f70c113cfb1905f1d.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/grindstone",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/grindstone\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/grindstone | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "All attacks deal increased additive damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "grindstone",
+    "name": "Grindstone",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "All attacks deal increased additive damage.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:grindstone",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/grindstone",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/grindstone",
+          "catalog_slug": "artifact-grindstone",
+          "title": "Grindstone",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Grindstone",
+      "slug": "grindstone",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "All attacks deal increased additive damage.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/d93d787111680e7156da9e8fc5e7e8da891d5b672080d35f70c113cfb1905f1d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:grindstone",
+    "source_url": "https://www.dungeons.tools/2/enchantments/grindstone",
+    "content_sha256": "8a9a63b47646922aa4fbdbc2547e3d00230fa4e88e901bf739668e73e397e4b0",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:grindstone",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/grindstone",
+        "content_sha256": "3aaa811954a5e067a7148c43a6366d13670f68dc783892feabd81d9daee5dbb6",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

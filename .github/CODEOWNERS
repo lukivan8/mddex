@@ -1,0 +1,3 @@
+# The maintainer reviews everything. The sensitive paths that need a thorough
+# review are listed in .github/review-levels.json and labelled automatically.
+* @lukivan8

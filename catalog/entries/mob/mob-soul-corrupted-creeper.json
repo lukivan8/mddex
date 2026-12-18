@@ -1,0 +1,279 @@
+{
+  "slug": "mob-soul-corrupted-creeper",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Creeper",
+  "image": "images/7e298e374da2813cad53ab27a9cdd9eaf2215cc2492a79dae72f859124d53dcd.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-creeper",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-creeper\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-creeper",
+    "name": "Soul Corrupted Creeper",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 166,
+    "speed": 550,
+    "poise": 200,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Proximity aoe",
+        "damage": 50,
+        "splash": 25,
+        "element": "blast",
+        "cooldown": null
+      }
+    ],
+    "resist": [],
+    "forms": null,
+    "baseMob": {
+      "name": "Creeper",
+      "href": "https://www.dungeons.tools/2/enemies/creeper",
+      "catalog_slug": "mob-creeper"
+    },
+    "areas": [
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-creeper",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Creeper. Appears in 2 areas.",
+      "name": "Soul Corrupted Creeper",
+      "slug": "soul-corrupted-creeper",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Ice Cave and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "quests": [],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Explosion"
+          ],
+          "title": "Area attack",
+          "subtitle": "Explosion damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/creeper",
+          "catalog_slug": "mob-creeper",
+          "title": "Creeper",
+          "subtitle": "Base form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Sniper, Toxic, Slasher, Zapping, Freezing and Burning.",
+      "statuses": [],
+      "weakText": "",
+      "placeLinks": [],
+      "regionText": "Overworld",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": []
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Ice Cave and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Sniper, Toxic, Slasher, Zapping, Freezing and Burning.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Burning",
+        "Freezing",
+        "Zapping",
+        "Toxic",
+        "Slasher",
+        "Sniper"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/7e298e374da2813cad53ab27a9cdd9eaf2215cc2492a79dae72f859124d53dcd.png",
+    "render": "images/8fd7ddca1a25f15f40d552589b3e53827ae05bb4d58745546f80be7f03d88d7f.png",
+    "areas.0.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-creeper",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-creeper",
+    "content_sha256": "93c05283db99ba9d8e33d90190f1ccc05df5f6db205def4302ae140f2f3ab2c6",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-creeper",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper",
+        "content_sha256": "a5ace526f8fedf40bb84c4b12f2622726acd6ebf0a1f96e9db4b969f823c9de5",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

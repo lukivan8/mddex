@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Evoker",
+    "href": "https://www.dungeons.tools/2/enemies/evoker",
+    "icon": {
+      "artwork_key": "arena.0.icon"
+    },
+    "catalog_slug": "mob-evoker"
+  },
+  {
+    "name": "Soul Corrupted Enchanter",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-enchanter",
+    "icon": {
+      "artwork_key": "arena.1.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-enchanter"
+  },
+  {
+    "name": "Soul Corrupted Evoker",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-evoker",
+    "icon": {
+      "artwork_key": "arena.2.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-evoker"
+  },
+  {
+    "name": "Soul Corrupted Geomancer",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-geomancer",
+    "icon": {
+      "artwork_key": "arena.3.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-geomancer"
+  },
+  {
+    "name": "Soul Corrupted Pillager",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-pillager",
+    "icon": {
+      "artwork_key": "arena.4.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-pillager"
+  },
+  {
+    "name": "Soul Corrupted Ravager",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-ravager",
+    "icon": {
+      "artwork_key": "arena.5.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-ravager"
+  },
+  {
+    "name": "Soul Corrupted Royal Guard",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-royal-guard",
+    "icon": {
+      "artwork_key": "arena.6.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-royal-guard"
+  },
+  {
+    "name": "Soul Corrupted Vindicator",
+    "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-vindicator",
+    "icon": {
+      "artwork_key": "arena.7.icon"
+    },
+    "catalog_slug": "mob-soul-corrupted-vindicator"
+  }
+]

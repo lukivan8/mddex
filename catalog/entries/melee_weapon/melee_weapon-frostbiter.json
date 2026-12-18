@@ -1,0 +1,797 @@
+{
+  "slug": "melee_weapon-frostbiter",
+  "category": "melee_weapon",
+  "type": "other",
+  "variation": "Frostbiter",
+  "image": "images/0316c1bd11529135604d3e2f64b1d2004ac9a4c398341555373a030f658af6a8.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/frostbiter",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/frostbiter\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A frost-infused longsword fit only for the coolest of warriors.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "frostbiter",
+    "name": "Frostbiter",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A frost-infused longsword fit only for the coolest of warriors.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Cryomancer",
+        "text": "Frost attacks deal 30% more damage.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/cryomancer",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-frost-damage"
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 18,
+          "stagger": 22.5,
+          "splash": 0.3,
+          "range": 385,
+          "cone": 10,
+          "speed": 1.4,
+          "weight": "Medium",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Ice"
+        },
+        {
+          "damage": 18,
+          "stagger": 22.5,
+          "splash": 0.3,
+          "range": 400,
+          "cone": 10,
+          "speed": 1.4,
+          "weight": "Medium",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Ice"
+        },
+        {
+          "damage": 26,
+          "stagger": 42,
+          "splash": 0.3,
+          "range": 475,
+          "cone": 10,
+          "speed": 1.5,
+          "weight": "Heavy",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Ice"
+        }
+      ],
+      "jump": {
+        "damage": 22,
+        "stagger": 30,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Longsword",
+      "href": "https://www.dungeons.tools/2/weapons/longsword",
+      "catalog_slug": "melee_weapon-longsword"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Longsword",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": "Longsword",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Longsword",
+        "catalog_slug": "location-humbler-huskland"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Longsword",
+        "href": "https://www.dungeons.tools/2/weapons/longsword",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 26,
+        "catalog_slug": "melee_weapon-longsword"
+      },
+      {
+        "name": "Frostbiter",
+        "href": "https://www.dungeons.tools/2/weapons/frostbiter",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 26,
+        "catalog_slug": "melee_weapon-frostbiter"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:frostbiter",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Attacks"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique melee weapon",
+      "lead": "Frostbiter is the Unique version of the Longsword. Its fixed effect is Cryomancer: Frost attacks deal 30% more damage.",
+      "name": "Frostbiter",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+          "catalog_slug": "melee_weapon-frostbiter",
+          "title": "Frostbiter"
+        }
+      ],
+      "slug": "frostbiter",
+      "links": [],
+      "where": "When Longsword drops with the Unique rarity, it drops as Frostbiter.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage",
+          "title": "Cryomancer",
+          "subtitle": "Frost attacks deal 30% more damage."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "catalog_slug": "melee_weapon-longsword",
+          "title": "Longsword",
+          "subtitle": "Base melee weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "catalog_slug": "melee_weapon-longsword",
+          "title": "Longsword"
+        }
+      ],
+      "listLine": "Cryomancer: Frost attacks deal 30% more damage.",
+      "rarities": "Unique",
+      "rollText": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider and Reaper. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Melee",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.7f3037da"
+      },
+      "baseWeapon": "Longsword",
+      "effectLink": [
+        {
+          "title": "Cryomancer"
+        }
+      ],
+      "effectName": "Cryomancer",
+      "peersLabel": "More Unique melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Longsword",
+      "attackFacts": [
+        {
+          "label": "Melee and jump-attack hits",
+          "value": "Apply Frozen."
+        }
+      ],
+      "attackLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+          "catalog_slug": "status-frozen",
+          "title": "Frozen"
+        }
+      ],
+      "attacksText": "Melee and jump-attack hits: Apply Frozen.",
+      "bannerChips": [
+        {
+          "title": "Cryomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+          "catalog_slug": "status-frozen",
+          "title": "Applies Frozen"
+        }
+      ],
+      "description": "A frost-infused longsword fit only for the coolest of warriors.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [],
+      "sourceQuests": [],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "catalog_slug": "melee_weapon-longsword",
+          "title": "Longsword",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+          "catalog_slug": "melee_weapon-frostbiter",
+          "title": "Frostbiter",
+          "subtitle": "Unique only, fixed effect Cryomancer"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+      "effects": {
+        "$shared": "rollable_effects.effects.6777c31a"
+      },
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider and Reaper. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+      "source_text": "When Longsword drops with the Unique rarity, it drops as Frostbiter.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "via_base": "melee_weapon-longsword",
+          "condition": "When Longsword drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "via_base": "melee_weapon-longsword",
+          "condition": "When Longsword drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "via_base": "melee_weapon-longsword",
+          "condition": "When Longsword drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-frostbiter",
+      "variant": "unique",
+      "base_catalog_slug": "melee_weapon-longsword",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Longsword",
+            "catalog_slug": "melee_weapon-longsword"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002085,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0027939,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Longsword",
+            "catalog_slug": "melee_weapon-longsword"
+          },
+          "pool_share": {
+            "probability": 0.0345,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017250000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023115,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Longsword",
+            "catalog_slug": "melee_weapon-longsword"
+          },
+          "pool_share": {
+            "probability": 0.0256,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00128,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0017152000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/0316c1bd11529135604d3e2f64b1d2004ac9a4c398341555373a030f658af6a8.png",
+    "effects.0.icon": "images/fe61a060fa66df8c2b4e3e2c2b7bf3dd99de792fbbb5946a3432720ba93b3c59.png",
+    "pair.0.icon": "images/cae5d74ad42b05ca3609f21ef7e3a2c4287ec2ba6ddaabec0c8e6c6a484aa3c4.png",
+    "pair.1.icon": "images/0316c1bd11529135604d3e2f64b1d2004ac9a4c398341555373a030f658af6a8.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:frostbiter",
+    "source_url": "https://www.dungeons.tools/2/weapons/frostbiter",
+    "content_sha256": "6930e13a62f7492ee241f438884cae295cd31cf80baf673b3b5e63c7d60db1ec",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:frostbiter",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+        "content_sha256": "f4f97672d722a0fe92aed428e07b23a43ff4d7c6de40a82cd3218b9274c2b0bb",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "31f44b02fb545060dbef1bef3d06b4c00519ac774c1517f93af8a9a396186ffe",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

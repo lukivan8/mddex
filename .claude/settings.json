@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm ci)",
+      "Bash(npm run setup)",
+      "Bash(npm run doctor)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run check)",
+      "Bash(npm run verify)",
+      "Bash(npm run typecheck)",
+      "Bash(npm run lint)",
+      "Bash(npm test:*)",
+      "Bash(npm run catalog:check)",
+      "Bash(npm run catalog:build)",
+      "Bash(npm run review-level)",
+      "Bash(npm run screenshot:*)",
+      "Bash(npm run submit:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(npx playwright install chromium)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git fetch origin main)",
+      "Bash(git switch:*)",
+      "Bash(git branch --show-current)"
+    ],
+    "deny": [
+      "Bash(git push origin main:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(npm run deploy:*)",
+      "Bash(npm run db:migrate:remote:*)",
+      "Bash(npx wrangler deploy:*)"
+    ]
+  }
+}

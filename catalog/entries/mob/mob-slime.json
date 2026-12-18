@@ -1,0 +1,407 @@
+{
+  "slug": "mob-slime",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Slime",
+  "image": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/slime",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/slime\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/slime\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/slime | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "slime",
+    "name": "Slime",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 6,
+    "speed": 600,
+    "poise": 25,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 2,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Melee",
+        "multiplier": 1.3
+      },
+      {
+        "type": "Elemental",
+        "multiplier": 0.65
+      }
+    ],
+    "forms": [
+      {
+        "label": "Small",
+        "health": 6,
+        "speed": 600,
+        "poise": 25,
+        "souls": 4,
+        "damage": 2,
+        "resist": [
+          {
+            "type": "Melee",
+            "multiplier": 1.3
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Medium",
+        "health": 15,
+        "speed": 400,
+        "poise": 50,
+        "souls": 4,
+        "damage": 6,
+        "resist": [
+          {
+            "type": "Melee",
+            "multiplier": 1.3
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Large",
+        "health": 26,
+        "speed": 200,
+        "poise": 40,
+        "souls": 4,
+        "damage": 8,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.2
+          },
+          {
+            "type": "Melee",
+            "multiplier": 1.3
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      },
+      {
+        "label": "Witch's slime",
+        "health": 35,
+        "speed": 300,
+        "poise": 10000,
+        "souls": 4,
+        "damage": 2,
+        "resist": [
+          {
+            "type": "Melee",
+            "multiplier": 1.25
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.3.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:slime",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+      "kind": "Mob",
+      "lead": "Appears in 8 areas.",
+      "name": "Slime",
+      "slug": "slime",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Melee",
+          "taken": "x1.3, x1.25 (not every form)",
+          "effect": ""
+        },
+        {
+          "type": "Explosion",
+          "taken": "x1.2 (not every form)",
+          "effect": ""
+        },
+        {
+          "type": "Elemental",
+          "taken": "x0.65 (not every form)",
+          "effect": ""
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.f87945ee"
+      },
+      "quests": [],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [],
+          "title": "On death",
+          "subtitle": "Splits into smaller Slimes. Not every form has it."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+          "catalog_slug": "mob-soul-corrupted-slime",
+          "title": "Soul Corrupted Slime",
+          "subtitle": "Soul Corrupted form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+          "catalog_slug": "mob-witch",
+          "title": "Witch",
+          "subtitle": "Summons it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+          "catalog_slug": "mob-soul-corrupted-witch",
+          "title": "Soul Corrupted Witch",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Not every form"
+          ],
+          "title": "x1.3, x1.25",
+          "subtitle": "Melee damage"
+        },
+        {
+          "chips": [
+            "Not every form"
+          ],
+          "title": "x1.2",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Not every form"
+          ],
+          "title": "x0.65",
+          "subtitle": "Elemental damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.f87945ee"
+      },
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "render": "images/546b0c49d43fadbc9efc1677ffa644efa1d14da8a3431ea0a65e10b88398b9db.png",
+    "forms.0.render": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "forms.1.render": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "forms.2.render": "images/5810d2a0f3a13e7eac5075b9d8bb0c66725498c9f32c7c1813add276001cc245.png",
+    "forms.3.render": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "areas.0.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.1.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.2.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:slime",
+    "source_url": "https://www.dungeons.tools/2/enemies/slime",
+    "content_sha256": "1c5d0f3e76af3f9c418884afbed0a9463ad0235280d3da033be594eb76e83dd8",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:slime",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+        "content_sha256": "9f3498a3c32c8198382c2bbffd64a30811e2a05bac3e9469923f4ea18bdd6a82",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

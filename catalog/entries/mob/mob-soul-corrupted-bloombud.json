@@ -1,0 +1,111 @@
+{
+  "slug": "mob-soul-corrupted-bloombud",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Bloombud",
+  "image": "images/19c017fd6c88048913fbf13623998210f1d8a5dbdc7a65eb7f5c7a421acd5fb6.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-bloombud",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-bloombud\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-bloombud",
+    "name": "Soul Corrupted Bloombud",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 220,
+    "speed": 250,
+    "poise": 220,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 8,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Bloombud",
+      "href": "https://www.dungeons.tools/2/enemies/bloombud",
+      "catalog_slug": "mob-bloombud"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/19c017fd6c88048913fbf13623998210f1d8a5dbdc7a65eb7f5c7a421acd5fb6.png",
+    "render": "images/0aff88886d3d5697ebe5d556e889cccf81a81d70d768b0bd31e022d3d28fbc70.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-bloombud",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-bloombud",
+    "content_sha256": "6c62c0c4032ad2fb843827ee3db99bb9f32e6c17a47ac36749f67b2f0280027f",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

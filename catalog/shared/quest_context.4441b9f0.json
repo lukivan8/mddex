@@ -1,0 +1,596 @@
+[
+  {
+    "source_key": "quests:the-clerics-apprentice",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice",
+    "name": "The Cleric’s Apprentice",
+    "type": "Side Quest",
+    "giver": "Cleric",
+    "giver_note": null,
+    "area": "Howling Woods",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "title": "Corruption in the Woods",
+        "subtitle": "Core Quest 6 of 15, in Brave Haven",
+        "quest_key": "quests:corruption-in-the-woods"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "title": "Howling Woods",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Mushroom Robe, Mushroom Boots, Mushroom Cap and Mushroom Leggings, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-robe",
+          "catalog_slug": "armor-mushroom-robe",
+          "title": "Mushroom Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-boots",
+          "catalog_slug": "armor-mushroom-boots",
+          "title": "Mushroom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-cap",
+          "catalog_slug": "armor-mushroom-cap",
+          "title": "Mushroom Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-leggings",
+          "catalog_slug": "armor-mushroom-leggings",
+          "title": "Mushroom Leggings",
+          "subtitle": ""
+        }
+      ],
+      "repeat_completion": [],
+      "all": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Mushroom Robe, Mushroom Boots, Mushroom Cap and Mushroom Leggings, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-robe",
+          "catalog_slug": "armor-mushroom-robe",
+          "title": "Mushroom Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-boots",
+          "catalog_slug": "armor-mushroom-boots",
+          "title": "Mushroom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-cap",
+          "catalog_slug": "armor-mushroom-cap",
+          "title": "Mushroom Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-leggings",
+          "catalog_slug": "armor-mushroom-leggings",
+          "title": "Mushroom Leggings",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:the-clerics-apprentice",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice",
+      "all": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Mushroom Robe, Mushroom Boots, Mushroom Cap and Mushroom Leggings, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-robe",
+          "catalog_slug": "armor-mushroom-robe",
+          "title": "Mushroom Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-boots",
+          "catalog_slug": "armor-mushroom-boots",
+          "title": "Mushroom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-cap",
+          "catalog_slug": "armor-mushroom-cap",
+          "title": "Mushroom Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-leggings",
+          "catalog_slug": "armor-mushroom-leggings",
+          "title": "Mushroom Leggings",
+          "subtitle": ""
+        }
+      ],
+      "each": [],
+      "lead": "The villagers of Little Howl are getting sick from eating plants that grew near the sculk. The Cleric's Apprentice had a crazy idea about how to cure the sickness and ran out to gather spider eyes, and now they are missing.\n\nCan you find the Apprentice and bring them home so they can help the Cleric take care of the villagers?",
+      "name": "The Cleric’s Apprentice",
+      "slug": "the-clerics-apprentice",
+      "after": [],
+      "first": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Mushroom Robe, Mushroom Boots, Mushroom Cap and Mushroom Leggings, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-robe",
+          "catalog_slug": "armor-mushroom-robe",
+          "title": "Mushroom Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-boots",
+          "catalog_slug": "armor-mushroom-boots",
+          "title": "Mushroom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-cap",
+          "catalog_slug": "armor-mushroom-cap",
+          "title": "Mushroom Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-leggings",
+          "catalog_slug": "armor-mushroom-leggings",
+          "title": "Mushroom Leggings",
+          "subtitle": ""
+        }
+      ],
+      "giver": "Cleric",
+      "order": 123,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+          "title": "Corruption in the Woods",
+          "subtitle": "Core Quest 6 of 15, in Brave Haven"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice",
+            "label": "The Cleric’s Apprentice",
+            "points": "3885,4522",
+            "category": "Side Quests",
+            "description": "Side Quest, given by the Cleric in Howling Woods."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "",
+      "areaText": "Howling Woods",
+      "completed": "Some villagers got sick from eating plants that grew near the sculk.\n\nAfter tracking down the missing Cleric's Apprentice who got captured gathering soul corrupted spider eyes, they were able to create a cure for the villagers. Now, they have enough soul corrupted spider eyes to cure in case more villagers get sick.",
+      "giverNote": "",
+      "mapRegion": "overworld",
+      "typeLabel": "Side Quest",
+      "objectives": [
+        {
+          "title": "Find the Apprentice",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Apprentice",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the spiders",
+          "subtitle": ""
+        },
+        {
+          "title": "Rescue the Apprentice",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the lost satchel",
+          "subtitle": ""
+        },
+        {
+          "title": "Pick up the lost satchel",
+          "subtitle": ""
+        },
+        {
+          "title": "Bring the satchel to Little Howl",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "nObjectives": "7",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "Some villagers got sick from eating plants that grew near the sculk.\n\nAfter tracking down the missing Cleric's Apprentice who got captured gathering soul corrupted spider eyes, they were able to create a cure for the villagers. Now, they have enough soul corrupted spider eyes to cure in case more villagers get sick."
+    },
+    "objectives": [
+      {
+        "title": "Find the Apprentice",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Apprentice",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the spiders",
+        "subtitle": ""
+      },
+      {
+        "title": "Rescue the Apprentice",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the lost satchel",
+        "subtitle": ""
+      },
+      {
+        "title": "Pick up the lost satchel",
+        "subtitle": ""
+      },
+      {
+        "title": "Bring the satchel to Little Howl",
+        "subtitle": ""
+      }
+    ],
+    "completion": "Some villagers got sick from eating plants that grew near the sculk.\n\nAfter tracking down the missing Cleric's Apprentice who got captured gathering soul corrupted spider eyes, they were able to create a cure for the villagers. Now, they have enough soul corrupted spider eyes to cure in case more villagers get sick.",
+    "unlocks": null,
+    "follow_up_quests": [],
+    "order": 123,
+    "bosses": [],
+    "map_region": "overworld",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice",
+          "label": "The Cleric’s Apprentice",
+          "points": "3885,4522",
+          "category": "Side Quests",
+          "description": "Side Quest, given by the Cleric in Howling Woods."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 6,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "supplemental_evidence": {
+      "key": "the-clerics-apprentice",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-clerics-apprentice",
+      "content_sha256": "8389bd38bea4a57c48ba77fea20d1da2ecc7afdd2667976e1689635d3dbb7505",
+      "name": "The Cleric’s Apprentice",
+      "recommended_level": 6,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Howling Woods",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+        "catalog_slug": "location-howling-woods"
+      },
+      "prerequisites": [
+        {
+          "name": "Corruption in the Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/corruption-in-the-woods"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Find the Apprentice",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Speak to the Apprentice",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Defeat the spiders",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Rescue the Apprentice",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Find the lost satchel",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Pick up the lost satchel",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Bring the satchel to Little Howl",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "Objective spots of The Cleric’s Apprentice with a fixed position in the game data (1). Each opens on the interactive map.",
+        "links": [
+          {
+            "name": "The Cleric’s Apprentice",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3AFOa1.S10.A.F02"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "aab25209cc8aa5bf25fea03133c8bd1d729ef5ce4afec3655d88b69fdb1b8879",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-clerics-apprentice",
+        "content_sha256": "8389bd38bea4a57c48ba77fea20d1da2ecc7afdd2667976e1689635d3dbb7505",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:corruption-in-the-woods"
+    ],
+    "follow_up_keys": [],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      },
+      {
+        "source_key": "quests:the-lost-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "name": "The Lost Merchant",
+        "type": "Core Quest",
+        "giver": "Farmer",
+        "area": "Honeycomb Fields",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [
+          "quests:the-silence-in-little-howl"
+        ]
+      },
+      {
+        "source_key": "quests:the-silence-in-little-howl",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "name": "The Silence in Little Howl",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-lost-merchant"
+        ],
+        "follow_up_keys": [
+          "quests:training-with-the-enchantsmith"
+        ]
+      },
+      {
+        "source_key": "quests:training-with-the-enchantsmith",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "name": "Training with the Enchantsmith",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-silence-in-little-howl"
+        ],
+        "follow_up_keys": [
+          "quests:corruption-in-the-woods",
+          "quests:part-of-the-pack"
+        ]
+      },
+      {
+        "source_key": "quests:corruption-in-the-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "name": "Corruption in the Woods",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:training-with-the-enchantsmith"
+        ],
+        "follow_up_keys": [
+          "quests:down-into-the-deep-dark",
+          "quests:the-clerics-apprentice",
+          "quests:the-witch-revived"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:corruption-in-the-woods"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": []
+  }
+]

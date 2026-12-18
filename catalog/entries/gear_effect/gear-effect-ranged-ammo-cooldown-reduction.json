@@ -1,0 +1,252 @@
+{
+  "slug": "gear-effect-ranged-ammo-cooldown-reduction",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Fletcher",
+  "image": "images/2d40df2d0645a033f60c7e131766391c6d44f5621a8d302960e0fddf90615971.png",
+  "source_url": "https://www.dungeons.tools/2/effects/fletcher",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/fletcher\nAutomated 2026-09-29T14:13:10.034Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/fletcher\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/fletcher\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/fletcher | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-04T07:17:59.784Z; evidence: identity,game_data,provenance=https://www.dungeons.tools/2/effects/fletcher\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Reduces ranged ammo cooldown time by 15%.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "fletcher",
+    "name": "Fletcher",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Reduces ranged ammo cooldown time by 15%.",
+    "category": "utility",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Reduces ranged ammo cooldown time by 15%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Reduces ranged ammo cooldown time by 20%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Reduces ranged ammo cooldown time by 25%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Reduces ranged ammo cooldown time by 35%.",
+        "source_tier": "III"
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Hunter's Hatchet",
+        "href": "https://www.dungeons.tools/2/weapons/hunters-hatchet",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-hunters-hatchet"
+      },
+      {
+        "name": "Sharpshooter Chaps",
+        "href": "https://www.dungeons.tools/2/armor/sharpshooter-chaps",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-sharpshooter-chaps"
+      },
+      {
+        "name": "Woodsprite Root Boots",
+        "href": "https://www.dungeons.tools/2/armor/woodsprite-root-boots",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.2.icon"
+        },
+        "catalog_slug": "armor-woodsprite-root-boots"
+      }
+    ],
+    "data_quality": [
+      "Fletcher final equipment tier classified as Unique per owner correction dated 2026-10-04; original evidence retained in private source snapshots."
+    ],
+    "wikily": {
+      "source_key": "gear-effects:fletcher",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/fletcher",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Fletcher is an utility gear effect (Tiers I, II, III).",
+      "name": "Fletcher",
+      "slug": "fletcher",
+      "links": {
+        "$shared": "wikily.links.a0a28d78"
+      },
+      "tiers": [
+        {
+          "title": "Fletcher I",
+          "subtitle": "Reduces ranged ammo cooldown time by 15%."
+        },
+        {
+          "title": "Fletcher II",
+          "subtitle": "Reduces ranged ammo cooldown time by 20%."
+        },
+        {
+          "title": "Fletcher III",
+          "subtitle": "Reduces ranged ammo cooldown time by 25%."
+        }
+      ],
+      "where": "Can roll on 24 armor pieces (Ranger Jacket, Ranger Leggings, Ranger Boots, Ranger Cap, Phantom Helmet, Phantom Chestplate, Phantom Pants, Phantom Boots, Realmreacher Hat, Realmreacher Robe, Realmreacher Leggings and Realmreacher Boots and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+          "catalog_slug": "melee_weapon-hunters-hatchet",
+          "title": "Hunter's Hatchet",
+          "subtitle": "Reduces ranged ammo cooldown time by 35%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sharpshooter-chaps",
+          "catalog_slug": "armor-sharpshooter-chaps",
+          "title": "Sharpshooter Chaps",
+          "subtitle": "Reduces ranged ammo cooldown time by 35%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/woodsprite-root-boots",
+          "catalog_slug": "armor-woodsprite-root-boots",
+          "title": "Woodsprite Root Boots",
+          "subtitle": "Reduces ranged ammo cooldown time by 35%."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Reduces ranged ammo cooldown time by 15%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Reduces ranged ammo cooldown time by 15%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/2d40df2d0645a033f60c7e131766391c6d44f5621a8d302960e0fddf90615971.png",
+    "carriers.0.icon": "images/cc08d2ab4a86918ef1b08866c847e2e15c0078c985eaa6027b18452932ca562b.png",
+    "carriers.1.icon": "images/4800b607487b33d8461db0496a5fef7da5d628ffe56abb0ec3a60165ddcdd1ed.png",
+    "carriers.2.icon": "images/0a605a47c0864263bd41c08c14b6d1a2525db20cf54a9910ac20f39870de35b0.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:fletcher",
+    "source_url": "https://www.dungeons.tools/2/effects/fletcher",
+    "content_sha256": "44324bde1d208ec73657c08fa11ba19ce4b47fd4373f1850a40409703e43a946",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Ranged ammo cooldown reduction"
+    ],
+    "prior_descriptions": [
+      "Reduces ranged ammo cooldown time by X%"
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:fletcher",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/fletcher",
+        "content_sha256": "5c942dc10e006bbffc9695643c0111b2ba787f3e059a1f70381e7d7c5ac878c9",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "final_equipment_tier": {
+        "author": "owner",
+        "acceptedAt": "2026-10-04T07:15:28.540Z",
+        "origin": "Explicit owner correction in chat",
+        "field": "game_data.tiers[3]",
+        "value": "unique",
+        "supersedes": "IV"
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

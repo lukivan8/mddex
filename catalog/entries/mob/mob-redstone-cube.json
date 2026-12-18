@@ -1,0 +1,326 @@
+{
+  "slug": "mob-redstone-cube",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Redstone Cube",
+  "image": "images/93f0b25d47d89bb30fefe8ca1b7be2601378edbe9003f7a09d04542cebbb3e9d.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/redstone-cube",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/redstone-cube\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "redstone-cube",
+    "name": "Redstone Cube",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": {
+      "name": "Redstone Monstrosity",
+      "href": "https://www.dungeons.tools/2/enemies/redstone-monstrosity",
+      "catalog_slug": "mob-redstone-monstrosity"
+    },
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 18,
+    "speed": 430,
+    "poise": 50,
+    "souls": 0,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 7,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 0.75
+      },
+      {
+        "type": "Fire",
+        "multiplier": 0.65
+      },
+      {
+        "type": "Frost",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:redstone-cube",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Frost damage. Takes only x0.75 Explosion and x0.65 Fire damage. Appears in 7 areas.",
+      "name": "Redstone Cube",
+      "slug": "redstone-cube",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Frost",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Explosion",
+          "taken": "x0.75",
+          "effect": "Takes less damage"
+        },
+        {
+          "type": "Fire",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+          "catalog_slug": "status-burned",
+          "title": "Burned",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.99573f82"
+      },
+      "quests": [],
+      "weakTo": [
+        "Frost"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee",
+            "Burned"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage, applies Burned."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "title": "Redstone Monstrosity",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+          "catalog_slug": "status-burned",
+          "title": "Burned",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Frost x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "title": "Frozen Highlands Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "title": "Honeycomb Fields Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "title": "Howling Woods Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "title": "Rainy Plains Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/lonesome-in-lullaby-hills",
+          "title": "Lonesome in Lullaby Hills"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "title": "The Redstone Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "title": "The Final Souldown"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Explosion x0.75 and Fire x0.65",
+      "appliesText": "Burned",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Frost damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.75",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Fire damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.99573f82"
+      },
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.1fa7b7c2"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/93f0b25d47d89bb30fefe8ca1b7be2601378edbe9003f7a09d04542cebbb3e9d.png",
+    "render": "images/866c0003521844f4a375e9d8d47f1ba772bc2673629f8746d9dcf5cdfaa74515.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:redstone-cube",
+    "source_url": "https://www.dungeons.tools/2/enemies/redstone-cube",
+    "content_sha256": "04971f9a72b88b316e8acc89ad3a5f5fc865403693fe9a92d7208b31f248b30f",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:redstone-cube",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube",
+        "content_sha256": "700fd81ad1b43b4091b86b149d4d9f812a9013d417ee279ba95adc7e48b035a8",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

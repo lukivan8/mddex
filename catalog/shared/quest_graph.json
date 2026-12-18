@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "key_namespace": "wikily quests source keys; supporting identities, not canonical collectible IDs",
+  "nodes": {
+    "$shared": "quest_graph.nodes"
+  },
+  "edges": {
+    "$shared": "quest_graph.edges"
+  },
+  "roots": [
+    "quests:escape-from-squid-coast"
+  ],
+  "topological_order": {
+    "$shared": "quest_graph.topological_order"
+  },
+  "source_conflicts": {
+    "$shared": "quest_graph.source_conflicts"
+  }
+}

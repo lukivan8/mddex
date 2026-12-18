@@ -1,0 +1,304 @@
+{
+  "slug": "mob-pollinator",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Pollinator",
+  "image": "images/3f0dab20b7ca2af113200a9ab8d36defed4f1862495865f1f87d7b27177eb530.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/pollinator",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/pollinator\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/pollinator\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/pollinator | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "pollinator",
+    "name": "Pollinator",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 40,
+    "speed": 200,
+    "poise": 60,
+    "souls": 8,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 8,
+        "splash": null,
+        "element": null,
+        "cooldown": 1
+      }
+    ],
+    "resist": [
+      {
+        "type": "Elemental",
+        "multiplier": 1.25
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:pollinator",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pollinator",
+      "kind": "Mob",
+      "lead": "Takes x1.25 Elemental damage. Appears in 7 areas.",
+      "name": "Pollinator",
+      "slug": "pollinator",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Elemental",
+          "taken": "x1.25",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.ce985506"
+      },
+      "quests": [],
+      "weakTo": [
+        "Elemental"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee",
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Melee and Ranged damage."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-pollinator",
+          "catalog_slug": "mob-soul-corrupted-pollinator",
+          "title": "Soul Corrupted Pollinator",
+          "subtitle": "Soul Corrupted form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+          "catalog_slug": "mob-harmonizer",
+          "title": "Harmonizer",
+          "subtitle": "Summons it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-harmonizer",
+          "catalog_slug": "mob-soul-corrupted-harmonizer",
+          "title": "Soul Corrupted Harmonizer",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Elemental x1.25",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.25",
+          "subtitle": "Elemental damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pollinator",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.ce985506"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.mob"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pollinator",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/3f0dab20b7ca2af113200a9ab8d36defed4f1862495865f1f87d7b27177eb530.png",
+    "render": "images/a6d4f529b9d5454876b9ad6c1f6af7a28228d76ca4f62ec97bf3a86a9afc8b1a.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:pollinator",
+    "source_url": "https://www.dungeons.tools/2/enemies/pollinator",
+    "content_sha256": "c4f340f961ec2bb1b7b03a5cfff77a192f43b8213f30ceacc0f67669b189ef26",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:pollinator",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/pollinator",
+        "content_sha256": "22fe2a97e945fd31d2f9083a0404f06e801c61b8cca1ba87c8196f1aa619bab9",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

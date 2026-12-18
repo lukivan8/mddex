@@ -1,0 +1,44 @@
+name: Review level
+# Labels each pull request with how carefully it must be reviewed.
+# Runs with the rules and code from main, never from the pull request, so a
+# pull request cannot lower its own level. It does not run pull request code.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          sparse-checkout: |
+            tools/review
+            .github/review-levels.json
+            .nvmrc
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Classify changed files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)' > "$RUNNER_TEMP/files.txt"
+          level=$(node tools/review/classify.mjs --files-from "$RUNNER_TEMP/files.txt" --level)
+          node tools/review/classify.mjs --files-from "$RUNNER_TEMP/files.txt" > "$RUNNER_TEMP/comment.md"
+          gh label create "review: careful" --repo "$REPO" --color B60205 --description "Touches sensitive parts; thorough review" --force
+          gh label create "review: standard" --repo "$REPO" --color 0E8A16 --description "Interface or feature change" --force
+          gh label create "review: catalog" --repo "$REPO" --color 1D76DB --description "Catalog data only" --force
+          for other in careful standard catalog; do
+            if [ "$other" != "$level" ]; then gh pr edit "$PR" --repo "$REPO" --remove-label "review: $other" || true; fi
+          done
+          gh pr edit "$PR" --repo "$REPO" --add-label "review: $level"
+          gh pr comment "$PR" --repo "$REPO" --edit-last --create-if-none --body-file "$RUNNER_TEMP/comment.md"

@@ -1,0 +1,2700 @@
+{
+  "slug": "melee_weapon-mob-mallet",
+  "category": "melee_weapon",
+  "type": "hammers",
+  "variation": "Mob Mallet",
+  "image": "images/e3334a10a84097872f0631696ff648a9629da5615b2a7c591bc6edda5630fdf8.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/mob-mallet",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/mob-mallet\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+  "description": "Let's play a good old game of whack-a-mob!",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "mob-mallet",
+    "name": "Mob Mallet",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Let's play a good old game of whack-a-mob!",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special",
+      "unique"
+    ],
+    "archetype": "Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": {
+      "combo": [
+        {
+          "damage": 18,
+          "stagger": 75,
+          "splash": 0.6,
+          "range": 420,
+          "cone": 180,
+          "speed": 1,
+          "weight": "Medium",
+          "knockback": 800,
+          "cooldown": 0.2,
+          "repeat": 5,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        },
+        {
+          "damage": 24,
+          "stagger": 90,
+          "splash": 0.6,
+          "range": 450,
+          "cone": 180,
+          "speed": 1,
+          "weight": "Heavy",
+          "knockback": 800,
+          "cooldown": 0.9,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        }
+      ],
+      "jump": {
+        "damage": 24,
+        "stagger": 85,
+        "splash": 0.3,
+        "range": 350,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Monster Masher",
+      "href": "https://www.dungeons.tools/2/weapons/monster-masher",
+      "catalog_slug": "melee_weapon-monster-masher"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": null,
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": null,
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": null,
+        "catalog_slug": "location-ravines"
+      },
+      {
+        "type": "quest",
+        "name": "Hiking Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+        "condition": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity)."
+      },
+      {
+        "type": "quest",
+        "name": "Hiking Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "trigger": "repeat_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+          "catalog_slug": "melee_weapon-mob-mallet",
+          "title": "Mob Mallet",
+          "subtitle": "Special"
+        },
+        "selection_context": [
+          {
+            "title": "Frozen Fortress loot",
+            "subtitle": "1 Special item from the loot of Frozen Fortress"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Mob Mallet",
+        "href": "https://www.dungeons.tools/2/weapons/mob-mallet",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 24,
+        "catalog_slug": "melee_weapon-mob-mallet"
+      },
+      {
+        "name": "Monster Masher",
+        "href": "https://www.dungeons.tools/2/weapons/monster-masher",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 24,
+        "catalog_slug": "melee_weapon-monster-masher"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:mob-mallet",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+      "toc": [
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Melee weapon",
+      "lead": "Mob Mallet is a melee weapon that drops as Common, Rare, Special or Unique. Its Unique version is Monster Masher.",
+      "name": "Mob Mallet",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+          "catalog_slug": "melee_weapon-mob-mallet",
+          "title": "Mob Mallet"
+        }
+      ],
+      "slug": "mob-mallet",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+          "catalog_slug": "location-ravines",
+          "title": "Ravines"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "title": "Hiking Frozen Highlands"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ],
+      "where": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity).",
+      "effects": [],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/monster-masher",
+          "catalog_slug": "melee_weapon-monster-masher",
+          "title": "Monster Masher",
+          "subtitle": "Unique version, fixed effect Protection"
+        }
+      ],
+      "baseLink": [],
+      "listLine": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity).",
+      "rarities": "Common, Rare, Special and Unique",
+      "rollText": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Looter, Raider and Brawler. The Rare rarity rolls 1 effect, Special 2.",
+      "areasText": "Singer's Meadow, Humbler Huskland and Ravines",
+      "familyTag": "Melee",
+      "kindShort": "Weapon",
+      "rarityTag": "Common to Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6caa37d1"
+      },
+      "baseWeapon": "",
+      "effectLink": [],
+      "effectName": "",
+      "peersLabel": "More melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/monster-masher",
+          "catalog_slug": "melee_weapon-monster-masher",
+          "title": "Monster Masher"
+        }
+      ],
+      "versionTag": "",
+      "attackFacts": [],
+      "attackLinks": [],
+      "attacksText": "",
+      "bannerChips": [],
+      "description": "Let's play a good old game of whack-a-mob!",
+      "rarityCount": "3 rarities",
+      "extraEffects": "Rare 1, Special 2",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+          "catalog_slug": "mob-the-prime-enchanter",
+          "title": "The Prime Enchanter",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Core Quest",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "title": "Hiking Frozen Highlands",
+          "subtitle": "The villagers of the Frozen Highlands need your help. The Prime Enchanter, a member of the Illager High Council, terrorizes the highlands from some hidden base.\n\nMaybe that is where they are hiding the second note block?"
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+          "catalog_slug": "melee_weapon-mob-mallet",
+          "title": "Mob Mallet",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/monster-masher",
+          "catalog_slug": "melee_weapon-monster-masher",
+          "title": "Monster Masher",
+          "subtitle": "Unique only, fixed effect Protection"
+        }
+      ],
+      "uniqueVersion": "Monster Masher"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+      "effects": {
+        "$shared": "rollable_effects.effects.aa6efa44"
+      },
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Looter, Raider and Brawler. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": "Rare 1, Special 2",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+      "source_text": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity).",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet"
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet"
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines"
+        },
+        {
+          "type": "quest",
+          "name": "Hiking Frozen Highlands",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+          "condition": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity)."
+        },
+        {
+          "type": "quest",
+          "name": "Hiking Frozen Highlands",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+            "catalog_slug": "melee_weapon-mob-mallet",
+            "title": "Mob Mallet",
+            "subtitle": "Special"
+          },
+          "selection_context": [
+            {
+              "title": "Frozen Fortress loot",
+              "subtitle": "1 Special item from the loot of Frozen Fortress"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+          "condition": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity).",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "name": "Hiking Frozen Highlands",
+        "type": "Core Quest",
+        "giver": null,
+        "giver_note": null,
+        "area": "Rainy Plains",
+        "repeatable": false,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "title": "Wading Rainy Plains",
+            "subtitle": "Core Quest 9 of 15, in Brave Haven",
+            "quest_key": "quests:wading-rainy-plains"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains",
+            "title": "Rainy Plains",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "rewards": {
+          "first_completion": [],
+          "repeat_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:hiking-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ],
+          "each": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "catalog_slug": "melee_weapon-mob-mallet",
+              "title": "Mob Mallet",
+              "subtitle": "Special"
+            }
+          ],
+          "lead": "The villagers of the Frozen Highlands need your help. The Prime Enchanter, a member of the Illager High Council, terrorizes the highlands from some hidden base.\n\nMaybe that is where they are hiding the second note block?",
+          "name": "Hiking Frozen Highlands",
+          "slug": "hiking-frozen-highlands",
+          "after": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+              "title": "Returning the Note Blocks",
+              "subtitle": "Core Quest 11 of 15, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+              "title": "The Prime Enchanter Revived",
+              "subtitle": "Side Quest, given by the Boss Totem, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+              "title": "Illager Intelligence",
+              "subtitle": "Side Quest, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+              "title": "The Fight at the End of the Tunnel",
+              "subtitle": "Side Quest, given by the Miner, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+              "title": "Gone Fishing",
+              "subtitle": "Side Quest, given by the Fisher, in Frozen Highlands"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem",
+              "title": "The Freezing Golem",
+              "subtitle": "Side Quest, in Frozen Highlands"
+            }
+          ],
+          "first": [],
+          "giver": "",
+          "order": 10,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+              "title": "Wading Rainy Plains",
+              "subtitle": "Core Quest 9 of 15, in Brave Haven"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+              "catalog_slug": "mob-the-prime-enchanter",
+              "title": "The Prime Enchanter",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+                "label": "Hiking Frozen Highlands",
+                "points": "4452,5679",
+                "category": "Core Quests",
+                "description": "Core Quest in Rainy Plains."
+              }
+            ]
+          },
+          "repeat": "No",
+          "unlocks": "New Quests and New Area.",
+          "areaText": "Rainy Plains",
+          "completed": "After discovering the Prime Enchanter's hidden lair deep inside the Frozen Fortress, you defeated the ice-knuckled tyrant and helped the villagers take shelter inside.\n\nNow you have both note blocks needed to activate the ancient portal and help your echo golem friend home to its own dimension. Not to mention that the Illager High Council is one member short. Nice work!",
+          "giverNote": "",
+          "mapRegion": "overworld",
+          "typeLabel": "Core Quest",
+          "objectives": [
+            {
+              "title": "Return to the Woodcutter's Outpost",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Frozen Highlands Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Reach Frostrime Village",
+              "subtitle": ""
+            },
+            {
+              "title": "Search for survivors",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the big shipwreck",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the shipwreck for materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Leave the shipwreck",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the illagers",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the small shipwreck",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the shipwreck for materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the materials",
+              "subtitle": ""
+            },
+            {
+              "title": "Return to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Meet up with the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the fishing huts",
+              "subtitle": ""
+            },
+            {
+              "title": "Meet the survivors at the fortress",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Villager",
+              "subtitle": ""
+            },
+            {
+              "title": "Look for the hidden entrance",
+              "subtitle": ""
+            },
+            {
+              "title": "Navigate the fortress",
+              "subtitle": ""
+            },
+            {
+              "title": "Activate the bridge",
+              "subtitle": ""
+            },
+            {
+              "title": "Cross the bridge",
+              "subtitle": ""
+            },
+            {
+              "title": "Navigate the fortress",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the fortress entrance",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Prime Enchanter",
+              "subtitle": ""
+            },
+            {
+              "title": "Search for the note block",
+              "subtitle": ""
+            },
+            {
+              "title": "Collect the note block",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the fortress entrance",
+              "subtitle": ""
+            },
+            {
+              "title": "Open the fortress doors",
+              "subtitle": ""
+            },
+            {
+              "title": "Unlock the fortress doors",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+              "catalog_slug": "location-rainy-plains",
+              "title": "Rainy Plains",
+              "subtitle": "Area of the Overworld"
+            }
+          ],
+          "nObjectives": "31",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "After discovering the Prime Enchanter's hidden lair deep inside the Frozen Fortress, you defeated the ice-knuckled tyrant and helped the villagers take shelter inside.\n\nNow you have both note blocks needed to activate the ancient portal and help your echo golem friend home to its own dimension. Not to mention that the Illager High Council is one member short. Nice work!"
+        },
+        "objectives": [
+          {
+            "title": "Return to the Woodcutter's Outpost",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Frozen Highlands Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Reach Frostrime Village",
+            "subtitle": ""
+          },
+          {
+            "title": "Search for survivors",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the big shipwreck",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the shipwreck for materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Leave the shipwreck",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the illagers",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the small shipwreck",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the shipwreck for materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the materials",
+            "subtitle": ""
+          },
+          {
+            "title": "Return to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Meet up with the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the fishing huts",
+            "subtitle": ""
+          },
+          {
+            "title": "Meet the survivors at the fortress",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Villager",
+            "subtitle": ""
+          },
+          {
+            "title": "Look for the hidden entrance",
+            "subtitle": ""
+          },
+          {
+            "title": "Navigate the fortress",
+            "subtitle": ""
+          },
+          {
+            "title": "Activate the bridge",
+            "subtitle": ""
+          },
+          {
+            "title": "Cross the bridge",
+            "subtitle": ""
+          },
+          {
+            "title": "Navigate the fortress",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the fortress entrance",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Prime Enchanter",
+            "subtitle": ""
+          },
+          {
+            "title": "Search for the note block",
+            "subtitle": ""
+          },
+          {
+            "title": "Collect the note block",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the fortress entrance",
+            "subtitle": ""
+          },
+          {
+            "title": "Open the fortress doors",
+            "subtitle": ""
+          },
+          {
+            "title": "Unlock the fortress doors",
+            "subtitle": ""
+          }
+        ],
+        "completion": "After discovering the Prime Enchanter's hidden lair deep inside the Frozen Fortress, you defeated the ice-knuckled tyrant and helped the villagers take shelter inside.\n\nNow you have both note blocks needed to activate the ancient portal and help your echo golem friend home to its own dimension. Not to mention that the Illager High Council is one member short. Nice work!",
+        "unlocks": "New Quests and New Area.",
+        "follow_up_quests": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+            "title": "Returning the Note Blocks",
+            "subtitle": "Core Quest 11 of 15, in Frozen Highlands",
+            "quest_key": "quests:returning-the-note-blocks"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+            "title": "The Prime Enchanter Revived",
+            "subtitle": "Side Quest, given by the Boss Totem, in Frozen Highlands",
+            "quest_key": "quests:the-prime-enchanter-revived"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+            "title": "Illager Intelligence",
+            "subtitle": "Side Quest, in Frozen Highlands",
+            "quest_key": "quests:illager-intelligence"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+            "title": "The Fight at the End of the Tunnel",
+            "subtitle": "Side Quest, given by the Miner, in Frozen Highlands",
+            "quest_key": "quests:the-fight-at-the-end-of-the-tunnel"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+            "title": "Gone Fishing",
+            "subtitle": "Side Quest, given by the Fisher, in Frozen Highlands",
+            "quest_key": "quests:gone-fishing"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem",
+            "title": "The Freezing Golem",
+            "subtitle": "Side Quest, in Frozen Highlands",
+            "quest_key": "quests:the-freezing-golem"
+          }
+        ],
+        "order": 10,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+            "catalog_slug": "mob-the-prime-enchanter",
+            "title": "The Prime Enchanter",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": "overworld",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+              "label": "Hiking Frozen Highlands",
+              "points": "4452,5679",
+              "category": "Core Quests",
+              "description": "Core Quest in Rainy Plains."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Frozen Fortress",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+          "catalog_slug": null
+        },
+        "supplemental_evidence": {
+          "key": "hiking-frozen-highlands",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "content_sha256": "a378ea98af7046ed9c10477d9b475993552b734b8e3b0a80804f3149ba6d7502",
+          "name": "Hiking Frozen Highlands",
+          "recommended_level": 26,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Frozen Fortress",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+            "catalog_slug": null
+          },
+          "prerequisites": [
+            {
+              "name": "Wading Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/wading-rainy-plains"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Return to the Woodcutter's Outpost",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Speak to the Frozen Highlands Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 3,
+              "text": "Reach Frostrime Village",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 4,
+              "text": "Search for survivors",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 5,
+              "text": "Find the big shipwreck",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 6,
+              "text": "Search the shipwreck for materials",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 7,
+              "text": "Leave the shipwreck",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 8,
+              "text": "Defeat the illagers",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 9,
+              "text": "Find the small shipwreck",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 10,
+              "text": "Search the shipwreck for materials",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 11,
+              "text": "Find the materials",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 12,
+              "text": "Return to the Villager",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 13,
+              "text": "Speak to the Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 14,
+              "text": "Meet up with the Villager",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 15,
+              "text": "Speak to the Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 16,
+              "text": "Meet the survivors at the fortress",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 17,
+              "text": "Speak to the Villager",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 18,
+              "text": "Speak to the Villager",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 19,
+              "text": "Look for the hidden entrance",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 20,
+              "text": "Navigate the fortress",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 21,
+              "text": "Cross the bridge",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 22,
+              "text": "Navigate the fortress",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 23,
+              "text": "Find the fortress entrance",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 24,
+              "text": "Defeat the Prime Enchanter",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 25,
+              "text": "Search for the note block",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 26,
+              "text": "Collect the note block",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 27,
+              "text": "Collect the note block",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 28,
+              "text": "Find the fortress entrance",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 29,
+              "text": "Open the fortress doors",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 30,
+              "text": "Unlock the fortress doors",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 31,
+              "text": "Unlock the fortress doors",
+              "action": "cutscene",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "Objective spots of Hiking Frozen Highlands with a fixed position in the game data (6). Each opens on the interactive map.",
+            "links": [
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E10"
+              },
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E08"
+              },
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E18"
+              },
+              {
+                "name": "Hiking Frozen Highlands",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E09"
+              },
+              {
+                "name": "Search the shipwreck for materials",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E05"
+              },
+              {
+                "name": "Search the shipwreck for materials",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA05.E03"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "5771d4178a30e0f293f17502ee011b8f0f686fbeaf4c477363c927d49f5ef0f5",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "content_sha256": "a378ea98af7046ed9c10477d9b475993552b734b8e3b0a80804f3149ba6d7502",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:wading-rainy-plains"
+        ],
+        "follow_up_keys": [
+          "quests:gone-fishing",
+          "quests:illager-intelligence",
+          "quests:returning-the-note-blocks",
+          "quests:the-fight-at-the-end-of-the-tunnel",
+          "quests:the-freezing-golem",
+          "quests:the-prime-enchanter-revived"
+        ],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:wading-rainy-plains"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:hiking-frozen-highlands",
+            "field": "location_role",
+            "wikily": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "metabot": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": [
+      {
+        "id": "hiking-frozen-highlands",
+        "ordinal": 0,
+        "name": "Hiking Frozen Highlands",
+        "category": "main-quest",
+        "description": "Core Quest in Rainy Plains.",
+        "x": 4452.4,
+        "y": 2513.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "town-merchant-brave-haven",
+        "ordinal": 0,
+        "name": "Town Merchant (Brave Haven)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after The Lost Merchant.",
+        "x": 498.7,
+        "y": 3824.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-frozen-fortress",
+        "ordinal": 0,
+        "name": "Town Merchant (Frozen Fortress)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after Hiking Frozen Highlands.",
+        "x": 6909.4,
+        "y": 4121.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-little-howl-hamlet",
+        "ordinal": 0,
+        "name": "Town Merchant (Little Howl Hamlet)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here from the objective \"Return to the Overworld\" of The Silence in Little Howl on.",
+        "x": 3912.7,
+        "y": 3815.8999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-puddle-pond",
+        "ordinal": 0,
+        "name": "Town Merchant (Puddle Pond)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after Wading Rainy Plains.",
+        "x": 4448.8,
+        "y": 2573.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-woodcutter-s-outpost",
+        "ordinal": 0,
+        "name": "Town Merchant (Woodcutter's Outpost)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after The Missing Note Blocks.",
+        "x": 5135.4,
+        "y": 3893.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 0,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 2624,
+        "y": 3028.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 2,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3115.5,
+        "y": 2967,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 3,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3422.7,
+        "y": 3059.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 4,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3745.3,
+        "y": 2680.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 5,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Humbler Huskland.",
+        "x": 3366.4,
+        "y": 2465.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 6,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4733.4,
+        "y": 2378.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 7,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4303.4,
+        "y": 2173.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 8,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4339.2,
+        "y": 2019.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 9,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 5035.5,
+        "y": 1922.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 10,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 6003.2,
+        "y": 2173.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 11,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 4702.7,
+        "y": 2501.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 12,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Lullaby Hills.",
+        "x": 6018.6,
+        "y": 2880,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 13,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 243.2,
+        "y": 2844.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 14,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 775.7,
+        "y": 3033.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 15,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 448,
+        "y": 3453.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 16,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 1272.3,
+        "y": 2352.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 17,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 729.6,
+        "y": 1651.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 18,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 606.7,
+        "y": 1477.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 19,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 366.1,
+        "y": 2071,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 20,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 1600,
+        "y": 2890.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 21,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 1769,
+        "y": 2311.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 22,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Singer's Meadow.",
+        "x": 529.9,
+        "y": 2014.6999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-mob-mallet",
+      "variant": "base_non_unique",
+      "base_catalog_slug": "melee_weapon-mob-mallet",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Mob Mallet",
+            "catalog_slug": "melee_weapon-mob-mallet"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.039615,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.038906100000000006,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.03753,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.03753,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.02085,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.013886099999999998,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.010425,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.013886099999999998,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.02085,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.02085,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00834,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0111339,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.01668,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.01668,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Mob Mallet",
+            "catalog_slug": "melee_weapon-mob-mallet"
+          },
+          "pool_share": {
+            "probability": 0.04,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.038,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.037320000000000006,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.02,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.013319999999999999,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.01,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.013319999999999999,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.02,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.02,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.008,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.01068,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.016,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.016,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Mob Mallet",
+            "catalog_slug": "melee_weapon-mob-mallet"
+          },
+          "pool_share": {
+            "probability": 0.0256,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.02432,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.0238848,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.02304,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.02304,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.0128,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.008524799999999999,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.0064,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.008524799999999999,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.0128,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.0128,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00512,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0068352000000000005,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.01024,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.01024,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/e3334a10a84097872f0631696ff648a9629da5615b2a7c591bc6edda5630fdf8.png",
+    "pair.0.icon": "images/e3334a10a84097872f0631696ff648a9629da5615b2a7c591bc6edda5630fdf8.png",
+    "pair.1.icon": "images/ff57372d5944ceb09311fa4e3312476dce978e9ea442d056b19a832ab47bb3bd.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:mob-mallet",
+    "source_url": "https://www.dungeons.tools/2/weapons/mob-mallet",
+    "content_sha256": "31e813f9b2df7133d082235a114905ceb8d32fc82d7bf3cfc11b86ac2d9fe119",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:mob-mallet",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+        "content_sha256": "3d37d150a861a70b3fc62bd57bb227a8e72dd35a19edb3064eef31852da76823",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "884d061fafebc8a64c47cc91d6c3474ad9c1696805802f174948d514aa40cd2f",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "07173d980ee7670810267613818ce16c2c2df8911e41097b8f0d5c17506165cc",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+              "condition": "Found in the loot of Singer's Meadow, Humbler Huskland and Ravines. Sold by the Town Merchant. Reward for completing Hiking Frozen Highlands (Special rarity).",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

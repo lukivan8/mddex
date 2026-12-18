@@ -1,0 +1,655 @@
+{
+  "slug": "armor-rover-pauldrons",
+  "category": "armor",
+  "type": "torso",
+  "variation": "Rover Pauldrons",
+  "image": "images/fb92e1ae428e7ab1ff788e87ef0c2ee396156d847180f249d74805576db64e53.png",
+  "source_url": "https://www.dungeons.tools/2/armor/rover-pauldrons",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/rover-pauldrons\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A protective chestplate with thick pauldrons to deflect ranged attacks.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "rover-pauldrons",
+    "name": "Rover Pauldrons",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A protective chestplate with thick pauldrons to deflect ranged attacks.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Fighter",
+    "weight": null,
+    "element": null,
+    "slot": "chest",
+    "set": "Rover",
+    "baseSet": "Nomad",
+    "family": null,
+    "effects": [
+      {
+        "name": "Deflection",
+        "text": "Grants a 25% chance to deflect enemy projectiles.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/deflection",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-projectile-deflection-chance"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Nomad Chestplate",
+      "href": "https://www.dungeons.tools/2/armor/nomad-chestplate",
+      "catalog_slug": "armor-torso-nomad-chestplate"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "via": "Nomad Chestplate",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Nomad Chestplate",
+        "catalog_slug": "location-singers-meadow"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Nomad Chestplate",
+        "href": "https://www.dungeons.tools/2/armor/nomad-chestplate",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-torso-nomad-chestplate"
+      },
+      {
+        "name": "Rover Pauldrons",
+        "href": "https://www.dungeons.tools/2/armor/rover-pauldrons",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-rover-pauldrons"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:rover-pauldrons",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique chest",
+      "lead": "Rover Pauldrons is the Unique version of Nomad Chestplate. Its fixed effect is Deflection: Grants a 25% chance to deflect enemy projectiles.",
+      "name": "Rover Pauldrons",
+      "slot": "Chest",
+      "slug": "rover-pauldrons",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "catalog_slug": "armor-torso-nomad-chestplate",
+          "title": "Nomad Chestplate"
+        }
+      ],
+      "where": "When Nomad Chestplate drops with the Unique rarity, it drops as Rover Pauldrons.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/deflection",
+          "catalog_slug": "gear-effect-projectile-deflection-chance",
+          "title": "Deflection",
+          "subtitle": "Grants a 25% chance to deflect enemy projectiles."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "catalog_slug": "armor-torso-nomad-chestplate",
+          "title": "Nomad Chestplate"
+        }
+      ],
+      "baseName": "Nomad Chestplate",
+      "category": "Unique armor",
+      "listLine": "Deflection: Grants a 25% chance to deflect enemy projectiles.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rover-visor",
+          "catalog_slug": "armor-rover-helmet",
+          "title": "Rover Visor",
+          "subtitle": "Unique helmet, the Unique version of Nomad Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rover-gaiters",
+          "catalog_slug": "armor-rover-leggings",
+          "title": "Rover Gaiters",
+          "subtitle": "Unique leggings, the Unique version of Nomad Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rover-sabatons",
+          "catalog_slug": "armor-rover-boots",
+          "title": "Rover Sabatons",
+          "subtitle": "Unique boots, the Unique version of Nomad Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Protection, Swiftness, Projectile Protection, Prospector and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "catalog_slug": "armor-torso-nomad-chestplate",
+          "title": "Nomad Chestplate",
+          "subtitle": "Base chest"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Nomad Chestplate.",
+      "rarityTag": "Unique",
+      "rollLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction",
+          "title": "Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/swiftness",
+          "catalog_slug": "gear-effect-melee-attack-speed",
+          "title": "Swiftness"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction",
+          "title": "Projectile Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck"
+        }
+      ],
+      "effectLink": [
+        {
+          "title": "Deflection"
+        }
+      ],
+      "effectName": "Deflection",
+      "peersLabel": "More Unique chest",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Nomad Chestplate",
+      "bannerChips": [
+        {
+          "title": "Deflection"
+        }
+      ],
+      "description": "A protective chestplate with thick pauldrons to deflect ranged attacks.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction",
+          "title": "Protection",
+          "name": "Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/swiftness",
+          "catalog_slug": "gear-effect-melee-attack-speed",
+          "title": "Swiftness",
+          "name": "Swiftness"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction",
+          "title": "Projectile Protection",
+          "name": "Projectile Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        }
+      ],
+      "rules": "Can roll Protection, Swiftness, Projectile Protection, Prospector and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.832248b6"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons",
+      "source_text": "When Nomad Chestplate drops with the Unique rarity, it drops as Rover Pauldrons.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "via_base": "armor-torso-nomad-chestplate",
+          "condition": "When Nomad Chestplate drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "via_base": "armor-torso-nomad-chestplate",
+          "condition": "When Nomad Chestplate drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-rover-pauldrons",
+      "variant": "unique",
+      "base_catalog_slug": "armor-torso-nomad-chestplate",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Nomad Chestplate",
+            "catalog_slug": "armor-torso-nomad-chestplate"
+          },
+          "pool_share": {
+            "probability": 0.0104,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00052,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0006968,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "recommended_level": 26,
+          "farmable": true,
+          "base_item": {
+            "name": "Nomad Chestplate",
+            "catalog_slug": "armor-torso-nomad-chestplate"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00044500000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005963,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/fb92e1ae428e7ab1ff788e87ef0c2ee396156d847180f249d74805576db64e53.png",
+    "effects.0.icon": "images/10b79ebdbda595118737df7bf611b2b18a699a165c72b4ae85471e0c287a8c3a.png",
+    "pair.0.icon": "images/45740f070584d3755ed75a78f9f19db54f1197e3af6bc41b0c5112255d40944a.png",
+    "pair.1.icon": "images/fb92e1ae428e7ab1ff788e87ef0c2ee396156d847180f249d74805576db64e53.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:rover-pauldrons",
+    "source_url": "https://www.dungeons.tools/2/armor/rover-pauldrons",
+    "content_sha256": "66413c061bdac746e3a151387498fa440a7aa0d808882d2384804e55478f50d8",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:rover-pauldrons",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rover-pauldrons",
+        "content_sha256": "ea255a7c0d9a234b7e017b8877d1f8aaa1aea0884726702bff6b08d79e958759",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "58270f9b78305b3d56af067b7534a100e1973bc1c6e9e4d2b687488787bdc278",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

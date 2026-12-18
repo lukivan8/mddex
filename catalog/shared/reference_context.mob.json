@@ -1,0 +1,8 @@
+{
+  "source_reported": true,
+  "provider": "wikily.gg",
+  "pages": {
+    "$shared": "reference_context.pages.mob"
+  },
+  "caveat": "Complete supporting source text/tables/cards. Narrative, costs, progression and unlocks are attributed Wikily claims; build and extraction method undisclosed. Source-only supporting identities do not change canonical catalog membership."
+}

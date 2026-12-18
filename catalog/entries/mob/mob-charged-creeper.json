@@ -1,0 +1,320 @@
+{
+  "slug": "mob-charged-creeper",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Charged Creeper",
+  "image": "images/7e298e374da2813cad53ab27a9cdd9eaf2215cc2492a79dae72f859124d53dcd.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/charged-creeper",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/charged-creeper\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "charged-creeper",
+    "name": "Charged Creeper",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 30,
+    "speed": 400,
+    "poise": 36,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Proximity aoe",
+        "damage": 75,
+        "splash": 40,
+        "element": "blast",
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.25
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 0.75
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 30,
+        "speed": 400,
+        "poise": 36,
+        "souls": 4,
+        "damage": 75,
+        "resist": [
+          {
+            "type": "Poison",
+            "multiplier": 1.25
+          },
+          {
+            "type": "Lightning",
+            "multiplier": 0.75
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Creeper",
+      "href": "https://www.dungeons.tools/2/enemies/creeper",
+      "catalog_slug": "mob-creeper"
+    },
+    "areas": [
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:charged-creeper",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper",
+      "kind": "Mob",
+      "lead": "A variant of the Creeper. Takes x1.25 Poison damage. Takes only x0.75 Lightning damage. Appears in 7 areas.",
+      "name": "Charged Creeper",
+      "slug": "charged-creeper",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Poison",
+          "taken": "x1.25",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Lightning",
+          "taken": "x0.75",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.ca841d75"
+      },
+      "quests": [],
+      "weakTo": [
+        "Poison"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Explosion",
+            "Zapped"
+          ],
+          "title": "Area attack",
+          "subtitle": "Explosion damage, applies Zapped."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/creeper",
+          "catalog_slug": "mob-creeper",
+          "title": "Creeper",
+          "subtitle": "Base mob of this variant"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Zapped",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Poison x1.25",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "title": "Frozen Highlands Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "title": "Honeycomb Fields Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "title": "Howling Woods Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "title": "Rainy Plains Dungeons"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Lightning x0.75",
+      "appliesText": "Zapped",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.25",
+          "subtitle": "Poison damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.75",
+          "subtitle": "Lightning damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.ca841d75"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.295ec600"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/7e298e374da2813cad53ab27a9cdd9eaf2215cc2492a79dae72f859124d53dcd.png",
+    "render": "images/8fd7ddca1a25f15f40d552589b3e53827ae05bb4d58745546f80be7f03d88d7f.png",
+    "forms.0.render": "images/7e298e374da2813cad53ab27a9cdd9eaf2215cc2492a79dae72f859124d53dcd.png",
+    "areas.0.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.1.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:charged-creeper",
+    "source_url": "https://www.dungeons.tools/2/enemies/charged-creeper",
+    "content_sha256": "d6a28a4e3376c280f2f75d050a2ced96ca02be5feb01c7d9a293969045b66972",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:charged-creeper",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper",
+        "content_sha256": "3aa52c3314f04e6949e93a6d9ff996a3a2d0edd0b08062cdfcdddfadfc0d1c34",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

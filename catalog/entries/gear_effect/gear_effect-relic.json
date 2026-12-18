@@ -1,0 +1,175 @@
+{
+  "slug": "gear_effect-relic",
+  "category": "gear_effect",
+  "type": "defense",
+  "variation": "Relic",
+  "image": "images/31bec0698a435a52114e453959e978a609961307e0fe1075dfe6fcda32b95931.png",
+  "source_url": "https://www.dungeons.tools/2/effects/relic",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/relic\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/relic\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/relic | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Restores 6% of max health when activating an artifact.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "relic",
+    "name": "Relic",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Restores 6% of max health when activating an artifact.",
+    "category": "defensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Restores 6% of max health when activating an artifact."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Monstrosity Armor",
+        "href": "https://www.dungeons.tools/2/armor/monstrosity-armor",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-monstrosity-armor"
+      },
+      {
+        "name": "Alchemist Trousers",
+        "href": "https://www.dungeons.tools/2/armor/alchemist-trousers",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-alchemist-trousers"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:relic",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/relic",
+      "toc": [
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Defense effect",
+      "lead": "Relic is a defense gear effect (Unique only).",
+      "name": "Relic",
+      "slug": "relic",
+      "links": [],
+      "tiers": [],
+      "where": "",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-armor",
+          "catalog_slug": "armor-monstrosity-armor",
+          "title": "Monstrosity Armor",
+          "subtitle": "Restores 6% of max health when activating an artifact."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/alchemist-trousers",
+          "catalog_slug": "armor-alchemist-trousers",
+          "title": "Alchemist Trousers",
+          "subtitle": "Restores 6% of max health when activating an artifact."
+        }
+      ],
+      "category": "Defense",
+      "listLine": "Restores 6% of max health when activating an artifact.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Unique only",
+      "peersLabel": "More defense effects",
+      "description": "Restores 6% of max health when activating an artifact."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/31bec0698a435a52114e453959e978a609961307e0fe1075dfe6fcda32b95931.png",
+    "carriers.0.icon": "images/62ec002a5e80eddbdb1464b08d13468bc763283869b119bc0dcc8024531d7071.png",
+    "carriers.1.icon": "images/3075d262fc936ac189a0288386a266495acbb2289fcb6dbe2b5c56a21e17c726.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:relic",
+    "source_url": "https://www.dungeons.tools/2/effects/relic",
+    "content_sha256": "efcb06571613149dd03ba0fe56b6a8c7756329c50fafbc70aec687a9b94ba1e3",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:relic",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/relic",
+        "content_sha256": "d7cdc3a853160c445bd8c5a23f24669e8177c1d48fd94faefd00a4cbf0c15bb4",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

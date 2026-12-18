@@ -1,0 +1,332 @@
+{
+  "slug": "talisman-sculk-badge",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Sculk Badge",
+  "image": "images/5371676d7d571ec9b629c02c866c73e4e41a94ae5a49cd72eb709109a27a89e3.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/sculk-badge",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/sculk-badge\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sculk-badge",
+    "name": "Sculk Badge",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": "Boost",
+            "text": "Increases duration of positive statuses applied to you by 10%.",
+            "href": "https://www.dungeons.tools/2/effects/boost",
+            "catalog_slug": "gear_effect-boost"
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": "Boost",
+            "text": "Increases duration of positive statuses applied to you by 15%.",
+            "href": "https://www.dungeons.tools/2/effects/boost",
+            "catalog_slug": "gear_effect-boost"
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": "Boost",
+            "text": "Increases duration of positive statuses applied to you by 25%.",
+            "href": "https://www.dungeons.tools/2/effects/boost",
+            "catalog_slug": "gear_effect-boost"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "Illager Intelligence",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+        "condition": "Reward for completing Illager Intelligence."
+      },
+      {
+        "type": "quest",
+        "name": "Illager Intelligence",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+        "trigger": "repeat_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+          "catalog_slug": "talisman-sculk-badge",
+          "title": "Sculk Badge",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:sculk-badge",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+      "how": "Quest reward",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Gear effect"
+        }
+      ],
+      "kind": "Talisman",
+      "lead": "Sculk Badge is a talisman that levels up to III.",
+      "name": "Sculk Badge",
+      "slug": "sculk-badge",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "title": "Illager Intelligence"
+        }
+      ],
+      "where": "Reward for completing Illager Intelligence.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Increases duration of positive statuses applied to you by 10%. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Increases duration of positive statuses applied to you by 15%. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Increases duration of positive statuses applied to you by 25%. Max Level"
+        }
+      ],
+      "listLine": "Boost",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "Boost",
+      "peersLabel": "More talismans",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/boost",
+          "catalog_slug": "gear_effect-boost",
+          "title": "Boost"
+        }
+      ],
+      "description": "",
+      "effectLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/boost",
+          "catalog_slug": "gear_effect-boost",
+          "title": "Boost",
+          "subtitle": ""
+        }
+      ],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+      "source_text": "Reward for completing Illager Intelligence.",
+      "sources": [
+        {
+          "type": "quest",
+          "name": "Illager Intelligence",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+          "condition": "Reward for completing Illager Intelligence."
+        },
+        {
+          "type": "quest",
+          "name": "Illager Intelligence",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+            "catalog_slug": "talisman-sculk-badge",
+            "title": "Sculk Badge",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.99c1d5cb"
+    },
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/5371676d7d571ec9b629c02c866c73e4e41a94ae5a49cd72eb709109a27a89e3.png",
+    "levels.0.icon": "images/5371676d7d571ec9b629c02c866c73e4e41a94ae5a49cd72eb709109a27a89e3.png",
+    "levels.1.icon": "images/ba063ec1c09cb1d668e3eb7703ad856ba28ae77c71d443e3800c11c2eb9c6b4f.png",
+    "levels.2.icon": "images/f3e07f67700f7dfa536e62eb879ffd369319be64d7a0ab0b9321f670acf58e8c.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:sculk-badge",
+    "source_url": "https://www.dungeons.tools/2/artifacts/sculk-badge",
+    "content_sha256": "5e97e957ba665d3eda63463d0117a934cf5533b7f902d0dc1c8413cf63b47153",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:sculk-badge",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+        "content_sha256": "102bc7cab709c0d5904e325ccf4c64ae2fe02de92c212fdcdb4eb74f252a6348",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "e10dd4612318555f8d7a06be73313a1ad85ca95be51a0819a4794bc6dc586cba",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

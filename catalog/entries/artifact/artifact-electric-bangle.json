@@ -1,0 +1,618 @@
+{
+  "slug": "artifact-electric-bangle",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Electric Bangle",
+  "image": "images/25d1d0a05fb61d709090122676f8242a9073fae783b8a3d235fbc2b3857fd5a6.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/electric-bangle",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/electric-bangle\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "Imbues your attacks with the power of crackling electricity and looks striking on your wrist!",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "electric-bangle",
+    "name": "Electric Bangle",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Imbues your attacks with the power of crackling electricity and looks striking on your wrist!",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Fighter",
+    "weight": "light",
+    "element": "lightning",
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 6,
+      "soul_cost": 35,
+      "category": null,
+      "input": "OneShot"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": null,
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": null,
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:electric-bangle",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+      "toc": [
+        {
+          "title": "Applies"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Electric Bangle is an artifact. Its cooldown is 6 s. Using it costs 35 souls.",
+      "name": "Electric Bangle",
+      "slug": "electric-bangle",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ],
+      "where": "Found in the loot of The Deep Dark, Lullaby Hills, The Sift and Deep Dark dungeons. Sold by the Town Merchant.",
+      "summons": [],
+      "costText": "35 souls",
+      "foodNote": "",
+      "listLine": "6 s cooldown, 35 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/electric-bangle",
+          "catalog_slug": "status-electric-bangle",
+          "title": "Electric Bangle",
+          "subtitle": "Melee attacks deal additional Lightning damage."
+        }
+      ],
+      "areasText": "The Deep Dark, Lullaby Hills, The Sift, Deep Dark dungeons",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6ec81bc2"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "Electric Bangle",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/electric-bangle",
+          "catalog_slug": "status-electric-bangle",
+          "title": "Applies Electric Bangle"
+        }
+      ],
+      "description": "Imbues your attacks with the power of crackling electricity and looks striking on your wrist!",
+      "rarityCount": "3 rarities",
+      "cooldownText": "6 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+      "effects": {
+        "$shared": "rollable_effects.effects.fa2843f7"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+      "source_text": "Found in the loot of The Deep Dark, Lullaby Hills, The Sift and Deep Dark dungeons. Sold by the Town Merchant.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle"
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle"
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle"
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle"
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+          "condition": "Found in the loot of The Deep Dark, Lullaby Hills, The Sift and Deep Dark dungeons. Sold by the Town Merchant.",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": {
+      "$shared": "map_context.7e5102d6"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-electric-bangle",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-electric-bangle",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Electric Bangle",
+            "catalog_slug": "artifact-electric-bangle"
+          },
+          "pool_share": {
+            "probability": 0.036000000000000004,
+            "source_percent": "3.6%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/electric-bangle",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Electric Bangle",
+            "catalog_slug": "artifact-electric-bangle"
+          },
+          "pool_share": {
+            "probability": 0.042,
+            "source_percent": "4.2%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/electric-bangle",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/25d1d0a05fb61d709090122676f8242a9073fae783b8a3d235fbc2b3857fd5a6.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:electric-bangle",
+    "source_url": "https://www.dungeons.tools/2/artifacts/electric-bangle",
+    "content_sha256": "9545cfed0cd1d5ee81d97b2fded59d5ea610fbf75e3e1461f70d42c2119a66e7",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:electric-bangle",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+        "content_sha256": "eabd0dd86be9bc607ced0b335e5c346211ad49be330386d68002cc649ab33827",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "65e2f48aa4888d578cf8b815d1e58daa2a6b34ca03cf92423f132f1ddab0515b",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/electric-bangle",
+        "content_sha256": "a11b6c167b7ac797a37504807725ce03a9e4e57bce7fc63fdd115a1d7c4f88d5",
+        "source_page_sha256": "cf4d8294945fb5bfe3719f952129ad2b56e1711b28c1b4f0a9be75e120be133c",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+              "condition": "Found in the loot of The Deep Dark, Lullaby Hills, The Sift and Deep Dark dungeons. Sold by the Town Merchant.",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

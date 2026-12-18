@@ -1,0 +1,44 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors during a Soul Storm. Inside Fishing Hut (in the quest Hiking Frozen Highlands, from threat level 3). Frozen Highlands Rifts from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors during a Soul Storm or in the quest The Creeper Candle Conspiracy (from threat level 3). Inside a Dungeon (in the quest Training with the Enchantsmith). Honeycomb Fields Rifts from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors during a Soul Storm or in the quest The Silence in Little Howl (from threat level 3). Howling Woods Rifts from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "title": "Humbler Huskland",
+    "subtitle": "Outdoors during a Soul Storm or in the quest Wrath of the Sculkers (from threat level 3)."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "title": "Lullaby Hills",
+    "subtitle": "Outdoors during a Soul Storm or in the quest A Friend till the End. Inside Illager Stronghold."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Outdoors during a Soul Storm. Inside Red Tower (in the quest Illegal Illager Trials, from threat level 3) and The Supreme Evoker's Tower (in the quest Wading Rainy Plains, from threat level 3). Rainy Plains Rifts from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "title": "Singer's Meadow",
+    "subtitle": "Outdoors during a Soul Storm or in the quest Lost Harmonies (from threat level 3). Also in the quest The Illagers from the Rift, from threat level 3."
+  }
+]

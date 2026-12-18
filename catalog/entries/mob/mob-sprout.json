@@ -1,0 +1,308 @@
+{
+  "slug": "mob-sprout",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Sprout",
+  "image": "images/f6c028c719908896f49964f895ccef78b55aa0ef632e7de9cca6b20cf3c19c4e.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/sprout",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/sprout\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/sprout\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/sprout | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sprout",
+    "name": "Sprout",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [
+      {
+        "name": "Nester",
+        "href": "https://www.dungeons.tools/2/enemies/nester",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-nester"
+      },
+      {
+        "name": "Pollinator",
+        "href": "https://www.dungeons.tools/2/enemies/pollinator",
+        "icon": {
+          "artwork_key": "minions.1.icon"
+        },
+        "catalog_slug": "mob-pollinator"
+      },
+      {
+        "name": "Seedling",
+        "href": "https://www.dungeons.tools/2/enemies/seedling",
+        "icon": {
+          "artwork_key": "minions.2.icon"
+        },
+        "catalog_slug": "mob-seedling"
+      },
+      {
+        "name": "Sentinel",
+        "href": "https://www.dungeons.tools/2/enemies/sentinel",
+        "icon": {
+          "artwork_key": "minions.3.icon"
+        },
+        "catalog_slug": "mob-sentinel"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 32,
+    "speed": 350,
+    "poise": 50,
+    "souls": 12,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 3.2,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:sprout",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sprout",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Explosion damage. Appears in 7 areas.",
+      "name": "Sprout",
+      "slug": "sprout",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.46f82a45"
+      },
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-sprout",
+          "catalog_slug": "mob-soul-corrupted-sprout",
+          "title": "Soul Corrupted Sprout",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Explosion x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sprout",
+      "regions": [
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.46f82a45"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.mob"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sprout",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/88b4d708834f274717c0f051078b6751c8cbab2fcd4c7a14ad1e20aa564210cf.png",
+    "minions.1.icon": "images/3f0dab20b7ca2af113200a9ab8d36defed4f1862495865f1f87d7b27177eb530.png",
+    "minions.2.icon": "images/1ceca9087286521c648326e80b952d3ce37a402201bc261656a47b41a74d3b94.png",
+    "minions.3.icon": "images/c046df61588a8630a7bc215bb88ab2c94233be6bc8dafd40910db76b5d1a839c.png",
+    "icon": "images/f6c028c719908896f49964f895ccef78b55aa0ef632e7de9cca6b20cf3c19c4e.png",
+    "render": "images/fe622a3c3345e7f9a70a0df189e364c9d2822a0c18084cc1fe5d2755ec5be964.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:sprout",
+    "source_url": "https://www.dungeons.tools/2/enemies/sprout",
+    "content_sha256": "84ab1deb4f9260519eacb9cfab0011ff3c9c99f206ae4276ce56e3f1c538185d",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:sprout",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sprout",
+        "content_sha256": "eca6e0f7620225e65ddb7ed1fa2bcb3a7d8951bba3ec62832bce8ae287595c5e",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

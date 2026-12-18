@@ -1,0 +1,361 @@
+{
+  "slug": "mob-soul-corrupted-hunter",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Hunter",
+  "image": "images/59ba655524d52b08569b0fbb181c0422c578a8d11ca57741d2fb6b30d4af7ed3.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-hunter",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-hunter\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-hunter",
+    "name": "Soul Corrupted Hunter",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 300,
+    "speed": 600,
+    "poise": 300,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 40,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 0.8
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Hunter",
+      "href": "https://www.dungeons.tools/2/enemies/hunter",
+      "catalog_slug": "mob-hunter"
+    },
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-hunter",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Hunter. Takes x1.5 Lightning damage. Takes only x0.8 Explosion damage. Appears in 3 areas.",
+      "name": "Soul Corrupted Hunter",
+      "slug": "soul-corrupted-hunter",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Lightning",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Explosion",
+          "taken": "x0.8",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland",
+          "subtitle": "Outdoors. Inside Humbler Husk. Humbler Huskland Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills",
+          "subtitle": "Outdoors. Lullaby Hills Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow",
+          "subtitle": "Outdoors. Singer's Meadow Dungeons."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/hunter",
+          "catalog_slug": "mob-hunter",
+          "title": "Hunter",
+          "subtitle": "Base form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Sniper, Toxic, Slasher, Zapping, Freezing and Burning.",
+      "statuses": [],
+      "weakText": "Lightning x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "The Sift",
+      "resistText": "Explosion x0.8",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Lightning damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.8",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter",
+      "regions": [
+        "The Sift"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland",
+          "subtitle": "Outdoors. Inside Humbler Husk. Humbler Huskland Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills",
+          "subtitle": "Outdoors. Lullaby Hills Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow",
+          "subtitle": "Outdoors. Singer's Meadow Dungeons."
+        }
+      ],
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.23dbf453"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Sniper, Toxic, Slasher, Zapping, Freezing and Burning.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Burning",
+        "Freezing",
+        "Zapping",
+        "Toxic",
+        "Slasher",
+        "Sniper"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/59ba655524d52b08569b0fbb181c0422c578a8d11ca57741d2fb6b30d4af7ed3.png",
+    "render": "images/1a6657d5e5311d3090deccbf2a368166e5ae91c03e864276d913b1a538c4abcd.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.2.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-hunter",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-hunter",
+    "content_sha256": "9ba37f6af05149168dfb9c76cb2085a4be957689ebcbf968884ce2a2b1c0f8ec",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-hunter",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter",
+        "content_sha256": "21341f8e4d072c024e3c8441478b98041b7306de90f2e0938d328c39379a0540",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

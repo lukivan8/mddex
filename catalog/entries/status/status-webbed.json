@@ -1,0 +1,259 @@
+{
+  "slug": "status-webbed",
+  "category": "status",
+  "type": "status",
+  "variation": "Webbed",
+  "image": "images/a0ccb28de17d0e008f445ed5a7104d049255827828b27aa732df437e6753a55c.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/webbed",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/webbed\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/webbed | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Rolling and jumping are blocked, and movement speed is greatly reduced.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "webbed",
+    "name": "Webbed",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Rolling and jumping are blocked, and movement speed is greatly reduced.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:webbed",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+      "gear": [],
+      "mobs": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-spider",
+          "catalog_slug": "mob-soul-corrupted-spider",
+          "title": "Soul Corrupted Spider",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-spider-jockey",
+          "catalog_slug": "mob-soul-corrupted-spider-jockey",
+          "title": "Soul Corrupted Spider Jockey",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/spider",
+          "catalog_slug": "mob-spider",
+          "title": "Spider",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey",
+          "catalog_slug": "mob-spider-jockey",
+          "title": "Spider Jockey",
+          "subtitle": "Mob"
+        }
+      ],
+      "name": "Webbed",
+      "slug": "webbed",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "catalog_slug": "mob-copper-monstrosity",
+          "title": "Copper Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/dartback",
+          "catalog_slug": "mob-dartback",
+          "title": "Dartback",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/enderman",
+          "catalog_slug": "mob-enderman",
+          "title": "Enderman",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/evoker",
+          "catalog_slug": "mob-evoker",
+          "title": "Evoker",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+          "catalog_slug": "mob-harmonizer",
+          "title": "Harmonizer",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+          "catalog_slug": "mob-monarch",
+          "title": "Monarch",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch-echo",
+          "catalog_slug": "mob-monarch-echo",
+          "title": "Monarch Echo",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "title": "Monstrous Opus",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+          "catalog_slug": "mob-mosstrosity",
+          "title": "Mosstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "title": "Redstone Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+          "catalog_slug": "mob-sculk-monstrosity",
+          "title": "Sculk Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-dartback",
+          "catalog_slug": "mob-soul-corrupted-dartback",
+          "title": "Soul Corrupted Dartback",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-enderman",
+          "catalog_slug": "mob-soul-corrupted-enderman",
+          "title": "Soul Corrupted Enderman",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+          "catalog_slug": "mob-soul-corrupted-evoker",
+          "title": "Soul Corrupted Evoker",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-harmonizer",
+          "catalog_slug": "mob-soul-corrupted-harmonizer",
+          "title": "Soul Corrupted Harmonizer",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+          "catalog_slug": "mob-soul-corrupted-witch",
+          "title": "Soul Corrupted Witch",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+          "catalog_slug": "mob-the-prime-enchanter",
+          "title": "The Prime Enchanter",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "title": "The Supreme Evoker",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+          "catalog_slug": "mob-twisted-warden",
+          "title": "Twisted Warden",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "title": "Warden",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+          "catalog_slug": "mob-witch",
+          "title": "Witch",
+          "subtitle": "Mob"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Movement speed",
+          "value": "x0.3"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Mobs"
+      ],
+      "description": "Rolling and jumping are blocked, and movement speed is greatly reduced.",
+      "appliedByText": "4 mobs"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/a0ccb28de17d0e008f445ed5a7104d049255827828b27aa732df437e6753a55c.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:webbed",
+    "source_url": "https://www.dungeons.tools/2/enchantments/webbed",
+    "content_sha256": "2f53378624e97874377c24a6c82c4042cf9d49975b16044f3484fecb4887543e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:webbed",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+        "content_sha256": "a50542f25dc9324c60d4d08abfbfb5f2e5b3e03c02d756e3d9ecd4e950940655",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

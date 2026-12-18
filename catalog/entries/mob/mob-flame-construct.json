@@ -1,0 +1,296 @@
+{
+  "slug": "mob-flame-construct",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Flame Construct",
+  "image": "images/1771db045ef1d0d4e25806657326a90db48dc7b4a86265a523e5b09808a698f2.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/flame-construct",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/flame-construct\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "flame-construct",
+    "name": "Flame Construct",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 80,
+    "speed": 350,
+    "poise": 80,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Area slam",
+        "damage": 25,
+        "splash": 15,
+        "element": null,
+        "cooldown": 5
+      },
+      {
+        "attack": "Continuous melee attack",
+        "damage": 3,
+        "splash": null,
+        "element": null,
+        "cooldown": 4
+      }
+    ],
+    "resist": [
+      {
+        "type": "Fire",
+        "multiplier": 0.5
+      },
+      {
+        "type": "Frost",
+        "multiplier": 2
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:flame-construct",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct",
+      "kind": "Mob",
+      "lead": "Takes x2 Frost damage. Takes only x0.5 Fire damage. Appears in 1 area.",
+      "name": "Flame Construct",
+      "slug": "flame-construct",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Frost",
+          "taken": "x2",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Fire",
+          "taken": "x0.5",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven, Howling Woods and Singer's Meadow."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Frost"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee",
+            "Burned"
+          ],
+          "title": "Area attack",
+          "subtitle": "Melee damage, applies Burned."
+        },
+        {
+          "chips": [
+            "Melee",
+            "Burned"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage, applies Burned."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+          "catalog_slug": "mob-twisted-warden",
+          "title": "Twisted Warden",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+          "catalog_slug": "status-burned",
+          "title": "Burned",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Frost x2",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Fire x0.5",
+      "appliesText": "Burned",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x2",
+          "subtitle": "Frost damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.5",
+          "subtitle": "Fire damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven, Howling Woods and Singer's Meadow."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/1771db045ef1d0d4e25806657326a90db48dc7b4a86265a523e5b09808a698f2.png",
+    "render": "images/859a64b1d79e4823cb4465086cdd29a46b4373a250dae8e483377b9b22325905.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:flame-construct",
+    "source_url": "https://www.dungeons.tools/2/enemies/flame-construct",
+    "content_sha256": "9dbac0646218691b8174d2c972ab0b8b05b5de37926f97760aede3a8cf49def4",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:flame-construct",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct",
+        "content_sha256": "02a55c719267548e6c303a6f9a9aadcfae875ddbb5bdf0c4d619f3ca6b7513c3",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

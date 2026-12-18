@@ -1,0 +1,313 @@
+{
+  "slug": "enchantment-ender-quiver",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Ender Quiver",
+  "image": "images/3fc5bd92e22d87680f7e7daf67a5ce6dc6b4139d4c2cab6fdfc14f11e9f19475.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/ender-quiver",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/ender-quiver\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+  "description": "Increases your maximum arrow capacity.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "tier_effects": {
+    "1": "Grants 2 additional arrows.",
+    "2": "Grants 3 additional arrows.",
+    "3": "Grants 4 additional arrows."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "ender-quiver",
+    "name": "Ender Quiver",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases your maximum arrow capacity.",
+    "summary": null,
+    "category": "utility",
+    "slots": [
+      "Boots",
+      "Chest",
+      "Helmet",
+      "Leggings"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Grants 2 additional arrows.",
+        "cooldown": null
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Grants 3 additional arrows.",
+        "cooldown": null
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Grants 4 additional arrows.",
+        "cooldown": null
+      }
+    ],
+    "book": {
+      "name": "Ender Quiver",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": {
+        "$shared": "book.sources.enchantment"
+      }
+    },
+    "wikily": {
+      "source_key": "enchantments:ender-quiver",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        }
+      ],
+      "kind": "Utility enchantment",
+      "lead": "Ender Quiver is an utility enchantment that goes on armor items.",
+      "name": "Ender Quiver",
+      "slug": "ender-quiver",
+      "links": {
+        "$shared": "wikily.links.enchantment"
+      },
+      "where": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons.",
+      "goesOn": "Armor",
+      "levels": [
+        {
+          "title": "Ender Quiver I",
+          "subtitle": "Grants 2 additional arrows."
+        },
+        {
+          "title": "Ender Quiver II",
+          "subtitle": "Grants 3 additional arrows."
+        },
+        {
+          "title": "Ender Quiver III",
+          "subtitle": "Grants 4 additional arrows."
+        }
+      ],
+      "bookNote": "The Ender Quiver enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [],
+      "category": "Utility",
+      "listLine": "Increases your maximum arrow capacity.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Armor",
+      "peersLabel": "More utility enchantments",
+      "description": "Increases your maximum arrow capacity."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+      "source_text": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons.",
+      "sources": {
+        "$shared": "book.sources.enchantment"
+      },
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.c949d66f"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/3fc5bd92e22d87680f7e7daf67a5ce6dc6b4139d4c2cab6fdfc14f11e9f19475.png",
+    "book.icon": "images/3fc5bd92e22d87680f7e7daf67a5ce6dc6b4139d4c2cab6fdfc14f11e9f19475.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:ender-quiver",
+    "source_url": "https://www.dungeons.tools/2/enchantments/ender-quiver",
+    "content_sha256": "81a6ab83f256bbb592274f8b37c880214353eac280921e19b1e9336dc0c902c0",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:ender-quiver",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+        "content_sha256": "59bf9cdbfa8b07870b7e7536d376aa5108a3bf2ba77983057a08128d84d3fcbb",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "3743080111a41797520f56ba7d7bfdbb3b6917f30d45be6d6d7238f1045612c8",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Honeycomb Fields",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Howling Woods",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+              "catalog_slug": "location-howling-woods",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "The Deep Dark",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Frozen Highlands",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+              "catalog_slug": "location-frozen-highlands",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Rainy Plains",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+              "catalog_slug": "location-rainy-plains",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Singer's Meadow",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+              "catalog_slug": "location-singers-meadow",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Humbler Huskland",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+              "catalog_slug": "location-humbler-huskland",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Ravines",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+              "catalog_slug": "location-ravines",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Lullaby Hills",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+              "catalog_slug": "location-lullaby-hills",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-quiver",
+              "condition": "The Ender Quiver book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "books",
+              "name": "Enchantment book pool",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

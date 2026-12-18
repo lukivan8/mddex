@@ -1,0 +1,90 @@
+[
+  {
+    "type": "dungeon",
+    "name": "Frozen Highlands Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "entrance_area": "Frozen Highlands",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Howling Woods Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "entrance_area": "Howling Woods",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Honeycomb Fields Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "entrance_area": "Honeycomb Fields",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Singer's Meadow Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "entrance_area": "Singer's Meadow",
+    "destination": "Ravines"
+  },
+  {
+    "type": "dungeon",
+    "name": "Rainy Plains Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "entrance_area": "Rainy Plains",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Humbler Huskland Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "entrance_area": "Humbler Huskland",
+    "destination": "Ravines"
+  },
+  {
+    "type": "dungeon",
+    "name": "Lullaby Hills Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "entrance_area": "Lullaby Hills",
+    "destination": "Ravines"
+  },
+  {
+    "type": "rift",
+    "name": "Frozen Highlands Rifts",
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "entrance_area": "Frozen Highlands",
+    "destination": "The Sift"
+  },
+  {
+    "type": "rift",
+    "name": "Howling Woods Rifts",
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "entrance_area": "Howling Woods",
+    "destination": "The Sift"
+  },
+  {
+    "type": "rift",
+    "name": "Honeycomb Fields Rifts",
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "entrance_area": "Honeycomb Fields",
+    "destination": "The Sift"
+  },
+  {
+    "type": "rift",
+    "name": "Rainy Plains Rifts",
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "entrance_area": "Rainy Plains",
+    "destination": "The Sift"
+  }
+]

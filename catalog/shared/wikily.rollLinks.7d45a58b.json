@@ -1,0 +1,47 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpness",
+    "catalog_slug": "gear-effect-melee-damage",
+    "title": "Sharpness"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit",
+    "catalog_slug": "gear-effect-critical-chance",
+    "title": "Critical Hit"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-edge",
+    "catalog_slug": "gear-effect-critical-damage",
+    "title": "Critical Edge"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/knockback",
+    "catalog_slug": "gear-effect-knockback",
+    "title": "Knockback"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/persistence",
+    "catalog_slug": "gear-effect-missing-health-damage",
+    "title": "Persistence"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/looter",
+    "catalog_slug": "gear_effect-looter",
+    "title": "Looter"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/raider",
+    "catalog_slug": "gear-effect-higher-rarity-loot-chance",
+    "title": "Raider"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/reaper",
+    "catalog_slug": "gear-effect-souls-gained",
+    "title": "Reaper"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pack-leader",
+    "catalog_slug": "gear-effect-companion-damage",
+    "title": "Pack Leader"
+  }
+]

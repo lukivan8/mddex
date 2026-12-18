@@ -1,0 +1,564 @@
+{
+  "slug": "artifact-death-cap-mushroom",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Death Cap Mushroom",
+  "image": "images/857d4a0e50e9cb5a5aa9ab723e25d5c3a1da5da96d49b5d48683321ef41a7c4a.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/death-cap-mushroom",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/death-cap-mushroom\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "Eaten by daring warriors before battle to enter a berserker state, increasing both movement and attack speed.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "death-cap-mushroom",
+    "name": "Death Cap Mushroom",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Eaten by daring warriors before battle to enter a berserker state, increasing both movement and attack speed.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Fighter",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 4,
+      "soul_cost": 20,
+      "category": null,
+      "input": "OneShot"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": null,
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": null,
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:death-cap-mushroom",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+      "toc": [
+        {
+          "title": "Applies"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Death Cap Mushroom is an artifact. Its cooldown is 4 s. Using it costs 20 souls.",
+      "name": "Death Cap Mushroom",
+      "slug": "death-cap-mushroom",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+          "catalog_slug": "location-ravines",
+          "title": "Ravines"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ],
+      "where": "Found in the loot of Howling Woods and Ravines. Sold by the Town Merchant.",
+      "summons": [],
+      "costText": "20 souls",
+      "foodNote": "",
+      "listLine": "4 s cooldown, 20 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/deathcap-mushroom",
+          "catalog_slug": "status-deathcap-mushroom",
+          "title": "Deathcap Mushroom",
+          "subtitle": "Movement speed and melee attack speed are increased."
+        }
+      ],
+      "areasText": "Howling Woods, Ravines",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6ec81bc2"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "Deathcap Mushroom",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/deathcap-mushroom",
+          "catalog_slug": "status-deathcap-mushroom",
+          "title": "Applies Deathcap Mushroom"
+        }
+      ],
+      "description": "Eaten by daring warriors before battle to enter a berserker state, increasing both movement and attack speed.",
+      "rarityCount": "3 rarities",
+      "cooldownText": "4 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+      "effects": {
+        "$shared": "rollable_effects.effects.fa2843f7"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+      "source_text": "Found in the loot of Howling Woods and Ravines. Sold by the Town Merchant.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom"
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom"
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+          "condition": "Found in the loot of Howling Woods and Ravines. Sold by the Town Merchant.",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": {
+      "$shared": "map_context.dee8b863"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-death-cap-mushroom",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-death-cap-mushroom",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Death Cap Mushroom",
+            "catalog_slug": "artifact-death-cap-mushroom"
+          },
+          "pool_share": {
+            "probability": 0.033,
+            "source_percent": "3.3%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.033,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.033,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.033,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.033,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Death Cap Mushroom",
+            "catalog_slug": "artifact-death-cap-mushroom"
+          },
+          "pool_share": {
+            "probability": 0.04,
+            "source_percent": "4%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.04,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.04,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.04,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.04,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/857d4a0e50e9cb5a5aa9ab723e25d5c3a1da5da96d49b5d48683321ef41a7c4a.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:death-cap-mushroom",
+    "source_url": "https://www.dungeons.tools/2/artifacts/death-cap-mushroom",
+    "content_sha256": "927b2deeac6c00c7c1c65cae0169abaadc14ba8685a8e84b75c719856e9ee8e7",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:death-cap-mushroom",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+        "content_sha256": "2aa34cc3a997ad453dc1cc31ea16159e462c060ec91483e67aa4bcb34543933c",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "750d415ecae3a3dcb718fcf2e288e279975789fadddd08b11ec7fea69292fd98",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+        "content_sha256": "844ce8d350c5fe6789c6526344a4916591076e09e34542ddc655a5a40ad2ce20",
+        "source_page_sha256": "1ba4ea0a4fc289d2dddb5ec1fa164f528bb8f7511f0ce7ba26373010b1068545",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+              "condition": "Found in the loot of Howling Woods and Ravines. Sold by the Town Merchant.",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

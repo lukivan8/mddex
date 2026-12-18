@@ -1,0 +1,834 @@
+[
+  {
+    "source_key": "quests:a-dip-in-ichor-springs",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+    "name": "A Dip in Ichor Springs",
+    "type": "Side Quest",
+    "giver": "Echo Golem",
+    "giver_note": null,
+    "area": "Humbler Huskland",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+        "title": "Wrath of the Sculkers",
+        "subtitle": "Core Quest 14 of 15, in Humbler Huskland",
+        "quest_key": "quests:wrath-of-the-sculkers"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+        "catalog_slug": "location-humbler-huskland",
+        "title": "Humbler Huskland",
+        "subtitle": "Area of The Sift"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Oracle Crown, Oracle Mantle, Oracle Tights and Oracle Sandals"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-mantle",
+          "catalog_slug": "armor-oracle-mantle",
+          "title": "Oracle Mantle",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-tights",
+          "catalog_slug": "armor-legs-oracle-tights",
+          "title": "Oracle Tights",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-sandals",
+          "catalog_slug": "armor-oracle-sandals",
+          "title": "Oracle Sandals",
+          "subtitle": ""
+        }
+      ],
+      "repeat_completion": [],
+      "all": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Oracle Crown, Oracle Mantle, Oracle Tights and Oracle Sandals"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-mantle",
+          "catalog_slug": "armor-oracle-mantle",
+          "title": "Oracle Mantle",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-tights",
+          "catalog_slug": "armor-legs-oracle-tights",
+          "title": "Oracle Tights",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-sandals",
+          "catalog_slug": "armor-oracle-sandals",
+          "title": "Oracle Sandals",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:a-dip-in-ichor-springs",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+      "all": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Oracle Crown, Oracle Mantle, Oracle Tights and Oracle Sandals"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-mantle",
+          "catalog_slug": "armor-oracle-mantle",
+          "title": "Oracle Mantle",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-tights",
+          "catalog_slug": "armor-legs-oracle-tights",
+          "title": "Oracle Tights",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-sandals",
+          "catalog_slug": "armor-oracle-sandals",
+          "title": "Oracle Sandals",
+          "subtitle": ""
+        }
+      ],
+      "each": [],
+      "lead": "With all the disharmony lately, some echo golems were growing weak and wobbled off towards the ichor springs to recharge their soul blocks. Three of them have now gone missing, and their friend worries they may have run out of power on the way.\n\nUnless you collect some ichor crust in the ichor springs, find the lost golems, and help recharge them, their precious soul blocks may fall into the hands of the illagers.",
+      "name": "A Dip in Ichor Springs",
+      "slug": "a-dip-in-ichor-springs",
+      "after": [],
+      "first": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Oracle Crown, Oracle Mantle, Oracle Tights and Oracle Sandals"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-mantle",
+          "catalog_slug": "armor-oracle-mantle",
+          "title": "Oracle Mantle",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-tights",
+          "catalog_slug": "armor-legs-oracle-tights",
+          "title": "Oracle Tights",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-sandals",
+          "catalog_slug": "armor-oracle-sandals",
+          "title": "Oracle Sandals",
+          "subtitle": ""
+        }
+      ],
+      "giver": "Echo Golem",
+      "order": 135,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+          "title": "Wrath of the Sculkers",
+          "subtitle": "Core Quest 14 of 15, in Humbler Huskland"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+            "label": "A Dip in Ichor Springs",
+            "points": "3042,5551",
+            "category": "Side Quests",
+            "description": "Side Quest, given by the Echo Golem in Humbler Huskland."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "",
+      "areaText": "Humbler Huskland",
+      "completed": "With all the disharmony in the Sift, three echo golems were growing weak and went to recharge their soul blocks in the ichor springs. After running out of power on the way, it was up to you to collect ichor crust from the springs, find the lost golems, and recharge them before their precious soul blocks fell into the hands of the illagers.\n\nNow they can sing together with their choir in the Echo Den again.",
+      "giverNote": "",
+      "mapRegion": "sift",
+      "typeLabel": "Side Quest",
+      "objectives": [
+        {
+          "title": "Visit Ichor Ponds",
+          "subtitle": ""
+        },
+        {
+          "title": "Collect ichor crust",
+          "subtitle": ""
+        },
+        {
+          "title": "Visit Sculker Springs",
+          "subtitle": ""
+        },
+        {
+          "title": "Collect ichor crust",
+          "subtitle": ""
+        },
+        {
+          "title": "Recharge the sleeping echo golems",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to the Echo Den",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Echo Golem",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland",
+          "subtitle": "Area of The Sift"
+        }
+      ],
+      "nObjectives": "7",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "With all the disharmony in the Sift, three echo golems were growing weak and went to recharge their soul blocks in the ichor springs. After running out of power on the way, it was up to you to collect ichor crust from the springs, find the lost golems, and recharge them before their precious soul blocks fell into the hands of the illagers.\n\nNow they can sing together with their choir in the Echo Den again."
+    },
+    "objectives": [
+      {
+        "title": "Visit Ichor Ponds",
+        "subtitle": ""
+      },
+      {
+        "title": "Collect ichor crust",
+        "subtitle": ""
+      },
+      {
+        "title": "Visit Sculker Springs",
+        "subtitle": ""
+      },
+      {
+        "title": "Collect ichor crust",
+        "subtitle": ""
+      },
+      {
+        "title": "Recharge the sleeping echo golems",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to the Echo Den",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Echo Golem",
+        "subtitle": ""
+      }
+    ],
+    "completion": "With all the disharmony in the Sift, three echo golems were growing weak and went to recharge their soul blocks in the ichor springs. After running out of power on the way, it was up to you to collect ichor crust from the springs, find the lost golems, and recharge them before their precious soul blocks fell into the hands of the illagers.\n\nNow they can sing together with their choir in the Echo Den again.",
+    "unlocks": null,
+    "follow_up_quests": [],
+    "order": 135,
+    "bosses": [],
+    "map_region": "sift",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+          "label": "A Dip in Ichor Springs",
+          "points": "3042,5551",
+          "category": "Side Quests",
+          "description": "Side Quest, given by the Echo Golem in Humbler Huskland."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 36,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Humbler Huskland",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+      "catalog_slug": "location-humbler-huskland"
+    },
+    "supplemental_evidence": {
+      "key": "a-dip-in-ichor-springs",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+      "content_sha256": "67106aefd0808f6f022c53508a4e3b84e9785c4d5d1668d2835f36b1fb13fada",
+      "name": "A Dip in Ichor Springs",
+      "recommended_level": 36,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Humbler Huskland",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      "prerequisites": [
+        {
+          "name": "Wrath of the Sculkers",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/wrath-of-the-sculkers"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Visit Ichor Ponds",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Visit Sculker Springs",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Return to the Echo Den",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Speak to the Echo Golem",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "No objective of this quest has a fixed spot in the game data; it takes place in Humbler Huskland.",
+        "links": [
+          {
+            "name": "Show Humbler Huskland on the map",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map/sift?m=area:humbler-huskland"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "86abe43bdf4220b9ae30497b1a65dc223dfa3f2c811beba40670ae3c79501eaa",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+        "content_sha256": "67106aefd0808f6f022c53508a4e3b84e9785c4d5d1668d2835f36b1fb13fada",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:wrath-of-the-sculkers"
+    ],
+    "follow_up_keys": [],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      },
+      {
+        "source_key": "quests:the-lost-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "name": "The Lost Merchant",
+        "type": "Core Quest",
+        "giver": "Farmer",
+        "area": "Honeycomb Fields",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [
+          "quests:the-silence-in-little-howl"
+        ]
+      },
+      {
+        "source_key": "quests:the-silence-in-little-howl",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "name": "The Silence in Little Howl",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-lost-merchant"
+        ],
+        "follow_up_keys": [
+          "quests:training-with-the-enchantsmith"
+        ]
+      },
+      {
+        "source_key": "quests:training-with-the-enchantsmith",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "name": "Training with the Enchantsmith",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-silence-in-little-howl"
+        ],
+        "follow_up_keys": [
+          "quests:corruption-in-the-woods",
+          "quests:part-of-the-pack"
+        ]
+      },
+      {
+        "source_key": "quests:corruption-in-the-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "name": "Corruption in the Woods",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:training-with-the-enchantsmith"
+        ],
+        "follow_up_keys": [
+          "quests:down-into-the-deep-dark",
+          "quests:the-clerics-apprentice",
+          "quests:the-witch-revived"
+        ]
+      },
+      {
+        "source_key": "quests:down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "name": "Down into the Deep Dark",
+        "type": "Core Quest",
+        "giver": "Forager",
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:corruption-in-the-woods"
+        ],
+        "follow_up_keys": [
+          "quests:the-missing-note-blocks",
+          "quests:the-twisted-warden-revived"
+        ]
+      },
+      {
+        "source_key": "quests:the-missing-note-blocks",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "name": "The Missing Note Blocks",
+        "type": "Core Quest",
+        "giver": null,
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:down-into-the-deep-dark"
+        ],
+        "follow_up_keys": [
+          "quests:the-sneezing-golem",
+          "quests:the-trembling-golem",
+          "quests:wading-rainy-plains"
+        ]
+      },
+      {
+        "source_key": "quests:wading-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "name": "Wading Rainy Plains",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains"
+        },
+        "recommended_level": 21,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-missing-note-blocks"
+        ],
+        "follow_up_keys": [
+          "quests:hiking-frozen-highlands",
+          "quests:illegal-illager-trials",
+          "quests:recycling-your-monstrosity",
+          "quests:the-copper-monstrosity-revived",
+          "quests:the-rusting-golem",
+          "quests:wildflower-warrior"
+        ]
+      },
+      {
+        "source_key": "quests:hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "name": "Hiking Frozen Highlands",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Rainy Plains",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains",
+            "title": "Rainy Plains",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Frozen Fortress",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+          "catalog_slug": null
+        },
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:wading-rainy-plains"
+        ],
+        "follow_up_keys": [
+          "quests:gone-fishing",
+          "quests:illager-intelligence",
+          "quests:returning-the-note-blocks",
+          "quests:the-fight-at-the-end-of-the-tunnel",
+          "quests:the-freezing-golem",
+          "quests:the-prime-enchanter-revived"
+        ]
+      },
+      {
+        "source_key": "quests:returning-the-note-blocks",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+        "name": "Returning the Note Blocks",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Frozen Highlands",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands",
+            "title": "Frozen Highlands",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark"
+        },
+        "recommended_level": 14,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:hiking-frozen-highlands"
+        ],
+        "follow_up_keys": [
+          "quests:lost-harmonies"
+        ]
+      },
+      {
+        "source_key": "quests:lost-harmonies",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+        "name": "Lost Harmonies",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Singer's Meadow",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow",
+            "title": "Singer's Meadow",
+            "subtitle": "Area of The Sift"
+          }
+        ],
+        "start_location": {
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow"
+        },
+        "recommended_level": 33,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:returning-the-note-blocks"
+        ],
+        "follow_up_keys": [
+          "quests:a-monstrosity-in-the-meadow",
+          "quests:rage-of-the-sifters",
+          "quests:wobble-run"
+        ]
+      },
+      {
+        "source_key": "quests:a-monstrosity-in-the-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+        "name": "A Monstrosity in the Meadow",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Singer's Meadow",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow",
+            "title": "Singer's Meadow",
+            "subtitle": "Area of The Sift"
+          }
+        ],
+        "start_location": {
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow"
+        },
+        "recommended_level": 33,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:lost-harmonies"
+        ],
+        "follow_up_keys": [
+          "quests:the-sculk-monstrosity-revived",
+          "quests:wrath-of-the-sculkers"
+        ]
+      },
+      {
+        "source_key": "quests:wrath-of-the-sculkers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+        "name": "Wrath of the Sculkers",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Humbler Huskland",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland",
+            "title": "Humbler Huskland",
+            "subtitle": "Area of The Sift"
+          }
+        ],
+        "start_location": {
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland"
+        },
+        "recommended_level": 36,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:a-monstrosity-in-the-meadow"
+        ],
+        "follow_up_keys": [
+          "quests:a-dip-in-ichor-springs",
+          "quests:breaking-camps",
+          "quests:the-final-souldown"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:wrath-of-the-sculkers"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:a-dip-in-ichor-springs",
+        "field": "objective_count",
+        "wikily": 7,
+        "metabot": 4,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      }
+    ]
+  }
+]

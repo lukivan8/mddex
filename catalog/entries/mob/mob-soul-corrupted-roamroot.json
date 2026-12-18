@@ -1,0 +1,111 @@
+{
+  "slug": "mob-soul-corrupted-roamroot",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Roamroot",
+  "image": "images/5efd5d32caf1ba175bb4d9144b5858f394c2724f7935742dd13d7c1f0305cd04.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-roamroot",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-roamroot\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-roamroot",
+    "name": "Soul Corrupted Roamroot",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 233,
+    "speed": 400,
+    "poise": 233,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 10,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Roamroot",
+      "href": "https://www.dungeons.tools/2/enemies/roamroot",
+      "catalog_slug": "mob-roamroot"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/5efd5d32caf1ba175bb4d9144b5858f394c2724f7935742dd13d7c1f0305cd04.png",
+    "render": "images/f3a9bf80e8fb17d98a0ac4352c356124998c90cb979eeaf61711daa44d144bb3.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-roamroot",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-roamroot",
+    "content_sha256": "95a4626c85fcda240c2976c6a0345118514171ad2ee4a1926f0fe04d9fcfee78",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

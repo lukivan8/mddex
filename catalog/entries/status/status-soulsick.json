@@ -1,0 +1,163 @@
+{
+  "slug": "status-soulsick",
+  "category": "status",
+  "type": "status",
+  "variation": "Soulsick",
+  "image": "images/83950fe154cd9ca38c2333a6029da8fc9f5063df186468e67536db1c1bf2c2bc.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/soulsick",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/soulsick\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Soul damage is being taken over time, reducing both health and souls.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soulsick",
+    "name": "Soulsick",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Soul damage is being taken over time, reducing both health and souls.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:soulsick",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/lullaby-blade",
+          "catalog_slug": "melee_weapon-lullaby-blade",
+          "title": "Lullaby Blade",
+          "subtitle": "Melee weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+          "catalog_slug": "enchantment-soul-blast",
+          "title": "Soul Blast",
+          "subtitle": "Enchantment"
+        }
+      ],
+      "mobs": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/scavenger",
+          "catalog_slug": "mob-scavenger",
+          "title": "Scavenger",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+          "catalog_slug": "mob-sculk-monstrosity",
+          "title": "Sculk Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-scavenger",
+          "catalog_slug": "mob-soul-corrupted-scavenger",
+          "title": "Soul Corrupted Scavenger",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+          "catalog_slug": "mob-twisted-warden",
+          "title": "Twisted Warden",
+          "subtitle": "Boss"
+        }
+      ],
+      "name": "Soulsick",
+      "slug": "soulsick",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+          "catalog_slug": "mob-sculk-monstrosity",
+          "title": "Sculk Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "title": "Warden",
+          "subtitle": "Mob"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Soul damage",
+          "value": "every 1 s"
+        },
+        {
+          "label": "Souls lost",
+          "value": "2 every 1 s"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Mobs",
+        "Gear"
+      ],
+      "description": "Soul damage is being taken over time, reducing both health and souls.",
+      "appliedByText": "4 mobs and 2 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/83950fe154cd9ca38c2333a6029da8fc9f5063df186468e67536db1c1bf2c2bc.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:soulsick",
+    "source_url": "https://www.dungeons.tools/2/enchantments/soulsick",
+    "content_sha256": "f204c0717a3f9968ca7c868284a9cc9823e240ea53b239c54e45e4c60f68eecd",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:soulsick",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+        "content_sha256": "58b30048dc8595ce52828871225aff7eb038d77fb21852773c1208673ea3273f",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

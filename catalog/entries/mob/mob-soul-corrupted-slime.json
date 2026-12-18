@@ -1,0 +1,409 @@
+{
+  "slug": "mob-soul-corrupted-slime",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Slime",
+  "image": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-slime",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-slime\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-slime",
+    "name": "Soul Corrupted Slime",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 26,
+    "speed": 300,
+    "poise": 10000,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Melee",
+        "multiplier": 1.25
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 26,
+        "speed": 300,
+        "poise": 10000,
+        "souls": 50,
+        "damage": 5,
+        "resist": [
+          {
+            "type": "Melee",
+            "multiplier": 1.25
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Base",
+        "health": 66,
+        "speed": 600,
+        "poise": 66,
+        "souls": 50,
+        "damage": 4,
+        "resist": [
+          {
+            "type": "Melee",
+            "multiplier": 1.3
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Base",
+        "health": 83,
+        "speed": 400,
+        "poise": 83,
+        "souls": 50,
+        "damage": 8,
+        "resist": [
+          {
+            "type": "Melee",
+            "multiplier": 1.3
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      },
+      {
+        "label": "Base",
+        "health": 133,
+        "speed": 200,
+        "poise": 133,
+        "souls": 50,
+        "damage": 11,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.2
+          },
+          {
+            "type": "Melee",
+            "multiplier": 1.3
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.3.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Slime",
+      "href": "https://www.dungeons.tools/2/enemies/slime",
+      "catalog_slug": "mob-slime"
+    },
+    "areas": [
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-slime",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Slime. Takes x1.3 Melee damage. Takes only x0.65 Elemental damage. Appears in 2 areas.",
+      "name": "Soul Corrupted Slime",
+      "slug": "soul-corrupted-slime",
+      "drops": [],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Melee",
+          "taken": "x1.3",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Explosion",
+          "taken": "x1.2 (not every form)",
+          "effect": ""
+        },
+        {
+          "type": "Elemental",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress, Ice Cave, Ice Caves and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Melee"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [],
+          "title": "On death",
+          "subtitle": "Splits into smaller Soul Corrupted Slimes. Not every form has it."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+          "catalog_slug": "mob-slime",
+          "title": "Slime",
+          "subtitle": "Base form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Sniper.",
+      "statuses": [],
+      "weakText": "Melee x1.3",
+      "placeLinks": [],
+      "regionText": "Overworld",
+      "resistText": "Elemental x0.65",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.3",
+          "subtitle": "Melee damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Elemental damage"
+        },
+        {
+          "chips": [
+            "Not every form"
+          ],
+          "title": "x1.2",
+          "subtitle": "Explosion damage"
+        }
+      ],
+      "source_conflicts": [
+        {
+          "field": "damage_received.Melee",
+          "prior_value": 1.25,
+          "wikily_value": 1.3,
+          "resolution": "Source claims retained separately; existing canonical scalar preserved pending form/field assessment."
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress, Ice Cave, Ice Caves and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Sniper.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Sniper"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "render": "images/546b0c49d43fadbc9efc1677ffa644efa1d14da8a3431ea0a65e10b88398b9db.png",
+    "forms.0.render": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "forms.1.render": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "forms.2.render": "images/d3260bd94d231dcb01cfbc6b131ef0580d6383a07b34de53d31386dbe16a04a6.png",
+    "forms.3.render": "images/5810d2a0f3a13e7eac5075b9d8bb0c66725498c9f32c7c1813add276001cc245.png",
+    "areas.0.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-slime",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-slime",
+    "content_sha256": "a11408cc1ecb5961c3317a0f800963f3b175dfbefcc74b05d231d2404ba87446",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-slime",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+        "content_sha256": "a2fb12d9f26284113f3d56965cd5de41868473125adcb800e951635afb7e8226",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

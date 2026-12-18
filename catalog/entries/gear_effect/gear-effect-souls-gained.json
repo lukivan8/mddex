@@ -1,0 +1,408 @@
+{
+  "slug": "gear-effect-souls-gained",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Reaper",
+  "image": "images/b3836df035a0a6b356c1cab622818aae00e62a7ed149f954386f3c40394bc8e9.png",
+  "source_url": "https://www.dungeons.tools/2/effects/reaper",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/reaper\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/reaper\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/reaper | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases souls gained by 25%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "reaper",
+    "name": "Reaper",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases souls gained by 25%.",
+    "category": "utility",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases souls gained by 25%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases souls gained by 35%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases souls gained by 45%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases souls gained by 60%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Soul Reaper",
+        "href": "https://www.dungeons.tools/2/weapons/soul-reaper",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-soul-reaper"
+      },
+      {
+        "name": "Dreamruler Crown",
+        "href": "https://www.dungeons.tools/2/armor/dreamruler-crown",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-dreamruler-crown"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:reaper",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/reaper",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Reaper is an utility gear effect (Tiers I, II, III).",
+      "name": "Reaper",
+      "slug": "reaper",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "catalog_slug": "melee_weapon-pike",
+          "title": "Pike"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-daggers",
+          "catalog_slug": "melee_weapon-double-daggers",
+          "title": "Double Daggers"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/short-spear",
+          "catalog_slug": "melee_weapon-spear",
+          "title": "Short Spear"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pickaxe",
+          "catalog_slug": "melee_weapon-pickaxe",
+          "title": "Pickaxe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/rapier",
+          "catalog_slug": "melee_weapon-rapier",
+          "title": "Rapier"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+          "catalog_slug": "melee_weapon-hunters-hatchet",
+          "title": "Hunter's Hatchet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/spectral-spear",
+          "catalog_slug": "melee_weapon-spectral-spear",
+          "title": "Spectral Spear"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-prospectors-pick",
+          "catalog_slug": "melee_weapon-diamond-pickaxe",
+          "title": "The Prospector's Pick"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/wolf-claws",
+          "catalog_slug": "melee_weapon-claws",
+          "title": "Wolf Claws"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battlestaff",
+          "catalog_slug": "melee_weapon-battlestaff",
+          "title": "Battlestaff"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/meat-cleaver",
+          "catalog_slug": "melee_weapon-cleaver",
+          "title": "Meat Cleaver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "catalog_slug": "melee_weapon-sickles",
+          "title": "Double Sickles"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/scythe",
+          "catalog_slug": "melee_weapon-scythe",
+          "title": "Scythe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/longsword",
+          "catalog_slug": "melee_weapon-longsword",
+          "title": "Longsword"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/shovel",
+          "catalog_slug": "melee_weapon-shovel",
+          "title": "Shovel"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mace",
+          "catalog_slug": "melee_weapon-mace",
+          "title": "Mace"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/twilight-dagger",
+          "catalog_slug": "melee_weapon-twilight-dagger",
+          "title": "Twilight Dagger"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sabre",
+          "catalog_slug": "melee_weapon-sabre-launch",
+          "title": "Sabre"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "catalog_slug": "melee_weapon-battle-hammer",
+          "title": "Battle Hammer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/tidal-sickle",
+          "catalog_slug": "melee_weapon-tidal-sickle",
+          "title": "Tidal Sickle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/greataxe",
+          "catalog_slug": "melee_weapon-greataxe",
+          "title": "Greataxe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+          "catalog_slug": "melee_weapon-sculk-claws",
+          "title": "Sculker Claws"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/elemental-staff",
+          "catalog_slug": "melee_weapon-elemental-staff",
+          "title": "Elemental Staff"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/cacaphonous-cleaver",
+          "catalog_slug": "melee_weapon-cacaphonous-cleaver",
+          "title": "Cacaphonous Cleaver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/soul-reaper",
+          "catalog_slug": "melee_weapon-soul-reaper",
+          "title": "Soul Reaper"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/lullaby-blade",
+          "catalog_slug": "melee_weapon-lullaby-blade",
+          "title": "Lullaby Blade"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/frostbiter",
+          "catalog_slug": "melee_weapon-frostbiter",
+          "title": "Frostbiter"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/diamond-shovel",
+          "catalog_slug": "melee_weapon-diamond-shovel",
+          "title": "Diamond Shovel"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/carapace-mace",
+          "catalog_slug": "melee_weapon-carapace-mace",
+          "title": "Carapace Mace"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+          "catalog_slug": "melee_weapon-sculker-s-bane",
+          "title": "Sculker's Bane"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/lunar-sickle",
+          "catalog_slug": "melee_weapon-lunar-sickle",
+          "title": "Lunar Sickle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/awesomeaxe",
+          "catalog_slug": "melee_weapon-awesomeaxe",
+          "title": "Awesomeaxe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "catalog_slug": "ranged_weapon-scatter-crossbow",
+          "title": "Scatter Crossbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/dual-crossbows",
+          "catalog_slug": "ranged_weapon-dual-crossbows",
+          "title": "Dual Crossbows"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Reaper I",
+          "subtitle": "Increases souls gained by 25%."
+        },
+        {
+          "title": "Reaper II",
+          "subtitle": "Increases souls gained by 35%."
+        },
+        {
+          "title": "Reaper III",
+          "subtitle": "Increases souls gained by 45%."
+        }
+      ],
+      "where": "Can roll on 36 melee weapons (Pike, Double Daggers, Axe, Short Spear, Pickaxe, Rapier, Wolf Claws, Battlestaff, Meat Cleaver, Double Sickles, Scythe, Longsword, Shovel, Mace, Twilight Dagger, Sabre, Battle Hammer, Tidal Sickle and Greataxe, plus the Unique Stormcaller, Hunter's Hatchet, Spectral Spear, The Prospector's Pick, Sculker Claws, Elemental Staff, Cacaphonous Cleaver, Sift Sickles, Soul Reaper, Lullaby Blade, Frostbiter, Diamond Shovel, Carapace Mace, Sculker's Bane, Emerald Hammer, Lunar Sickle and Awesomeaxe) and 4 ranged weapons (Scatter Crossbow and Dual Crossbows and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/soul-reaper",
+          "catalog_slug": "melee_weapon-soul-reaper",
+          "title": "Soul Reaper",
+          "subtitle": "Increases souls gained by 60%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-crown",
+          "catalog_slug": "armor-dreamruler-crown",
+          "title": "Dreamruler Crown",
+          "subtitle": "Increases souls gained by 60%."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Increases souls gained by 25%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Increases souls gained by 25%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/b3836df035a0a6b356c1cab622818aae00e62a7ed149f954386f3c40394bc8e9.png",
+    "carriers.0.icon": "images/63bb44d17464a07369252d6d776e75b2e8ee3ce81364f680ea0176df0ea96106.png",
+    "carriers.1.icon": "images/84ae30b62888287bce5ec1302e843cb4b0f1dadda49b6a251bd298975decfa16.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:reaper",
+    "source_url": "https://www.dungeons.tools/2/effects/reaper",
+    "content_sha256": "bb4f1ce7fc6123143bb6372926abfc3b7f36d2def0074c71dd77cd286616ca0e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Souls gained"
+    ],
+    "prior_descriptions": [
+      "Increases souls gained by X%."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:reaper",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/reaper",
+        "content_sha256": "6fe180974ced21d4ed93a281b334240f6c53ab82d4a6ea4a23979b43fa73410c",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+name: Something is broken
+description: The site does not work the way it should
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes: { label: What happened?, description: "What you did, what you expected, what you saw instead." }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Where?, placeholder: "Link to the page, and phone or computer / which browser" }
+  - type: textarea
+    attributes: { label: Screenshot or shared build link, description: "Optional, but it helps a lot." }

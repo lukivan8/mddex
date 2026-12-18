@@ -1,0 +1,369 @@
+{
+  "slug": "mob-spider-jockey",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Spider Jockey",
+  "image": "images/f16c58803076a75bdae30e7184d560d02a3ce193234ea6fc31ba711fbf025377.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/spider-jockey",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/spider-jockey\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "spider-jockey",
+    "name": "Spider Jockey",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 32,
+    "speed": 820,
+    "poise": 60,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 1.25
+      },
+      {
+        "attack": "Melee attack",
+        "damage": 15,
+        "splash": null,
+        "element": null,
+        "cooldown": 1
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Spider",
+      "href": "https://www.dungeons.tools/2/enemies/spider",
+      "catalog_slug": "mob-spider"
+    },
+    "areas": [
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Squid Coast",
+        "href": "https://www.dungeons.tools/2/locations/squid-coast",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-squid-coast"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:spider-jockey",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Explosion damage. Appears in 4 areas.",
+      "name": "Spider Jockey",
+      "slug": "spider-jockey",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Shipwreck. From threat level 2."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields",
+          "subtitle": "Outdoors. From threat level 2."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Outdoors from threat level 2. Inside Spider Caves."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower. From threat level 2."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Ranged",
+            "Webbed"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, applies Webbed."
+        },
+        {
+          "chips": [
+            "Ranged",
+            "Slowed"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, 2 projectiles in a 10 degree spread, applies Slowed."
+        },
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-spider-jockey",
+          "catalog_slug": "mob-soul-corrupted-spider-jockey",
+          "title": "Soul Corrupted Spider Jockey",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Applied by its attacks"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/slowed",
+          "catalog_slug": "status-slowed",
+          "title": "Slowed",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Explosion x1.5",
+      "placeLinks": [],
+      "regionText": "Overworld",
+      "resistText": "",
+      "appliesText": "Webbed and Slowed",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Shipwreck. From threat level 2."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields",
+          "subtitle": "Outdoors. From threat level 2."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Outdoors from threat level 2. Inside Spider Caves."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower. From threat level 2."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/f16c58803076a75bdae30e7184d560d02a3ce193234ea6fc31ba711fbf025377.png",
+    "render": "images/53f2a9eed17047448659ce39850d9fabf0202e92d60d783779cbdc14598425ff.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.5.icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:spider-jockey",
+    "source_url": "https://www.dungeons.tools/2/enemies/spider-jockey",
+    "content_sha256": "aa6a9d4774a18a52729b2660ab58051aaee6f613748b1a37ed751900d6da7b6b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:spider-jockey",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider-jockey",
+        "content_sha256": "6c0e24d37ce01feb13a928b598ce3d9b1d9a33f085abd325227da39c29a0b80c",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

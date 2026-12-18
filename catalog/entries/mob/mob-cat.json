@@ -1,0 +1,97 @@
+{
+  "slug": "mob-cat",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Cat",
+  "image": "images/6f25ab2fb6cf2f76433c12465d45a0ff4315c01a10815074574d8a45817a9be9.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/cat",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/cat\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "cat",
+    "name": "Cat",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 130,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Cat",
+        "text": "Found in Brave Haven.",
+        "links": [
+          {
+            "name": "Brave Haven",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/6f25ab2fb6cf2f76433c12465d45a0ff4315c01a10815074574d8a45817a9be9.png",
+    "render": "images/4283eb7a8836c50ae2dec450365f9bc58eaef15f73fd95a8f39454af60a21dd1.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:cat",
+    "source_url": "https://www.dungeons.tools/2/enemies/cat",
+    "content_sha256": "15c2193ea7b22421aee706d0b5419856ebb93da892c9492f2265c6643d8857c5",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "6309ce49fdc3622edd4f84c6d10e6e8896d2270f05d5c89eabe491ec5848f570",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

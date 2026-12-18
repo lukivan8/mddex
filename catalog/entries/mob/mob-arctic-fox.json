@@ -1,0 +1,97 @@
+{
+  "slug": "mob-arctic-fox",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Arctic Fox",
+  "image": "images/ba22c8cf141d2a875d7abb5c9ee5fe1ae47cc15ebcf200834e68bf5bddd21e69.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/arctic-fox",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/arctic-fox\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "arctic-fox",
+    "name": "Arctic Fox",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 500,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Arctic Fox",
+        "text": "Found in Frozen Highlands.",
+        "links": [
+          {
+            "name": "Frozen Highlands",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/ba22c8cf141d2a875d7abb5c9ee5fe1ae47cc15ebcf200834e68bf5bddd21e69.png",
+    "render": "images/87149bb5a54b2834c2e612fa6b9e411ca44e6c4b1aabd28f4ce3b630ddc1c5a5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:arctic-fox",
+    "source_url": "https://www.dungeons.tools/2/enemies/arctic-fox",
+    "content_sha256": "7d371189d73de9d4c75426287f0c8ad53b71d9856150a135ac82d494142b6221",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "75da9ccc23935836b13dfe8d64b48a34282f8bc465bbc57dfcc688b972d3f352",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "status-hurrying",
+  "category": "status",
+  "type": "status",
+  "variation": "Hurrying",
+  "image": "images/2beaba425a60057b8274332c438d50032a7166feb267b4282653838ebcba6fae.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/hurrying",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/hurrying\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/hurrying | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Movement speed is increased.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "hurrying",
+    "name": "Hurrying",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Movement speed is increased.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:hurrying",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/hurrying",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/tempo-truffle",
+          "catalog_slug": "artifact-tempo-truffle",
+          "title": "Tempo Truffle",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+          "catalog_slug": "enchantment-tempo-theft",
+          "title": "Tempo Theft",
+          "subtitle": "Enchantment"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/springload",
+          "catalog_slug": "enchantment-springload",
+          "title": "Springload",
+          "subtitle": "Enchantment"
+        }
+      ],
+      "mobs": [],
+      "name": "Hurrying",
+      "slug": "hurrying",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Movement speed is increased.",
+      "appliedByText": "3 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/2beaba425a60057b8274332c438d50032a7166feb267b4282653838ebcba6fae.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:hurrying",
+    "source_url": "https://www.dungeons.tools/2/enchantments/hurrying",
+    "content_sha256": "eabef572a44de7f2bd352de2c7b8729de7e0ee5d36d615497ef7d2a5c00e2ebe",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:hurrying",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/hurrying",
+        "content_sha256": "86d4cf8c838f1be8d27c70eb7746518039e92a1200e51ddc2aada63e6b321610",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

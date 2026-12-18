@@ -1,0 +1,302 @@
+{
+  "slug": "gear_effect-totem-radius",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Totem Radius",
+  "image": "images/3e3d38544feda65be5719058a159d827b80c0fd47fc37faba608422ceb613f66.png",
+  "source_url": "https://www.dungeons.tools/2/effects/totem-radius",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/totem-radius\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases the area of all positive status effects by 20%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "totem-radius",
+    "name": "Totem Radius",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases the area of all positive status effects by 20%.",
+    "category": "utility",
+    "gear": [
+      "artifact"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases the area of all positive status effects by 20%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases the area of all positive status effects by 30%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases the area of all positive status effects by 40%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases the area of all positive status effects by 55%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Soul Corruptor Duster",
+        "href": "https://www.dungeons.tools/2/armor/soul-corruptor-duster",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-torso-soul-fire-robe"
+      },
+      {
+        "name": "Alchemist Top Hat",
+        "href": "https://www.dungeons.tools/2/armor/alchemist-top-hat",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-head-alchemist-hat"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:totem-radius",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Totem Radius is an utility gear effect (Tiers I, II, III).",
+      "name": "Totem Radius",
+      "slug": "totem-radius",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-mask",
+          "catalog_slug": "armor-wood-hood",
+          "title": "Treehugger Mask"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-chestplate",
+          "catalog_slug": "armor-wood-chestplate",
+          "title": "Treehugger Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-leggings",
+          "catalog_slug": "armor-wood-leggings",
+          "title": "Treehugger Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-clogs",
+          "catalog_slug": "armor-wood-boots",
+          "title": "Treehugger Clogs"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-hood",
+          "catalog_slug": "armor-head-sifter-hat",
+          "title": "Sifter Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "catalog_slug": "armor-torso-sifter-chestplate",
+          "title": "Sifter Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-leggings",
+          "catalog_slug": "armor-legs-sifter-leggings",
+          "title": "Sifter Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-boots",
+          "catalog_slug": "armor-feet-sifter-boots",
+          "title": "Sifter Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+          "catalog_slug": "artifact-wind-horn",
+          "title": "Humbling Horn"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/totem-of-regeneration",
+          "catalog_slug": "artifact-totem-of-regeneration",
+          "title": "Totem of Regeneration"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/picnic-basket",
+          "catalog_slug": "artifact-picnic-basket",
+          "title": "Picnic Basket"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/totem-of-shielding",
+          "catalog_slug": "artifact-totem-of-shielding",
+          "title": "Totem of Shielding"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/totem-of-casting",
+          "catalog_slug": "artifact-totem-of-casting",
+          "title": "Totem of Casting"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/battle-banner",
+          "catalog_slug": "artifact-banner",
+          "title": "Battle Banner"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Totem Radius I",
+          "subtitle": "Increases the area of all positive status effects by 20%."
+        },
+        {
+          "title": "Totem Radius II",
+          "subtitle": "Increases the area of all positive status effects by 30%."
+        },
+        {
+          "title": "Totem Radius III",
+          "subtitle": "Increases the area of all positive status effects by 40%."
+        }
+      ],
+      "where": "Can roll on 24 armor pieces (Treehugger Mask, Treehugger Chestplate, Treehugger Leggings, Treehugger Clogs, Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings, Beekeeper Boots, Sifter Hood, Sifter Robe, Sifter Leggings and Sifter Boots and their Unique versions) and 6 artifacts (Humbling Horn, Totem of Regeneration, Picnic Basket, Totem of Shielding, Totem of Casting and Battle Banner).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-duster",
+          "catalog_slug": "armor-torso-soul-fire-robe",
+          "title": "Soul Corruptor Duster",
+          "subtitle": "Increases the area of all positive status effects by 55%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/alchemist-top-hat",
+          "catalog_slug": "armor-head-alchemist-hat",
+          "title": "Alchemist Top Hat",
+          "subtitle": "Increases the area of all positive status effects by 55%."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Increases the area of all positive status effects by 20%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Increases the area of all positive status effects by 20%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/3e3d38544feda65be5719058a159d827b80c0fd47fc37faba608422ceb613f66.png",
+    "carriers.0.icon": "images/d63fd6f045b27724374af1f7f2e6cbb50b6ed185e8520edcb565b33cb1b7cd48.png",
+    "carriers.1.icon": "images/056d2a25b58bc8cba221371d791c0e616ff65af015d9bce23eb0ab7f937001ae.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:totem-radius",
+    "source_url": "https://www.dungeons.tools/2/effects/totem-radius",
+    "content_sha256": "c4c43c22dd33a096b487cf69e34a1d321e0203b05f92e83c8a54a64b5e811498",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:totem-radius",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+        "content_sha256": "35e15f99bdb0aec055ba908f74832ede7f1c4d245345d9e766aa2d5cc95651d1",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

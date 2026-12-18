@@ -6,6 +6,8 @@ export default tseslint.config(
   {
     ignores: [
       "dist/**",
+      ".catalog/**",
+      "catalog/**",
       "src/worker-configuration.d.ts",
       ".wrangler/**",
       ".tanstack/**",
@@ -17,6 +19,10 @@ export default tseslint.config(
   {
     files: ["docs/**/*.mjs"],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
+  },
+  {
+    files: ["tools/**/*.mjs", "scripts/**/*.mjs"],
+    languageOptions: { globals: { ...globals.node } },
   },
   ...tseslint.configs.recommended,
   {

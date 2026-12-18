@@ -1,0 +1,970 @@
+{
+  "slug": "ranged_weapon-phantom-wing",
+  "category": "ranged_weapon",
+  "type": "bows",
+  "variation": "Phantom Wing",
+  "image": "images/354ab984ee273be24b69ca52e6114ba535efad0bf793fa226df62ea8cdaa51f2.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/phantom-wing",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/phantom-wing\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+  "description": "Fly like a phantom and become your enemy’s worst nightmare.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "phantom-wing",
+    "name": "Phantom Wing",
+    "kind": "ranged",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Fly like a phantom and become your enemy’s worst nightmare.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Trickster",
+    "weight": "light",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": "bow",
+    "effects": [
+      {
+        "name": "Jumpshot",
+        "text": "Increases jump shot damage dealt by 6%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/jumpshot",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear_effect-jumpshot"
+      }
+    ],
+    "melee": null,
+    "ranged": {
+      "range": 750,
+      "ammo": 15,
+      "reload": 1.2,
+      "fire_rate": 0.3,
+      "charge_time": 0.2,
+      "charge_required": false,
+      "charge_damage": 3,
+      "volleys": 1,
+      "projectiles": [
+        {
+          "count": 1,
+          "damage": 14,
+          "stagger": 13.5,
+          "spread": 25,
+          "speed": 4500,
+          "pierce": false
+        }
+      ],
+      "damage_factor": 1
+    },
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Trickbow",
+      "href": "https://www.dungeons.tools/2/weapons/trickbow",
+      "catalog_slug": "ranged_weapon-trickbow"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": "Trickbow",
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Trickbow",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": "Trickbow",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "type": "quest",
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+        "condition": "When Trickbow drops with the Unique rarity, it drops as Phantom Wing. Reward for the first completion of The Sculk Monstrosity Revived."
+      },
+      {
+        "type": "quest",
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+          "catalog_slug": "ranged_weapon-phantom-wing",
+          "title": "Phantom Wing",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 6",
+            "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Trickbow",
+        "href": "https://www.dungeons.tools/2/weapons/trickbow",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "ranged",
+        "slot": null,
+        "hit": 14,
+        "catalog_slug": "ranged_weapon-trickbow"
+      },
+      {
+        "name": "Phantom Wing",
+        "href": "https://www.dungeons.tools/2/weapons/phantom-wing",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "ranged",
+        "slot": null,
+        "hit": 14,
+        "catalog_slug": "ranged_weapon-phantom-wing"
+      }
+    ],
+    "wikily": {
+      "source_key": "ranged-weapons:phantom-wing",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Attacks"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique ranged weapon",
+      "lead": "Phantom Wing is the Unique version of the Trickbow.",
+      "name": "Phantom Wing",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+          "catalog_slug": "ranged_weapon-phantom-wing",
+          "title": "Phantom Wing"
+        }
+      ],
+      "slug": "phantom-wing",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "title": "The Sculk Monstrosity Revived"
+        }
+      ],
+      "where": "When Trickbow drops with the Unique rarity, it drops as Phantom Wing. Reward for the first completion of The Sculk Monstrosity Revived.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects",
+          "title": "Jumpshot"
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "catalog_slug": "ranged_weapon-trickbow",
+          "title": "Trickbow",
+          "subtitle": "Base ranged weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "catalog_slug": "ranged_weapon-trickbow",
+          "title": "Trickbow"
+        }
+      ],
+      "listLine": "Jumpshot: ",
+      "rarities": "Unique",
+      "rollText": "Can roll Impact, Critical Hit, Critical Edge, Marksman, Knockback, Persistence, Looter, Raider and Bounty Hunter. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Ranged",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.dd7c37c9"
+      },
+      "baseWeapon": "Trickbow",
+      "effectLink": [
+        {
+          "title": "Jumpshot"
+        }
+      ],
+      "effectName": "Jumpshot",
+      "peersLabel": "More Unique ranged weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Trickbow",
+      "attackFacts": [
+        {
+          "label": "Base ammo capacity",
+          "value": "15 (before effects)"
+        },
+        {
+          "label": "Standard attack",
+          "value": "1 projectile in one volley (before effects)."
+        }
+      ],
+      "attackLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+          "catalog_slug": "gear_effect-quiver",
+          "title": "Quiver ammo capacity effect"
+        }
+      ],
+      "attacksText": "Base ammo capacity: 15 (before effects). Standard attack: 1 projectile in one volley (before effects).",
+      "bannerChips": [
+        {
+          "title": "Jumpshot"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+          "catalog_slug": "gear_effect-quiver",
+          "title": "Applies Quiver ammo capacity effect"
+        }
+      ],
+      "description": "Fly like a phantom and become your enemy’s worst nightmare.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+          "catalog_slug": "mob-sculk-monstrosity",
+          "title": "Sculk Monstrosity",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Side Quest, repeatable",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "title": "The Sculk Monstrosity Revived",
+          "subtitle": "The runes on the stone seem to be some kind of incantation that could revive the Sculk Monstrosity.\n\nIf you read the incantation aloud, the Sculk Monstrosity will be revived. Would you like to fight the Sculk Monstrosity again?"
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "catalog_slug": "ranged_weapon-trickbow",
+          "title": "Trickbow",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+          "catalog_slug": "ranged_weapon-phantom-wing",
+          "title": "Phantom Wing",
+          "subtitle": "Unique only, fixed effect Jumpshot"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+      "effects": {
+        "$shared": "rollable_effects.effects.c1c4755f"
+      },
+      "rules": "Can roll Impact, Critical Hit, Critical Edge, Marksman, Knockback, Persistence, Looter, Raider and Bounty Hunter. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.ranged_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+      "source_text": "When Trickbow drops with the Unique rarity, it drops as Phantom Wing. Reward for the first completion of The Sculk Monstrosity Revived.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "via_base": "ranged_weapon-trickbow",
+          "condition": "When Trickbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "via_base": "ranged_weapon-trickbow",
+          "condition": "When Trickbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "via_base": "ranged_weapon-trickbow",
+          "condition": "When Trickbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/trickbow",
+          "via_base": "ranged_weapon-trickbow",
+          "condition": "When Trickbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon",
+          "via_base": "ranged_weapon-trickbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Trickbow"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon",
+          "via_base": "ranged_weapon-trickbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Trickbow"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon",
+          "via_base": "ranged_weapon-trickbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Trickbow"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon",
+          "via_base": "ranged_weapon-trickbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Trickbow"
+        },
+        {
+          "type": "quest",
+          "name": "The Sculk Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+          "condition": "When Trickbow drops with the Unique rarity, it drops as Phantom Wing. Reward for the first completion of The Sculk Monstrosity Revived."
+        },
+        {
+          "type": "quest",
+          "name": "The Sculk Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+            "catalog_slug": "ranged_weapon-phantom-wing",
+            "title": "Phantom Wing",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Sculk Monstrosity",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+          "catalog_slug": "mob-sculk-monstrosity",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+          "condition": "First-clear reward of The Sculk Monstrosity Revived",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.0ec7b19f"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.e8c26cba"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "ranged_weapon-phantom-wing",
+      "variant": "unique",
+      "base_catalog_slug": "ranged_weapon-trickbow",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Trickbow",
+            "catalog_slug": "ranged_weapon-trickbow"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002085,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0027939,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Trickbow",
+            "catalog_slug": "ranged_weapon-trickbow"
+          },
+          "pool_share": {
+            "probability": 0.0357,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017850000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023919,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Trickbow",
+            "catalog_slug": "ranged_weapon-trickbow"
+          },
+          "pool_share": {
+            "probability": 0.0345,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017250000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023115,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Sculk Monstrosity Revived",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "quest_key": "quests:the-sculk-monstrosity-revived",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/354ab984ee273be24b69ca52e6114ba535efad0bf793fa226df62ea8cdaa51f2.png",
+    "effects.0.icon": "images/2a1ffb128a40b359bd2f318d85281f6b029809c43829230efe55f58e4f03e427.png",
+    "pair.0.icon": "images/a3d6eea264eb375e24868f6b7b535b648abdbcfe022664c645c25d26b997cd48.png",
+    "pair.1.icon": "images/354ab984ee273be24b69ca52e6114ba535efad0bf793fa226df62ea8cdaa51f2.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "ranged:phantom-wing",
+    "source_url": "https://www.dungeons.tools/2/weapons/phantom-wing",
+    "content_sha256": "4c3ca67f679f6e185659b735052ead4d431ce7ce65f7d85c186f303c69116af6",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "ranged-weapons:phantom-wing",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+        "content_sha256": "4688dd1717bea245176480caa5992b02e348bc6d9b3f04394e520d0e483e9179",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "623602d41156682b55e4117094c5af56c9abc417e02d8d6049670f38493c5fed",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "87bc1486a08eab55cf7da8452c7dc1061d95420f3fe8bd24373dccec3965a501",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Sculk Monstrosity",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+              "catalog_slug": "mob-sculk-monstrosity",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+              "condition": "First-clear reward of The Sculk Monstrosity Revived",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

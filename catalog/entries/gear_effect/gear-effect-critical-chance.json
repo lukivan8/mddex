@@ -1,0 +1,180 @@
+{
+  "slug": "gear-effect-critical-chance",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Critical Hit",
+  "image": "images/e617f2e620163e2cb8177cdd2e01b4d582824dc942f70ae8ef0e7afb60b06b28.png",
+  "source_url": "https://www.dungeons.tools/2/effects/critical-hit",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/critical-hit\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases chance of critical hits by 5%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "critical-hit",
+    "name": "Critical Hit",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases chance of critical hits by 5%.",
+    "category": "offensive",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases chance of critical hits by 5%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases chance of critical hits by 10%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases chance of critical hits by 15%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases chance of critical hits by 20%."
+      }
+    ],
+    "carriers": [],
+    "wikily": {
+      "source_key": "gear-effects:critical-hit",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Critical Hit is an attack gear effect (Tiers I, II, III).",
+      "name": "Critical Hit",
+      "slug": "critical-hit",
+      "links": [],
+      "tiers": [
+        {
+          "title": "Critical Hit I",
+          "subtitle": "Increases chance of critical hits by 5%."
+        },
+        {
+          "title": "Critical Hit II",
+          "subtitle": "Increases chance of critical hits by 10%."
+        },
+        {
+          "title": "Critical Hit III",
+          "subtitle": "Increases chance of critical hits by 15%."
+        }
+      ],
+      "where": "Can roll on every melee weapon and every ranged weapon.",
+      "uniques": [],
+      "category": "Attack",
+      "listLine": "Increases chance of critical hits by 5%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Increases chance of critical hits by 5%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/e617f2e620163e2cb8177cdd2e01b4d582824dc942f70ae8ef0e7afb60b06b28.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:critical-hit",
+    "source_url": "https://www.dungeons.tools/2/effects/critical-hit",
+    "content_sha256": "db2cbc80a2c46c30be265e7a15357fa69c1e0e049a2d9184a44eba2c7abdca21",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Critical chance"
+    ],
+    "prior_descriptions": [
+      "Increases chance of critical hits by X%."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:critical-hit",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit",
+        "content_sha256": "5abade7b122d83d4dc67b1e57125ac2b6501cd7fd27c0dff47b97b655a3616c7",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

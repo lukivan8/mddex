@@ -1,0 +1,381 @@
+{
+  "slug": "gear-effect-damage-reduction",
+  "category": "gear_effect",
+  "type": "defense",
+  "variation": "Protection",
+  "image": "images/1cf6e7049dfad7501df863c0441861b9371afbc281c64b5e53689032f2cb8cd2.png",
+  "source_url": "https://www.dungeons.tools/2/effects/protection",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/protection\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/protection\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/protection | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Take 10% less damage.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "protection",
+    "name": "Protection",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Take 10% less damage.",
+    "category": "defensive",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Take 10% less damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Take 15% less damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Take 20% less damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Take 25% less damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Monster Masher",
+        "href": "https://www.dungeons.tools/2/weapons/monster-masher",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-monster-masher"
+      },
+      {
+        "name": "Humbler Antenna",
+        "href": "https://www.dungeons.tools/2/armor/humbler-antenna",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-humbler-antenna"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:protection",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Defense effect",
+      "lead": "Protection is a defense gear effect (Tiers I, II, III).",
+      "name": "Protection",
+      "slug": "protection",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-boots",
+          "catalog_slug": "armor-feet-nomad-boots",
+          "title": "Nomad Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "catalog_slug": "armor-torso-nomad-chestplate",
+          "title": "Nomad Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-hood",
+          "catalog_slug": "armor-nomad-hood",
+          "title": "Nomad Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-leggings",
+          "catalog_slug": "armor-legs-nomad-leggings",
+          "title": "Nomad Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-boots",
+          "catalog_slug": "armor-bounty-hunter-boots",
+          "title": "Bounty Hunter Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-helmet",
+          "catalog_slug": "armor-bounty-hunter-helmet",
+          "title": "Bounty Hunter Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-shinguards",
+          "catalog_slug": "armor-bounty-hunter-shinguards",
+          "title": "Bounty Hunter Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-chestplate",
+          "catalog_slug": "armor-bounty-hunter-chestplate",
+          "title": "Bounty Hunter Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-leggings",
+          "catalog_slug": "armor-legs-steel-wool-leggings",
+          "title": "Steel Wool Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-boots",
+          "catalog_slug": "armor-feet-steel-wool-boots",
+          "title": "Steel Wool Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-cap",
+          "catalog_slug": "armor-head-steel-wool-hat",
+          "title": "Steel Wool Cap"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-boots",
+          "catalog_slug": "armor-feet-sculk-digger-boots",
+          "title": "Sculk Digger Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "catalog_slug": "armor-sculk-digger-robe",
+          "title": "Sculk Digger Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-hood",
+          "catalog_slug": "armor-sculk-digger-hood",
+          "title": "Sculk Digger Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-leggings",
+          "catalog_slug": "armor-sculk-digger-leggings",
+          "title": "Sculk Digger Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-helmet",
+          "catalog_slug": "armor-protector-helmet",
+          "title": "Protector Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-chestplate",
+          "catalog_slug": "armor-protector-chestplate",
+          "title": "Protector Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-shinguards",
+          "catalog_slug": "armor-legs-protector-shinguards",
+          "title": "Protector Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-boots",
+          "catalog_slug": "armor-protector-boots",
+          "title": "Protector Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-cap",
+          "catalog_slug": "armor-mushroom-cap",
+          "title": "Mushroom Cap"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-robe",
+          "catalog_slug": "armor-mushroom-robe",
+          "title": "Mushroom Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-leggings",
+          "catalog_slug": "armor-mushroom-leggings",
+          "title": "Mushroom Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-boots",
+          "catalog_slug": "armor-mushroom-boots",
+          "title": "Mushroom Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-mask",
+          "catalog_slug": "armor-head-disciple-mask",
+          "title": "Disciple mask"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-robe",
+          "catalog_slug": "armor-disciple-robe",
+          "title": "Disciple Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-leggings",
+          "catalog_slug": "armor-disciple-leggings",
+          "title": "Disciple Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+          "catalog_slug": "armor-disciple-wraps",
+          "title": "Disciple Wraps"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "catalog_slug": "armor-head-redstone-helmet",
+          "title": "Redstone Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-chestplate",
+          "catalog_slug": "armor-redstone-chestplate",
+          "title": "Redstone Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-shinguards",
+          "catalog_slug": "armor-redstone-shinguards",
+          "title": "Redstone Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-boots",
+          "catalog_slug": "armor-feet-redstone-boots",
+          "title": "Redstone Boots"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Protection I",
+          "subtitle": "Take 10% less damage."
+        },
+        {
+          "title": "Protection II",
+          "subtitle": "Take 15% less damage."
+        },
+        {
+          "title": "Protection III",
+          "subtitle": "Take 20% less damage."
+        }
+      ],
+      "where": "Can roll on 64 armor pieces (Nomad Boots, Nomad Chestplate, Nomad Hood, Nomad Leggings, Bounty Hunter Boots, Bounty Hunter Helmet, Bounty Hunter Shinguards, Bounty Hunter Chestplate, Steel Wool Sweater, Steel Wool Leggings, Steel Wool Boots, Steel Wool Cap, Sculk Digger Boots, Sculk Digger Robe, Sculk Digger Hood, Sculk Digger Leggings, Protector Helmet, Protector Chestplate, Protector Shinguards, Protector Boots, Mushroom Cap, Mushroom Robe, Mushroom Leggings, Mushroom Boots, Disciple mask, Disciple Robe, Disciple Leggings, Disciple Wraps, Redstone Helmet, Redstone Chestplate, Redstone Shinguards and Redstone Boots and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/monster-masher",
+          "catalog_slug": "melee_weapon-monster-masher",
+          "title": "Monster Masher",
+          "subtitle": "Take 25% less damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/humbler-antenna",
+          "catalog_slug": "armor-humbler-antenna",
+          "title": "Humbler Antenna",
+          "subtitle": "Take 25% less damage."
+        }
+      ],
+      "category": "Defense",
+      "listLine": "Take 10% less damage.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More defense effects",
+      "description": "Take 10% less damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/1cf6e7049dfad7501df863c0441861b9371afbc281c64b5e53689032f2cb8cd2.png",
+    "carriers.0.icon": "images/ff57372d5944ceb09311fa4e3312476dce978e9ea442d056b19a832ab47bb3bd.png",
+    "carriers.1.icon": "images/aef0b7c860994bf94dcecda19790e101e71dbc21a844a3d047f2a7f077a079f4.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:protection",
+    "source_url": "https://www.dungeons.tools/2/effects/protection",
+    "content_sha256": "4764a172f469028b0ea06e8d1dd27de9dd299e61e28e8924843b33ba6f57a956",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Damage reduction"
+    ],
+    "prior_descriptions": [
+      "Take X% less damage."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:protection",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+        "content_sha256": "741de53fd4dc527a4fcc8935026bcb665722798fee52938709b7eef667a587e7",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

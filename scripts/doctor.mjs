@@ -1,4 +1,3 @@
-/* global console, process, URL */
 import { existsSync, readFileSync, realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
@@ -20,7 +19,7 @@ const pkg = readJson("package.json");
 const lock = readJson("package-lock.json");
 check(`Package and lockfile version ${pkg.version}`, pkg.version === lock.version && pkg.version === lock.packages[""].version, "Update both with npm version --no-git-tag-version");
 check("Dependencies installed", existsSync(resolve(root, "node_modules/.bin/vite")), "Run npm ci");
-for (const path of ["wrangler.jsonc", "migrations/0005_community_profiles.sql", "AGENTS.md", "CLAUDE.md", "docs/handoff.md"])
+for (const path of ["wrangler.jsonc", "migrations/0005_community_profiles.sql", "AGENTS.md", "CLAUDE.md", "catalog/README.md", ".github/review-levels.json"])
   check(path, existsSync(resolve(root, path)), "Restore the missing checked-in file");
 try {
   check("Claude shares repository skills", realpathSync(resolve(root, ".claude/skills")) === realpathSync(resolve(root, ".agents/skills")), "Restore .claude/skills symlink or load .agents/skills directly");
@@ -34,5 +33,5 @@ try {
   check("Playwright available", false, "Run npm ci then npx playwright install chromium");
 }
 console.log("Local database: run npm run setup before serving; no remote login or secret is needed.");
-console.log("Ports: dev 3000, tests 3100, suggested preview 3200. Keep dev origin stable for saves.");
+console.log("Ports: dev 3000, local catalog 3050, tests 3100, suggested preview 3200. Keep dev origin stable for saves.");
 process.exitCode = failures ? 1 : 0;

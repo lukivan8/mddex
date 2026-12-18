@@ -1,0 +1,32 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors. Inside Frozen Fortress, Ice Cave, Ice Caves and Shipwreck (from threat level 3)."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors. Inside Spider Caves. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Inside Orange Tower. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+    "catalog_slug": "location-squid-coast",
+    "title": "Squid Coast",
+    "subtitle": "Outdoors in the quest Escape from Squid Coast. From threat level 3."
+  }
+]

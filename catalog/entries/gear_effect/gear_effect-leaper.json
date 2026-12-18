@@ -1,0 +1,186 @@
+{
+  "slug": "gear_effect-leaper",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Leaper",
+  "image": "images/62dd6342b3342011dbf612a72921a998f232f637d7a224d3c01cbdda24ed2293.png",
+  "source_url": "https://www.dungeons.tools/2/effects/leaper",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/leaper\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/leaper\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/leaper | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Jumping melee attacks deal 50% more damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "leaper",
+    "name": "Leaper",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Jumping melee attacks deal 50% more damage.",
+    "category": "offensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Jumping melee attacks deal 50% more damage."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Jumping melee attacks deal 10% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Jumping melee attacks deal 20% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Jumping melee attacks deal 35% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Ocelot's Paw",
+        "href": "https://www.dungeons.tools/2/artifacts/ocelots-paw",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "talisman-ocelot-s-paw"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:leaper",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/leaper",
+      "toc": [
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Leaper is an attack gear effect (Talismans only).",
+      "name": "Leaper",
+      "slug": "leaper",
+      "links": [],
+      "tiers": [],
+      "where": "",
+      "uniques": [],
+      "category": "Attack",
+      "listLine": "Jumping melee attacks deal 10% more damage.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/ocelots-paw",
+          "catalog_slug": "talisman-ocelot-s-paw",
+          "title": "Ocelot's Paw level I",
+          "subtitle": "Jumping melee attacks deal 10% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/ocelots-paw",
+          "catalog_slug": "talisman-ocelot-s-paw",
+          "title": "Ocelot's Paw level II",
+          "subtitle": "Jumping melee attacks deal 20% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/ocelots-paw",
+          "catalog_slug": "talisman-ocelot-s-paw",
+          "title": "Ocelot's Paw level III",
+          "subtitle": "Jumping melee attacks deal 35% more damage."
+        }
+      ],
+      "tierCount": "Talismans only",
+      "peersLabel": "More attack effects",
+      "description": "Jumping melee attacks deal 10% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/62dd6342b3342011dbf612a72921a998f232f637d7a224d3c01cbdda24ed2293.png",
+    "carriers.0.icon": "images/a5fd1c248b4bcd876d6a69650b34f16c818ffa337b676fc5c23b79585110637b.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:leaper",
+    "source_url": "https://www.dungeons.tools/2/effects/leaper",
+    "content_sha256": "3ac1ab8aaaef35a552be7ae29f53f1487a30d52daf77bd24fea2ac244c2e69a3",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:leaper",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/leaper",
+        "content_sha256": "09de737cced8686b48bd141a1604cee4935f490c522bcf1a0cbdd5009b0be153",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "slug": "gear-effect-negative-status-duration",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Tainted",
+  "image": "images/2b8bcd168f93c0078d96ad1f259840aa63ef15783fb8158285dd7433039b4516.png",
+  "source_url": "https://www.dungeons.tools/2/effects/tainted",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/tainted\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases duration of negative statuses on enemies by 40%.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "tainted",
+    "name": "Tainted",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases duration of negative statuses on enemies by 40%.",
+    "category": "utility",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases duration of negative statuses on enemies by 40%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases duration of negative statuses on enemies by 60%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases duration of negative statuses on enemies by 80%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases duration of negative statuses on enemies by 100%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Rimefrost Plodders",
+        "href": "https://www.dungeons.tools/2/armor/rimefrost-plodders",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-feet-hoarfrost-boots"
+      },
+      {
+        "name": "Oracle Mantle",
+        "href": "https://www.dungeons.tools/2/armor/oracle-mantle",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-oracle-mantle"
+      },
+      {
+        "name": "Mad Sifter Mask",
+        "href": "https://www.dungeons.tools/2/armor/mad-sifter-mask",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.2.icon"
+        },
+        "catalog_slug": "armor-mad-sifter-mask"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:tainted",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Tainted is an utility gear effect (Tiers I, II, III).",
+      "name": "Tainted",
+      "slug": "tainted",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-mask",
+          "catalog_slug": "armor-wood-hood",
+          "title": "Treehugger Mask"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-chestplate",
+          "catalog_slug": "armor-wood-chestplate",
+          "title": "Treehugger Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-leggings",
+          "catalog_slug": "armor-wood-leggings",
+          "title": "Treehugger Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-clogs",
+          "catalog_slug": "armor-wood-boots",
+          "title": "Treehugger Clogs"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-hood",
+          "catalog_slug": "armor-head-sifter-hat",
+          "title": "Sifter Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "catalog_slug": "armor-torso-sifter-chestplate",
+          "title": "Sifter Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-leggings",
+          "catalog_slug": "armor-legs-sifter-leggings",
+          "title": "Sifter Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-boots",
+          "catalog_slug": "armor-feet-sifter-boots",
+          "title": "Sifter Boots"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Tainted I",
+          "subtitle": "Increases duration of negative statuses on enemies by 40%."
+        },
+        {
+          "title": "Tainted II",
+          "subtitle": "Increases duration of negative statuses on enemies by 60%."
+        },
+        {
+          "title": "Tainted III",
+          "subtitle": "Increases duration of negative statuses on enemies by 80%."
+        }
+      ],
+      "where": "Can roll on 24 armor pieces (Treehugger Mask, Treehugger Chestplate, Treehugger Leggings, Treehugger Clogs, Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings, Beekeeper Boots, Sifter Hood, Sifter Robe, Sifter Leggings and Sifter Boots and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-plodders",
+          "catalog_slug": "armor-feet-hoarfrost-boots",
+          "title": "Rimefrost Plodders",
+          "subtitle": "Increases duration of negative statuses on enemies by 100%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-mantle",
+          "catalog_slug": "armor-oracle-mantle",
+          "title": "Oracle Mantle",
+          "subtitle": "Increases duration of negative statuses on enemies by 100%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-mask",
+          "catalog_slug": "armor-mad-sifter-mask",
+          "title": "Mad Sifter Mask",
+          "subtitle": "Increases duration of negative statuses on enemies by 100%."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Increases duration of negative statuses on enemies by 40%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Increases duration of negative statuses on enemies by 40%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/2b8bcd168f93c0078d96ad1f259840aa63ef15783fb8158285dd7433039b4516.png",
+    "carriers.0.icon": "images/aa3bb103ac806469f668424c220ed2fb6ed71d1a424eaa507d3ab3e8bae7106d.png",
+    "carriers.1.icon": "images/fffebb401794f85e23cecf23ec2a4c4935bde4ee66e0b8867aa6d2224f100a34.png",
+    "carriers.2.icon": "images/554bcd4fd4581baaf00c1760d5aa1f9a8cc7f7b67866d9807d178a2b93cf10ea.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:tainted",
+    "source_url": "https://www.dungeons.tools/2/effects/tainted",
+    "content_sha256": "2deaba1d49113788831285e0099459acf3f37c3f4ada5436e9e3a040504c2693",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Negative status duration"
+    ],
+    "prior_descriptions": [
+      "Increases duration of negative statuses on enemies by X%."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:tainted",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+        "content_sha256": "273642525b478a1a8ea1dfcdd3c30f2bf0cb663cf76d55e2b7f35f6ce0b373df",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

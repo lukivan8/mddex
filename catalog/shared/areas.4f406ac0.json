@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Frozen Highlands",
+    "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+    "icon": {
+      "artwork_key": "areas.0.icon"
+    },
+    "catalog_slug": "location-frozen-highlands"
+  },
+  {
+    "name": "Howling Woods",
+    "href": "https://www.dungeons.tools/2/locations/howling-woods",
+    "icon": {
+      "artwork_key": "areas.1.icon"
+    },
+    "catalog_slug": "location-howling-woods"
+  },
+  {
+    "name": "Honeycomb Fields",
+    "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+    "icon": {
+      "artwork_key": "areas.2.icon"
+    },
+    "catalog_slug": "location-honeycomb-fields"
+  },
+  {
+    "name": "The Deep Dark",
+    "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+    "icon": {
+      "artwork_key": "areas.3.icon"
+    },
+    "catalog_slug": "location-the-deep-dark"
+  },
+  {
+    "name": "Singer's Meadow",
+    "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+    "icon": {
+      "artwork_key": "areas.4.icon"
+    },
+    "catalog_slug": "location-singers-meadow"
+  },
+  {
+    "name": "Rainy Plains",
+    "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+    "icon": {
+      "artwork_key": "areas.5.icon"
+    },
+    "catalog_slug": "location-rainy-plains"
+  },
+  {
+    "name": "Humbler Huskland",
+    "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+    "icon": {
+      "artwork_key": "areas.6.icon"
+    },
+    "catalog_slug": "location-humbler-huskland"
+  },
+  {
+    "name": "Lullaby Hills",
+    "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+    "icon": {
+      "artwork_key": "areas.7.icon"
+    },
+    "catalog_slug": "location-lullaby-hills"
+  },
+  {
+    "name": "Ravines",
+    "href": "https://www.dungeons.tools/2/locations/ravines",
+    "icon": {
+      "artwork_key": "areas.8.icon"
+    },
+    "catalog_slug": "location-ravines"
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "kind": "companions",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+    "title": "Companions",
+    "text": "Companions\nMobsCompanions\n5 companions and the talisman that summons each one, plus the Blub Pet.\nCompanions\nIron Golem\nSummoned by the Golem Kit talisman.\n\nLlama\nSummoned by the Wonderful Wheat talisman.\n\nWolf\nSummoned by the Tasty Bone talisman.\n\nWobble\nSummoned by the Wobblestone talisman.\n\nPrickle\nSummoned by the Prickle's Mark talisman.\n\nPets\nBlub Pet\nTraveling far from its home, this lost blub will eagerly follow you wherever you go. Unlocked with the Deluxe Edition.",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Iron Golem",
+        "text": "Summoned by the Golem Kit talisman.",
+        "links": [
+          {
+            "name": "Golem Kit",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/golem-kit",
+            "catalog_slug": "talisman-golem-kit"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Llama",
+        "text": "Summoned by the Wonderful Wheat talisman.",
+        "links": [
+          {
+            "name": "Wonderful Wheat",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+            "catalog_slug": "talisman-wonderful-wheat"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Wolf",
+        "text": "Summoned by the Tasty Bone talisman.",
+        "links": [
+          {
+            "name": "Tasty Bone",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+            "catalog_slug": "talisman-bone-of-tastiness"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Wobble",
+        "text": "Summoned by the Wobblestone talisman.",
+        "links": [
+          {
+            "name": "Wobblestone",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wobblestone",
+            "catalog_slug": "talisman-wobblestone"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Prickle",
+        "text": "Summoned by the Prickle's Mark talisman.",
+        "links": [
+          {
+            "name": "Prickle's Mark",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/prickles-mark",
+            "catalog_slug": "talisman-prickle-s-mark"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Blub Pet",
+        "text": "Traveling far from its home, this lost blub will eagerly follow you wherever you go. Unlocked with the Deluxe Edition.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs"
+      },
+      {
+        "name": "Golem Kit",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/golem-kit",
+        "catalog_slug": "talisman-golem-kit"
+      },
+      {
+        "name": "Wonderful Wheat",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+        "catalog_slug": "talisman-wonderful-wheat"
+      },
+      {
+        "name": "Tasty Bone",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+        "catalog_slug": "talisman-bone-of-tastiness"
+      },
+      {
+        "name": "Wobblestone",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wobblestone",
+        "catalog_slug": "talisman-wobblestone"
+      },
+      {
+        "name": "Prickle's Mark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/prickles-mark",
+        "catalog_slug": "talisman-prickle-s-mark"
+      },
+      {
+        "name": "Talismans",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "capes",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/capes",
+    "title": "Capes",
+    "text": "Capes\nGearCapes\n5 capes. Capes are collectibles you equip and wear; the Soul Cape comes with the Minecraft Dungeons II Deluxe Edition.\nSoul Cape\nComes with the Minecraft Dungeons II Deluxe Edition.\nA cape fit for heroes who are brave enough to face off against the Illager High Council.\nTwisted Cape\nWrapping yourself in the form of this foe makes for quite the intimidating statement.\nSpecial Cape\nA garment given to only the most special of heroes; now it's yours!\nHero Cape\nThe years have only made this trusty cape shine brighter than ever.\nSlice Slayer Cape\nWith a pattern that evokes memories of tastier times with friends, it now provides a measure of comfort while battling endless foes.",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Soul Cape",
+        "text": "Soul Cape\nComes with the Minecraft Dungeons II Deluxe Edition.\nA cape fit for heroes who are brave enough to face off against the Illager High Council.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes"
+      },
+      {
+        "name": "Twisted Cape",
+        "text": "Twisted Cape\nWrapping yourself in the form of this foe makes for quite the intimidating statement.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes"
+      },
+      {
+        "name": "Special Cape",
+        "text": "Special Cape\nA garment given to only the most special of heroes; now it's yours!",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes"
+      },
+      {
+        "name": "Hero Cape",
+        "text": "Hero Cape\nThe years have only made this trusty cape shine brighter than ever.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes"
+      },
+      {
+        "name": "Slice Slayer Cape",
+        "text": "Slice Slayer Cape\nWith a pattern that evokes memories of tastier times with friends, it now provides a measure of comfort while battling endless foes.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Gear",
+        "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons"
+      },
+      {
+        "name": "Skins",
+        "href": "https://wikily.gg/minecraft-dungeons-2/skins"
+      },
+      {
+        "name": "Companions",
+        "href": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Armor",
+        "href": "https://wikily.gg/minecraft-dungeons-2/armor"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "skins",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "title": "Skins",
+    "text": "Skins\nTownSkins\n28 hero skins. Valorie Skin is the default; 20 more are available to everyone, and the 4 Fancy skins come with the Minecraft Dungeons II Deluxe Edition. A hero's skin is picked when the hero is created and can be changed later with Edit Skin.",
+    "tables": [],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Town",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "name": "Capes",
+        "href": "https://wikily.gg/minecraft-dungeons-2/capes"
+      },
+      {
+        "name": "Companions",
+        "href": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Hero level and stats",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      }
+    ],
+    "source_reported": true
+  }
+]

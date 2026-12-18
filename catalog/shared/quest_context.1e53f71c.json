@@ -1,0 +1,792 @@
+[
+  {
+    "source_key": "quests:the-missing-note-blocks",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+    "name": "The Missing Note Blocks",
+    "type": "Core Quest",
+    "giver": null,
+    "giver_note": "The quest giver stands in The Deep Dark.",
+    "area": null,
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "title": "Down into the Deep Dark",
+        "subtitle": "Core Quest 7 of 15, given by the Forager, in Howling Woods",
+        "quest_key": "quests:down-into-the-deep-dark"
+      }
+    ],
+    "locations": [],
+    "rewards": {
+      "first_completion": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Phantom Chestplate, Phantom Helmet, Phantom Boots and Phantom Pants, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-chestplate",
+          "catalog_slug": "armor-phantom-chestplate",
+          "title": "Phantom Chestplate",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-helmet",
+          "catalog_slug": "armor-phantom-helmet",
+          "title": "Phantom Helmet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants",
+          "subtitle": ""
+        }
+      ],
+      "repeat_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twig-of-dark-oak",
+          "catalog_slug": "talisman-twig-of-dark-oak",
+          "title": "Twig of Dark Oak",
+          "subtitle": ""
+        }
+      ],
+      "all": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Phantom Chestplate, Phantom Helmet, Phantom Boots and Phantom Pants, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-chestplate",
+          "catalog_slug": "armor-phantom-chestplate",
+          "title": "Phantom Chestplate",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-helmet",
+          "catalog_slug": "armor-phantom-helmet",
+          "title": "Phantom Helmet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twig-of-dark-oak",
+          "catalog_slug": "talisman-twig-of-dark-oak",
+          "title": "Twig of Dark Oak",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:the-missing-note-blocks",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+      "all": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Phantom Chestplate, Phantom Helmet, Phantom Boots and Phantom Pants, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-chestplate",
+          "catalog_slug": "armor-phantom-chestplate",
+          "title": "Phantom Chestplate",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-helmet",
+          "catalog_slug": "armor-phantom-helmet",
+          "title": "Phantom Helmet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twig-of-dark-oak",
+          "catalog_slug": "talisman-twig-of-dark-oak",
+          "title": "Twig of Dark Oak",
+          "subtitle": ""
+        }
+      ],
+      "each": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twig-of-dark-oak",
+          "catalog_slug": "talisman-twig-of-dark-oak",
+          "title": "Twig of Dark Oak",
+          "subtitle": ""
+        }
+      ],
+      "lead": "The Illager High Council shut down the portal to the Sift and took away two of the note blocks that power it. Without them, the machine can't play the right keys to unlock the portal, and the Echo Golem will be stuck in this dimension forever.\n\nFind the Cartographer in Brave Haven. They may have some ideas about where the illagers are taking the two note blocks.",
+      "name": "The Missing Note Blocks",
+      "slug": "the-missing-note-blocks",
+      "after": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+          "title": "Wading Rainy Plains",
+          "subtitle": "Core Quest 9 of 15, in Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-trembling-golem",
+          "title": "The Trembling Golem",
+          "subtitle": "Side Quest, in Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sneezing-golem",
+          "title": "The Sneezing Golem",
+          "subtitle": "Side Quest, in Honeycomb Fields"
+        }
+      ],
+      "first": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Phantom Chestplate, Phantom Helmet, Phantom Boots and Phantom Pants, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-chestplate",
+          "catalog_slug": "armor-phantom-chestplate",
+          "title": "Phantom Chestplate",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-helmet",
+          "catalog_slug": "armor-phantom-helmet",
+          "title": "Phantom Helmet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants",
+          "subtitle": ""
+        }
+      ],
+      "giver": "",
+      "order": 8,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark",
+          "subtitle": "Core Quest 7 of 15, given by the Forager, in Howling Woods"
+        }
+      ],
+      "bosses": [],
+      "points": "",
+      "repeat": "No",
+      "unlocks": "New Quests, New Area and Brave Haven Content.",
+      "areaText": "",
+      "completed": "After tracking down the Blacksmith in Howling Woods and reaching the Woodcutter's Outpost, the Blacksmith offered to help sharpen your weapons and strengthen your steel.\n\nNow you may stand a chance against the Illager High Council as you continue your search for the two missing note blocks.",
+      "giverNote": "The quest giver stands in The Deep Dark.",
+      "mapRegion": "",
+      "typeLabel": "Core Quest",
+      "objectives": [
+        {
+          "title": "Return to Brave Haven",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the Cartographer",
+          "subtitle": ""
+        },
+        {
+          "title": "Catch up with the Blacksmith",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Blacksmith",
+          "subtitle": ""
+        },
+        {
+          "title": "Recover the stolen axes",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to the Blacksmith",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Blacksmith",
+          "subtitle": ""
+        },
+        {
+          "title": "Give the axes to the woodcutters",
+          "subtitle": ""
+        },
+        {
+          "title": "Defend the woodcutters",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Blacksmith",
+          "subtitle": ""
+        },
+        {
+          "title": "Lead the Blacksmith to Woodcutter's Outpost",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Blacksmith",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to Brave Haven",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the Blacksmith's stall",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Blacksmith",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [],
+      "nObjectives": "15",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "After tracking down the Blacksmith in Howling Woods and reaching the Woodcutter's Outpost, the Blacksmith offered to help sharpen your weapons and strengthen your steel.\n\nNow you may stand a chance against the Illager High Council as you continue your search for the two missing note blocks."
+    },
+    "objectives": [
+      {
+        "title": "Return to Brave Haven",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the Cartographer",
+        "subtitle": ""
+      },
+      {
+        "title": "Catch up with the Blacksmith",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Blacksmith",
+        "subtitle": ""
+      },
+      {
+        "title": "Recover the stolen axes",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to the Blacksmith",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Blacksmith",
+        "subtitle": ""
+      },
+      {
+        "title": "Give the axes to the woodcutters",
+        "subtitle": ""
+      },
+      {
+        "title": "Defend the woodcutters",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Blacksmith",
+        "subtitle": ""
+      },
+      {
+        "title": "Lead the Blacksmith to Woodcutter's Outpost",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Blacksmith",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to Brave Haven",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the Blacksmith's stall",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Blacksmith",
+        "subtitle": ""
+      }
+    ],
+    "completion": "After tracking down the Blacksmith in Howling Woods and reaching the Woodcutter's Outpost, the Blacksmith offered to help sharpen your weapons and strengthen your steel.\n\nNow you may stand a chance against the Illager High Council as you continue your search for the two missing note blocks.",
+    "unlocks": "New Quests, New Area and Brave Haven Content.",
+    "follow_up_quests": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "title": "Wading Rainy Plains",
+        "subtitle": "Core Quest 9 of 15, in Brave Haven",
+        "quest_key": "quests:wading-rainy-plains"
+      },
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-trembling-golem",
+        "title": "The Trembling Golem",
+        "subtitle": "Side Quest, in Howling Woods",
+        "quest_key": "quests:the-trembling-golem"
+      },
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sneezing-golem",
+        "title": "The Sneezing Golem",
+        "subtitle": "Side Quest, in Honeycomb Fields",
+        "quest_key": "quests:the-sneezing-golem"
+      }
+    ],
+    "order": 8,
+    "bosses": [],
+    "map_region": null,
+    "map_points": null,
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 6,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "supplemental_evidence": {
+      "key": "the-missing-note-blocks",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-missing-note-blocks",
+      "content_sha256": "4406008af25416e6dfbf70b0dd20e11ae78202c27be947a8c2570554b755ecf1",
+      "name": "The Missing Note Blocks",
+      "recommended_level": 6,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Howling Woods",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+        "catalog_slug": "location-howling-woods"
+      },
+      "prerequisites": [
+        {
+          "name": "Down into the Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/down-into-the-deep-dark"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Return to Brave Haven",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Find the Cartographer",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Catch up with the Blacksmith",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Speak to the Blacksmith",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Return to the Blacksmith",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Speak to the Blacksmith",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Defend the woodcutters",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 8,
+          "text": "Speak to the Blacksmith",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Speak to the Blacksmith",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 10,
+          "text": "Return to Brave Haven",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 11,
+          "text": "Find the Blacksmith's stall",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 12,
+          "text": "Speak to the Blacksmith",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "Objective spots of The Missing Note Blocks with a fixed position in the game data (1). Each opens on the interactive map.",
+        "links": [
+          {
+            "name": "The Missing Note Blocks",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA04.E02"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "0cd533bccf5780975160e2783fecbfddf45ff7fef1e9c3e17fec1a789f737dd4",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "content_sha256": "4406008af25416e6dfbf70b0dd20e11ae78202c27be947a8c2570554b755ecf1",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:down-into-the-deep-dark"
+    ],
+    "follow_up_keys": [
+      "quests:the-sneezing-golem",
+      "quests:the-trembling-golem",
+      "quests:wading-rainy-plains"
+    ],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      },
+      {
+        "source_key": "quests:the-lost-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "name": "The Lost Merchant",
+        "type": "Core Quest",
+        "giver": "Farmer",
+        "area": "Honeycomb Fields",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [
+          "quests:the-silence-in-little-howl"
+        ]
+      },
+      {
+        "source_key": "quests:the-silence-in-little-howl",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "name": "The Silence in Little Howl",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-lost-merchant"
+        ],
+        "follow_up_keys": [
+          "quests:training-with-the-enchantsmith"
+        ]
+      },
+      {
+        "source_key": "quests:training-with-the-enchantsmith",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "name": "Training with the Enchantsmith",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-silence-in-little-howl"
+        ],
+        "follow_up_keys": [
+          "quests:corruption-in-the-woods",
+          "quests:part-of-the-pack"
+        ]
+      },
+      {
+        "source_key": "quests:corruption-in-the-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "name": "Corruption in the Woods",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:training-with-the-enchantsmith"
+        ],
+        "follow_up_keys": [
+          "quests:down-into-the-deep-dark",
+          "quests:the-clerics-apprentice",
+          "quests:the-witch-revived"
+        ]
+      },
+      {
+        "source_key": "quests:down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "name": "Down into the Deep Dark",
+        "type": "Core Quest",
+        "giver": "Forager",
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:corruption-in-the-woods"
+        ],
+        "follow_up_keys": [
+          "quests:the-missing-note-blocks",
+          "quests:the-twisted-warden-revived"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:down-into-the-deep-dark"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": "The quest giver stands in The Deep Dark.",
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:the-missing-note-blocks",
+        "field": "objective_count",
+        "wikily": 15,
+        "metabot": 12,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      },
+      {
+        "quest_key": "quests:the-missing-note-blocks",
+        "field": "location_role",
+        "wikily": [],
+        "metabot": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+      }
+    ]
+  }
+]

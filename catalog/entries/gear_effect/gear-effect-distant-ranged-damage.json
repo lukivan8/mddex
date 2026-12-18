@@ -1,0 +1,222 @@
+{
+  "slug": "gear-effect-distant-ranged-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Sniper",
+  "image": "images/5fb35b56a461c6a78dd922d7b3384131520d0bc60ba1f60fb7e3d270a890a221.png",
+  "source_url": "https://www.dungeons.tools/2/effects/sniper",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/sniper\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/sniper\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/sniper | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Ranged attacks deal 25% more damage from far away.",
+  "applicable_categories": [
+    "ranged_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sniper",
+    "name": "Sniper",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Ranged attacks deal 25% more damage from far away.",
+    "category": "offensive",
+    "gear": [
+      "ranged"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Ranged attacks deal 25% more damage from far away."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Ranged attacks deal 50% more damage from far away."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Ranged attacks deal 75% more damage from far away."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Ranged attacks deal 100% more damage from far away."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Creaking's Reach",
+        "href": "https://www.dungeons.tools/2/weapons/creakings-reach",
+        "kind": "ranged",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "ranged_weapon-creaking-s-reach"
+      },
+      {
+        "name": "Packleader Muzzle",
+        "href": "https://www.dungeons.tools/2/armor/packleader-muzzle",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-packleader-muzzle"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:sniper",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sniper",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Sniper is an attack gear effect (Tiers I, II, III).",
+      "name": "Sniper",
+      "slug": "sniper",
+      "links": {
+        "$shared": "wikily.links.75a3f57f"
+      },
+      "tiers": [
+        {
+          "title": "Sniper I",
+          "subtitle": "Ranged attacks deal 25% more damage from far away."
+        },
+        {
+          "title": "Sniper II",
+          "subtitle": "Ranged attacks deal 50% more damage from far away."
+        },
+        {
+          "title": "Sniper III",
+          "subtitle": "Ranged attacks deal 75% more damage from far away."
+        }
+      ],
+      "where": "Can roll on 10 ranged weapons (Shortbow, Longbow, Powerbow, Rapid Crossbow and Greatbow and their Unique versions) and 5 artifacts (Firework Arrow, Flaming Quiver, Venomous Quiver, Freezing Quiver and Conductive Quiver).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/creakings-reach",
+          "catalog_slug": "ranged_weapon-creaking-s-reach",
+          "title": "Creaking's Reach",
+          "subtitle": "Ranged attacks deal 100% more damage from far away."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-muzzle",
+          "catalog_slug": "armor-packleader-muzzle",
+          "title": "Packleader Muzzle",
+          "subtitle": "Ranged attacks deal 100% more damage from far away."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Ranged attacks deal 25% more damage from far away.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Ranged attacks deal 25% more damage from far away."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/5fb35b56a461c6a78dd922d7b3384131520d0bc60ba1f60fb7e3d270a890a221.png",
+    "carriers.0.icon": "images/e7cda1fede4306b0922a77b4193d7afa8b42269668b144654cd298e269bc769a.png",
+    "carriers.1.icon": "images/1d7de6dde9c2ef121858e8304e9593fc972f9fc4bc50360cafb4b91977746d04.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:sniper",
+    "source_url": "https://www.dungeons.tools/2/effects/sniper",
+    "content_sha256": "4f934fac04aeb94aaaf2246ca4fb79a98c3bd63f676ddf321fa7b7f36c8e74c8",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Distant ranged damage"
+    ],
+    "prior_descriptions": [
+      "Ranged attacks deal X% more damage from far away."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:sniper",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sniper",
+        "content_sha256": "c1aefc7290ee031a90b25adec827ed8bc424a7f5f2be6507054419b99574dae3",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

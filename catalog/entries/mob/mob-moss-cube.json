@@ -1,0 +1,262 @@
+{
+  "slug": "mob-moss-cube",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Moss Cube",
+  "image": "images/687ea4a9d8299c26717fd4fd9463edf025457a5dfbf6165e42f2a6ed71b0cf66.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/moss-cube",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/moss-cube\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "moss-cube",
+    "name": "Moss Cube",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": {
+      "name": "Mosstrosity",
+      "href": "https://www.dungeons.tools/2/enemies/mosstrosity",
+      "catalog_slug": "mob-mosstrosity"
+    },
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 22,
+    "speed": 430,
+    "poise": 50,
+    "souls": 0,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 7,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 0.65
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:moss-cube",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Lightning damage. Takes only x0.65 Poison damage. Appears in 1 area.",
+      "name": "Moss Cube",
+      "slug": "moss-cube",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Lightning",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Poison",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+          "catalog_slug": "status-poisoned",
+          "title": "Poisoned",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lush-caves",
+          "title": "Lush Caves",
+          "subtitle": "Reached from Howling Woods."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+          "catalog_slug": "mob-mosstrosity",
+          "title": "Mosstrosity",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Lightning x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Poison x0.65",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Lightning damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Poison damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lush-caves",
+          "title": "Lush Caves",
+          "subtitle": "Reached from Howling Woods."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/687ea4a9d8299c26717fd4fd9463edf025457a5dfbf6165e42f2a6ed71b0cf66.png",
+    "render": "images/1b44fd2321f6285b405898606cb31003dc3de96c007daef9491e8ed471b3d51d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:moss-cube",
+    "source_url": "https://www.dungeons.tools/2/enemies/moss-cube",
+    "content_sha256": "e94afe5c00aea03c253d39e263a9fd070673ea01377696a5cc21852bbbf9fea0",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:moss-cube",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube",
+        "content_sha256": "35414790fbb99b23d66f00ba3f6a4bfaa59854af8f7823c832a95fc6338e6d00",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

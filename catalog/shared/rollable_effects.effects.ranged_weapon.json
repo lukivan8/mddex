@@ -1,0 +1,44 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/impact",
+    "catalog_slug": "gear-effect-ranged-damage",
+    "title": "Impact",
+    "name": "Impact"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit",
+    "catalog_slug": "gear-effect-critical-chance",
+    "title": "Critical Hit",
+    "name": "Critical Hit"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-edge",
+    "catalog_slug": "gear-effect-critical-damage",
+    "title": "Critical Edge",
+    "name": "Critical Edge"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/knockback",
+    "catalog_slug": "gear-effect-knockback",
+    "title": "Knockback",
+    "name": "Knockback"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/persistence",
+    "catalog_slug": "gear-effect-missing-health-damage",
+    "title": "Persistence",
+    "name": "Persistence"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/looter",
+    "catalog_slug": "gear_effect-looter",
+    "title": "Looter",
+    "name": "Looter"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/raider",
+    "catalog_slug": "gear-effect-higher-rarity-loot-chance",
+    "title": "Raider",
+    "name": "Raider"
+  }
+]

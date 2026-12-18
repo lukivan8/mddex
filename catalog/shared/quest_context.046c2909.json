@@ -1,0 +1,657 @@
+[
+  {
+    "source_key": "quests:the-silence-in-little-howl",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+    "name": "The Silence in Little Howl",
+    "type": "Core Quest",
+    "giver": null,
+    "giver_note": null,
+    "area": "Brave Haven",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "title": "The Lost Merchant",
+        "subtitle": "Core Quest 3 of 15, given by the Farmer, in Honeycomb Fields",
+        "quest_key": "quests:the-lost-merchant"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+        "catalog_slug": "location-brave-haven",
+        "title": "Brave Haven",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe",
+          "subtitle": "Rare"
+        }
+      ],
+      "repeat_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+          "catalog_slug": "talisman-bone-of-tastiness",
+          "title": "Tasty Bone",
+          "subtitle": ""
+        }
+      ],
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe",
+          "subtitle": "Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+          "catalog_slug": "talisman-bone-of-tastiness",
+          "title": "Tasty Bone",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:the-silence-in-little-howl",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe",
+          "subtitle": "Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+          "catalog_slug": "talisman-bone-of-tastiness",
+          "title": "Tasty Bone",
+          "subtitle": ""
+        }
+      ],
+      "each": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+          "catalog_slug": "talisman-bone-of-tastiness",
+          "title": "Tasty Bone",
+          "subtitle": ""
+        }
+      ],
+      "lead": "The Illager High Council is hiding something important in Howling Woods. It may be connected to the rifts and how they have obtained their dangerous new soul magic.\n\nThe villagers of Little Howl may know more, but nobody has heard a hrrm from Little Howl in a little while.",
+      "name": "The Silence in Little Howl",
+      "slug": "the-silence-in-little-howl",
+      "after": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+          "title": "Training with the Enchantsmith",
+          "subtitle": "Core Quest 5 of 15, in Howling Woods"
+        }
+      ],
+      "first": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe",
+          "subtitle": "Rare"
+        }
+      ],
+      "giver": "",
+      "order": 4,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+          "title": "The Lost Merchant",
+          "subtitle": "Core Quest 3 of 15, given by the Farmer, in Honeycomb Fields"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "label": "The Silence in Little Howl",
+            "points": "481,4351",
+            "category": "Core Quests",
+            "description": "Core Quest in Brave Haven."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "New Quests and New Area.",
+      "areaText": "Brave Haven",
+      "completed": "After chasing the illagers out of Little Howl Hamlet, you found yourselves once again in the new dimension where you got to witness the enigmatic Singer creating a soul block.\n\nBack in Little Howl, the Village Cleric thanked you for liberating them and confirmed the rumors that the Illager High Council are searching for something in the Deep Dark caves. The Enchantsmith should know more...",
+      "giverNote": "",
+      "mapRegion": "overworld",
+      "typeLabel": "Core Quest",
+      "objectives": [
+        {
+          "title": "Return to the bridge",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Farmer",
+          "subtitle": ""
+        },
+        {
+          "title": "Replace the broken lever",
+          "subtitle": ""
+        },
+        {
+          "title": "Reach Little Howl Hamlet",
+          "subtitle": ""
+        },
+        {
+          "title": "Open the gate",
+          "subtitle": ""
+        },
+        {
+          "title": "Investigate Little Howl",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the reinforcements",
+          "subtitle": ""
+        },
+        {
+          "title": "Enter the rift",
+          "subtitle": ""
+        },
+        {
+          "title": "Pursue the illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Pet the strange creature",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the rabid sifters",
+          "subtitle": ""
+        },
+        {
+          "title": "Find a way home",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the rabid sifters",
+          "subtitle": ""
+        },
+        {
+          "title": "Check on the creature",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to the Overworld",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Cleric",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "nObjectives": "17",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "After chasing the illagers out of Little Howl Hamlet, you found yourselves once again in the new dimension where you got to witness the enigmatic Singer creating a soul block.\n\nBack in Little Howl, the Village Cleric thanked you for liberating them and confirmed the rumors that the Illager High Council are searching for something in the Deep Dark caves. The Enchantsmith should know more..."
+    },
+    "objectives": [
+      {
+        "title": "Return to the bridge",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Farmer",
+        "subtitle": ""
+      },
+      {
+        "title": "Replace the broken lever",
+        "subtitle": ""
+      },
+      {
+        "title": "Reach Little Howl Hamlet",
+        "subtitle": ""
+      },
+      {
+        "title": "Open the gate",
+        "subtitle": ""
+      },
+      {
+        "title": "Investigate Little Howl",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the reinforcements",
+        "subtitle": ""
+      },
+      {
+        "title": "Enter the rift",
+        "subtitle": ""
+      },
+      {
+        "title": "Pursue the illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Pet the strange creature",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the rabid sifters",
+        "subtitle": ""
+      },
+      {
+        "title": "Find a way home",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the rabid sifters",
+        "subtitle": ""
+      },
+      {
+        "title": "Check on the creature",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to the Overworld",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Cleric",
+        "subtitle": ""
+      }
+    ],
+    "completion": "After chasing the illagers out of Little Howl Hamlet, you found yourselves once again in the new dimension where you got to witness the enigmatic Singer creating a soul block.\n\nBack in Little Howl, the Village Cleric thanked you for liberating them and confirmed the rumors that the Illager High Council are searching for something in the Deep Dark caves. The Enchantsmith should know more...",
+    "unlocks": "New Quests and New Area.",
+    "follow_up_quests": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "title": "Training with the Enchantsmith",
+        "subtitle": "Core Quest 5 of 15, in Howling Woods",
+        "quest_key": "quests:training-with-the-enchantsmith"
+      }
+    ],
+    "order": 4,
+    "bosses": [],
+    "map_region": "overworld",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+          "label": "The Silence in Little Howl",
+          "points": "481,4351",
+          "category": "Core Quests",
+          "description": "Core Quest in Brave Haven."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 6,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "supplemental_evidence": {
+      "key": "the-silence-in-little-howl",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+      "content_sha256": "8470722dae20feb2da5838718ee92fcebf58b3e2883257e07ecccf493a380f0f",
+      "name": "The Silence in Little Howl",
+      "recommended_level": 6,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Howling Woods",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+        "catalog_slug": "location-howling-woods"
+      },
+      "prerequisites": [
+        {
+          "name": "The Lost Merchant",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-lost-merchant"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Return to the bridge",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Speak to the Farmer",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Replace the broken lever",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Reach Little Howl Hamlet",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Open the gate",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Investigate Little Howl",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Defeat the illagers",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 8,
+          "text": "Defeat the reinforcements",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Enter the rift",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 10,
+          "text": "Pursue the illagers",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 11,
+          "text": "Pet the strange creature",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 12,
+          "text": "Pet the strange creature",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 13,
+          "text": "Defeat the rabid sifters",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 14,
+          "text": "Find a way home",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 15,
+          "text": "Defeat the rabid sifters",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 16,
+          "text": "Check on the creature",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 17,
+          "text": "Check on the creature",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 18,
+          "text": "Return to the Overworld",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 19,
+          "text": "Return to the Overworld",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 20,
+          "text": "Speak to the Cleric",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "Objective spots of The Silence in Little Howl with a fixed position in the game data (2). Each opens on the interactive map.",
+        "links": [
+          {
+            "name": "The Silence in Little Howl",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA02.K01"
+          },
+          {
+            "name": "The Silence in Little Howl",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA02.MT02"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "69afd9c24dc9a5fe8b7f358c1d0c2042a5d17125a205075883ae6b503db15b0e",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "content_sha256": "8470722dae20feb2da5838718ee92fcebf58b3e2883257e07ecccf493a380f0f",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:the-lost-merchant"
+    ],
+    "follow_up_keys": [
+      "quests:training-with-the-enchantsmith"
+    ],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      },
+      {
+        "source_key": "quests:the-lost-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "name": "The Lost Merchant",
+        "type": "Core Quest",
+        "giver": "Farmer",
+        "area": "Honeycomb Fields",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [
+          "quests:the-silence-in-little-howl"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:the-lost-merchant"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:the-silence-in-little-howl",
+        "field": "objective_count",
+        "wikily": 17,
+        "metabot": 20,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      },
+      {
+        "quest_key": "quests:the-silence-in-little-howl",
+        "field": "location_role",
+        "wikily": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "metabot": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+      }
+    ]
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "slug": "gear-effect-melee-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Sharpness",
+  "image": "images/e2bce16fd06591f8dac90879aaa1c64231f3814ef4a712407296ff5389181143.png",
+  "source_url": "https://www.dungeons.tools/2/effects/sharpness",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/sharpness\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpness\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpness | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Melee attacks deal 10% more damage.",
+  "applicable_categories": [
+    "melee_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sharpness",
+    "name": "Sharpness",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Melee attacks deal 10% more damage.",
+    "category": "offensive",
+    "gear": [
+      "melee"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Melee attacks deal 10% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Melee attacks deal 20% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Melee attacks deal 30% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Melee attacks deal 30% more damage."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Melee attacks deal 10% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Melee attacks deal 20% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Melee attacks deal 35% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Fist of Iron",
+        "href": "https://www.dungeons.tools/2/artifacts/fist-of-iron",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "talisman-fist-of-iron"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:sharpness",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpness",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Sharpness is an attack gear effect (Tiers I, II, III).",
+      "name": "Sharpness",
+      "slug": "sharpness",
+      "links": [],
+      "tiers": [
+        {
+          "title": "Sharpness I",
+          "subtitle": "Melee attacks deal 10% more damage."
+        },
+        {
+          "title": "Sharpness II",
+          "subtitle": "Melee attacks deal 20% more damage."
+        },
+        {
+          "title": "Sharpness III",
+          "subtitle": "Melee attacks deal 30% more damage."
+        }
+      ],
+      "where": "Can roll on every melee weapon.",
+      "uniques": [],
+      "category": "Attack",
+      "listLine": "Melee attacks deal 10% more damage.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron level I",
+          "subtitle": "Melee attacks deal 10% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron level II",
+          "subtitle": "Melee attacks deal 20% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/fist-of-iron",
+          "catalog_slug": "talisman-fist-of-iron",
+          "title": "Fist of Iron level III",
+          "subtitle": "Melee attacks deal 35% more damage."
+        }
+      ],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Melee attacks deal 10% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/e2bce16fd06591f8dac90879aaa1c64231f3814ef4a712407296ff5389181143.png",
+    "carriers.0.icon": "images/b6f9673e800cfb87075b0f9bf10008cba144ff4aaa0502c79f74c5c3936a41c5.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:sharpness",
+    "source_url": "https://www.dungeons.tools/2/effects/sharpness",
+    "content_sha256": "e8da2097e951045a30294ca0d7765580d3bc6b2493ec2170f0f7dfd765b290ca",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Melee damage"
+    ],
+    "prior_descriptions": [
+      "Melee attacks deal X% more damage."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:sharpness",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpness",
+        "content_sha256": "d8e37d2028fd9abc53dc7ee07b35dcb29b25c4895b8dacdfa41b7edd3d2e71d7",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

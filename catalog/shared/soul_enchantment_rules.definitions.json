@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Burning",
+    "conditions": "Any threat level. Not on 3 of 32 mobs",
+    "minimum_threat": null,
+    "text": "Its melee and ranged attacks also release a Fire blast in front of it that sets the target burning. Deals x1.5 Fire damage. Takes x0.5 Fire damage. Takes x2 Frost damage."
+  },
+  {
+    "name": "Freezing",
+    "conditions": "Any threat level. Not on 4 of 32 mobs",
+    "minimum_threat": null,
+    "text": "Its melee and ranged attacks also release a Frost blast in front of it that applies Frozen. Deals x1.5 Frost damage. Takes x0.5 Frost damage. Takes x2 Fire damage."
+  },
+  {
+    "name": "Zapping",
+    "conditions": "Any threat level. Not on 3 of 32 mobs",
+    "minimum_threat": null,
+    "text": "Its melee and ranged attacks also release a Lightning blast in front of it that applies Zapped. Deals x1.5 Lightning damage. Takes x0.5 Lightning damage. Takes x2 Poison damage."
+  },
+  {
+    "name": "Toxic",
+    "conditions": "Any threat level. Not on 3 of 32 mobs",
+    "minimum_threat": null,
+    "text": "Its melee and ranged attacks also release a Poison blast in front of it that poisons the target. Deals x1.5 Poison damage. Takes x0.5 Poison damage. Takes x2 Lightning damage."
+  },
+  {
+    "name": "Slasher",
+    "conditions": "From threat level 3. Not on 9 of 32 mobs",
+    "minimum_threat": 3,
+    "text": "Its melee attacks also hit everything around it with Melee damage, with a small stagger and knockback. Deals x1.25 Melee damage. Takes x0.5 Melee damage. Takes x2 Ranged damage."
+  },
+  {
+    "name": "Sniper",
+    "conditions": "From threat level 3. Not on 25 of 32 mobs",
+    "minimum_threat": 3,
+    "text": "Deals x1.25 Ranged damage. Takes x0.5 Ranged damage. 33% chance to deflect projectiles. Takes x2 Melee damage."
+  },
+  {
+    "name": "Swiftness",
+    "conditions": "From threat level 3. Not on Soul Corrupted Witch",
+    "minimum_threat": 3,
+    "text": "When it is hit, it gains Hurrying. Movement speed x1.2. Melee attack speed x1.1. Ranged attack speed x1.1. Poise x0.75."
+  },
+  {
+    "name": "Persistence",
+    "conditions": "From threat level 3. Not on Soul Corrupted Witch",
+    "minimum_threat": 3,
+    "text": "Max health x1.2. Poise x1.5. Takes x0.5 knockback. Takes x2 TNT damage."
+  },
+  {
+    "name": "Orb Caster",
+    "conditions": "From threat level 5. Not on Soul Corrupted Witch",
+    "minimum_threat": 5,
+    "text": "Charges for 3 s, then fires a soul orb that explodes. Takes x1.5 Elemental damage."
+  },
+  {
+    "name": "Life Leech",
+    "conditions": "From threat level 5. Not on Soul Corrupted Witch",
+    "minimum_threat": 5,
+    "text": "Leeches one player within range every 1 s."
+  },
+  {
+    "name": "Soul Wave",
+    "conditions": "From threat level 5",
+    "minimum_threat": 5,
+    "text": "Sends out a soul wave every 2 s while alive; it can be jumped over or rolled through. Negative status effects on it last x2 as long."
+  },
+  {
+    "name": "Bubble Shield",
+    "conditions": "From threat level 5. Not on Soul Corrupted Witch",
+    "minimum_threat": 5,
+    "text": "Surrounds itself with a bubble shield. Takes x2 Soul damage."
+  }
+]

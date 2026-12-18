@@ -1,0 +1,42 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/evasion",
+    "catalog_slug": "gear-effect-melee-evasion-chance",
+    "title": "Evasion"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/deflection",
+    "catalog_slug": "gear-effect-projectile-deflection-chance",
+    "title": "Deflection"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prowler",
+    "catalog_slug": "gear_effect-prowler",
+    "title": "Prowler"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin",
+    "catalog_slug": "gear_effect-assassin",
+    "title": "Assassin"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+    "catalog_slug": "gear-effect-additional-emerald-chance",
+    "title": "Prospector"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/acrobat",
+    "catalog_slug": "gear_effect-acrobat",
+    "title": "Acrobat"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/stealth",
+    "catalog_slug": "gear-effect-shadowcloaking-duration",
+    "title": "Stealth"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+    "catalog_slug": "gear_effect-luck",
+    "title": "Luck"
+  }
+]

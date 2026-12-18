@@ -1,0 +1,98 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+    "catalog_slug": "mob-copper-monstrosity",
+    "title": "Copper Monstrosity",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/dartback",
+    "catalog_slug": "mob-dartback",
+    "title": "Dartback",
+    "subtitle": "Mob"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/enderman",
+    "catalog_slug": "mob-enderman",
+    "title": "Enderman",
+    "subtitle": "Mob"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+    "catalog_slug": "mob-monarch",
+    "title": "Monarch",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch-echo",
+    "catalog_slug": "mob-monarch-echo",
+    "title": "Monarch Echo",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+    "catalog_slug": "mob-monstrous-opus",
+    "title": "Monstrous Opus",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+    "catalog_slug": "mob-mosstrosity",
+    "title": "Mosstrosity",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+    "catalog_slug": "mob-redstone-monstrosity",
+    "title": "Redstone Monstrosity",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+    "catalog_slug": "mob-sculk-monstrosity",
+    "title": "Sculk Monstrosity",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-dartback",
+    "catalog_slug": "mob-soul-corrupted-dartback",
+    "title": "Soul Corrupted Dartback",
+    "subtitle": "Soul Corrupted"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-enderman",
+    "catalog_slug": "mob-soul-corrupted-enderman",
+    "title": "Soul Corrupted Enderman",
+    "subtitle": "Soul Corrupted"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+    "catalog_slug": "mob-soul-corrupted-witch",
+    "title": "Soul Corrupted Witch",
+    "subtitle": "Soul Corrupted"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+    "catalog_slug": "mob-the-prime-enchanter",
+    "title": "The Prime Enchanter",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+    "catalog_slug": "mob-the-supreme-evoker",
+    "title": "The Supreme Evoker",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+    "catalog_slug": "mob-twisted-warden",
+    "title": "Twisted Warden",
+    "subtitle": "Boss"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+    "catalog_slug": "mob-warden",
+    "title": "Warden",
+    "subtitle": "Mob"
+  }
+]

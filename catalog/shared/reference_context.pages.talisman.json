@@ -1,0 +1,508 @@
+[
+  {
+    "kind": "companions",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+    "title": "Companions",
+    "text": "Companions\nMobsCompanions\n5 companions and the talisman that summons each one, plus the Blub Pet.\nCompanions\nIron Golem\nSummoned by the Golem Kit talisman.\n\nLlama\nSummoned by the Wonderful Wheat talisman.\n\nWolf\nSummoned by the Tasty Bone talisman.\n\nWobble\nSummoned by the Wobblestone talisman.\n\nPrickle\nSummoned by the Prickle's Mark talisman.\n\nPets\nBlub Pet\nTraveling far from its home, this lost blub will eagerly follow you wherever you go. Unlocked with the Deluxe Edition.",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Iron Golem",
+        "text": "Summoned by the Golem Kit talisman.",
+        "links": [
+          {
+            "name": "Golem Kit",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/golem-kit",
+            "catalog_slug": "talisman-golem-kit"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Llama",
+        "text": "Summoned by the Wonderful Wheat talisman.",
+        "links": [
+          {
+            "name": "Wonderful Wheat",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+            "catalog_slug": "talisman-wonderful-wheat"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Wolf",
+        "text": "Summoned by the Tasty Bone talisman.",
+        "links": [
+          {
+            "name": "Tasty Bone",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+            "catalog_slug": "talisman-bone-of-tastiness"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Wobble",
+        "text": "Summoned by the Wobblestone talisman.",
+        "links": [
+          {
+            "name": "Wobblestone",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wobblestone",
+            "catalog_slug": "talisman-wobblestone"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Prickle",
+        "text": "Summoned by the Prickle's Mark talisman.",
+        "links": [
+          {
+            "name": "Prickle's Mark",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/prickles-mark",
+            "catalog_slug": "talisman-prickle-s-mark"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      },
+      {
+        "name": "Blub Pet",
+        "text": "Traveling far from its home, this lost blub will eagerly follow you wherever you go. Unlocked with the Deluxe Edition.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs"
+      },
+      {
+        "name": "Golem Kit",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/golem-kit",
+        "catalog_slug": "talisman-golem-kit"
+      },
+      {
+        "name": "Wonderful Wheat",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+        "catalog_slug": "talisman-wonderful-wheat"
+      },
+      {
+        "name": "Tasty Bone",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+        "catalog_slug": "talisman-bone-of-tastiness"
+      },
+      {
+        "name": "Wobblestone",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wobblestone",
+        "catalog_slug": "talisman-wobblestone"
+      },
+      {
+        "name": "Prickle's Mark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/prickles-mark",
+        "catalog_slug": "talisman-prickle-s-mark"
+      },
+      {
+        "name": "Talismans",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "secret-talismans",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans",
+    "title": "Secret Talismans",
+    "text": "Secret Talismans\nAdventureSecret Talismans\n8 talismans form the Secret Talismans collection; each comes from its own talisman chest. Collecting all of them shows \"You have collected all the secret Talismans!\" and \"A secret door has opened in the world.\".\nThe collection\nLucky Clover\nA talisman chest in Frozen Highlands\n\nGlowstone Flask\nA talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run)\n\nSoul Chip\nA talisman chest in one of the rooms the Ravines dungeon levels can be built from (not in every run)\n\nEmerald of Good Fortune\nA talisman chest in Lullaby Hills\n\nOcelot's Paw\nA talisman chest in one of the rooms the rift levels of The Sift can be built from (not in every run)\n\nThrifty Pendant\nA talisman chest in Rainy Plains\n\nMedallion of Momentum\nA talisman chest in Humbler Huskland\n\nAmethyst Lens\nA talisman chest in Howling Woods\n\nThe secret door\nThe door is a pair of barred gates in Howling Woods, marked on the map.",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Lucky Clover",
+        "text": "A talisman chest in Frozen Highlands",
+        "links": [
+          {
+            "name": "Lucky Clover",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/lucky-clover",
+            "catalog_slug": "talisman-lucky-clover"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Glowstone Flask",
+        "text": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run)",
+        "links": [
+          {
+            "name": "Glowstone Flask",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+            "catalog_slug": "talisman-glowstone-flask"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Soul Chip",
+        "text": "A talisman chest in one of the rooms the Ravines dungeon levels can be built from (not in every run)",
+        "links": [
+          {
+            "name": "Soul Chip",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/soul-chip",
+            "catalog_slug": "talisman-soul-chip"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Emerald of Good Fortune",
+        "text": "A talisman chest in Lullaby Hills",
+        "links": [
+          {
+            "name": "Emerald of Good Fortune",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/emerald-of-good-fortune",
+            "catalog_slug": "talisman-emerald-of-good-fortune"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Ocelot's Paw",
+        "text": "A talisman chest in one of the rooms the rift levels of The Sift can be built from (not in every run)",
+        "links": [
+          {
+            "name": "Ocelot's Paw",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/ocelots-paw",
+            "catalog_slug": "talisman-ocelot-s-paw"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Thrifty Pendant",
+        "text": "A talisman chest in Rainy Plains",
+        "links": [
+          {
+            "name": "Thrifty Pendant",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+            "catalog_slug": "talisman-thrifty-pendant"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Medallion of Momentum",
+        "text": "A talisman chest in Humbler Huskland",
+        "links": [
+          {
+            "name": "Medallion of Momentum",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/medallion-of-momentum",
+            "catalog_slug": "talisman-medallion-of-momentum"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      },
+      {
+        "name": "Amethyst Lens",
+        "text": "A talisman chest in Howling Woods",
+        "links": [
+          {
+            "name": "Amethyst Lens",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+            "catalog_slug": "talisman-amethyst-lens"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/secret-talismans"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Adventure",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      },
+      {
+        "name": "Lucky Clover",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/lucky-clover",
+        "catalog_slug": "talisman-lucky-clover"
+      },
+      {
+        "name": "Glowstone Flask",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+        "catalog_slug": "talisman-glowstone-flask"
+      },
+      {
+        "name": "Soul Chip",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/soul-chip",
+        "catalog_slug": "talisman-soul-chip"
+      },
+      {
+        "name": "Emerald of Good Fortune",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/emerald-of-good-fortune",
+        "catalog_slug": "talisman-emerald-of-good-fortune"
+      },
+      {
+        "name": "Ocelot's Paw",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/ocelots-paw",
+        "catalog_slug": "talisman-ocelot-s-paw"
+      },
+      {
+        "name": "Thrifty Pendant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+        "catalog_slug": "talisman-thrifty-pendant"
+      },
+      {
+        "name": "Medallion of Momentum",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/medallion-of-momentum",
+        "catalog_slug": "talisman-medallion-of-momentum"
+      },
+      {
+        "name": "Amethyst Lens",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+        "catalog_slug": "talisman-amethyst-lens"
+      },
+      {
+        "name": "Talismans",
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans"
+      },
+      {
+        "name": "Interactive Map",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "hero-level-and-stats",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats",
+    "title": "Hero Level and Stats",
+    "text": "Hero Level and Stats\nSystemsHero Level and Stats\nHero base stats and level gains up to level 100. In play, gear, effects, talismans and the threat level change them: the game describes a hero's power level as \"determined by the power level of your equipped items\", and threat levels change the damage heroes deal and take.\nCarry limits\nEmeralds\n9,999\nEcho Shards\n100\nSouls\n100\nBase values\nBase health\n100\nSoul capacity\n100\nRoll cooldown\n2.5 s\nHealth potion cooldown\n20 s\nCritical hit damage\nx1.5\nTNT carried\nup to 3\nThese are base values. Gear effects and talismans change them: Spiritual raises soul capacity, Acrobat shortens the roll cooldown and Potion Maker shortens the potion cooldown.\nLevels\nRule | Value |\nLevel cap | 100 |\nEnchantment Points | 1 per level, up to 99 |\nArtifact slots | 3: from the start, level 5 and level 10 |\nTalisman slots | 3, all open from the start |\nA hero gains XP by defeating mobs and completing quests. Each level up gives 1 Enchantment Point. The second artifact slot opens at level 5 and the third at level 10; all three talisman slots are open from the start. The Blacksmith upgrades items up to an Item Power based on the hero's level.",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Rule",
+              "Value"
+            ]
+          },
+          {
+            "cells": [
+              "Level cap",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "Enchantment Points",
+              "1 per level, up to 99"
+            ]
+          },
+          {
+            "cells": [
+              "Artifact slots",
+              "3: from the start, level 5 and level 10"
+            ]
+          },
+          {
+            "cells": [
+              "Talisman slots",
+              "3, all open from the start"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Inventory and salvage",
+        "href": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage"
+      },
+      {
+        "name": "Threat levels",
+        "href": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Gear effects",
+        "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "inventory-and-salvage",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage",
+    "title": "Inventory and Salvage",
+    "text": "Inventory and Salvage\nSystemsInventory and Salvage\nHow many items of each kind a hero can hold, and the rules for salvaging items into Emeralds.\nInventory space\nCategory | Items held |\nMelee weapons | 80 |\nRanged weapons | 80 |\nHelmets | 80 |\nChest armor | 80 |\nLeggings | 80 |\nBoots | 80 |\nArtifacts | 80 |\nTalismans | 80 |\nCapes | 80 |\nPets | 80 |\nEnchantment books | 200 |\nQuest items | 100 |\nEach category fills up on its own. When a category is full, the Town Merchant will not complete a purchase of that kind until some items are salvaged.\nSalvage\nSalvaging converts an unwanted item into Emeralds and frees its inventory space; the item is deleted. Multi-Salvage salvages several items at once, and Undo Salvage brings items back for an undo cost. Favourited items cannot be salvaged, and some item types cannot be salvaged at all. Enchantment Points used on an item are refunded when it is salvaged or disenchanted.\nQuest items\nQuest items have their own category of up to 100. Quest items handed out by the quests include:\nItem | Quest |\nWooden Planks | The Illagers from the Rift |\nHoneycomb: Honeycomb used to build new beehives. | The Illagers from the Rift |\nSoul Candle: A special candle that ominously glows blue. | The Creeper Candle Conspiracy |",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Category",
+              "Items held"
+            ]
+          },
+          {
+            "cells": [
+              "Melee weapons",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Ranged weapons",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Helmets",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Chest armor",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Leggings",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Boots",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Artifacts",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Talismans",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Capes",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Pets",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Enchantment books",
+              "200"
+            ]
+          },
+          {
+            "cells": [
+              "Quest items",
+              "100"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Item",
+              "Quest"
+            ]
+          },
+          {
+            "cells": [
+              "Wooden Planks",
+              "The Illagers from the Rift"
+            ]
+          },
+          {
+            "cells": [
+              "Honeycomb: Honeycomb used to build new beehives.",
+              "The Illagers from the Rift"
+            ]
+          },
+          {
+            "cells": [
+              "Soul Candle: A special candle that ominously glows blue.",
+              "The Creeper Candle Conspiracy"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+      },
+      {
+        "name": "The Creeper Candle Conspiracy",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      },
+      {
+        "name": "Rarities",
+        "href": "https://wikily.gg/minecraft-dungeons-2/rarities"
+      },
+      {
+        "name": "Hero level and stats",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      }
+    ],
+    "source_reported": true
+  }
+]

@@ -1,0 +1,589 @@
+{
+  "slug": "mob-warden",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Warden",
+  "image": "images/3e515f59b6320c0a656c47def677074e71727afe989ac58638b2090fe5085795.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/warden",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/warden\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/warden\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/warden | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "warden",
+    "name": "Warden",
+    "kind": "mob",
+    "mobKind": "miniboss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "Down into the Deep Dark",
+        "questId": "CA03",
+        "step": 2433,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "kind": "soul-storm",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": null,
+        "href": null,
+        "regions": [
+          {
+            "name": "Howling Woods",
+            "href": "https://www.dungeons.tools/2/locations/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          },
+          {
+            "name": "Humbler Huskland",
+            "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Frozen Highlands",
+            "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ]
+      }
+    ],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 760,
+    "speed": 600,
+    "poise": 750,
+    "souls": 75,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 20,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      },
+      {
+        "attack": "Area slam",
+        "damage": 25,
+        "splash": 15,
+        "element": null,
+        "cooldown": 0.5
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 7.5,
+        "splash": null,
+        "element": null,
+        "cooldown": 4
+      },
+      {
+        "attack": "Shockwave",
+        "damage": 10,
+        "splash": null,
+        "element": "soul",
+        "cooldown": 5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.15
+      },
+      {
+        "type": "Soul",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.6.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.7.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:warden",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+      "kind": "Mob",
+      "lead": "Takes x1.15 Explosion damage. Takes only x0.8 Soul damage. Appears in 8 areas.",
+      "name": "Warden",
+      "slug": "warden",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.15",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Soul",
+          "taken": "x0.8",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+          "catalog_slug": "status-burned",
+          "title": "Burned",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+          "catalog_slug": "status-frozen",
+          "title": "Frozen",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed",
+          "catalog_slug": "status-honeyed",
+          "title": "Honeyed",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+          "catalog_slug": "status-poisoned",
+          "title": "Poisoned",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects",
+          "title": "Sealed",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/slowed",
+          "catalog_slug": "status-slowed",
+          "title": "Slowed",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+          "catalog_slug": "status-soulsick",
+          "title": "Soulsick",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/weakened",
+          "catalog_slug": "status-weakened",
+          "title": "Weakened",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Zapped",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.990cd9ef"
+      },
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark",
+          "subtitle": "Core Quest"
+        }
+      ],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Soul"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Soul damage, 4 projectiles in a row."
+        },
+        {
+          "chips": [
+            "Soul",
+            "Weakened"
+          ],
+          "title": "Shockwave",
+          "subtitle": "Soul damage, applies Weakened."
+        },
+        {
+          "chips": [],
+          "title": "Teleport",
+          "subtitle": ""
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+          "catalog_slug": "armor-twisted-warden-robe",
+          "title": "Twisted Warden Vest",
+          "subtitle": "First-clear reward of Down into the Deep Dark"
+        }
+      ],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/weakened",
+          "catalog_slug": "status-weakened",
+          "title": "Weakened",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Explosion x1.15",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "title": "Frozen Highlands Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "title": "Honeycomb Fields Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "title": "Howling Woods Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "title": "Rainy Plains Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Soul x0.8",
+      "appliesText": "Weakened",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.15",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.8",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.990cd9ef"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.295ec600"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+          "catalog_slug": "armor-twisted-warden-robe",
+          "title": "Twisted Warden Vest",
+          "subtitle": "First-clear reward of Down into the Deep Dark"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.bfa6e1f9"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/3e515f59b6320c0a656c47def677074e71727afe989ac58638b2090fe5085795.png",
+    "render": "images/eaf26643222c4a690522c2e5a4ddd0148a936d10d3e02ec58e150414c83cdc3d.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.3.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.4.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.5.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.6.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.7.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:warden",
+    "source_url": "https://www.dungeons.tools/2/enemies/warden",
+    "content_sha256": "e5e3b4b1556918e6d3a50b8e607952454b6e8bb81977fa3e2f4789b56beac266",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:warden",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+        "content_sha256": "9d81d108cdb5e42b03b0db3becc73f9562df8604ddab853609949d2df77af8c4",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

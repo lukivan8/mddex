@@ -1,71 +1,49 @@
-# Working on MDDEX
+# Contributing to MDDEX
 
-## Start from a fresh checkout
+Everyone is welcome, with or without programming experience. The easy path is in the [README](README.md#contribute-with-an-ai-agent): give your idea to an AI agent and let it follow [AGENTS.md](AGENTS.md). This page is the same process written for people.
 
-Install Git, Node.js 22.22.3 (see `.nvmrc`), and npm. On macOS, install Apple's command-line tools if Git/native packages require them. nvm is optional; Windows/Linux can use another Node manager. Access to the private GitHub repository is required.
+## The process
 
-```sh
-git clone https://github.com/lukivan8/mddex.git
-cd mddex
-nvm install
-nvm use
-npm ci
-npx playwright install chromium
-npm run doctor
-npm run setup
-npm run dev
-```
+1. Get the project running: `npm ci`, `npm run setup`, `npm run dev` (Node.js 22, see `.nvmrc`).
+2. Make your change on a branch — never on `main`.
+3. Run `npm run check`. It must pass.
+4. Run `npm run submit -- --title "..." --body-file <description file>`. It re-runs the checks, commits, pushes (to your fork if you do not have write access) and opens the pull request. You can also open the pull request by hand.
+5. GitHub runs the full checks, including browser tests. The maintainer reviews and merges.
 
-Without nvm, install the pinned Node version directly and skip its two commands. On Linux, browser dependencies may require `npx playwright install --with-deps chromium`. Vite normally uses http://localhost:3000. Keep its origin/port stable because local saves belong to that origin. The private content editor also defaults to 3000; select another application port when both run.
+## The rules
 
-`npm run doctor` checks Node, dependencies, version agreement, workspace files and Chromium without modifying anything or reading secret values. `npm run setup` applies all local D1 migrations; it is repeatable. Missing remote credentials do not block local development. Fresh clones do not contain local browser saves or production data.
+1. **Nothing goes straight to `main`.** It deploys to the live site. Every change is a pull request.
+2. **Checks are never weakened to get a change in.** No deleting or skipping tests, lint rules, type checks or catalog validation. If you think a check is wrong, say so in the pull request.
+3. **Sensitive parts get a thorough review.** Sharing, community builds, the server, database migrations, saved-loadout formats, dependencies, automation and these rules — the exact list is [.github/review-levels.json](.github/review-levels.json). Touch them only when the change needs it, and expect it to take longer. `npm run review-level` tells you where your change stands.
+4. **People's saved data must survive.** Loadouts and tracker progress live in visitors' browsers. New versions must keep reading what older versions saved.
+5. **Catalog facts need a source.** No invented or guessed game data. See [catalog/README.md](catalog/README.md).
+6. **No secrets, and no new dependencies without a reason.**
+7. **One topic per pull request**, described honestly: what changed, why, how it was checked, what was not checked.
 
-## Configuration
+AI-written contributions are welcome and held to the same rules. Say which agent you used.
 
-The public CDN works without an env file. Copy `.env.example` to `.env.local` only for a public content-source override or local analytics debug. `VITE_CONTENT_BASE_URL` is the root containing `latest.json`, not a release directory. It is public, resolved at build time, and requires a rebuild when changed.
+## What the checks cover
 
-Local real email delivery needs a sending-only Resend key in ignored `.dev.vars`. Normal tests mock delivery and require no key. Production secrets, Cloudflare login, GitHub access, private CMS backups and analytics tokens are separate capabilities; request only the capability needed for the task. Never commit them.
+| Command | Covers | Time |
+| --- | --- | --- |
+| `npm run check` | TypeScript, ESLint, unit tests, catalog validation | about a minute |
+| `npm run verify` | The above plus setup doctor, Chromium browser tests and the production build — what GitHub runs | about 10 minutes |
 
-## Daily checks
+Browser tests use prepared test data on port 3100, never the live site. To run one file: `CI=true npx playwright test e2e/build.spec.ts --workers=1` (first time: `npx playwright install chromium`).
 
-```sh
-npm run check
-CI=true npm run test:e2e -- --workers=1
-npm run build
-npm run preview -- --port 3200 --strictPort
-```
+## Catalog changes
 
-`check` runs TypeScript, ESLint and Vitest. Playwright starts a local server on 3100 after migrating local D1. `CI=true` prevents silent reuse of an unrelated server; stop your own server on that port before running. Local release checks and CI both use one browser worker to reduce modal/animation contention. CI also runs the workspace doctor after installing Chromium; use its actual result rather than assuming local success means remote success.
-
-For narrow changes, run the relevant unit/browser file first, then the required release checks when preparing a release. The suite covers real local persistence and API contracts using controlled catalog/API fixtures. It does not benchmark the real CDN or send real verification emails.
-
-## Where to work
-
-See [architecture](docs/architecture.md) for the source map. Equipment rules and mutations live in `src/features/builds`; release discovery/cache in `catalog`; dossiers in `catalog-details`; public posting/authorization in `community`; reference tools in `resources`. Create route source files under `src/routes`; Vite regenerates the route tree. Binding changes require `npm run cf:types`.
-
-Keep checked-in source snapshots/credits when changing resource references. Regenerate UI assets using the asset skill rather than replacing logos ad hoc. Catalog content errors belong to the independent publishing project; client changes should not republish its data.
-
-## Agents and releases
-
-Read [AGENTS.md](AGENTS.md) and [the handoff](docs/handoff.md). Claude reads [CLAUDE.md](CLAUDE.md) and discovers repository skills; other agents use `.agents/skills`. The Markdown skills are usable without any proprietary connector. On checkouts without symlink support, load their canonical paths explicitly.
-
-With Claude Code installed, launch `claude` from the repository root and invoke `/mddex-setup` for onboarding or `/mddex-verify` for checks. The entry point and skill directory follow Claude's documented [project memory](https://code.claude.com/docs/en/memory) and [project skill](https://code.claude.com/docs/en/skills) conventions.
-
-Use feature branches for ordinary development (`codex/` is the default for Codex-created branches). Do not push an incomplete change to `main`: that branch is configured to deploy. [The release runbook](docs/release.md) covers versioning, migrations, checks, commits, tags, push and verification.
+The catalog is plain JSON files and images under `catalog/`. `npm run dev` shows your edits after a page reload. Merged catalog changes go live when the maintainer runs the publish workflow; this is deliberate, so the live catalog only changes on purpose.
 
 ## Troubleshooting
 
-| Symptom | Action |
+| Problem | Fix |
 | --- | --- |
-| Node engine warning or SQLite test API unavailable | Activate `.nvmrc` Node, then rerun `npm ci` |
-| Missing D1 table | Run `npm run setup` locally; remote migrations are a separate release action |
-| Catalog appears unavailable | Check the public source root and run catalog diagnosis; do not clear user saves |
-| Catalog storage blocked or full | Memory fallback should work; investigate only disposable catalog stores |
-| Saved loadout unreadable | Preserve the original key and legacy backups; repair/import a validated copy before enabling edits |
-| Browser executable missing | `npx playwright install chromium` (Linux may need `--with-deps`) |
-| Port 3100 occupied | Stop the server you own or resolve the port conflict; do not kill arbitrary processes |
-| Old tab cannot import a route after deployment | Stale-asset recovery permits one reload per 30 seconds; inspect module responses and storage availability |
-| Email unavailable locally | Expected without a Resend key; tests use mocks and publishing must fail closed |
-| Analytics report unauthorized | Supply Account Analytics Read token or the supported Wrangler login; never print tokens |
+| Anything odd after pulling new changes | `npm ci`, `npm run setup`, then `npm run doctor` |
+| "Missing D1 table" | `npm run setup` |
+| Port 3000, 3050 or 3100 in use | Stop your other copy, or `npm run dev -- --port 3001` / `CATALOG_PORT=3051 npm run dev` |
+| Browser tests cannot find a browser | `npx playwright install chromium` (Linux: add `--with-deps`) |
+| Catalog check fails | Read the message: it names the file and the problem |
+| A saved loadout will not load | Do not clear browser storage; report it with the steps |
 
-A full sitemap SEO audit crawls every entry. Run it deliberately against a production preview using `python3 scripts/seo-audit.py http://localhost:3200 --report /tmp/mddex-seo.json`; do not use it as the default smoke test.
+For how the pieces fit together, see [docs/architecture.md](docs/architecture.md). Maintainer procedures are in [docs/maintaining.md](docs/maintaining.md).

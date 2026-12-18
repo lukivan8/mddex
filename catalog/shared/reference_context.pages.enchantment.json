@@ -1,0 +1,510 @@
+[
+  {
+    "kind": "hero-level-and-stats",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats",
+    "title": "Hero Level and Stats",
+    "text": "Hero Level and Stats\nSystemsHero Level and Stats\nHero base stats and level gains up to level 100. In play, gear, effects, talismans and the threat level change them: the game describes a hero's power level as \"determined by the power level of your equipped items\", and threat levels change the damage heroes deal and take.\nCarry limits\nEmeralds\n9,999\nEcho Shards\n100\nSouls\n100\nBase values\nBase health\n100\nSoul capacity\n100\nRoll cooldown\n2.5 s\nHealth potion cooldown\n20 s\nCritical hit damage\nx1.5\nTNT carried\nup to 3\nThese are base values. Gear effects and talismans change them: Spiritual raises soul capacity, Acrobat shortens the roll cooldown and Potion Maker shortens the potion cooldown.\nLevels\nRule | Value |\nLevel cap | 100 |\nEnchantment Points | 1 per level, up to 99 |\nArtifact slots | 3: from the start, level 5 and level 10 |\nTalisman slots | 3, all open from the start |\nA hero gains XP by defeating mobs and completing quests. Each level up gives 1 Enchantment Point. The second artifact slot opens at level 5 and the third at level 10; all three talisman slots are open from the start. The Blacksmith upgrades items up to an Item Power based on the hero's level.",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Rule",
+              "Value"
+            ]
+          },
+          {
+            "cells": [
+              "Level cap",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "Enchantment Points",
+              "1 per level, up to 99"
+            ]
+          },
+          {
+            "cells": [
+              "Artifact slots",
+              "3: from the start, level 5 and level 10"
+            ]
+          },
+          {
+            "cells": [
+              "Talisman slots",
+              "3, all open from the start"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Inventory and salvage",
+        "href": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage"
+      },
+      {
+        "name": "Threat levels",
+        "href": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Gear effects",
+        "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "inventory-and-salvage",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage",
+    "title": "Inventory and Salvage",
+    "text": "Inventory and Salvage\nSystemsInventory and Salvage\nHow many items of each kind a hero can hold, and the rules for salvaging items into Emeralds.\nInventory space\nCategory | Items held |\nMelee weapons | 80 |\nRanged weapons | 80 |\nHelmets | 80 |\nChest armor | 80 |\nLeggings | 80 |\nBoots | 80 |\nArtifacts | 80 |\nTalismans | 80 |\nCapes | 80 |\nPets | 80 |\nEnchantment books | 200 |\nQuest items | 100 |\nEach category fills up on its own. When a category is full, the Town Merchant will not complete a purchase of that kind until some items are salvaged.\nSalvage\nSalvaging converts an unwanted item into Emeralds and frees its inventory space; the item is deleted. Multi-Salvage salvages several items at once, and Undo Salvage brings items back for an undo cost. Favourited items cannot be salvaged, and some item types cannot be salvaged at all. Enchantment Points used on an item are refunded when it is salvaged or disenchanted.\nQuest items\nQuest items have their own category of up to 100. Quest items handed out by the quests include:\nItem | Quest |\nWooden Planks | The Illagers from the Rift |\nHoneycomb: Honeycomb used to build new beehives. | The Illagers from the Rift |\nSoul Candle: A special candle that ominously glows blue. | The Creeper Candle Conspiracy |",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Category",
+              "Items held"
+            ]
+          },
+          {
+            "cells": [
+              "Melee weapons",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Ranged weapons",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Helmets",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Chest armor",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Leggings",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Boots",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Artifacts",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Talismans",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Capes",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Pets",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Enchantment books",
+              "200"
+            ]
+          },
+          {
+            "cells": [
+              "Quest items",
+              "100"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Item",
+              "Quest"
+            ]
+          },
+          {
+            "cells": [
+              "Wooden Planks",
+              "The Illagers from the Rift"
+            ]
+          },
+          {
+            "cells": [
+              "Honeycomb: Honeycomb used to build new beehives.",
+              "The Illagers from the Rift"
+            ]
+          },
+          {
+            "cells": [
+              "Soul Candle: A special candle that ominously glows blue.",
+              "The Creeper Candle Conspiracy"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+      },
+      {
+        "name": "The Creeper Candle Conspiracy",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      },
+      {
+        "name": "Rarities",
+        "href": "https://wikily.gg/minecraft-dungeons-2/rarities"
+      },
+      {
+        "name": "Hero level and stats",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "currencies",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/currencies",
+    "title": "Currencies",
+    "text": "Currencies\nSystemsCurrencies\nMinecraft Dungeons II has two currencies, Emeralds and Echo Shards. Carry limit: 9,999 Emeralds and 100 Echo Shards.\nEmeralds\nCarry limit 9,999\nEmeralds buy items from the Town Merchant and pay for equipment upgrades. A hero holds at most 9,999. Some Emerald drops are a single pickup worth 9 Emeralds.\nSource | Where |\nMobs | Hostile mobs (except Slimes, Redstone Cubes and Vexes), the Excavator and the Piggy Bank |\nChests | Chests and the reward chests of Soul Storms |\nPots | Some breakable pots |\nQuests | 42 quests, listed below |\nQuests that give Emeralds\n42 quests\nEcho Shards\nCarry limit 100\nEcho Shards level up the vendors in Brave Haven and are needed to enchant items. A hero holds at most 100.\nSource | Where |\nAreas | Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons |\nBosses | Copper Monstrosity, Monarch, Monarch Echo, Monstrous Opus, Mosstrosity, Redstone Monstrosity, Sculk Monstrosity, The Prime Enchanter, The Supreme Evoker and Twisted Warden |\nOther mobs | Dartback, Enderman, Evoker, Harmonizer, Warden and Witch, and Soul Corrupted mobs |\nChests | Chests in dungeons and rifts, and the reward chests of Soul Storms |\nPots | One breakable Echo Shard pot in the Overworld |",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Source",
+              "Where"
+            ]
+          },
+          {
+            "cells": [
+              "Mobs",
+              "Hostile mobs (except Slimes, Redstone Cubes and Vexes), the Excavator and the Piggy Bank"
+            ]
+          },
+          {
+            "cells": [
+              "Chests",
+              "Chests and the reward chests of Soul Storms"
+            ]
+          },
+          {
+            "cells": [
+              "Pots",
+              "Some breakable pots"
+            ]
+          },
+          {
+            "cells": [
+              "Quests",
+              "42 quests, listed below"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Source",
+              "Where"
+            ]
+          },
+          {
+            "cells": [
+              "Areas",
+              "Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons"
+            ]
+          },
+          {
+            "cells": [
+              "Bosses",
+              "Copper Monstrosity, Monarch, Monarch Echo, Monstrous Opus, Mosstrosity, Redstone Monstrosity, Sculk Monstrosity, The Prime Enchanter, The Supreme Evoker and Twisted Warden"
+            ]
+          },
+          {
+            "cells": [
+              "Other mobs",
+              "Dartback, Enderman, Evoker, Harmonizer, Warden and Witch, and Soul Corrupted mobs"
+            ]
+          },
+          {
+            "cells": [
+              "Chests",
+              "Chests in dungeons and rifts, and the reward chests of Soul Storms"
+            ]
+          },
+          {
+            "cells": [
+              "Pots",
+              "One breakable Echo Shard pot in the Overworld"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+      },
+      {
+        "name": "The Silence in Little Howl",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl"
+      },
+      {
+        "name": "Down into the Deep Dark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark"
+      },
+      {
+        "name": "The Missing Note Blocks",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+      },
+      {
+        "name": "Hiking Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+      },
+      {
+        "name": "Returning the Note Blocks",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks"
+      },
+      {
+        "name": "Wading Rainy Plains",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains"
+      },
+      {
+        "name": "Escape from Squid Coast",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast"
+      },
+      {
+        "name": "Corruption in the Woods",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods"
+      },
+      {
+        "name": "Lost Harmonies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies"
+      },
+      {
+        "name": "Wrath of the Sculkers",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers"
+      },
+      {
+        "name": "The Final Souldown",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown"
+      },
+      {
+        "name": "The Prime Enchanter Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived"
+      },
+      {
+        "name": "The Witch Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived"
+      },
+      {
+        "name": "The Twisted Warden Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-twisted-warden-revived"
+      },
+      {
+        "name": "The Copper Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived"
+      },
+      {
+        "name": "The Lost Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant"
+      },
+      {
+        "name": "Training with the Enchantsmith",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith"
+      },
+      {
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived"
+      },
+      {
+        "name": "A Monstrosity in the Meadow",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow"
+      },
+      {
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived"
+      },
+      {
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore"
+      },
+      {
+        "name": "Part of the Pack",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/part-of-the-pack"
+      },
+      {
+        "name": "The Cleric’s Apprentice",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice"
+      },
+      {
+        "name": "Illager Intelligence",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence"
+      },
+      {
+        "name": "The Fight at the End of the Tunnel",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel"
+      },
+      {
+        "name": "Gone Fishing",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing"
+      },
+      {
+        "name": "Rage of the Sifters",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/rage-of-the-sifters"
+      },
+      {
+        "name": "Wobble Run",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wobble-run"
+      },
+      {
+        "name": "The Creeper Candle Conspiracy",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy"
+      },
+      {
+        "name": "Keeper of the Bees",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees"
+      },
+      {
+        "name": "Recycling Your Monstrosity",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/recycling-your-monstrosity"
+      },
+      {
+        "name": "Wildflower Warrior",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wildflower-warrior"
+      },
+      {
+        "name": "Illegal Illager Trials",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials"
+      },
+      {
+        "name": "Breaking Camps",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps"
+      },
+      {
+        "name": "A Dip in Ichor Springs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs"
+      },
+      {
+        "name": "A Friend till the End",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-friend-till-the-end"
+      },
+      {
+        "name": "Lonesome in Lullaby Hills",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/lonesome-in-lullaby-hills"
+      },
+      {
+        "name": "The Trembling Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-trembling-golem"
+      },
+      {
+        "name": "The Freezing Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem"
+      },
+      {
+        "name": "The Sneezing Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sneezing-golem"
+      },
+      {
+        "name": "The Rusting Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-rusting-golem"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "name": "Rarities",
+        "href": "https://wikily.gg/minecraft-dungeons-2/rarities"
+      },
+      {
+        "name": "Inventory and salvage",
+        "href": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage"
+      },
+      {
+        "name": "Consumables",
+        "href": "https://wikily.gg/minecraft-dungeons-2/consumables"
+      }
+    ],
+    "source_reported": true
+  }
+]

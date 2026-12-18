@@ -1,0 +1,467 @@
+{
+  "slug": "mob-twisted-warden",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Twisted Warden",
+  "image": "images/1c601419369ead2ef121c9bf31fda9dcfb814b3152a240cd0b814ef14df422ac.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/twisted-warden",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/twisted-warden\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "twisted-warden",
+    "name": "Twisted Warden",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "Down into the Deep Dark",
+        "questId": "CA03",
+        "step": 3183,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Twisted Warden Revived",
+        "questId": "CA03_BR",
+        "step": 1867,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "minions": [
+      {
+        "name": "Excavator",
+        "href": "https://www.dungeons.tools/2/enemies/excavator",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-excavator"
+      },
+      {
+        "name": "Flame Construct",
+        "href": "https://www.dungeons.tools/2/enemies/flame-construct",
+        "icon": {
+          "artwork_key": "minions.1.icon"
+        },
+        "catalog_slug": "mob-flame-construct"
+      },
+      {
+        "name": "Skeleton",
+        "href": "https://www.dungeons.tools/2/enemies/skeleton",
+        "icon": {
+          "artwork_key": "minions.2.icon"
+        },
+        "catalog_slug": "mob-skeleton"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 1750,
+    "speed": 550,
+    "poise": 800,
+    "souls": 200,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 22,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Soul",
+        "multiplier": 0.5
+      },
+      {
+        "type": "Melee",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:twisted-warden",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+      "kind": "Boss",
+      "lead": "Takes only x0.8 Melee and x0.5 Soul damage. Fought as a boss in The Deep Dark.",
+      "name": "Twisted Warden",
+      "slug": "twisted-warden",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Melee",
+          "taken": "x0.8",
+          "effect": "Takes less damage"
+        },
+        {
+          "type": "Soul",
+          "taken": "x0.5",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven, Howling Woods and Singer's Meadow. In the quests Down into the Deep Dark and The Twisted Warden Revived."
+        }
+      ],
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark",
+          "subtitle": "Core Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-twisted-warden-revived",
+          "title": "The Twisted Warden Revived",
+          "subtitle": "Side Quest"
+        }
+      ],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Soul"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Soul damage."
+        },
+        {
+          "chips": [
+            "Soul"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Soul damage, 3 projectiles in a row."
+        },
+        {
+          "chips": [
+            "Soul"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Soul damage, 6 projectiles in a 90 degree spread."
+        },
+        {
+          "chips": [
+            "Soulsick"
+          ],
+          "title": "Trail",
+          "subtitle": "Applies Soulsick."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct",
+          "catalog_slug": "mob-flame-construct",
+          "title": "Flame Construct",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/excavator",
+          "catalog_slug": "mob-excavator",
+          "title": "Excavator",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/skeleton",
+          "catalog_slug": "mob-skeleton",
+          "title": "Skeleton",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/venomous-fangs",
+          "catalog_slug": "melee_weapon-venomous-fangs",
+          "title": "Venomous Fangs",
+          "subtitle": "First-clear reward of The Twisted Warden Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+          "catalog_slug": "armor-twisted-warden-robe",
+          "title": "Twisted Warden Vest",
+          "subtitle": "First-clear reward of Down into the Deep Dark"
+        }
+      ],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+          "catalog_slug": "status-soulsick",
+          "title": "Soulsick",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "",
+      "bossWhere": "The Deep Dark",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-twisted-warden-revived",
+          "title": "The Twisted Warden Revived"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Melee x0.8 and Soul x0.5",
+      "appliesText": "Soulsick",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.8",
+          "subtitle": "Melee damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.5",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven, Howling Woods and Singer's Meadow. In the quests Down into the Deep Dark and The Twisted Warden Revived."
+        }
+      ],
+      "conditions": "The Deep Dark",
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/venomous-fangs",
+          "catalog_slug": "melee_weapon-venomous-fangs",
+          "title": "Venomous Fangs",
+          "subtitle": "First-clear reward of The Twisted Warden Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+          "catalog_slug": "armor-twisted-warden-robe",
+          "title": "Twisted Warden Vest",
+          "subtitle": "First-clear reward of Down into the Deep Dark"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.de3dfc33"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/eca22ea804af95e1d9b4861ed1d3656b06c74a2c800e759d02396724c2575aaf.png",
+    "minions.1.icon": "images/1771db045ef1d0d4e25806657326a90db48dc7b4a86265a523e5b09808a698f2.png",
+    "minions.2.icon": "images/1a842eff088e5b53d922bfac0c585885e78e97af3bc592b4554f5b03088b4ecd.png",
+    "icon": "images/1c601419369ead2ef121c9bf31fda9dcfb814b3152a240cd0b814ef14df422ac.png",
+    "render": "images/451885880258a4de4bb6588d45f6f1ed60b86c69d670280833257942cd552be0.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:twisted-warden",
+    "source_url": "https://www.dungeons.tools/2/enemies/twisted-warden",
+    "content_sha256": "197b5ce2556608e025c642e5b7c53be87a0e6918295487a426f6b897b4ac3a4b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:twisted-warden",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+        "content_sha256": "b1db3614eaefdc789a95f618db0e86d7f00276708777c553bdc6c2d1acd223cc",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

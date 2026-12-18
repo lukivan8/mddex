@@ -1,0 +1,1498 @@
+{
+  "slug": "talisman-amethyst-lens",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Amethyst Lens",
+  "image": "images/bd61b8e35e55333a5f8dd6a04a1d783ac403faaa5e200b433507b323e7e887e9.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/amethyst-lens",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/amethyst-lens\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-04T07:57:09.987Z; evidence: identity=https://www.dungeons.tools/2/artifacts/amethyst-lens | identity=https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "amethyst-lens",
+    "name": "Amethyst Lens",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": "Impact",
+            "text": "Ranged attacks deal 10% more damage.",
+            "href": "https://www.dungeons.tools/2/effects/impact",
+            "catalog_slug": "gear-effect-ranged-damage"
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": "Impact",
+            "text": "Ranged attacks deal 15% more damage.",
+            "href": "https://www.dungeons.tools/2/effects/impact",
+            "catalog_slug": "gear-effect-ranged-damage"
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": "Impact",
+            "text": "Ranged attacks deal 25% more damage.",
+            "href": "https://www.dungeons.tools/2/effects/impact",
+            "catalog_slug": "gear-effect-ranged-damage"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "href": null,
+        "via": null,
+        "name": "Climb the waterfall and follow the upper ledges to a small underground recess containing the talisman chest.",
+        "source_type": "chest"
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:amethyst-lens",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+      "how": "Chest and quest reward",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Gear effect"
+        }
+      ],
+      "kind": "Secret Talisman",
+      "lead": "Amethyst Lens is a secret talisman that levels up to III.",
+      "name": "Amethyst Lens",
+      "slug": "amethyst-lens",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "title": "The Prime Enchanter Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+          "title": "Interactive Map"
+        }
+      ],
+      "where": "Found in its own chest in Howling Woods, marked on the Interactive Map. Reward for completing The Prime Enchanter Revived. Part of the Secret Talismans collection.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Ranged attacks deal 10% more damage. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Ranged attacks deal 15% more damage. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Ranged attacks deal 25% more damage. Max Level"
+        }
+      ],
+      "listLine": "Impact",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "Impact",
+      "peersLabel": "More secret talismans",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/impact",
+          "catalog_slug": "gear-effect-ranged-damage",
+          "title": "Impact"
+        }
+      ],
+      "description": "",
+      "effectLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/impact",
+          "catalog_slug": "gear-effect-ranged-damage",
+          "title": "Impact",
+          "subtitle": ""
+        }
+      ],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+      "source_text": "Found in its own chest in Howling Woods, marked on the Interactive Map. Reward for completing The Prime Enchanter Revived. Part of the Secret Talismans collection.",
+      "sources": [
+        {
+          "type": "quest",
+          "name": "The Prime Enchanter Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+          "condition": "Found in its own chest in Howling Woods, marked on the Interactive Map. Reward for completing The Prime Enchanter Revived. Part of the Secret Talismans collection."
+        },
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+          "condition": "Found in its own chest in Howling Woods, marked on the Interactive Map. Reward for completing The Prime Enchanter Revived. Part of the Secret Talismans collection."
+        },
+        {
+          "type": "quest",
+          "name": "The Prime Enchanter Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+            "catalog_slug": "talisman-amethyst-lens",
+            "title": "Amethyst Lens",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "Frozen Fortress loot",
+              "subtitle": "1 item from the loot of Frozen Fortress"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:the-prime-enchanter-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+        "name": "The Prime Enchanter Revived",
+        "type": "Side Quest",
+        "giver": "Boss Totem",
+        "giver_note": "The Boss Totem stands in a boss arena, in Frozen Highlands.",
+        "area": "Frozen Highlands",
+        "repeatable": true,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "title": "Hiking Frozen Highlands",
+            "subtitle": "Core Quest 10 of 15, in Rainy Plains",
+            "quest_key": "quests:hiking-frozen-highlands"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands",
+            "title": "Frozen Highlands",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "rewards": {
+          "first_completion": [],
+          "repeat_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:the-prime-enchanter-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ],
+          "each": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+              "catalog_slug": "talisman-amethyst-lens",
+              "title": "Amethyst Lens",
+              "subtitle": ""
+            }
+          ],
+          "lead": "The runes on the stone seem to be some kind of incantation that could revive the Prime Enchanter.\n\nIf you read the incantation aloud, the Prime Enchanter will be revived. Would you like to fight the Prime Enchanter again?",
+          "name": "The Prime Enchanter Revived",
+          "slug": "the-prime-enchanter-revived",
+          "after": [],
+          "first": [],
+          "giver": "Boss Totem",
+          "order": 112,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+              "title": "Hiking Frozen Highlands",
+              "subtitle": "Core Quest 10 of 15, in Rainy Plains"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+              "catalog_slug": "mob-the-prime-enchanter",
+              "title": "The Prime Enchanter",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": "",
+          "repeat": "Yes",
+          "unlocks": "",
+          "areaText": "Frozen Highlands",
+          "completed": "You fought the Prime Enchanter again! Nice.",
+          "giverNote": "The Boss Totem stands in a boss arena, in Frozen Highlands.",
+          "mapRegion": "",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Enter the arena",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Prime Enchanter",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+              "catalog_slug": "location-frozen-highlands",
+              "title": "Frozen Highlands",
+              "subtitle": "Area of the Overworld"
+            }
+          ],
+          "nObjectives": "2",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "You fought the Prime Enchanter again! Nice."
+        },
+        "objectives": [
+          {
+            "title": "Enter the arena",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Prime Enchanter",
+            "subtitle": ""
+          }
+        ],
+        "completion": "You fought the Prime Enchanter again! Nice.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 112,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+            "catalog_slug": "mob-the-prime-enchanter",
+            "title": "The Prime Enchanter",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": null,
+        "map_points": null,
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Frozen Fortress",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+          "catalog_slug": null
+        },
+        "supplemental_evidence": {
+          "key": "the-prime-enchanter-revived",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+          "content_sha256": "d8ca7866fdc0e50d342dd8dcc0eda55fb5a6f882419582a20b35cce19d64701f",
+          "name": "The Prime Enchanter Revived",
+          "recommended_level": 26,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Frozen Fortress",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+            "catalog_slug": null
+          },
+          "prerequisites": [
+            {
+              "name": "Hiking Frozen Highlands",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Enter the arena",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the Prime Enchanter",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Frozen Fortress.",
+            "links": [
+              {
+                "name": "Show Frozen Fortress on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=area:frozen-fortress"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "a72cc783b90466023288ecf829b01a7957d3e761120c72fc58962b6758960e41",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+            "content_sha256": "d8ca7866fdc0e50d342dd8dcc0eda55fb5a6f882419582a20b35cce19d64701f",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:hiking-frozen-highlands"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:hiking-frozen-highlands"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": "The Boss Totem stands in a boss arena, in Frozen Highlands.",
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:the-prime-enchanter-revived",
+            "field": "location_role",
+            "wikily": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+                "catalog_slug": "location-frozen-highlands",
+                "title": "Frozen Highlands",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "metabot": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "map_context": [
+      {
+        "id": "chest",
+        "ordinal": 4,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+        "x": 2848.8,
+        "y": 4374,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 6,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+        "x": 2854.4,
+        "y": 4206.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 7,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+        "x": 2971.9,
+        "y": 4681.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 8,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+        "x": 3171.8,
+        "y": 4830.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 9,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+        "x": 3156.5,
+        "y": 4841,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 56,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4613.1,
+        "y": 4646.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 57,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4113.9,
+        "y": 3381.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 58,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 5076.5,
+        "y": 4062.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 59,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 3540.5,
+        "y": 3934.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 60,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4149.8,
+        "y": 4380.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 61,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4037.1,
+        "y": 4405.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 62,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 3397.1,
+        "y": 3811.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 63,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4410.9,
+        "y": 4487.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 64,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 5033,
+        "y": 4523.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 65,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 5283.8,
+        "y": 4167.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 66,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4093.4,
+        "y": 4395.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 67,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4129.3,
+        "y": 3788.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 68,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4344.3,
+        "y": 4006.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 69,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 3927,
+        "y": 4124.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 70,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4728.3,
+        "y": 3873.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 71,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4280.3,
+        "y": 4682.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 72,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4615.7,
+        "y": 3950.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 73,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4165.1,
+        "y": 4026.8999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 74,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4052.5,
+        "y": 4385.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 75,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4610.6,
+        "y": 3545.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 76,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4807.7,
+        "y": 4165.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 77,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4774.4,
+        "y": 3637.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 78,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Howling Woods.",
+        "x": 4472.3,
+        "y": 4764.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "the-deep-dark",
+        "ordinal": 3,
+        "name": "The Deep Dark",
+        "category": "deep-dark",
+        "description": "Entrance in Howling Woods.",
+        "x": 3755.5,
+        "y": 4651.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "spider-caves",
+        "ordinal": 0,
+        "name": "Spider Caves",
+        "category": "spider-caves",
+        "description": "Entrance in Howling Woods.",
+        "x": 3883.5,
+        "y": 4195.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "spider-caves",
+        "ordinal": 2,
+        "name": "Spider Caves",
+        "category": "spider-caves",
+        "description": "Entrance in Howling Woods.",
+        "x": 3768.3,
+        "y": 4354.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "spider-caves",
+        "ordinal": 3,
+        "name": "Spider Caves",
+        "category": "spider-caves",
+        "description": "Entrance in Howling Woods.",
+        "x": 4108.8,
+        "y": 4044.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "spider-caves",
+        "ordinal": 4,
+        "name": "Spider Caves",
+        "category": "spider-caves",
+        "description": "Entrance in Howling Woods.",
+        "x": 4523.5,
+        "y": 4858.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "talisman-chest-amethyst-lens",
+        "ordinal": 0,
+        "name": "Talisman chest: Amethyst Lens",
+        "category": "talisman-chest",
+        "description": "Holds the Amethyst Lens talisman in Howling Woods.",
+        "x": 3973.1,
+        "y": 4462.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+        "catalog_slug": "talisman-amethyst-lens",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/bd61b8e35e55333a5f8dd6a04a1d783ac403faaa5e200b433507b323e7e887e9.png",
+    "levels.0.icon": "images/bd61b8e35e55333a5f8dd6a04a1d783ac403faaa5e200b433507b323e7e887e9.png",
+    "levels.1.icon": "images/07d5fac8277873706f4df29b89ed99846ef08f414f0bdf75996bb03aebb4cd1c.png",
+    "levels.2.icon": "images/5772ef229e7035e0cdbda975a1cdff09ddfbd9cf1cc25f7f12a38c0251448db6.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:amethyst-lens",
+    "source_url": "https://www.dungeons.tools/2/artifacts/amethyst-lens",
+    "content_sha256": "e95bcf8719f3ef8c0dc8bf630665a650017a8ff8dc1646b5f282c24d768fff79",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:amethyst-lens",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/amethyst-lens",
+        "content_sha256": "12d41d9f17717c9d93dcedfa3a44fd6e184b2c9590842e6c91c378d8f085d0d6",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "626f3d8cfbbf89ac7b7c412f9c61b6b6abcb86235b1e6d54c3ecf7c21a734630",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    },
+    "owner_corrections": {
+      "talisman_location": {
+        "author": "owner",
+        "acceptedAt": "2026-10-04T07:52:30.448Z",
+        "origin": "Owner-approved directions from pasted video transcript",
+        "field": "game_data.sources",
+        "sources": [
+          {
+            "type": "chest",
+            "href": null,
+            "via": null,
+            "name": "Climb the waterfall and follow the upper ledges to a small underground recess containing the talisman chest."
+          }
+        ],
+        "original_sources": [
+          {
+            "type": "quest",
+            "name": "Quest reward",
+            "href": null,
+            "via": null
+          },
+          {
+            "type": "chest",
+            "name": "Talisman chest",
+            "href": null,
+            "via": null
+          }
+        ],
+        "transcript_artifact": "talisman-locations-transcript.txt",
+        "source_caveats": [
+          "Transcript follows a guide by Pitch; original video URL was not supplied.",
+          "Visual pointing and uncertain alternate boss-drop claims were not used."
+        ]
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

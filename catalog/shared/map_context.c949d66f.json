@@ -1,0 +1,4962 @@
+[
+  {
+    "id": "chest",
+    "ordinal": 0,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Frozen Highlands and Howling Woods.",
+    "x": 5186.6,
+    "y": 4011.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 2,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Honeycomb Fields and Brave Haven.",
+    "x": 609.8,
+    "y": 4099.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 3,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Honeycomb Fields and Brave Haven.",
+    "x": 649.7,
+    "y": 3729.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 4,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+    "x": 2848.8,
+    "y": 4374,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 5,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Frozen Highlands and Howling Woods.",
+    "x": 4948.5,
+    "y": 3571.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 6,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+    "x": 2854.4,
+    "y": 4206.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 7,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+    "x": 2971.9,
+    "y": 4681.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 8,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+    "x": 3171.8,
+    "y": 4830.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 9,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Howling Woods and Honeycomb Fields.",
+    "x": 3156.5,
+    "y": 4841,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 10,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Frozen Highlands and Howling Woods.",
+    "x": 5073.9,
+    "y": 3689,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 11,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 10.2,
+    "y": 3881.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 12,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 463.1,
+    "y": 3413.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 13,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 122.4,
+    "y": 4028.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 14,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 478.7,
+    "y": 4354.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 15,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 455.7,
+    "y": 4372.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 16,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6410.2,
+    "y": 3563.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 17,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6791.7,
+    "y": 4590.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 18,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 5824,
+    "y": 4615.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 19,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 5964.8,
+    "y": 4056.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 20,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7352.3,
+    "y": 4866.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 21,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6922.2,
+    "y": 4574.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 22,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7278.1,
+    "y": 3358.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 23,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7331.8,
+    "y": 3269.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 24,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7193.6,
+    "y": 3709.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 25,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6950.4,
+    "y": 3832.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 26,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6814.2,
+    "y": 4013.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 27,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7395.8,
+    "y": 2880,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 28,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7738.9,
+    "y": 4037.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 29,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7813.1,
+    "y": 4400.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 30,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7725.1,
+    "y": 4674,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 31,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7026.7,
+    "y": 3252.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 32,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 5895.7,
+    "y": 5035.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 33,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6630.4,
+    "y": 4600.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 34,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6827.5,
+    "y": 4536.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 35,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7178.2,
+    "y": 3658.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 36,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6663.7,
+    "y": 2926.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 37,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6784,
+    "y": 4951,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 38,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 5982.7,
+    "y": 3735,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 39,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 5949.4,
+    "y": 3225.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 40,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7452.2,
+    "y": 3325.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 41,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 5911,
+    "y": 3351,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 42,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7465,
+    "y": 4457,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 43,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7073.3,
+    "y": 2833.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 44,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6827.5,
+    "y": 3345.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 45,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7354.9,
+    "y": 3422.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 46,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 7104,
+    "y": 3036.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 47,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6179.8,
+    "y": 5022.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 48,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Frozen Highlands.",
+    "x": 6049.3,
+    "y": 4433.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 49,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 2267.6,
+    "y": 4615.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 50,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 1993.7,
+    "y": 4205.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 51,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 2342.1,
+    "y": 4617.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 52,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 1668.9,
+    "y": 4528.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 53,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 2450.1,
+    "y": 4103.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 54,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 2798.1,
+    "y": 3975.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 55,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Honeycomb Fields.",
+    "x": 1587.2,
+    "y": 3832.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 56,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4613.1,
+    "y": 4646.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 57,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4113.9,
+    "y": 3381.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 58,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 5076.5,
+    "y": 4062.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 59,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 3540.5,
+    "y": 3934.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 60,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4149.8,
+    "y": 4380.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 61,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4037.1,
+    "y": 4405.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 62,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 3397.1,
+    "y": 3811.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 63,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4410.9,
+    "y": 4487.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 64,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 5033,
+    "y": 4523.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 65,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 5283.8,
+    "y": 4167.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 66,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4093.4,
+    "y": 4395.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 67,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4129.3,
+    "y": 3788.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 68,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4344.3,
+    "y": 4006.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 69,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 3927,
+    "y": 4124.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 70,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4728.3,
+    "y": 3873.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 71,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4280.3,
+    "y": 4682.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 72,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4615.7,
+    "y": 3950.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 73,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4165.1,
+    "y": 4026.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 74,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4052.5,
+    "y": 4385.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 75,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4610.6,
+    "y": 3545.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 76,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4807.7,
+    "y": 4165.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 77,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4774.4,
+    "y": 3637.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 78,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Howling Woods.",
+    "x": 4472.3,
+    "y": 4764.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 79,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4997.1,
+    "y": 2119.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 80,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5378.6,
+    "y": 878.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 81,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5283.8,
+    "y": 2199.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 82,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5583.9,
+    "y": 192,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 83,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4224,
+    "y": 2316.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 84,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4218.9,
+    "y": 2332.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 85,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5071.6,
+    "y": 1339.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 86,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4633.6,
+    "y": 1065,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 87,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4421.1,
+    "y": 2132.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 88,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4398.1,
+    "y": 2160.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 89,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4472.3,
+    "y": 1047,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 90,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4544,
+    "y": 888.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 91,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4544,
+    "y": 901.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 92,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5604.4,
+    "y": 192,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 93,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5598.7,
+    "y": 885.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 94,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5583.9,
+    "y": 867.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 95,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4524,
+    "y": 545.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 96,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4503.6,
+    "y": 545.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 97,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4513.8,
+    "y": 545.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 98,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4495.4,
+    "y": 190,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 99,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5603.8,
+    "y": 1968.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 100,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4433,
+    "y": 1920,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 101,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4759,
+    "y": 2537,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 102,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4544,
+    "y": 2718.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 103,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5122.6,
+    "y": 1927.6999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 104,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4472.3,
+    "y": 2286.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 105,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4748.8,
+    "y": 1799.6999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 106,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4766.7,
+    "y": 337.89999999999964,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 107,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5260.8,
+    "y": 473.60000000000036,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 108,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4887,
+    "y": 980.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 109,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4851.2,
+    "y": 2234.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 110,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4323.8,
+    "y": 2670.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 111,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 5602.8,
+    "y": 1877.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 112,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4962.8,
+    "y": 2255.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 113,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Rainy Plains.",
+    "x": 4554.2,
+    "y": 2575.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-deep-dark",
+    "ordinal": 0,
+    "name": "The Deep Dark",
+    "category": "deep-dark",
+    "description": "Entrance in Brave Haven.",
+    "x": 435.2,
+    "y": 3555.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-deep-dark",
+    "ordinal": 2,
+    "name": "The Deep Dark",
+    "category": "deep-dark",
+    "description": "Entrance in Brave Haven.",
+    "x": 363.5,
+    "y": 4357.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-deep-dark",
+    "ordinal": 3,
+    "name": "The Deep Dark",
+    "category": "deep-dark",
+    "description": "Entrance in Howling Woods.",
+    "x": 3755.5,
+    "y": 4651.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 0,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5839.4,
+    "y": 3929.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 2,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6433.3,
+    "y": 3950.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 3,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5890.6,
+    "y": 5286.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 4,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5752.3,
+    "y": 4994.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 5,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 7042.6,
+    "y": 5230.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 6,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5690.9,
+    "y": 3612.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 7,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 7544.3,
+    "y": 4149.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 8,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6218.2,
+    "y": 3361.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 9,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6535.7,
+    "y": 3811.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 10,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6638.1,
+    "y": 4574.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 11,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6848,
+    "y": 3520,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 12,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 1077.8,
+    "y": 3878.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 13,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 2081.3,
+    "y": 4595.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 14,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 1410.6,
+    "y": 4195.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 15,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 3120.6,
+    "y": 4876.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 16,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 1794.6,
+    "y": 4605.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 17,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 2823.7,
+    "y": 4272.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 18,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 2291.2,
+    "y": 4175.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 19,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3561,
+    "y": 3504.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 20,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3591.7,
+    "y": 3939.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 21,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3366.4,
+    "y": 4247,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 22,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3929.6,
+    "y": 4006.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 23,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4160,
+    "y": 3381.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 24,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3294.7,
+    "y": 4753.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 25,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4037.1,
+    "y": 4467.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 26,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4001.3,
+    "y": 4390.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 27,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4585,
+    "y": 3443.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 28,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4226.6,
+    "y": 4344.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 29,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4953.6,
+    "y": 4078.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 30,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4457,
+    "y": 4528.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 31,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5798.4,
+    "y": 1958.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 32,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5265.9,
+    "y": 2403.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 33,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5532.2,
+    "y": 1180.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 34,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5532.2,
+    "y": 576,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 35,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4876.8,
+    "y": 371.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 36,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4677.1,
+    "y": 2506.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 37,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4482.6,
+    "y": 1948.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 38,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4738.6,
+    "y": 1354.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 39,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5455.4,
+    "y": 161.30000000000018,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-supreme-evoker-s-tower",
+    "ordinal": 0,
+    "name": "The Supreme Evoker's Tower",
+    "category": "evoker-tower",
+    "description": "Entrance in Rainy Plains.",
+    "x": 4991.7,
+    "y": 1513.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "frozen-fortress",
+    "ordinal": 0,
+    "name": "Frozen Fortress",
+    "category": "frozen-fortress",
+    "description": "Entrance in Frozen Highlands.",
+    "x": 7185.9,
+    "y": 4050.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "ice-caves",
+    "ordinal": 0,
+    "name": "Ice Caves",
+    "category": "ice-caves",
+    "description": "Entrance in Frozen Highlands.",
+    "x": 7680,
+    "y": 3136,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "ice-caves",
+    "ordinal": 2,
+    "name": "Ice Caves",
+    "category": "ice-caves",
+    "description": "Entrance in Frozen Highlands.",
+    "x": 7710.7,
+    "y": 4605.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "illager-tower",
+    "ordinal": 0,
+    "name": "Illager Tower",
+    "category": "illager-tower",
+    "description": "Entrance in Rainy Plains.",
+    "x": 5529.6,
+    "y": 2063.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "illager-tower",
+    "ordinal": 2,
+    "name": "Illager Tower",
+    "category": "illager-tower",
+    "description": "Entrance in Rainy Plains.",
+    "x": 4362.2,
+    "y": 1208.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "illager-tower",
+    "ordinal": 3,
+    "name": "Illager Tower",
+    "category": "illager-tower",
+    "description": "Entrance in Rainy Plains.",
+    "x": 5242.9,
+    "y": 537.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 0,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5964.8,
+    "y": 4346.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 2,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6292.5,
+    "y": 4577.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 3,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6005.8,
+    "y": 4848.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 4,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5893.1,
+    "y": 4986.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 5,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6558.7,
+    "y": 5079,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 6,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7091.2,
+    "y": 5196.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 7,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7388.2,
+    "y": 5048.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 8,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7514.3,
+    "y": 4496.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 9,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7746.6,
+    "y": 4009,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 10,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6666.2,
+    "y": 4009,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 11,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5719,
+    "y": 3517.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 12,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7270.4,
+    "y": 4480,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 13,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7383,
+    "y": 3758.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 14,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5990.4,
+    "y": 3625,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 15,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7285.8,
+    "y": 3445.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 16,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7260.2,
+    "y": 2857,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 17,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1489.9,
+    "y": 3829.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 18,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1602.6,
+    "y": 4137,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 19,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2142.7,
+    "y": 4262.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 20,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2534.4,
+    "y": 4638.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 21,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2334.7,
+    "y": 4244.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 22,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1786.9,
+    "y": 4080.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 23,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2795.5,
+    "y": 4357.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 24,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1745.9,
+    "y": 4341.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 25,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 3118.1,
+    "y": 3904.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 26,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 3537.9,
+    "y": 4239.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 27,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 3491.8,
+    "y": 4741.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 28,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4285.4,
+    "y": 4003.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 29,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4055,
+    "y": 4265,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 30,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4997.1,
+    "y": 3604.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 31,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4433.9,
+    "y": 4285.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 32,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 5370.9,
+    "y": 3430.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 33,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4377.6,
+    "y": 4848.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 34,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4623.4,
+    "y": 4705.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 35,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4879.4,
+    "y": 2626.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 36,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4869.1,
+    "y": 691.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 37,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5345.3,
+    "y": 412.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 38,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5417,
+    "y": 942.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 39,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5455.4,
+    "y": 2345,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 40,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5173.9,
+    "y": 1239.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 41,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4195.8,
+    "y": 1751,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 42,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4766.7,
+    "y": 1743.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 43,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4976.6,
+    "y": 1996.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 44,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4741.1,
+    "y": 1008.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift-howling-woods",
+    "ordinal": 0,
+    "name": "Rift (Howling Woods)",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands, one of the Howling Woods rifts.",
+    "x": 5575.7,
+    "y": 3875.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift-to-singer-s-meadow",
+    "ordinal": 0,
+    "name": "Rift to Singer's Meadow",
+    "category": "rift",
+    "description": "Rift in Honeycomb Fields into Singer's Meadow, opened by a Core Quest.",
+    "x": 2846.7,
+    "y": 4563.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift-to-singer-s-meadow",
+    "ordinal": 2,
+    "name": "Rift to Singer's Meadow",
+    "category": "rift",
+    "description": "Rift in Howling Woods into Singer's Meadow, opened by a Core Quest.",
+    "x": 3950.1,
+    "y": 3865.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "shipwreck",
+    "ordinal": 0,
+    "name": "Shipwreck",
+    "category": "shipwreck",
+    "description": "Entrance in Frozen Highlands.",
+    "x": 6599.7,
+    "y": 3463.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "shipwreck",
+    "ordinal": 2,
+    "name": "Shipwreck",
+    "category": "shipwreck",
+    "description": "Entrance in Frozen Highlands.",
+    "x": 5812.5,
+    "y": 3477.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "spider-caves",
+    "ordinal": 0,
+    "name": "Spider Caves",
+    "category": "spider-caves",
+    "description": "Entrance in Howling Woods.",
+    "x": 3883.5,
+    "y": 4195.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "spider-caves",
+    "ordinal": 2,
+    "name": "Spider Caves",
+    "category": "spider-caves",
+    "description": "Entrance in Howling Woods.",
+    "x": 3768.3,
+    "y": 4354.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "spider-caves",
+    "ordinal": 3,
+    "name": "Spider Caves",
+    "category": "spider-caves",
+    "description": "Entrance in Howling Woods.",
+    "x": 4108.8,
+    "y": 4044.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "spider-caves",
+    "ordinal": 4,
+    "name": "Spider Caves",
+    "category": "spider-caves",
+    "description": "Entrance in Howling Woods.",
+    "x": 4523.5,
+    "y": 4858.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "ancient-portal",
+    "ordinal": 0,
+    "name": "Ancient Portal",
+    "category": "ancient-portal",
+    "description": "Entrance in Singer's Meadow.",
+    "x": 448,
+    "y": 2557.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 0,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Humbler Huskland and Singer's Meadow.",
+    "x": 2017.3,
+    "y": 2690,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 2,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Humbler Huskland and Lullaby Hills.",
+    "x": 4329,
+    "y": 2585.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 3,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest on the border of Humbler Huskland and Singer's Meadow.",
+    "x": 2017.3,
+    "y": 2680.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 4,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3000.3,
+    "y": 2616.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 5,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3699.2,
+    "y": 2496,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 6,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2900.5,
+    "y": 2160.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 7,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2782.7,
+    "y": 2186.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 8,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3811.8,
+    "y": 3036.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 9,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2759.7,
+    "y": 2951.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 10,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3015.7,
+    "y": 2880,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 11,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3264,
+    "y": 2429.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 12,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2393.6,
+    "y": 3013.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 13,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3463.7,
+    "y": 2713.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 14,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3008,
+    "y": 1559,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 15,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3010.6,
+    "y": 2790.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 16,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2867.2,
+    "y": 2465.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 17,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3261.4,
+    "y": 2196.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 18,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3325.4,
+    "y": 2713.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 19,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 3425.3,
+    "y": 2593.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 20,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2329.6,
+    "y": 2606.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 21,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2616.3,
+    "y": 2334.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 22,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2892.8,
+    "y": 2933.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 23,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Humbler Huskland.",
+    "x": 2821.1,
+    "y": 2672.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 24,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 5481,
+    "y": 2695.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 25,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4715.5,
+    "y": 1898.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 26,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4083.2,
+    "y": 1582.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 27,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 5245.4,
+    "y": 1973.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 28,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4661.8,
+    "y": 1523.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 29,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 5465.6,
+    "y": 2388.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 30,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 6569,
+    "y": 3128.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 31,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4167.7,
+    "y": 1856,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 32,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4556.8,
+    "y": 2019.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 33,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4930.6,
+    "y": 1676.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 34,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 5240.3,
+    "y": 2808.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 35,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 4692.5,
+    "y": 2283.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 36,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Lullaby Hills.",
+    "x": 5542.4,
+    "y": 2475.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 37,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 698.9,
+    "y": 2094.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 38,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 939.3,
+    "y": 3012.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 39,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1748.5,
+    "y": 2229.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 40,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 954.9,
+    "y": 3028.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 41,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1155.8,
+    "y": 3450.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 42,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1155.8,
+    "y": 3427.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 43,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1266.7,
+    "y": 2046,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 44,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1896.4,
+    "y": 1705.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 45,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1763.3,
+    "y": 1731.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 46,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 780.8,
+    "y": 1272.3000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 47,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 427.5,
+    "y": 1961,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 48,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1550.1,
+    "y": 3118.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 49,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 441.6,
+    "y": 1689.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 50,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 854,
+    "y": 2661.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 51,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 266.2,
+    "y": 2104.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 52,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 444.9,
+    "y": 3147.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 53,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 629.8,
+    "y": 3604.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 54,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 806.9,
+    "y": 3731.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 55,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1271,
+    "y": 2785.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 56,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1152,
+    "y": 3548.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 57,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1674.2,
+    "y": 2954.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 58,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 780.8,
+    "y": 1262.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 59,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Singer's Meadow.",
+    "x": 1029.1,
+    "y": 1643.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 0,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 2624,
+    "y": 3028.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 2,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3115.5,
+    "y": 2967,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 3,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3422.7,
+    "y": 3059.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 4,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3745.3,
+    "y": 2680.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 5,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3366.4,
+    "y": 2465.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 6,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4733.4,
+    "y": 2378.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 7,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4303.4,
+    "y": 2173.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 8,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4339.2,
+    "y": 2019.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 9,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 5035.5,
+    "y": 1922.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 10,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 6003.2,
+    "y": 2173.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 11,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4702.7,
+    "y": 2501.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 12,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 6018.6,
+    "y": 2880,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 13,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 243.2,
+    "y": 2844.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 14,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 775.7,
+    "y": 3033.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 15,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 448,
+    "y": 3453.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 16,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 1272.3,
+    "y": 2352.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 17,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 729.6,
+    "y": 1651.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 18,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 606.7,
+    "y": 1477.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 19,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 366.1,
+    "y": 2071,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 20,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 1600,
+    "y": 2890.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 21,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 1769,
+    "y": 2311.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 22,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 529.9,
+    "y": 2014.6999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "illager-portal",
+    "ordinal": 0,
+    "name": "Illager Portal",
+    "category": "illager-portal",
+    "description": "Entrance in Lullaby Hills.",
+    "x": 6476.8,
+    "y": 2636.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  }
+]

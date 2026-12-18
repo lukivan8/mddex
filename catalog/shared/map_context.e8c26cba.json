@@ -1,0 +1,693 @@
+[
+  {
+    "id": "sculk-monstrosity",
+    "ordinal": 0,
+    "name": "Sculk Monstrosity",
+    "category": "boss",
+    "description": "Boss arena in Frozen Highlands, fought in Illager Intelligence.",
+    "x": 6333.4,
+    "y": 4948.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+    "catalog_slug": "mob-sculk-monstrosity",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 0,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5839.4,
+    "y": 3929.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 2,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6433.3,
+    "y": 3950.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 3,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5890.6,
+    "y": 5286.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 4,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5752.3,
+    "y": 4994.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 5,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 7042.6,
+    "y": 5230.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 6,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 5690.9,
+    "y": 3612.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 7,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 7544.3,
+    "y": 4149.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 8,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6218.2,
+    "y": 3361.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 9,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6535.7,
+    "y": 3811.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 10,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6638.1,
+    "y": 4574.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 11,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Frozen Highlands.",
+    "x": 6848,
+    "y": 3520,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 12,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 1077.8,
+    "y": 3878.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 13,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 2081.3,
+    "y": 4595.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 14,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 1410.6,
+    "y": 4195.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 15,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 3120.6,
+    "y": 4876.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 16,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 1794.6,
+    "y": 4605.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 17,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 2823.7,
+    "y": 4272.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 18,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Honeycomb Fields.",
+    "x": 2291.2,
+    "y": 4175.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 19,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3561,
+    "y": 3504.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 20,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3591.7,
+    "y": 3939.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 21,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3366.4,
+    "y": 4247,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 22,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3929.6,
+    "y": 4006.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 23,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4160,
+    "y": 3381.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 24,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 3294.7,
+    "y": 4753.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 25,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4037.1,
+    "y": 4467.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 26,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4001.3,
+    "y": 4390.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 27,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4585,
+    "y": 3443.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 28,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4226.6,
+    "y": 4344.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 29,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4953.6,
+    "y": 4078.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 30,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Howling Woods.",
+    "x": 4457,
+    "y": 4528.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 31,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5798.4,
+    "y": 1958.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 32,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5265.9,
+    "y": 2403.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 33,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5532.2,
+    "y": 1180.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 34,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5532.2,
+    "y": 576,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 35,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4876.8,
+    "y": 371.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 36,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4677.1,
+    "y": 2506.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 37,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4482.6,
+    "y": 1948.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 38,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 4738.6,
+    "y": 1354.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 39,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Rainy Plains.",
+    "x": 5455.4,
+    "y": 161.30000000000018,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "sculk-monstrosity",
+    "ordinal": 0,
+    "name": "Sculk Monstrosity",
+    "category": "boss",
+    "description": "Boss arena, fought in The Sculk Monstrosity Revived.",
+    "x": 1966.1,
+    "y": 2685.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+    "catalog_slug": "mob-sculk-monstrosity",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "sculk-monstrosity",
+    "ordinal": 2,
+    "name": "Sculk Monstrosity",
+    "category": "boss",
+    "description": "Boss arena, fought in A Monstrosity in the Meadow.",
+    "x": 1966.1,
+    "y": 2693.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+    "catalog_slug": "mob-sculk-monstrosity",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-sculk-monstrosity-revived",
+    "ordinal": 0,
+    "name": "The Sculk Monstrosity Revived",
+    "category": "side-quest",
+    "description": "Side Quest, given by the Boss Totem in Singer's Meadow.",
+    "x": 1820.2,
+    "y": 2670.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  }
+]

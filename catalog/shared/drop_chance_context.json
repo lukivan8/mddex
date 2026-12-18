@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "entries": [],
+  "rarity_rules": {
+    "$shared": "drop_chances.rarity_rules"
+  },
+  "caveat": "Source baseline item-drop probabilities, not per-kill rates. Source-only areas remain references and do not create canonical locations."
+}

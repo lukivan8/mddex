@@ -1,0 +1,48 @@
+[
+  {
+    "type": "quest",
+    "name": "Illager Intelligence",
+    "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+    "condition": "The Soul Blast book drops in the loot of Ravines. Reward for completing Illager Intelligence."
+  },
+  {
+    "type": "quest",
+    "name": "Illager Intelligence",
+    "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+    "trigger": "repeat_completion",
+    "reward": {
+      "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+      "catalog_slug": "enchantment-soul-blast",
+      "title": "Soul Blast",
+      "subtitle": ""
+    },
+    "selection_context": [],
+    "probability": null
+  },
+  {
+    "type": "dungeon",
+    "name": "Singer's Meadow Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "entrance_area": "Singer's Meadow",
+    "destination": "Ravines"
+  },
+  {
+    "type": "dungeon",
+    "name": "Humbler Huskland Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "entrance_area": "Humbler Huskland",
+    "destination": "Ravines"
+  },
+  {
+    "type": "dungeon",
+    "name": "Lullaby Hills Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "entrance_area": "Lullaby Hills",
+    "destination": "Ravines"
+  }
+]

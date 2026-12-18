@@ -1,0 +1,133 @@
+{
+  "slug": "status-honeyed",
+  "category": "status",
+  "type": "status",
+  "variation": "Honeyed",
+  "image": "images/44eb434c850a908ed53aaa657f5a9ab4c34f973800a2ea0588b1f25822769f4a.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/honeyed",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/honeyed\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Movement speed is reduced.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "honeyed",
+    "name": "Honeyed",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Movement speed is reduced.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:honeyed",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "catalog_slug": "artifact-honey-dipper",
+          "title": "Honey Dipper",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Honeyed",
+      "slug": "honeyed",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/dartback",
+          "catalog_slug": "mob-dartback",
+          "title": "Dartback",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-dartback",
+          "catalog_slug": "mob-soul-corrupted-dartback",
+          "title": "Soul Corrupted Dartback",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "title": "Warden",
+          "subtitle": "Mob"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Movement speed",
+          "value": "x0.5"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Movement speed is reduced.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/44eb434c850a908ed53aaa657f5a9ab4c34f973800a2ea0588b1f25822769f4a.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:honeyed",
+    "source_url": "https://www.dungeons.tools/2/enchantments/honeyed",
+    "content_sha256": "316e1e9535cb8bad204322d025c4ef88d898644fb36e10c003a09a8b70e6383c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:honeyed",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed",
+        "content_sha256": "491204f9d5122c67ae332a084995357f00f5b273f08b928ac65870ee2b4c584a",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

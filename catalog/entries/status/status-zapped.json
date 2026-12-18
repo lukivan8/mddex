@@ -1,0 +1,187 @@
+{
+  "slug": "status-zapped",
+  "category": "status",
+  "type": "status",
+  "variation": "Zapped",
+  "image": "images/51906e33b48196245aeab6733ea6b98d40b52e545d991b90e092c6f85ae3aaec.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/zapped",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/zapped\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/zapped | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Movement speed is increased at the cost of greatly reduced damage resistance.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "zapped",
+    "name": "Zapped",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Movement speed is increased at the cost of greatly reduced damage resistance.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:zapped",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-thunder",
+          "catalog_slug": "artifact-pouch-of-thunder",
+          "title": "Pouch of Thunder",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/lightning-rod",
+          "catalog_slug": "artifact-lightning-rod",
+          "title": "Lightning Rod",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+          "catalog_slug": "artifact-electric-bangle",
+          "title": "Electric Bangle",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/conductive-quiver",
+          "catalog_slug": "artifact-thundering-quiver",
+          "title": "Conductive Quiver",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller",
+          "subtitle": "Melee weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/prime-enchanters-gauntlets",
+          "catalog_slug": "melee_weapon-prime-enchanter-gauntlets",
+          "title": "Prime Enchanter's Gauntlets",
+          "subtitle": "Melee weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/lightning-surge",
+          "catalog_slug": "enchantment-lightning-surge",
+          "title": "Lightning Surge",
+          "subtitle": "Enchantment"
+        }
+      ],
+      "mobs": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/charged-creeper",
+          "catalog_slug": "mob-charged-creeper",
+          "title": "Charged Creeper",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "catalog_slug": "mob-copper-monstrosity",
+          "title": "Copper Monstrosity",
+          "subtitle": "Boss"
+        }
+      ],
+      "name": "Zapped",
+      "slug": "zapped",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube",
+          "catalog_slug": "mob-copper-cube",
+          "title": "Copper Cube",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "catalog_slug": "mob-copper-monstrosity",
+          "title": "Copper Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "title": "Warden",
+          "subtitle": "Mob"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Movement speed",
+          "value": "x1.2"
+        },
+        {
+          "label": "Damage taken",
+          "value": "x1.25"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Mobs",
+        "Gear"
+      ],
+      "description": "Movement speed is increased at the cost of greatly reduced damage resistance.",
+      "appliedByText": "2 mobs and 7 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/51906e33b48196245aeab6733ea6b98d40b52e545d991b90e092c6f85ae3aaec.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:zapped",
+    "source_url": "https://www.dungeons.tools/2/enchantments/zapped",
+    "content_sha256": "8545c2b39331fe96b2f0163fdf532078a30c7967e4648b88de7b147421777898",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:zapped",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+        "content_sha256": "c8ba96f7a5b347eab2421bd634928b3ef415a323ec8dc5372bc9c8e2ee2e5919",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "mob-baby-pig",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Baby Pig",
+  "image": "images/54350c2f9a44aeae29f5bec26ea5ce26f9f6414878ba438a6ff58c391453e7ba.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/baby-pig",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/baby-pig\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "baby-pig",
+    "name": "Baby Pig",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 200,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Baby Pig",
+        "text": "Found in Brave Haven.",
+        "links": [
+          {
+            "name": "Brave Haven",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/54350c2f9a44aeae29f5bec26ea5ce26f9f6414878ba438a6ff58c391453e7ba.png",
+    "render": "images/100b91f36aef9320d3c7c0932e64c2f6f46c22f130b3dc86c34d98d4c4dc07e6.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:baby-pig",
+    "source_url": "https://www.dungeons.tools/2/enemies/baby-pig",
+    "content_sha256": "f89388d06d0dfafcc0761355b06b1b56760390d765fcd8d3c98ff491d82c794c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a225073d3631fc9036a9240ad3cf636fbcf802b0add79234f6f1649583e3c9a4",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

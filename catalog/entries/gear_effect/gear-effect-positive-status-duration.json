@@ -1,0 +1,203 @@
+{
+  "slug": "gear-effect-positive-status-duration",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Ally",
+  "image": "images/42a77d32c9fded6bcbcf017b51463951350e78f9d5c956c1c2d56154ec88b031.png",
+  "source_url": "https://www.dungeons.tools/2/effects/ally",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/ally\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/ally\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/ally | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Positive statuses you apply to yourself and allies last 15% longer.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "ally",
+    "name": "Ally",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Positive statuses you apply to yourself and allies last 15% longer.",
+    "category": "utility",
+    "gear": [
+      "artifact"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Positive statuses you apply to yourself and allies last 15% longer."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Positive statuses you apply to yourself and allies last 30% longer."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Positive statuses you apply to yourself and allies last 50% longer."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Positive statuses you apply to yourself and allies last 70% longer."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Hivemind Hardhat",
+        "href": "https://www.dungeons.tools/2/armor/hivemind-hardhat",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-head-hivemind-hardhat"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:ally",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Ally is an utility gear effect (Tiers I, II, III).",
+      "name": "Ally",
+      "slug": "ally",
+      "links": {
+        "$shared": "wikily.links.870ec9ee"
+      },
+      "tiers": [
+        {
+          "title": "Ally I",
+          "subtitle": "Positive statuses you apply to yourself and allies last 15% longer."
+        },
+        {
+          "title": "Ally II",
+          "subtitle": "Positive statuses you apply to yourself and allies last 30% longer."
+        },
+        {
+          "title": "Ally III",
+          "subtitle": "Positive statuses you apply to yourself and allies last 50% longer."
+        }
+      ],
+      "where": "Can roll on 32 armor pieces (Wolfpack Boots, Wolfpack Jacket, Wolfpack Hood, Wolfpack Leggings, Treehugger Mask, Treehugger Chestplate, Treehugger Leggings, Treehugger Clogs, Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings, Beekeeper Boots, Sifter Hood, Sifter Robe, Sifter Leggings and Sifter Boots and their Unique versions) and 8 artifacts (Humbling Horn, Totem of Regeneration, Picnic Basket, Totem of Shielding, Totem of Casting, Fighter's Flute, Battle Banner and Honey Dipper).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+          "catalog_slug": "armor-head-hivemind-hardhat",
+          "title": "Hivemind Hardhat",
+          "subtitle": "Positive statuses you apply to yourself and allies last 70% longer."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Positive statuses you apply to yourself and allies last 15% longer.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Positive statuses you apply to yourself and allies last 15% longer."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/42a77d32c9fded6bcbcf017b51463951350e78f9d5c956c1c2d56154ec88b031.png",
+    "carriers.0.icon": "images/1cd0fea7177f831b9ff10001a6d0fa944b60871765a88bbff3bc9da44ec08fd3.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:ally",
+    "source_url": "https://www.dungeons.tools/2/effects/ally",
+    "content_sha256": "8dee9b8ede84edf1462ef261f45160a2996621dbdae9d3ea97a14d2140dc96ea",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Positive status duration"
+    ],
+    "prior_descriptions": [
+      "Positive statuses you apply to yourself and allies lasts X% longer."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:ally",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+        "content_sha256": "9f2bdd47c055e71a101f998c3daba50ee64c4ba95fc4f7c49b044e71b68da17b",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

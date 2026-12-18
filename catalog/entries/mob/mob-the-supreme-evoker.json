@@ -1,0 +1,427 @@
+{
+  "slug": "mob-the-supreme-evoker",
+  "category": "mob",
+  "type": "mob",
+  "variation": "The Supreme Evoker",
+  "image": "images/c1ebda0a070576c10390844e24704d363a6c57fa6f515a5679f03049226185fc.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/the-supreme-evoker",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/the-supreme-evoker\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "the-supreme-evoker",
+    "name": "The Supreme Evoker",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "The Final Souldown",
+        "questId": "CA10",
+        "step": 12035,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Final Souldown Encore",
+        "questId": "CA10_BR",
+        "step": 2531,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "minions": [
+      {
+        "name": "Enchanter",
+        "href": "https://www.dungeons.tools/2/enemies/enchanter",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-enchanter"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 1000,
+    "speed": 380,
+    "poise": 650,
+    "souls": 200,
+    "attacks": [
+      {
+        "attack": "Ranged attack from socket",
+        "damage": 8,
+        "splash": null,
+        "element": null,
+        "cooldown": 3
+      }
+    ],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:the-supreme-evoker",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+      "kind": "Boss",
+      "lead": "Appears in 1 area.",
+      "name": "The Supreme Evoker",
+      "slug": "the-supreme-evoker",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven and Lullaby Hills. In the quest The Final Souldown Encore."
+        }
+      ],
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore",
+          "subtitle": "Side Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "title": "The Final Souldown",
+          "subtitle": "Core Quest"
+        }
+      ],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, 6 projectiles in a 80 degree spread."
+        },
+        {
+          "chips": [],
+          "title": "Teleport",
+          "subtitle": ""
+        },
+        {
+          "chips": [
+            "Melee",
+            "Slowed"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee damage and apply Slowed."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/enchanter",
+          "catalog_slug": "mob-enchanter",
+          "title": "Enchanter",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+          "catalog_slug": "mob-pillager",
+          "title": "Pillager",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/royal-guard",
+          "catalog_slug": "mob-royal-guard",
+          "title": "Royal Guard",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/vex",
+          "catalog_slug": "mob-vex",
+          "title": "Vex",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+          "catalog_slug": "mob-vindicator",
+          "title": "Vindicator",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "catalog_slug": "artifact-harvester",
+          "title": "Soul Harvester",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": "First-clear reward of The Final Souldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        }
+      ],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/slowed",
+          "catalog_slug": "status-slowed",
+          "title": "Slowed",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "",
+      "bossWhere": "The Deep Dark",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "",
+      "appliesText": "Slowed",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": []
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven and Lullaby Hills. In the quest The Final Souldown Encore."
+        }
+      ],
+      "conditions": "The Deep Dark",
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "catalog_slug": "artifact-harvester",
+          "title": "Soul Harvester",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": "First-clear reward of The Final Souldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.29ad4e07"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/eb926f13d0fe77535ff2334afd81ea1ee42e16092958067969a812be47c33041.png",
+    "icon": "images/c1ebda0a070576c10390844e24704d363a6c57fa6f515a5679f03049226185fc.png",
+    "render": "images/1f6141de3784953eb5bd814d10662b1919c5dcc372d11cd91068f49ca8626143.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:the-supreme-evoker",
+    "source_url": "https://www.dungeons.tools/2/enemies/the-supreme-evoker",
+    "content_sha256": "7c8a577f58b7a4029a46235cedea623c77b6de9db4550fa0c61b56c349ff4e5f",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:the-supreme-evoker",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+        "content_sha256": "18a787bb348a64f2995fb3a6c4338937e8dc1bb6e6a72a75db43078b4bd5c26f",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

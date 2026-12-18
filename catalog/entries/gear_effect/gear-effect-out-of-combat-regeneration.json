@@ -1,0 +1,253 @@
+{
+  "slug": "gear-effect-out-of-combat-regeneration",
+  "category": "gear_effect",
+  "type": "defense",
+  "variation": "Regeneration",
+  "image": "images/db8e61b83b5cfbcd798013be22aa59075502bf7a3ab731e60d0a3325a7538dce.png",
+  "source_url": "https://www.dungeons.tools/2/effects/regeneration",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/regeneration\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Restores health by 10% per second after 5 seconds out of combat.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "regeneration",
+    "name": "Regeneration",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Restores health by 10% per second after 5 seconds out of combat.",
+    "category": "defensive",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Restores health by 10% per second after 5 seconds out of combat."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Restores health by 15% per second after 5 seconds out of combat."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Restores health by 20% per second after 5 seconds out of combat."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Restores health by 30% per second after 5 seconds out of combat."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Restores health by 2% per second after 5 seconds out of combat."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Restores health by 6% per second after 5 seconds out of combat."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Restores health by 10% per second after 5 seconds out of combat."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Fly Agaric Coat",
+        "href": "https://www.dungeons.tools/2/armor/fly-agaric-coat",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-fly-agaric-coat"
+      },
+      {
+        "name": "Healing Heart",
+        "href": "https://www.dungeons.tools/2/artifacts/healing-heart",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "talisman-healing-heart"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:regeneration",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Defense effect",
+      "lead": "Regeneration is a defense gear effect (Tiers I, II, III).",
+      "name": "Regeneration",
+      "slug": "regeneration",
+      "links": {
+        "$shared": "wikily.links.b291fda1"
+      },
+      "tiers": [
+        {
+          "title": "Regeneration I",
+          "subtitle": "Restores health by 10% per second after 5 seconds out of combat."
+        },
+        {
+          "title": "Regeneration II",
+          "subtitle": "Restores health by 15% per second after 5 seconds out of combat."
+        },
+        {
+          "title": "Regeneration III",
+          "subtitle": "Restores health by 20% per second after 5 seconds out of combat."
+        }
+      ],
+      "where": "Can roll on 48 armor pieces (Bounty Hunter Boots, Bounty Hunter Helmet, Bounty Hunter Shinguards, Bounty Hunter Chestplate, Steel Wool Sweater, Steel Wool Leggings, Steel Wool Boots, Steel Wool Cap, Sculk Digger Boots, Sculk Digger Robe, Sculk Digger Hood, Sculk Digger Leggings, Protector Helmet, Protector Chestplate, Protector Shinguards, Protector Boots, Mushroom Cap, Mushroom Robe, Mushroom Leggings, Mushroom Boots, Redstone Helmet, Redstone Chestplate, Redstone Shinguards and Redstone Boots and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/fly-agaric-coat",
+          "catalog_slug": "armor-fly-agaric-coat",
+          "title": "Fly Agaric Coat",
+          "subtitle": "Restores health by 30% per second after 5 seconds out of combat."
+        }
+      ],
+      "category": "Defense",
+      "listLine": "Restores health by 10% per second after 5 seconds out of combat.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/healing-heart",
+          "catalog_slug": "talisman-healing-heart",
+          "title": "Healing Heart level I",
+          "subtitle": "Restores health by 2% per second after 5 seconds out of combat."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/healing-heart",
+          "catalog_slug": "talisman-healing-heart",
+          "title": "Healing Heart level II",
+          "subtitle": "Restores health by 6% per second after 5 seconds out of combat."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/healing-heart",
+          "catalog_slug": "talisman-healing-heart",
+          "title": "Healing Heart level III",
+          "subtitle": "Restores health by 10% per second after 5 seconds out of combat."
+        }
+      ],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More defense effects",
+      "description": "Restores health by 10% per second after 5 seconds out of combat."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/db8e61b83b5cfbcd798013be22aa59075502bf7a3ab731e60d0a3325a7538dce.png",
+    "carriers.0.icon": "images/3361f757c1dd600b6bb8e417e408743f221db0c81012cf63a7705302321b8e16.png",
+    "carriers.1.icon": "images/0f10ef0e1d906ff60fc58a7e74b20221b247f336573dc90b96c010dba64c5741.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:regeneration",
+    "source_url": "https://www.dungeons.tools/2/effects/regeneration",
+    "content_sha256": "8c96432d76eea2241eec194b91148894f5fe71d226efa16db58f7f6e214f2e6b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Out of combat regeneration"
+    ],
+    "prior_descriptions": [
+      "Restores health by X% per second after 5 seconds out of combat."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:regeneration",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration",
+        "content_sha256": "7440ed756898d9111b7650b601f994eaac65946ff715a4e1c56f4e3995f1b956",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

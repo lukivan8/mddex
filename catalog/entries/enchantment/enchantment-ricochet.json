@@ -1,0 +1,260 @@
+{
+  "slug": "enchantment-ricochet",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Ricochet",
+  "image": "images/0a57f71692079142a5f2f9c2b826b8ad9758d4ea17d17d35b61c7399d91677cf.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/ricochet",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/ricochet\nAutomated 2026-09-30T13:01:32.135Z; evidence: game_data=https://www.dungeons.tools/2/enchantments/ricochet\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+  "description": "Allows fired arrows and projectiles to bounce between multiple targets.",
+  "applicable_categories": [
+    "ranged_weapon"
+  ],
+  "tier_effects": {
+    "1": "Projectiles can bounce up to 1 times.",
+    "2": "Projectiles can bounce up to 2 times.",
+    "3": "Projectiles can bounce up to 3 times.",
+    "unique": "Projectiles can bounce up to 10 times."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "ricochet",
+    "name": "Ricochet",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Allows fired arrows and projectiles to bounce between multiple targets.",
+    "summary": null,
+    "category": "offensive",
+    "slots": [
+      "RangedWeapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Projectiles can bounce up to 1 times.",
+        "cooldown": null
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Projectiles can bounce up to 2 times.",
+        "cooldown": null
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Projectiles can bounce up to 3 times.",
+        "cooldown": null
+      },
+      {
+        "tier": "unique",
+        "name": null,
+        "text": "Projectiles can bounce up to 10 times.",
+        "cooldown": null
+      }
+    ],
+    "book": {
+      "name": "Ricochet",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": {
+        "$shared": "book.sources.d5f0a28a"
+      }
+    },
+    "wikily": {
+      "source_key": "enchantments:ricochet",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        }
+      ],
+      "kind": "Attack enchantment",
+      "lead": "Ricochet is an attack enchantment that goes on ranged items.",
+      "name": "Ricochet",
+      "slug": "ricochet",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantsmith",
+          "title": "Enchantsmith"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        }
+      ],
+      "where": "The Ricochet book drops in the loot of Deep Dark dungeons.",
+      "goesOn": "Ranged",
+      "levels": [
+        {
+          "title": "Ricochet I",
+          "subtitle": "Projectiles can bounce up to 1 times."
+        },
+        {
+          "title": "Ricochet II",
+          "subtitle": "Projectiles can bounce up to 2 times."
+        },
+        {
+          "title": "Ricochet III",
+          "subtitle": "Projectiles can bounce up to 3 times."
+        }
+      ],
+      "bookNote": "The Ricochet enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [],
+      "category": "Attack",
+      "listLine": "Allows fired arrows and projectiles to bounce between multiple targets.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Ranged",
+      "peersLabel": "More attack enchantments",
+      "description": "Allows fired arrows and projectiles to bounce between multiple targets."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+      "source_text": "The Ricochet book drops in the loot of Deep Dark dungeons.",
+      "sources": {
+        "$shared": "book.sources.d5f0a28a"
+      },
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.f0c0d24d"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/0a57f71692079142a5f2f9c2b826b8ad9758d4ea17d17d35b61c7399d91677cf.png",
+    "book.icon": "images/0a57f71692079142a5f2f9c2b826b8ad9758d4ea17d17d35b61c7399d91677cf.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:ricochet",
+    "source_url": "https://www.dungeons.tools/2/enchantments/ricochet",
+    "content_sha256": "2459779d2b04f1a3c9bcee1f0e745d9e0a312279f2e6a7c2ee2c66953622d7de",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:ricochet",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+        "content_sha256": "939d135cafbd585f8f4f256634595a70e4c2f72fd9201b0e44bb674cd2873d21",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "ba996fe67f3bf3c91823d03d3d3556ae0a0bfa2a940e918efe9c70ca6d01dc87",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+              "condition": "The Ricochet book drops in the loot of Deep Dark dungeons."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "area",
+              "name": "The Deep Dark",
+              "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+              "via": null,
+              "source_name": "Enchantment book pool (The Deep Dark)",
+              "source_type": "books",
+              "catalog_slug": "location-the-deep-dark"
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "mob-roamrot",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Roamrot",
+  "image": "images/5efd5d32caf1ba175bb4d9144b5858f394c2724f7935742dd13d7c1f0305cd04.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/roamrot",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/roamrot\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/roamrot\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/roamrot | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "roamrot",
+    "name": "Roamrot",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 6,
+    "speed": 400,
+    "poise": 20,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Soul imbalance",
+        "health": 6,
+        "speed": 400,
+        "poise": 20,
+        "souls": 4,
+        "damage": 6,
+        "resist": [
+          {
+            "type": "Poison",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Roamroot",
+      "href": "https://www.dungeons.tools/2/enemies/roamroot",
+      "catalog_slug": "mob-roamroot"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:roamrot",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/roamrot",
+      "kind": "Mob",
+      "lead": "A variant of the Roamroot. Takes x1.5 Poison damage.",
+      "name": "Roamrot",
+      "slug": "roamrot",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Poison",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "title": "Soul Imbalance",
+          "subtitle": "In multiplayer, while a party member is downed, it also appears in Frozen Highlands, Honeycomb Fields, Howling Woods, Humbler Huskland, Lullaby Hills, Rainy Plains and Singer's Meadow."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Poison"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage."
+        }
+      ],
+      "regions": [],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/roamroot",
+          "catalog_slug": "mob-roamroot",
+          "title": "Roamroot",
+          "subtitle": "Base mob of this variant"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Poison x1.5",
+      "placeLinks": [],
+      "regionText": "",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Poison damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/roamrot",
+      "regions": [],
+      "places": [
+        {
+          "title": "Soul Imbalance",
+          "subtitle": "In multiplayer, while a party member is downed, it also appears in Frozen Highlands, Honeycomb Fields, Howling Woods, Humbler Huskland, Lullaby Hills, Rainy Plains and Singer's Meadow."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/roamrot",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/5efd5d32caf1ba175bb4d9144b5858f394c2724f7935742dd13d7c1f0305cd04.png",
+    "render": "images/f3a9bf80e8fb17d98a0ac4352c356124998c90cb979eeaf61711daa44d144bb3.png",
+    "forms.0.render": "images/5efd5d32caf1ba175bb4d9144b5858f394c2724f7935742dd13d7c1f0305cd04.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:roamrot",
+    "source_url": "https://www.dungeons.tools/2/enemies/roamrot",
+    "content_sha256": "2ba851fa876e45f85513a0f4a79a2e883954960a3e730f69d28878eebd698af1",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:roamrot",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/roamrot",
+        "content_sha256": "c28608ee4563c6589be8c349366abf954f74359fa57779c10eca2df231152588",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

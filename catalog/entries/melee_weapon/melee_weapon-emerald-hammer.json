@@ -1,0 +1,1125 @@
+{
+  "slug": "melee_weapon-emerald-hammer",
+  "category": "melee_weapon",
+  "type": "hammers",
+  "variation": "Emerald Hammer",
+  "image": "images/1d06124e74a1721760db7d240a049157aa92e90f792b07c1db6248211f309d5c.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/emerald-hammer",
+  "evidence_note": "Wiki completeness baseline; page revision 3793218; checked 2026-09-28T06:25:17.934Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Emerald_Hammer\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/emerald-hammer\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+  "description": "This steel hammer with emerald alloy is said to bring extraordinary luck to its wielder.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "emerald-hammer",
+    "name": "Emerald Hammer",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "This steel hammer with emerald alloy is said to bring extraordinary luck to its wielder.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Tank",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Raider",
+        "text": "Grants a 5% chance of higher rarity loot drops.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/raider",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 15,
+          "stagger": 34,
+          "splash": 0.3,
+          "range": 250,
+          "cone": 70,
+          "speed": 0.9,
+          "weight": "Medium",
+          "knockback": 400,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        },
+        {
+          "damage": 15,
+          "stagger": 34,
+          "splash": 0.3,
+          "range": 250,
+          "cone": 70,
+          "speed": 0.9,
+          "weight": "Medium",
+          "knockback": 400,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        },
+        {
+          "damage": 25,
+          "stagger": 50,
+          "splash": 0.3,
+          "range": 300,
+          "cone": 25,
+          "speed": 0.9,
+          "weight": "Heavy",
+          "knockback": 900,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        }
+      ],
+      "jump": {
+        "damage": 30,
+        "stagger": 50,
+        "splash": 0.3,
+        "range": 300,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Battle Hammer",
+      "href": "https://www.dungeons.tools/2/weapons/battle-hammer",
+      "catalog_slug": "melee_weapon-battle-hammer"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Battle Hammer",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": "Battle Hammer",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Battle Hammer",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+        "condition": "When Battle Hammer drops with the Unique rarity, it drops as Emerald Hammer. Reward for the first completion of The Final Souldown."
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "2 drops from a list of 4",
+            "subtitle": "Humbler Antenna, Humbler Carapace, Humbler Greaves and Humbler Tarsi"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Battle Hammer",
+        "href": "https://www.dungeons.tools/2/weapons/battle-hammer",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 25,
+        "catalog_slug": "melee_weapon-battle-hammer"
+      },
+      {
+        "name": "Emerald Hammer",
+        "href": "https://www.dungeons.tools/2/weapons/emerald-hammer",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 25,
+        "catalog_slug": "melee_weapon-emerald-hammer"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:emerald-hammer",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique melee weapon",
+      "lead": "Emerald Hammer is the Unique version of the Battle Hammer. Its fixed effect is Raider: Grants a 5% chance of higher rarity loot drops.",
+      "name": "Emerald Hammer",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer"
+        }
+      ],
+      "slug": "emerald-hammer",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "title": "The Final Souldown"
+        }
+      ],
+      "where": "When Battle Hammer drops with the Unique rarity, it drops as Emerald Hammer. Reward for the first completion of The Final Souldown.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance",
+          "title": "Raider",
+          "subtitle": "Grants a 5% chance of higher rarity loot drops."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "catalog_slug": "melee_weapon-battle-hammer",
+          "title": "Battle Hammer",
+          "subtitle": "Base melee weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "catalog_slug": "melee_weapon-battle-hammer",
+          "title": "Battle Hammer"
+        }
+      ],
+      "listLine": "Raider: Grants a 5% chance of higher rarity loot drops.",
+      "rarities": "Unique",
+      "rollText": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Bully, Looter, Raider, Brawler, Reaper and Shackler. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Melee",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.c54c7317"
+      },
+      "baseWeapon": "Battle Hammer",
+      "effectLink": [
+        {
+          "title": "Raider"
+        }
+      ],
+      "effectName": "Raider",
+      "peersLabel": "More Unique melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Battle Hammer",
+      "attackFacts": [],
+      "attackLinks": [],
+      "attacksText": "",
+      "bannerChips": [
+        {
+          "title": "Raider"
+        }
+      ],
+      "description": "This steel hammer with emerald alloy is said to bring extraordinary luck to its wielder.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "title": "Redstone Monstrosity",
+          "subtitle": "Boss of this quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "title": "The Supreme Evoker",
+          "subtitle": "Boss of this quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "title": "Monstrous Opus",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Core Quest",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "title": "The Final Souldown",
+          "subtitle": "Your journey through the Sift has brought you to the ravaged Lullaby Hills, where the Illagers are said to have opened a portal back to the Overworld and are pumping out all the souly ichor, the lifeblood of this dimension.\n\nIf you can find the portal and shut it down, there may still be a chance for the Sift to begin to heal."
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "catalog_slug": "melee_weapon-battle-hammer",
+          "title": "Battle Hammer",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": "Unique only, fixed effect Raider"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage",
+          "title": "Sharpness",
+          "name": "Sharpness"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance",
+          "title": "Critical Hit",
+          "name": "Critical Hit"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage",
+          "title": "Critical Edge",
+          "name": "Critical Edge"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/momentum",
+          "catalog_slug": "gear_effect-momentum",
+          "title": "Momentum",
+          "name": "Momentum"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/knockback",
+          "catalog_slug": "gear-effect-knockback",
+          "title": "Knockback",
+          "name": "Knockback"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage",
+          "title": "Persistence",
+          "name": "Persistence"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bully",
+          "catalog_slug": "gear-effect-damage-to-afflicted-enemies",
+          "title": "Bully",
+          "name": "Bully"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/looter",
+          "catalog_slug": "gear_effect-looter",
+          "title": "Looter",
+          "name": "Looter"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/brawler",
+          "catalog_slug": "gear-effect-secondary-target-melee-damage",
+          "title": "Brawler",
+          "name": "Brawler"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/reaper",
+          "catalog_slug": "gear-effect-souls-gained",
+          "title": "Reaper",
+          "name": "Reaper"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shackler",
+          "catalog_slug": "gear-effect-chained-on-hit",
+          "title": "Shackler",
+          "name": "Shackler"
+        }
+      ],
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Bully, Looter, Raider, Brawler, Reaper and Shackler. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+      "source_text": "When Battle Hammer drops with the Unique rarity, it drops as Emerald Hammer. Reward for the first completion of The Final Souldown.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "via_base": "melee_weapon-battle-hammer",
+          "condition": "When Battle Hammer drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "via_base": "melee_weapon-battle-hammer",
+          "condition": "When Battle Hammer drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "via_base": "melee_weapon-battle-hammer",
+          "condition": "When Battle Hammer drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "condition": "When Battle Hammer drops with the Unique rarity, it drops as Emerald Hammer. Reward for the first completion of The Final Souldown."
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+            "catalog_slug": "melee_weapon-emerald-hammer",
+            "title": "Emerald Hammer",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "2 drops from a list of 4",
+              "subtitle": "Humbler Antenna, Humbler Carapace, Humbler Greaves and Humbler Tarsi"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Monstrous Opus",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "condition": "First-clear reward of The Final Souldown",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "Redstone Monstrosity",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "condition": "First-clear reward of The Final Souldown",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "Soul Corrupted Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+          "catalog_slug": "mob-soul-corrupted-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+          "condition": "First-clear reward of The Final Souldown",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "The Supreme Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "condition": "First-clear reward of The Final Souldown",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.6c06daa6"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": [
+      {
+        "id": "redstone-monstrosity",
+        "ordinal": 0,
+        "name": "Redstone Monstrosity",
+        "category": "boss",
+        "description": "Boss arena in Lullaby Hills, fought in The Final Souldown.",
+        "x": 5332.5,
+        "y": 2567.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+        "catalog_slug": "mob-redstone-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "redstone-monstrosity",
+        "ordinal": 2,
+        "name": "Redstone Monstrosity",
+        "category": "boss",
+        "description": "Boss arena in Lullaby Hills, fought in The Redstone Monstrosity Revived.",
+        "x": 5332.5,
+        "y": 2576.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+        "catalog_slug": "mob-redstone-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "the-final-souldown",
+        "ordinal": 0,
+        "name": "The Final Souldown",
+        "category": "main-quest",
+        "description": "Core Quest in Humbler Huskland.",
+        "x": 4576.8,
+        "y": 2867.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-emerald-hammer",
+      "variant": "unique",
+      "base_catalog_slug": "melee_weapon-battle-hammer",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Battle Hammer",
+            "catalog_slug": "melee_weapon-battle-hammer"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002085,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0027939,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Battle Hammer",
+            "catalog_slug": "melee_weapon-battle-hammer"
+          },
+          "pool_share": {
+            "probability": 0.0345,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017250000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023115,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Battle Hammer",
+            "catalog_slug": "melee_weapon-battle-hammer"
+          },
+          "pool_share": {
+            "probability": 0.0256,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00128,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0017152000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Final Souldown",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown",
+          "quest_key": "quests:the-final-souldown",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/1d06124e74a1721760db7d240a049157aa92e90f792b07c1db6248211f309d5c.png",
+    "effects.0.icon": "images/7417617053f36fc9611bf103ecf3d2d4ede9201ff671063479e3035710be079a.png",
+    "pair.0.icon": "images/d05ee278334ffe70d3466fb48597c99bc48cc9b965fa8cdc64254710811761c9.png",
+    "pair.1.icon": "images/1d06124e74a1721760db7d240a049157aa92e90f792b07c1db6248211f309d5c.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:emerald-hammer",
+    "source_url": "https://www.dungeons.tools/2/weapons/emerald-hammer",
+    "content_sha256": "489243dc4eafd70f299add74ed31ef373bb8e2a1cfdb1f4f3a3edb8c10ecb1a4",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Emerald_Hammer"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:emerald-hammer",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+        "content_sha256": "a33da92958772decc24190f6cadf99ca2f36e005a63bed4a8ef4e11c0d87fb15",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "e8733ba05e8d650d6f3e6a3f388aadecacd4d08500e0f8ad7b0bede08ae66e5e",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "d590f8887bd0250d04a8d1377b2ba349d050e7a92a35849ca83cba1bc1987fbf",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear-effect-higher-rarity-loot-chance",
+            "name": "Raider"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      },
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Monstrous Opus",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "catalog_slug": "mob-monstrous-opus",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "condition": "First-clear reward of The Final Souldown",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "Redstone Monstrosity",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+              "catalog_slug": "mob-redstone-monstrosity",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+              "condition": "First-clear reward of The Final Souldown",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "Soul Corrupted Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+              "catalog_slug": "mob-soul-corrupted-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+              "condition": "First-clear reward of The Final Souldown",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "The Supreme Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "catalog_slug": "mob-the-supreme-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "condition": "First-clear reward of The Final Souldown",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

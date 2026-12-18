@@ -1,0 +1,109 @@
+{
+  "slug": "status-electric-bangle",
+  "category": "status",
+  "type": "status",
+  "variation": "Electric Bangle",
+  "image": "images/ea4c940aa1b657d3b4f8a684323d782554b79eed8ef4dd15aad377c54a9d84e9.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/electric-bangle",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/electric-bangle\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/electric-bangle | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Melee attacks deal additional Lightning damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "electric-bangle",
+    "name": "Electric Bangle",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Melee attacks deal additional Lightning damage.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:electric-bangle",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/electric-bangle",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/electric-bangle",
+          "catalog_slug": "artifact-electric-bangle",
+          "title": "Electric Bangle",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Electric Bangle",
+      "slug": "electric-bangle",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Melee attacks deal additional Lightning damage.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/ea4c940aa1b657d3b4f8a684323d782554b79eed8ef4dd15aad377c54a9d84e9.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:electric-bangle",
+    "source_url": "https://www.dungeons.tools/2/enchantments/electric-bangle",
+    "content_sha256": "78e91eb09069669cc615bd84e1932e8f0909d5bdb2695d0df9a7cfa2f21641d1",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:electric-bangle",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/electric-bangle",
+        "content_sha256": "0abe6783df7529b217273a2d94ffaab8c91be942c925b675a38b854fb12fe59b",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "chest",
+    "ordinal": 11,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 10.2,
+    "y": 3881.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 12,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 463.1,
+    "y": 3413.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 13,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 122.4,
+    "y": 4028.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 14,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 478.7,
+    "y": 4354.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "chest",
+    "ordinal": 15,
+    "name": "Chest",
+    "category": "chest",
+    "description": "Chest in Brave Haven.",
+    "x": 455.7,
+    "y": 4372.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-deep-dark",
+    "ordinal": 0,
+    "name": "The Deep Dark",
+    "category": "deep-dark",
+    "description": "Entrance in Brave Haven.",
+    "x": 435.2,
+    "y": 3555.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-deep-dark",
+    "ordinal": 2,
+    "name": "The Deep Dark",
+    "category": "deep-dark",
+    "description": "Entrance in Brave Haven.",
+    "x": 363.5,
+    "y": 4357.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+    "catalog_slug": "location-brave-haven",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "training-with-the-enchantsmith",
+    "ordinal": 0,
+    "name": "Training with the Enchantsmith",
+    "category": "main-quest",
+    "description": "Core Quest in Howling Woods.",
+    "x": 4020.4,
+    "y": 3735.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  }
+]

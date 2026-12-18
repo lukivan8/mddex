@@ -1,6 +1,6 @@
 ---
 name: mddex-assets
-description: Regenerate MDDEX UI artwork or the checked-in melee reference projection using existing deterministic scripts and source attribution.
+description: Maintainer only: regenerate MDDEX UI artwork or the checked-in melee reference projection using existing deterministic scripts and source attribution.
 ---
 
 # mddex-assets

@@ -1,0 +1,1656 @@
+{
+  "slug": "artifact-honey-dipper",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Honey Dipper",
+  "image": "images/f3aa84970027b565acd1af63e253673e6dc8ff1822d8d5432268efd7c34b34e0.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/honey-dipper",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/honey-dipper\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "A sticky treat to trap your enemies as your buzzing friends join the battle! Victory never tasted so sweet.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "honey-dipper",
+    "name": "Honey Dipper",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A sticky treat to trap your enemies as your buzzing friends join the battle! Victory never tasted so sweet.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 15,
+      "soul_cost": 45,
+      "category": "offensive",
+      "input": "OneShot"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": null,
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": null,
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "type": "quest",
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+        "condition": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant. Reward for the first completion of The Illagers from the Rift (Common rarity)."
+      },
+      {
+        "type": "quest",
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "catalog_slug": "artifact-honey-dipper",
+          "title": "Honey Dipper",
+          "subtitle": "Common"
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:honey-dipper",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+      "toc": [
+        {
+          "title": "Applies"
+        },
+        {
+          "title": "Summons"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Honey Dipper is an artifact. Its cooldown is 15 s. Using it costs 45 souls.",
+      "name": "Honey Dipper",
+      "slug": "honey-dipper",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "title": "The Illagers from the Rift"
+        }
+      ],
+      "where": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant. Reward for the first completion of The Illagers from the Rift (Common rarity).",
+      "summons": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/companions",
+          "title": "Bee",
+          "subtitle": ""
+        }
+      ],
+      "costText": "45 souls",
+      "foodNote": "",
+      "listLine": "15 s cooldown, 45 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer, Spiritual, Ally, Healer, Shepherd and Veterinarian. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed",
+          "catalog_slug": "status-honeyed",
+          "title": "Honeyed",
+          "subtitle": "Movement speed is reduced."
+        }
+      ],
+      "areasText": "Honeycomb Fields, Lullaby Hills, Brave Haven, The Sift",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.f3540306"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "Honeyed",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed",
+          "catalog_slug": "status-honeyed",
+          "title": "Applies Honeyed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/companions",
+          "title": "Summons Bee"
+        }
+      ],
+      "description": "A sticky treat to trap your enemies as your buzzing friends join the battle! Victory never tasted so sweet.",
+      "rarityCount": "3 rarities",
+      "cooldownText": "15 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+      "effects": {
+        "$shared": "rollable_effects.effects.9b2dcfcb"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer, Spiritual, Ally, Healer, Shepherd and Veterinarian. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+      "source_text": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant. Reward for the first completion of The Illagers from the Rift (Common rarity).",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper"
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper"
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper"
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift"
+        },
+        {
+          "type": "quest",
+          "name": "The Illagers from the Rift",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "condition": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant. Reward for the first completion of The Illagers from the Rift (Common rarity)."
+        },
+        {
+          "type": "quest",
+          "name": "The Illagers from the Rift",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+            "catalog_slug": "artifact-honey-dipper",
+            "title": "Honey Dipper",
+            "subtitle": "Common"
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "condition": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant. Reward for the first completion of The Illagers from the Rift (Common rarity).",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/evoker",
+          "catalog_slug": "mob-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/evoker",
+          "condition": "First-clear reward of The Illagers from the Rift",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "Soul Corrupted Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+          "catalog_slug": "mob-soul-corrupted-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+          "condition": "First-clear reward of The Illagers from the Rift",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.b03fb02b"
+    },
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": [
+      {
+        "id": "the-illagers-from-the-rift",
+        "ordinal": 0,
+        "name": "The Illagers from the Rift",
+        "category": "main-quest",
+        "description": "Core Quest, given by the Cartographer in Brave Haven.",
+        "x": 239.7,
+        "y": 3805.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 0,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5964.8,
+        "y": 4346.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 2,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6292.5,
+        "y": 4577.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 3,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6005.8,
+        "y": 4848.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 4,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5893.1,
+        "y": 4986.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 5,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6558.7,
+        "y": 5079,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 6,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7091.2,
+        "y": 5196.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 7,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7388.2,
+        "y": 5048.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 8,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7514.3,
+        "y": 4496.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 9,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7746.6,
+        "y": 4009,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 10,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6666.2,
+        "y": 4009,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 11,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5719,
+        "y": 3517.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 12,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7270.4,
+        "y": 4480,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 13,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7383,
+        "y": 3758.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 14,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5990.4,
+        "y": 3625,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 15,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7285.8,
+        "y": 3445.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 16,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7260.2,
+        "y": 2857,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 17,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1489.9,
+        "y": 3829.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 18,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1602.6,
+        "y": 4137,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 19,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2142.7,
+        "y": 4262.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 20,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2534.4,
+        "y": 4638.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 21,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2334.7,
+        "y": 4244.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 22,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1786.9,
+        "y": 4080.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 23,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2795.5,
+        "y": 4357.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 24,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1745.9,
+        "y": 4341.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 25,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3118.1,
+        "y": 3904.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 26,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3537.9,
+        "y": 4239.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 27,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3491.8,
+        "y": 4741.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 28,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4285.4,
+        "y": 4003.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 29,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4055,
+        "y": 4265,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 30,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4997.1,
+        "y": 3604.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 31,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4433.9,
+        "y": 4285.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 32,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 5370.9,
+        "y": 3430.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 33,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4377.6,
+        "y": 4848.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 34,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4623.4,
+        "y": 4705.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 35,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4879.4,
+        "y": 2626.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 36,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4869.1,
+        "y": 691.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 37,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5345.3,
+        "y": 412.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 38,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5417,
+        "y": 942.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 39,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5455.4,
+        "y": 2345,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 40,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5173.9,
+        "y": 1239.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 41,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4195.8,
+        "y": 1751,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 42,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4766.7,
+        "y": 1743.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 43,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4976.6,
+        "y": 1996.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 44,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4741.1,
+        "y": 1008.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift-howling-woods",
+        "ordinal": 0,
+        "name": "Rift (Howling Woods)",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands, one of the Howling Woods rifts.",
+        "x": 5575.7,
+        "y": 3875.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "town-merchant-brave-haven",
+        "ordinal": 0,
+        "name": "Town Merchant (Brave Haven)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after The Lost Merchant.",
+        "x": 498.7,
+        "y": 3824.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-frozen-fortress",
+        "ordinal": 0,
+        "name": "Town Merchant (Frozen Fortress)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after Hiking Frozen Highlands.",
+        "x": 6909.4,
+        "y": 4121.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-little-howl-hamlet",
+        "ordinal": 0,
+        "name": "Town Merchant (Little Howl Hamlet)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here from the objective \"Return to the Overworld\" of The Silence in Little Howl on.",
+        "x": 3912.7,
+        "y": 3815.8999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-puddle-pond",
+        "ordinal": 0,
+        "name": "Town Merchant (Puddle Pond)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after Wading Rainy Plains.",
+        "x": 4448.8,
+        "y": 2573.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-woodcutter-s-outpost",
+        "ordinal": 0,
+        "name": "Town Merchant (Woodcutter's Outpost)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after The Missing Note Blocks.",
+        "x": 5135.4,
+        "y": 3893.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-honey-dipper",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-honey-dipper",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Honey Dipper",
+            "catalog_slug": "artifact-honey-dipper"
+          },
+          "pool_share": {
+            "probability": 0.048,
+            "source_percent": "4.8%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/honey-dipper",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Honey Dipper",
+            "catalog_slug": "artifact-honey-dipper"
+          },
+          "pool_share": {
+            "probability": 0.042,
+            "source_percent": "4.2%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/honey-dipper",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/f3aa84970027b565acd1af63e253673e6dc8ff1822d8d5432268efd7c34b34e0.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:honey-dipper",
+    "source_url": "https://www.dungeons.tools/2/artifacts/honey-dipper",
+    "content_sha256": "8ebb9825a9884eeed56b6326b196e9c6122bc3fd2a638be0835f1bd58206330b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:honey-dipper",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+        "content_sha256": "59e35d4d12821aef5f047b67c4e6e6d6d19784516bc779cbc9f6d92a08f149d0",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "4a98961a3ee4f03903b611ab21e4c0fa60a8a9e83655dfa60cc6b9539180fe51",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/honey-dipper",
+        "content_sha256": "4aeaf2692d082db20dc3a6fb8f093d6b6616ca7451be6350da9a4356219f9676",
+        "source_page_sha256": "a34a35ce105b275393df5d42006fa36d8a61a455eeac593b5ab7fd0873f85895",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+              "condition": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant. Reward for the first completion of The Illagers from the Rift (Common rarity).",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/evoker",
+              "catalog_slug": "mob-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/evoker",
+              "condition": "First-clear reward of The Illagers from the Rift",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "Soul Corrupted Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+              "catalog_slug": "mob-soul-corrupted-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+              "condition": "First-clear reward of The Illagers from the Rift",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": null,
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper"
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Honey Dipper",
+                "catalog_slug": "artifact-honey-dipper"
+              },
+              "pool_share": {
+                "probability": 0.05,
+                "source_percent": "5%",
+                "denominator": "One item selected from this area item pool, across all artifact rarities.",
+                "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+                "armor_piece_allocation": null
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/honey-dipper",
+              "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

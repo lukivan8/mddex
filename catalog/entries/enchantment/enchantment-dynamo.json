@@ -1,0 +1,334 @@
+{
+  "slug": "enchantment-dynamo",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Dynamo",
+  "image": "images/6c518c70417519f858c7f749289f7642749eda6c171e078e48072d57166e993f.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/dynamo",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nPre-release preview evidence; not verified against the final release build.\nSpreadsheet SHA-256 24187ecc1cb58198b4197594e70faf2d812b918e53857b5312ed6e961a7c4739; Sheet1!A10:D10. Compared with individual wiki tables; cited upstream footage: https://www.youtube.com/watch?v=YAZPH5VPilE. Source independence not assumed.\nAutomated 2026-09-28T06:09:04.100Z; evidence: identity,description,applicable_categories,tier_effects=https://minecraft.wiki/w/Dungeons_II:Dynamo\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/dynamo\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+  "description": "Rolling applies 20% damage amplification to your next melee or ranged attack.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "tier_effects": {
+    "1": "Rolling applies 20% damage amplification to your next melee or ranged attack.",
+    "2": "Rolling applies 30% damage amplification to your next melee or ranged attack.",
+    "3": "Rolling applies 40% damage amplification to your next melee or ranged attack.",
+    "unique": "Rolling applies 50% damage amplification to your next melee or ranged attack."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "dynamo",
+    "name": "Dynamo",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Rolling amplifies the damage of your next melee or ranged attack, stacking with each use.",
+    "summary": "Rolling applies 20% damage amplification to your next melee or ranged attack.",
+    "category": "offensive",
+    "slots": [
+      "Boots",
+      "Chest",
+      "Helmet",
+      "Leggings"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Rolling applies 20% damage amplification to your next melee or ranged attack.",
+        "cooldown": null
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Rolling applies 30% damage amplification to your next melee or ranged attack.",
+        "cooldown": null
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Rolling applies 40% damage amplification to your next melee or ranged attack.",
+        "cooldown": null
+      },
+      {
+        "tier": "unique",
+        "name": null,
+        "text": "Rolling applies 50% damage amplification to your next melee or ranged attack.",
+        "cooldown": null
+      }
+    ],
+    "book": {
+      "name": "Dynamo",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": {
+        "$shared": "book.sources.enchantment"
+      }
+    },
+    "wikily": {
+      "source_key": "enchantments:dynamo",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        },
+        {
+          "title": "On Unique items"
+        }
+      ],
+      "kind": "Attack enchantment",
+      "lead": "Dynamo is an attack enchantment that goes on armor items.",
+      "name": "Dynamo",
+      "slug": "dynamo",
+      "links": {
+        "$shared": "wikily.links.enchantment"
+      },
+      "where": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons.",
+      "goesOn": "Armor",
+      "levels": [
+        {
+          "title": "Dynamo I",
+          "subtitle": "Rolling applies 20% damage amplification to your next melee or ranged attack."
+        },
+        {
+          "title": "Dynamo II",
+          "subtitle": "Rolling applies 30% damage amplification to your next melee or ranged attack."
+        },
+        {
+          "title": "Dynamo III",
+          "subtitle": "Rolling applies 40% damage amplification to your next melee or ranged attack."
+        }
+      ],
+      "bookNote": "The Dynamo enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/double-crossers",
+          "catalog_slug": "ranged_weapon-double-crossers",
+          "title": "Double Crossers",
+          "subtitle": "Rolling applies 50% damage amplification to your next melee or ranged attack."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Rolling amplifies the damage of your next melee or ranged attack, stacking with each use.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Armor",
+      "peersLabel": "More attack enchantments",
+      "description": "Rolling amplifies the damage of your next melee or ranged attack, stacking with each use."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+      "source_text": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons.",
+      "sources": {
+        "$shared": "book.sources.enchantment"
+      },
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.c949d66f"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/6c518c70417519f858c7f749289f7642749eda6c171e078e48072d57166e993f.png",
+    "book.icon": "images/6c518c70417519f858c7f749289f7642749eda6c171e078e48072d57166e993f.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:dynamo",
+    "source_url": "https://www.dungeons.tools/2/enchantments/dynamo",
+    "content_sha256": "110a28b0ea140adafea610ce6efd5f27d251eeed0c96dc8b42bbcbfaaddf13ec",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [
+      "Rolling amplifies the damage of your next melee or ranged attack, stacking with each use"
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Dynamo"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:dynamo",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+        "content_sha256": "5b14c28eca49c65db16f27db7dd3da3a2b3cde9dd9afaf02dcec82573ed1ec84",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "3743080111a41797520f56ba7d7bfdbb3b6917f30d45be6d6d7238f1045612c8",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Honeycomb Fields",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Howling Woods",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+              "catalog_slug": "location-howling-woods",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "The Deep Dark",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Frozen Highlands",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+              "catalog_slug": "location-frozen-highlands",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Rainy Plains",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+              "catalog_slug": "location-rainy-plains",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Singer's Meadow",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+              "catalog_slug": "location-singers-meadow",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Humbler Huskland",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+              "catalog_slug": "location-humbler-huskland",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Ravines",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+              "catalog_slug": "location-ravines",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Lullaby Hills",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+              "catalog_slug": "location-lullaby-hills",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/dynamo",
+              "condition": "The Dynamo book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "books",
+              "name": "Enchantment book pool",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

@@ -1,0 +1,2446 @@
+{
+  "slug": "artifact-harvester",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Soul Harvester",
+  "image": "images/703a1fd0a5c502bb083f5e90d7a452906b7f58188feb48a1c04a09ce7661b3a4.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/soul-harvester",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nWiki completeness baseline; page revision 3768035; checked 2026-09-28T06:25:46.341Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. Same entity as previous catalog alias Harvester; compared artwork, wiki description and category; stable ID preserved.\nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Soul_Harvester\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/soul-harvester\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "Charge it up with the souls you have collected before releasing them into a cluster hex of power.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-harvester",
+    "name": "Soul Harvester",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Charge it up with the souls you have collected before releasing them into a cluster hex of power.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": "soul",
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 5,
+      "soul_cost": 15,
+      "category": null,
+      "input": "Charging"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": null,
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": null,
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "type": "quest",
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+        "condition": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity)."
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+        "condition": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity)."
+      },
+      {
+        "type": "quest",
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "catalog_slug": "artifact-harvester",
+          "title": "Soul Harvester",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 6",
+            "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+          }
+        ],
+        "probability": null
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "catalog_slug": "artifact-harvester",
+          "title": "Soul Harvester",
+          "subtitle": "Special"
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:soul-harvester",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+      "toc": [
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Soul Harvester is an artifact. Its cooldown is 5 s. Using it costs 15 souls.",
+      "name": "Soul Harvester",
+      "slug": "soul-harvester",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "title": "The Sculk Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore"
+        }
+      ],
+      "where": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity).",
+      "summons": [],
+      "costText": "15 souls",
+      "foodNote": "",
+      "listLine": "5 s cooldown, 15 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [],
+      "areasText": "Rainy Plains, Singer's Meadow",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6ec81bc2"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "",
+      "bannerChips": [],
+      "description": "Charge it up with the souls you have collected before releasing them into a cluster hex of power.",
+      "rarityCount": "3 rarities",
+      "cooldownText": "5 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+      "effects": {
+        "$shared": "rollable_effects.effects.fa2843f7"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+      "source_text": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity).",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester"
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester"
+        },
+        {
+          "type": "quest",
+          "name": "The Sculk Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "condition": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity)."
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "condition": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity)."
+        },
+        {
+          "type": "quest",
+          "name": "The Sculk Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+            "catalog_slug": "artifact-harvester",
+            "title": "Soul Harvester",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            }
+          ],
+          "probability": null
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+            "catalog_slug": "artifact-harvester",
+            "title": "Soul Harvester",
+            "subtitle": "Special"
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "condition": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity).",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "Monstrous Opus",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "condition": "First-clear reward of The Final Souldown Encore",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "The Supreme Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "condition": "First-clear reward of The Final Souldown Encore",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "name": "The Sculk Monstrosity Revived",
+        "type": "Side Quest",
+        "giver": "Boss Totem",
+        "giver_note": null,
+        "area": "Singer's Meadow",
+        "repeatable": true,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+            "title": "A Monstrosity in the Meadow",
+            "subtitle": "Core Quest 13 of 15, in Singer's Meadow",
+            "quest_key": "quests:a-monstrosity-in-the-meadow"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow",
+            "title": "Singer's Meadow",
+            "subtitle": "Area of The Sift"
+          }
+        ],
+        "rewards": {
+          "first_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ],
+          "repeat_completion": [],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:the-sculk-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ],
+          "each": [],
+          "lead": "The runes on the stone seem to be some kind of incantation that could revive the Sculk Monstrosity.\n\nIf you read the incantation aloud, the Sculk Monstrosity will be revived. Would you like to fight the Sculk Monstrosity again?",
+          "name": "The Sculk Monstrosity Revived",
+          "slug": "the-sculk-monstrosity-revived",
+          "after": [],
+          "first": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ],
+          "giver": "Boss Totem",
+          "order": 118,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+              "title": "A Monstrosity in the Meadow",
+              "subtitle": "Core Quest 13 of 15, in Singer's Meadow"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+              "catalog_slug": "mob-sculk-monstrosity",
+              "title": "Sculk Monstrosity",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+                "label": "The Sculk Monstrosity Revived",
+                "points": "1820,5522",
+                "category": "Side Quests",
+                "description": "Side Quest, given by the Boss Totem in Singer's Meadow."
+              }
+            ]
+          },
+          "repeat": "Yes",
+          "unlocks": "",
+          "areaText": "Singer's Meadow",
+          "completed": "You fought the sculk monstrosity again! Nice.",
+          "giverNote": "",
+          "mapRegion": "sift",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Enter the arena",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Sculk Monstrosity",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+              "catalog_slug": "location-singers-meadow",
+              "title": "Singer's Meadow",
+              "subtitle": "Area of The Sift"
+            }
+          ],
+          "nObjectives": "2",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "You fought the sculk monstrosity again! Nice."
+        },
+        "objectives": [
+          {
+            "title": "Enter the arena",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Sculk Monstrosity",
+            "subtitle": ""
+          }
+        ],
+        "completion": "You fought the sculk monstrosity again! Nice.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 118,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+            "catalog_slug": "mob-sculk-monstrosity",
+            "title": "Sculk Monstrosity",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": "sift",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+              "label": "The Sculk Monstrosity Revived",
+              "points": "1820,5522",
+              "category": "Side Quests",
+              "description": "Side Quest, given by the Boss Totem in Singer's Meadow."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 33,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow"
+        },
+        "supplemental_evidence": {
+          "key": "the-sculk-monstrosity-revived",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "content_sha256": "e3b58756139a010e588e2a082029fbf76d8d709e6da53c46148e13e8a8a6186e",
+          "name": "The Sculk Monstrosity Revived",
+          "recommended_level": 33,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Singer's Meadow",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          "prerequisites": [
+            {
+              "name": "A Monstrosity in the Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Enter the arena",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the Sculk Monstrosity",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Singer's Meadow.",
+            "links": [
+              {
+                "name": "Show Singer's Meadow on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map/sift?m=area:singers-meadow"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "fa712046fd02eb44f5bd50d6c7e3d7997c1ff15ae0565d452d042528e1dc0897",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+            "content_sha256": "e3b58756139a010e588e2a082029fbf76d8d709e6da53c46148e13e8a8a6186e",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:a-monstrosity-in-the-meadow"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          },
+          {
+            "source_key": "quests:returning-the-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+            "name": "Returning the Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Frozen Highlands",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+                "catalog_slug": "location-frozen-highlands",
+                "title": "Frozen Highlands",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "The Deep Dark",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark"
+            },
+            "recommended_level": 14,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:hiking-frozen-highlands"
+            ],
+            "follow_up_keys": [
+              "quests:lost-harmonies"
+            ]
+          },
+          {
+            "source_key": "quests:lost-harmonies",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+            "name": "Lost Harmonies",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:returning-the-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:a-monstrosity-in-the-meadow",
+              "quests:rage-of-the-sifters",
+              "quests:wobble-run"
+            ]
+          },
+          {
+            "source_key": "quests:a-monstrosity-in-the-meadow",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+            "name": "A Monstrosity in the Meadow",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:lost-harmonies"
+            ],
+            "follow_up_keys": [
+              "quests:the-sculk-monstrosity-revived",
+              "quests:wrath-of-the-sculkers"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:a-monstrosity-in-the-meadow"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": []
+      },
+      {
+        "source_key": "quests:the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "name": "The Final Souldown Encore",
+        "type": "Side Quest",
+        "giver": "Boss Totem",
+        "giver_note": "The Boss Totem stands in The Deep Dark.",
+        "area": null,
+        "repeatable": true,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+            "title": "The Final Souldown",
+            "subtitle": "Core Quest 15 of 15, in Humbler Huskland",
+            "quest_key": "quests:the-final-souldown"
+          }
+        ],
+        "locations": [],
+        "rewards": {
+          "first_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+              "catalog_slug": "melee_weapon-sift-sickles",
+              "title": "Sift Sickles",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sandals",
+              "catalog_slug": "armor-feet-soul-fire-boots",
+              "title": "Soul Corruptor Sandals",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-duster",
+              "catalog_slug": "armor-torso-soul-fire-robe",
+              "title": "Soul Corruptor Duster",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+              "catalog_slug": "armor-head-soul-fire-hat",
+              "title": "Soul Corruptor Mask",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sash",
+              "catalog_slug": "armor-soul-corruptor-sash",
+              "title": "Soul Corruptor Sash",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+              "catalog_slug": "ranged_weapon-harp-crossbow",
+              "title": "Harp Crossbow",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": "Special"
+            }
+          ],
+          "repeat_completion": [],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+              "catalog_slug": "melee_weapon-sift-sickles",
+              "title": "Sift Sickles",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sandals",
+              "catalog_slug": "armor-feet-soul-fire-boots",
+              "title": "Soul Corruptor Sandals",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-duster",
+              "catalog_slug": "armor-torso-soul-fire-robe",
+              "title": "Soul Corruptor Duster",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+              "catalog_slug": "armor-head-soul-fire-hat",
+              "title": "Soul Corruptor Mask",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sash",
+              "catalog_slug": "armor-soul-corruptor-sash",
+              "title": "Soul Corruptor Sash",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+              "catalog_slug": "ranged_weapon-harp-crossbow",
+              "title": "Harp Crossbow",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": "Special"
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+              "catalog_slug": "melee_weapon-sift-sickles",
+              "title": "Sift Sickles",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sandals",
+              "catalog_slug": "armor-feet-soul-fire-boots",
+              "title": "Soul Corruptor Sandals",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-duster",
+              "catalog_slug": "armor-torso-soul-fire-robe",
+              "title": "Soul Corruptor Duster",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+              "catalog_slug": "armor-head-soul-fire-hat",
+              "title": "Soul Corruptor Mask",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sash",
+              "catalog_slug": "armor-soul-corruptor-sash",
+              "title": "Soul Corruptor Sash",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+              "catalog_slug": "ranged_weapon-harp-crossbow",
+              "title": "Harp Crossbow",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": "Special"
+            }
+          ],
+          "each": [],
+          "lead": "The runes on the stone seem to be some kind of incantation that could revive the Supreme Evoker.\n\nIf you read the incantation aloud, the Supreme Evoker will be revived. Would you like to fight the Supreme Evoker and their Monstrous Opus again?",
+          "name": "The Final Souldown Encore",
+          "slug": "the-final-souldown-encore",
+          "after": [],
+          "first": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+              "catalog_slug": "melee_weapon-sift-sickles",
+              "title": "Sift Sickles",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sandals",
+              "catalog_slug": "armor-feet-soul-fire-boots",
+              "title": "Soul Corruptor Sandals",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-duster",
+              "catalog_slug": "armor-torso-soul-fire-robe",
+              "title": "Soul Corruptor Duster",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+              "catalog_slug": "armor-head-soul-fire-hat",
+              "title": "Soul Corruptor Mask",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sash",
+              "catalog_slug": "armor-soul-corruptor-sash",
+              "title": "Soul Corruptor Sash",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+              "catalog_slug": "ranged_weapon-harp-crossbow",
+              "title": "Harp Crossbow",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": "Special"
+            }
+          ],
+          "giver": "Boss Totem",
+          "order": 121,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+              "title": "The Final Souldown",
+              "subtitle": "Core Quest 15 of 15, in Humbler Huskland"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "catalog_slug": "mob-the-supreme-evoker",
+              "title": "The Supreme Evoker",
+              "subtitle": "Boss"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "catalog_slug": "mob-monstrous-opus",
+              "title": "Monstrous Opus",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": "",
+          "repeat": "Yes",
+          "unlocks": "",
+          "areaText": "",
+          "completed": "You fought the Supreme Evoker and their monstrous opus again! Nice.",
+          "giverNote": "The Boss Totem stands in The Deep Dark.",
+          "mapRegion": "",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Enter the arena",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Supreme Evoker",
+              "subtitle": ""
+            },
+            {
+              "title": "Investigate the experiment",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Monstrous Opus",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [],
+          "nObjectives": "4",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "You fought the Supreme Evoker and their monstrous opus again! Nice."
+        },
+        "objectives": [
+          {
+            "title": "Enter the arena",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Supreme Evoker",
+            "subtitle": ""
+          },
+          {
+            "title": "Investigate the experiment",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Monstrous Opus",
+            "subtitle": ""
+          }
+        ],
+        "completion": "You fought the Supreme Evoker and their monstrous opus again! Nice.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 121,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+            "catalog_slug": "mob-the-supreme-evoker",
+            "title": "The Supreme Evoker",
+            "subtitle": "Boss"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+            "catalog_slug": "mob-monstrous-opus",
+            "title": "Monstrous Opus",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": null,
+        "map_points": null,
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 42,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills"
+        },
+        "supplemental_evidence": {
+          "key": "the-final-souldown-encore",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "content_sha256": "ee132dea3393883e29ae7323318181a4975655e1e1116620293d1ac21dbc1b4c",
+          "name": "The Final Souldown Encore",
+          "recommended_level": 42,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Lullaby Hills",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          "prerequisites": [
+            {
+              "name": "The Final Souldown",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Enter the arena",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the Supreme Evoker",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 3,
+              "text": "Investigate the experiment",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 4,
+              "text": "Defeat the Monstrous Opus",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Lullaby Hills.",
+            "links": [
+              {
+                "name": "Show Lullaby Hills on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map/sift?m=area:lullaby-hills"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "f9896f12fea59c8ab4581b7425072223d24ea949b05b54f96e1267fa12af866d",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown-encore",
+            "content_sha256": "ee132dea3393883e29ae7323318181a4975655e1e1116620293d1ac21dbc1b4c",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:the-final-souldown"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          },
+          {
+            "source_key": "quests:returning-the-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+            "name": "Returning the Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Frozen Highlands",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+                "catalog_slug": "location-frozen-highlands",
+                "title": "Frozen Highlands",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "The Deep Dark",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark"
+            },
+            "recommended_level": 14,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:hiking-frozen-highlands"
+            ],
+            "follow_up_keys": [
+              "quests:lost-harmonies"
+            ]
+          },
+          {
+            "source_key": "quests:lost-harmonies",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+            "name": "Lost Harmonies",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:returning-the-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:a-monstrosity-in-the-meadow",
+              "quests:rage-of-the-sifters",
+              "quests:wobble-run"
+            ]
+          },
+          {
+            "source_key": "quests:a-monstrosity-in-the-meadow",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+            "name": "A Monstrosity in the Meadow",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:lost-harmonies"
+            ],
+            "follow_up_keys": [
+              "quests:the-sculk-monstrosity-revived",
+              "quests:wrath-of-the-sculkers"
+            ]
+          },
+          {
+            "source_key": "quests:wrath-of-the-sculkers",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+            "name": "Wrath of the Sculkers",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Humbler Huskland",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+                "catalog_slug": "location-humbler-huskland",
+                "title": "Humbler Huskland",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Humbler Huskland",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+              "catalog_slug": "location-humbler-huskland"
+            },
+            "recommended_level": 36,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:a-monstrosity-in-the-meadow"
+            ],
+            "follow_up_keys": [
+              "quests:a-dip-in-ichor-springs",
+              "quests:breaking-camps",
+              "quests:the-final-souldown"
+            ]
+          },
+          {
+            "source_key": "quests:the-final-souldown",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+            "name": "The Final Souldown",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Humbler Huskland",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+                "catalog_slug": "location-humbler-huskland",
+                "title": "Humbler Huskland",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Humbler Huskland",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+              "catalog_slug": "location-humbler-huskland"
+            },
+            "recommended_level": 36,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wrath-of-the-sculkers"
+            ],
+            "follow_up_keys": [
+              "quests:a-friend-till-the-end",
+              "quests:the-final-souldown-encore",
+              "quests:the-redstone-monstrosity-revived"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:the-final-souldown"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": "The Boss Totem stands in The Deep Dark.",
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:the-final-souldown-encore",
+            "field": "location_role",
+            "wikily": [],
+            "metabot": {
+              "name": "Lullaby Hills",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+              "catalog_slug": "location-lullaby-hills"
+            },
+            "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": {
+      "$shared": "map_context.artifact"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-harvester",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-harvester",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Soul Harvester",
+            "catalog_slug": "artifact-harvester"
+          },
+          "pool_share": {
+            "probability": 0.035,
+            "source_percent": "3.5%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.035,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.035,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.035,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.035,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/soul-harvester",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Soul Harvester",
+            "catalog_slug": "artifact-harvester"
+          },
+          "pool_share": {
+            "probability": 0.042,
+            "source_percent": "4.2%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/soul-harvester",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/703a1fd0a5c502bb083f5e90d7a452906b7f58188feb48a1c04a09ce7661b3a4.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:soul-harvester",
+    "source_url": "https://www.dungeons.tools/2/artifacts/soul-harvester",
+    "content_sha256": "891eec25f6261b2b34f3086c303f5987060d4f993bf4a9b8b030c3daf8485746",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Soul_Harvester"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:soul-harvester",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+        "content_sha256": "2f1465cbd620b93e6702d6b23989ee3202a6a6e82ce0f5ec7f9fcc19c6ab8b19",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "e1e68740a9ed2ededb3f4810ed3225a245411daa6b0972aa875b67d32619ec84",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/soul-harvester",
+        "content_sha256": "e3086220266b86a8d9a82028ab2782bb8aed00d1ea98a9317c62b4b14aa07c63",
+        "source_page_sha256": "bd0b89cd82ed25b798b31267751cf6007ba44a4a706240cb4d62e78096f2b1df",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "condition": "Found in the loot of Rainy Plains and Singer's Meadow. Sold by the Town Merchant. Reward for the first completion of The Sculk Monstrosity Revived (one of 6 possible rewards) and the first completion of The Final Souldown Encore (Special rarity).",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "Monstrous Opus",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "catalog_slug": "mob-monstrous-opus",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "condition": "First-clear reward of The Final Souldown Encore",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "The Supreme Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "catalog_slug": "mob-the-supreme-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "condition": "First-clear reward of The Final Souldown Encore",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

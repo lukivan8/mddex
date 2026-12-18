@@ -1,0 +1,16 @@
+{
+  "quests": [],
+  "instances": [],
+  "source_details": [],
+  "cards": [],
+  "maps": {
+    "$shared": "location_context.maps"
+  },
+  "supporting_cosmetics": {
+    "$shared": "reference_context.skin_list"
+  },
+  "quest_directory": {
+    "$shared": "location_context.quest_directory"
+  },
+  "source_caveat": "Map markers retain their source coordinates and conditions. Unmapped quests remain available in their linked item/mob context; no canonical quest entries are created."
+}

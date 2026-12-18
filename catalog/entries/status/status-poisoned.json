@@ -1,0 +1,201 @@
+{
+  "slug": "status-poisoned",
+  "category": "status",
+  "type": "status",
+  "variation": "Poisoned",
+  "image": "images/d70aa9d97516e06c81d45e994b2c3a0c7a7e2d5b986f8e767a429ae1c6dd2b72.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/poisoned",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/poisoned\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Poison damage is being taken over time.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "poisoned",
+    "name": "Poisoned",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Poison damage is being taken over time.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:poisoned",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/corrupted-seeds",
+          "catalog_slug": "artifact-corrupted-seeds",
+          "title": "Corrupted Seeds",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-poison",
+          "catalog_slug": "artifact-pouch-of-poison",
+          "title": "Pouch of Poison",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/blight-bangle",
+          "catalog_slug": "artifact-blight-bangle",
+          "title": "Blight Bangle",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/venomous-quiver",
+          "catalog_slug": "artifact-venomous-quiver",
+          "title": "Venomous Quiver",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/venomous-fangs",
+          "catalog_slug": "melee_weapon-venomous-fangs",
+          "title": "Venomous Fangs",
+          "subtitle": "Melee weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+          "catalog_slug": "enchantment-poison-fog",
+          "title": "Poison Fog",
+          "subtitle": "Enchantment"
+        }
+      ],
+      "mobs": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/bogged",
+          "catalog_slug": "mob-bogged",
+          "title": "Bogged",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider",
+          "catalog_slug": "mob-cave-spider",
+          "title": "Cave Spider",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/mucked",
+          "catalog_slug": "mob-mucked",
+          "title": "Mucked",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-cave-spider",
+          "catalog_slug": "mob-soul-corrupted-cave-spider",
+          "title": "Soul Corrupted Cave Spider",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+          "catalog_slug": "mob-soul-corrupted-witch",
+          "title": "Soul Corrupted Witch",
+          "subtitle": "Soul Corrupted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+          "catalog_slug": "mob-witch",
+          "title": "Witch",
+          "subtitle": "Mob"
+        }
+      ],
+      "name": "Poisoned",
+      "slug": "poisoned",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube",
+          "catalog_slug": "mob-moss-cube",
+          "title": "Moss Cube",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+          "catalog_slug": "mob-mosstrosity",
+          "title": "Mosstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "title": "Warden",
+          "subtitle": "Mob"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Poison damage",
+          "value": "every 1.1 s"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Mobs",
+        "Gear"
+      ],
+      "description": "Poison damage is being taken over time.",
+      "appliedByText": "6 mobs and 6 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/d70aa9d97516e06c81d45e994b2c3a0c7a7e2d5b986f8e767a429ae1c6dd2b72.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:poisoned",
+    "source_url": "https://www.dungeons.tools/2/enchantments/poisoned",
+    "content_sha256": "ba458002780dfa4e62e03e5e909a62d5baab48ab6d7966bca7594c7fc038f0b7",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:poisoned",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+        "content_sha256": "f1bc04afcd080aeeba20c475f2a0a003166a85a9abdc3172fa8d72cbb12eba81",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

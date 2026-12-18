@@ -1,0 +1,438 @@
+{
+  "slug": "mob-monstrous-opus",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Monstrous Opus",
+  "image": "images/f4236455566af8930647f9f9a7998dd2aa24e63ca9473496989e54b8698a5d32.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/monstrous-opus",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/monstrous-opus\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "monstrous-opus",
+    "name": "Monstrous Opus",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "The Final Souldown",
+        "questId": "CA10",
+        "step": 12516,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Final Souldown Encore",
+        "questId": "CA10_BR",
+        "step": 2880,
+        "place": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "regions": [],
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 2000,
+    "speed": 800,
+    "poise": 1000,
+    "souls": 200,
+    "attacks": [
+      {
+        "attack": "Multi hit melee attack",
+        "damage": 12,
+        "splash": null,
+        "element": null,
+        "cooldown": 2
+      },
+      {
+        "attack": "Aoeon event",
+        "damage": 10,
+        "splash": 5,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 18,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.2
+      },
+      {
+        "attack": "Ranged attack from socket",
+        "damage": 10,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Area slam",
+        "damage": 90,
+        "splash": 8,
+        "element": "soul",
+        "cooldown": null
+      }
+    ],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:monstrous-opus",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+      "kind": "Boss",
+      "lead": "Appears in 1 area.",
+      "name": "Monstrous Opus",
+      "slug": "monstrous-opus",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven and Lullaby Hills. In the quest The Final Souldown Encore."
+        }
+      ],
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore",
+          "subtitle": "Side Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+          "title": "The Final Souldown",
+          "subtitle": "Core Quest"
+        }
+      ],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Ranged",
+            "Melee",
+            "Burned"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, 3 projectiles in a 40 degree spread, leaves a trail along its path that deals Melee damage, applies Burned."
+        },
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage, 13 projectiles in a 360 degree spread."
+        },
+        {
+          "chips": [
+            "Soul"
+          ],
+          "title": "Area attack",
+          "subtitle": "Soul damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "catalog_slug": "artifact-harvester",
+          "title": "Soul Harvester",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": "First-clear reward of The Final Souldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        }
+      ],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+          "catalog_slug": "status-burned",
+          "title": "Burned",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "",
+      "bossWhere": "The Deep Dark",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "",
+      "appliesText": "Burned",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": []
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark",
+          "subtitle": "Reached from Brave Haven and Lullaby Hills. In the quest The Final Souldown Encore."
+        }
+      ],
+      "conditions": "The Deep Dark",
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+          "catalog_slug": "artifact-harvester",
+          "title": "Soul Harvester",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": "First-clear reward of The Final Souldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow",
+          "subtitle": "First-clear reward of The Final Souldown Encore"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.29ad4e07"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/f4236455566af8930647f9f9a7998dd2aa24e63ca9473496989e54b8698a5d32.png",
+    "render": "images/acb480712d34719a8843407c6e700b536abc6a2b9b584a715b83afa9d3b588c6.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:monstrous-opus",
+    "source_url": "https://www.dungeons.tools/2/enemies/monstrous-opus",
+    "content_sha256": "41eff9aff2167f83db5dfa4f6c9a43e2e6e50401069df6bf23ac533822f29366",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:monstrous-opus",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+        "content_sha256": "3da19789ef978491e4919bca682c8f876e4377d3b6e087881637c020e7e061fc",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

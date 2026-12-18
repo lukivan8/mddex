@@ -1,0 +1,451 @@
+{
+  "slug": "mob-witch",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Witch",
+  "image": "images/713af5bd093b2b5f055488e997bfbff3b5d26f56858593c65d623f449137355b.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/witch",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/witch\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/witch\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/witch | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "witch",
+    "name": "Witch",
+    "kind": "mob",
+    "mobKind": "miniboss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "soul-storm",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": null,
+        "href": null,
+        "regions": [
+          {
+            "name": "Howling Woods",
+            "href": "https://www.dungeons.tools/2/locations/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          },
+          {
+            "name": "Humbler Huskland",
+            "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Frozen Highlands",
+            "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ]
+      }
+    ],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 460,
+    "speed": 550,
+    "poise": 300,
+    "souls": 75,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 50,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.15
+      },
+      {
+        "type": "Elemental",
+        "multiplier": 0.75
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.6.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.7.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "drops": [
+      {
+        "name": "Witch Brew",
+        "href": "https://www.dungeons.tools/2/artifacts/witch-brew",
+        "icon": {
+          "artwork_key": "drops.0.icon"
+        },
+        "catalog_slug": "artifact-witch-brew"
+      }
+    ],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:witch",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+      "kind": "Mob",
+      "lead": "Takes x1.15 Explosion damage. Takes only x0.75 Elemental damage. Appears during Soul Storms in 7 areas.",
+      "name": "Witch",
+      "slug": "witch",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/witch-brew",
+          "catalog_slug": "artifact-witch-brew",
+          "title": "Witch Brew",
+          "subtitle": "Artifact"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.15",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Elemental",
+          "taken": "x0.75",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.72b79b40"
+      },
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Ranged",
+            "Poison",
+            "Poisoned"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged and Poison damage, 3 projectiles in a row, applies Poisoned."
+        },
+        {
+          "chips": [
+            "Explosion"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Explosion damage, knocks back."
+        },
+        {
+          "chips": [
+            "Ranged",
+            "Poison",
+            "Poisoned"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged and Poison damage, applies Poisoned."
+        },
+        {
+          "chips": [],
+          "title": "Knockback",
+          "subtitle": "Knocks back targets around it."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+          "catalog_slug": "mob-slime",
+          "title": "Slime",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+          "catalog_slug": "mob-soul-corrupted-witch",
+          "title": "Soul Corrupted Witch",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+          "catalog_slug": "status-poisoned",
+          "title": "Poisoned",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Explosion x1.15",
+      "placeLinks": [],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Elemental x0.75",
+      "appliesText": "Poisoned",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.15",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.75",
+          "subtitle": "Elemental damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.72b79b40"
+      },
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/witch-brew",
+          "catalog_slug": "artifact-witch-brew",
+          "title": "Witch Brew",
+          "subtitle": "Artifact"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/713af5bd093b2b5f055488e997bfbff3b5d26f56858593c65d623f449137355b.png",
+    "render": "images/7fbbabac9f216b5a09479cd580ac8dc1da5a84faccb2d3328f3438edf7a138d5.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.5.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.6.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.7.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "drops.0.icon": "images/2c67c0ca487fd7e377b0730a15443528ce3500ccedfab5d2c76f845aa14d6f32.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:witch",
+    "source_url": "https://www.dungeons.tools/2/enemies/witch",
+    "content_sha256": "2009d3aa0038ce8e4fc22501ce1caf074799dbce4f609c5f452e2c8afcb17537",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:witch",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+        "content_sha256": "5ac816f09c66f11fa88dae71c8801091a30785649b89dd66acd7c557039a0b89",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

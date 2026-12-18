@@ -1,0 +1,219 @@
+{
+  "slug": "gear-effect-fire-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Pyromancer",
+  "image": "images/63480590e891af03bd66f7d072c8e220b7f29cb04a5084ab8307632c0a73a3f5.png",
+  "source_url": "https://www.dungeons.tools/2/effects/pyromancer",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/pyromancer\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Fire attacks deal 10% more damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "pyromancer",
+    "name": "Pyromancer",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Fire attacks deal 10% more damage.",
+    "category": "offensive",
+    "gear": [
+      "artifact"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Fire attacks deal 10% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Fire attacks deal 15% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Fire attacks deal 20% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Fire attacks deal 20% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "The Burning Blade",
+        "href": "https://www.dungeons.tools/2/weapons/the-burning-blade",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-burning-blade"
+      },
+      {
+        "name": "Monstrosity Horns",
+        "href": "https://www.dungeons.tools/2/armor/monstrosity-horns",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-monstrosity-horns"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:pyromancer",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Pyromancer is an attack gear effect (Tiers I, II, III).",
+      "name": "Pyromancer",
+      "slug": "pyromancer",
+      "links": {
+        "$shared": "wikily.links.8b87e7fa"
+      },
+      "tiers": [
+        {
+          "title": "Pyromancer I",
+          "subtitle": "Fire attacks deal 10% more damage."
+        },
+        {
+          "title": "Pyromancer II",
+          "subtitle": "Fire attacks deal 15% more damage."
+        },
+        {
+          "title": "Pyromancer III",
+          "subtitle": "Fire attacks deal 20% more damage."
+        }
+      ],
+      "where": "Can roll on 64 armor pieces (Steel Wool Sweater, Steel Wool Leggings, Steel Wool Boots, Steel Wool Cap, Mystic Circlet, Mystic Robe, Mystic Leggings, Mystic Boots, Realmreacher Hat, Realmreacher Robe, Realmreacher Leggings, Realmreacher Boots, Mushroom Cap, Mushroom Robe, Mushroom Leggings, Mushroom Boots, Sifter Hood, Sifter Robe, Sifter Leggings, Sifter Boots, Redstone Helmet, Redstone Chestplate, Redstone Shinguards, Redstone Boots, Sorcerer Hat, Sorcerer Robe, Sorcerer Leggings, Sorcerer Boots, Sculker Mask, Sculker Robe, Sculker Slacks and Sculker Boots and their Unique versions) and every artifact.",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-burning-blade",
+          "catalog_slug": "melee_weapon-burning-blade",
+          "title": "The Burning Blade",
+          "subtitle": "Fire attacks deal 20% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+          "catalog_slug": "armor-monstrosity-horns",
+          "title": "Monstrosity Horns",
+          "subtitle": "Fire attacks deal 20% more damage."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Fire attacks deal 10% more damage.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Fire attacks deal 10% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/63480590e891af03bd66f7d072c8e220b7f29cb04a5084ab8307632c0a73a3f5.png",
+    "carriers.0.icon": "images/98d022479acb3603c8e8ce0339d0c3c61e6f5ec1a38be76209ad632e5d396baa.png",
+    "carriers.1.icon": "images/99cf3073ab10f3a211a2a310194a34c1c175496ec1744f23bac29611ad750ce9.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:pyromancer",
+    "source_url": "https://www.dungeons.tools/2/effects/pyromancer",
+    "content_sha256": "170a8b26037115b2bd4cf2c543b4f7eec48b1bec5827ab666e245e685c8e6492",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Fire damage"
+    ],
+    "prior_descriptions": [
+      "Fire attacks deals X% more damage."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:pyromancer",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+        "content_sha256": "0ad379fa6d7f1ac4d02a101ece5c084e30d2013f4028367e1828935bd9e2e4b9",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

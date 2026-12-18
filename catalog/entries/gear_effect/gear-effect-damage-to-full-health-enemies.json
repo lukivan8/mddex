@@ -1,0 +1,313 @@
+{
+  "slug": "gear-effect-damage-to-full-health-enemies",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Vanguard",
+  "image": "images/198814e1b94d95626a50cfecf701257463acbee3111e45eb2a05ba1990362d35.png",
+  "source_url": "https://www.dungeons.tools/2/effects/vanguard",
+  "evidence_note": "Owner supplied the exact effect description and attack classification on 2026-09-29T11:56:02.644Z; explicitly authorized publication. The wiki URL supplies system context only, not corroboration. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-29T11:56:13.616Z; evidence: system-context=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/vanguard\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/vanguard\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/vanguard | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Deal 20% more damage to enemies who are at full health.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "vanguard",
+    "name": "Vanguard",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Deal 20% more damage to enemies who are at full health.",
+    "category": "offensive",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Deal 20% more damage to enemies who are at full health."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Deal 35% more damage to enemies who are at full health."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Deal 50% more damage to enemies who are at full health."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Deal 60% more damage to enemies who are at full health."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Golden Glaive",
+        "href": "https://www.dungeons.tools/2/weapons/golden-glaive",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-golden-glaive"
+      },
+      {
+        "name": "Dauntless Greaves",
+        "href": "https://www.dungeons.tools/2/armor/dauntless-greaves",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-dauntless-greaves"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:vanguard",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/vanguard",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Vanguard is an attack gear effect (Tiers I, II, III).",
+      "name": "Vanguard",
+      "slug": "vanguard",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sword",
+          "catalog_slug": "melee_weapon-sword",
+          "title": "Sword"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/gauntlets",
+          "catalog_slug": "melee_weapon-gauntlets",
+          "title": "Gauntlets"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-burning-blade",
+          "catalog_slug": "melee_weapon-burning-blade",
+          "title": "The Burning Blade"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/prime-enchanters-gauntlets",
+          "catalog_slug": "melee_weapon-prime-enchanter-gauntlets",
+          "title": "Prime Enchanter's Gauntlets"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/claymore",
+          "catalog_slug": "melee_weapon-claymore",
+          "title": "Claymore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/greatsword",
+          "catalog_slug": "melee_weapon-greatsword",
+          "title": "Greatsword"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/cookiecutter",
+          "catalog_slug": "melee_weapon-sabre",
+          "title": "Cookiecutter"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/riftslasher",
+          "catalog_slug": "melee_weapon-riftslasher",
+          "title": "Riftslasher"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sabre",
+          "catalog_slug": "melee_weapon-sabre-launch",
+          "title": "Sabre"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/greataxe",
+          "catalog_slug": "melee_weapon-greataxe",
+          "title": "Greataxe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/slaymore",
+          "catalog_slug": "melee_weapon-slaymore",
+          "title": "Slaymore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-darkshard",
+          "catalog_slug": "melee_weapon-the-darkshard",
+          "title": "The Darkshard"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pride-of-the-plains",
+          "catalog_slug": "melee_weapon-pride-of-the-plains",
+          "title": "Pride of the Plains"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/rascals-razor",
+          "catalog_slug": "melee_weapon-rascals-razor",
+          "title": "Rascal's Razor"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/awesomeaxe",
+          "catalog_slug": "melee_weapon-awesomeaxe",
+          "title": "Awesomeaxe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "catalog_slug": "ranged_weapon-crossbow",
+          "title": "Crossbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/powerbow",
+          "catalog_slug": "ranged_weapon-powerbow",
+          "title": "Powerbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/heavy-crossbow",
+          "catalog_slug": "ranged_weapon-heavy-crossbow",
+          "title": "Heavy Crossbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/greatbow",
+          "catalog_slug": "ranged_weapon-greatbow",
+          "title": "Greatbow"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Vanguard I",
+          "subtitle": "Deal 20% more damage to enemies who are at full health."
+        },
+        {
+          "title": "Vanguard II",
+          "subtitle": "Deal 35% more damage to enemies who are at full health."
+        },
+        {
+          "title": "Vanguard III",
+          "subtitle": "Deal 50% more damage to enemies who are at full health."
+        }
+      ],
+      "where": "Can roll on 15 melee weapons (Sword, Gauntlets, Claymore, Greatsword, Cookiecutter, Riftslasher, Sabre and Greataxe, plus the Unique The Burning Blade, Prime Enchanter's Gauntlets, Slaymore, The Darkshard, Pride of the Plains, Rascal's Razor and Awesomeaxe) and 8 ranged weapons (Crossbow, Powerbow, Heavy Crossbow and Greatbow and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/golden-glaive",
+          "catalog_slug": "melee_weapon-golden-glaive",
+          "title": "Golden Glaive",
+          "subtitle": "Deal 60% more damage to enemies who are at full health."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dauntless-greaves",
+          "catalog_slug": "armor-dauntless-greaves",
+          "title": "Dauntless Greaves",
+          "subtitle": "Deal 60% more damage to enemies who are at full health."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Deal 20% more damage to enemies who are at full health.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Deal 20% more damage to enemies who are at full health."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/198814e1b94d95626a50cfecf701257463acbee3111e45eb2a05ba1990362d35.png",
+    "carriers.0.icon": "images/3229ec9a127df2b9c87ba6d4b19cc6c541a1179bcfc95d27285832b9e5109b95.png",
+    "carriers.1.icon": "images/8f3de5ef6034b4327b5912f327d1825030cb3789ead5246996139a652f372e95.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:vanguard",
+    "source_url": "https://www.dungeons.tools/2/effects/vanguard",
+    "content_sha256": "7d521334174eae3cc1326cf2b8f36fa6cf61931bce9ddff7e7f32492efd37528",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Damage to full-health enemies"
+    ],
+    "prior_descriptions": [
+      "Deal X% more damage to enemies who are at full health"
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:vanguard",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/vanguard",
+        "content_sha256": "d01b2b18274b53f39eb26ef14d1fe068acc27ad65fda42b4116cf0f83054c011",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

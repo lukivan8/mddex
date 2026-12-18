@@ -1,0 +1,7 @@
+{
+  "source_reported": true,
+  "sources": {
+    "$shared": "gear_rules.sources"
+  },
+  "caveat": "Shared farming/build rules attributed to Wikily. These are evidence, not new limits imposed on the public builder."
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "status-deathcap-mushroom",
+  "category": "status",
+  "type": "status",
+  "variation": "Deathcap Mushroom",
+  "image": "images/5826f6053df3e0cd83618c21c54f83e8019e70c2f4220b42d28783e0791ffb65.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/deathcap-mushroom",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/deathcap-mushroom\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/deathcap-mushroom | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Movement speed and melee attack speed are increased.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "deathcap-mushroom",
+    "name": "Deathcap Mushroom",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Movement speed and melee attack speed are increased.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:deathcap-mushroom",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/deathcap-mushroom",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/death-cap-mushroom",
+          "catalog_slug": "artifact-death-cap-mushroom",
+          "title": "Death Cap Mushroom",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Deathcap Mushroom",
+      "slug": "deathcap-mushroom",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Movement speed and melee attack speed are increased.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/5826f6053df3e0cd83618c21c54f83e8019e70c2f4220b42d28783e0791ffb65.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:deathcap-mushroom",
+    "source_url": "https://www.dungeons.tools/2/enchantments/deathcap-mushroom",
+    "content_sha256": "56bfa26da88ecf6ec4c3ccfbf39d55fdd18e63d50c449d3592f88983f85d4620",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:deathcap-mushroom",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/deathcap-mushroom",
+        "content_sha256": "a019719c898610e227b5b60a77a2c79ae50b4ea17c4518cc671f422de4f3bfe1",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

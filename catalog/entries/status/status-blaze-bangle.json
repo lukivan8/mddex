@@ -1,0 +1,109 @@
+{
+  "slug": "status-blaze-bangle",
+  "category": "status",
+  "type": "status",
+  "variation": "Blaze Bangle",
+  "image": "images/4e20c78e7baa344b83fb9f896a9c61451fc44eafbdde87d62a1bceb614aa405b.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/blaze-bangle",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/blaze-bangle\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/blaze-bangle | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Melee attacks deal additional Fire damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "blaze-bangle",
+    "name": "Blaze Bangle",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Melee attacks deal additional Fire damage.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:blaze-bangle",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/blaze-bangle",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/blaze-bangle",
+          "catalog_slug": "artifact-blaze-bangle",
+          "title": "Blaze Bangle",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Blaze Bangle",
+      "slug": "blaze-bangle",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Melee attacks deal additional Fire damage.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/4e20c78e7baa344b83fb9f896a9c61451fc44eafbdde87d62a1bceb614aa405b.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:blaze-bangle",
+    "source_url": "https://www.dungeons.tools/2/enchantments/blaze-bangle",
+    "content_sha256": "059b5a8e0ab426664f709bc19dfa7d1c6b36dd347587c2b43893c86605ba541a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:blaze-bangle",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/blaze-bangle",
+        "content_sha256": "053bf7a6c21d75ce30ac8257c3b484b73a5f008827d38fc81a3a7e44eb7c2929",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

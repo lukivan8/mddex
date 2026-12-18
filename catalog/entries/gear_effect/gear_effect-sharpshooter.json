@@ -1,0 +1,239 @@
+{
+  "slug": "gear_effect-sharpshooter",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Sharpshooter",
+  "image": "images/876a6d471515de2cc8bb7c05cf67e89af0e5a12976a2ac0083ead52e7bbd5671.png",
+  "source_url": "https://www.dungeons.tools/2/effects/sharpshooter",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/sharpshooter\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpshooter\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpshooter | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Charged ranged attacks deal 30% more damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sharpshooter",
+    "name": "Sharpshooter",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Charged ranged attacks deal 30% more damage.",
+    "category": "offensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Charged ranged attacks deal 30% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Charged ranged attacks deal 35% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Charged ranged attacks deal 40% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Charged ranged attacks deal 60% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Soul Corruptor Mask",
+        "href": "https://www.dungeons.tools/2/armor/soul-corruptor-mask",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-head-soul-fire-hat"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:sharpshooter",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpshooter",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Sharpshooter is an attack gear effect (Tiers I, II, III).",
+      "name": "Sharpshooter",
+      "slug": "sharpshooter",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/shortbow",
+          "catalog_slug": "ranged_weapon-shortbow",
+          "title": "Shortbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/longbow",
+          "catalog_slug": "ranged_weapon-longbow",
+          "title": "Longbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/powerbow",
+          "catalog_slug": "ranged_weapon-powerbow",
+          "title": "Powerbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/greatbow",
+          "catalog_slug": "ranged_weapon-greatbow",
+          "title": "Greatbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+          "catalog_slug": "artifact-firework-arrow",
+          "title": "Firework Arrow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/flaming-quiver",
+          "catalog_slug": "artifact-flaming-quiver",
+          "title": "Flaming Quiver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/venomous-quiver",
+          "catalog_slug": "artifact-venomous-quiver",
+          "title": "Venomous Quiver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/freezing-quiver",
+          "catalog_slug": "artifact-freezing-quiver",
+          "title": "Freezing Quiver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/conductive-quiver",
+          "catalog_slug": "artifact-thundering-quiver",
+          "title": "Conductive Quiver"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Sharpshooter I",
+          "subtitle": "Charged ranged attacks deal 30% more damage."
+        },
+        {
+          "title": "Sharpshooter II",
+          "subtitle": "Charged ranged attacks deal 35% more damage."
+        },
+        {
+          "title": "Sharpshooter III",
+          "subtitle": "Charged ranged attacks deal 40% more damage."
+        }
+      ],
+      "where": "Can roll on 8 ranged weapons (Shortbow, Longbow, Powerbow and Greatbow and their Unique versions) and 5 artifacts (Firework Arrow, Flaming Quiver, Venomous Quiver, Freezing Quiver and Conductive Quiver).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+          "catalog_slug": "armor-head-soul-fire-hat",
+          "title": "Soul Corruptor Mask",
+          "subtitle": "Charged ranged attacks deal 60% more damage."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Charged ranged attacks deal 30% more damage.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Charged ranged attacks deal 30% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/876a6d471515de2cc8bb7c05cf67e89af0e5a12976a2ac0083ead52e7bbd5671.png",
+    "carriers.0.icon": "images/20e597ccff5ea99c0ef04830e1a36a187a501289597311fba7aac1be1e564a61.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:sharpshooter",
+    "source_url": "https://www.dungeons.tools/2/effects/sharpshooter",
+    "content_sha256": "6c42c9352714c49f5c3f261ba9336daeed9711ab0162c18d1a5768f16c1a4b21",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:sharpshooter",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpshooter",
+        "content_sha256": "13ab7ceb51d729251aecca56125c813c1453721174b5069b61ef89304cb8b9ce",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

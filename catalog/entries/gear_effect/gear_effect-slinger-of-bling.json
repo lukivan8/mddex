@@ -1,0 +1,110 @@
+{
+  "slug": "gear_effect-slinger-of-bling",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Slinger of Bling",
+  "image": "images/d2103b039abd63e90e073696569c769b1484a470329c00b9324d31cf80b3add5.png",
+  "source_url": "https://www.dungeons.tools/2/effects/slinger-of-bling",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/slinger-of-bling\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "slinger-of-bling",
+    "name": "Slinger of Bling",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "category": "utility",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": null
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": null
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": null
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Thrifty Pendant",
+        "href": "https://www.dungeons.tools/2/artifacts/thrifty-pendant",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "talisman-thrifty-pendant"
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/d2103b039abd63e90e073696569c769b1484a470329c00b9324d31cf80b3add5.png",
+    "carriers.0.icon": "images/210ba640ac383e6c53876188299a61c8fca11f3978ea6c7334495d07af891a4c.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:slinger-of-bling",
+    "source_url": "https://www.dungeons.tools/2/effects/slinger-of-bling",
+    "content_sha256": "788e71aaa47827e602a29a712f1182dd77de559eafd79f2f65c71ae6b364314b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

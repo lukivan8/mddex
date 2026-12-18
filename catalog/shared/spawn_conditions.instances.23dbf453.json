@@ -1,0 +1,59 @@
+[
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "name": "Singer's Meadow Dungeons",
+    "entrance_area": "Singer's Meadow",
+    "destination": "Ravines",
+    "boss": "Monarch",
+    "levels": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+        "catalog_slug": "mob-monarch",
+        "title": "Defeat the Monarch",
+        "subtitle": "1 level of the 4: the arena of the Monarch"
+      },
+      {
+        "title": "Find the obsidian chest",
+        "subtitle": "3 levels of the 4"
+      }
+    ]
+  },
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "name": "Humbler Huskland Dungeons",
+    "entrance_area": "Humbler Huskland",
+    "destination": "Ravines",
+    "boss": "Monarch",
+    "levels": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+        "catalog_slug": "mob-monarch",
+        "title": "Defeat the Monarch",
+        "subtitle": "1 level of the 4: the arena of the Monarch"
+      },
+      {
+        "title": "Find the obsidian chest",
+        "subtitle": "3 levels of the 4"
+      }
+    ]
+  },
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "name": "Lullaby Hills Dungeons",
+    "entrance_area": "Lullaby Hills",
+    "destination": "Ravines",
+    "boss": "Monarch",
+    "levels": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+        "catalog_slug": "mob-monarch",
+        "title": "Defeat the Monarch",
+        "subtitle": "1 level of the 4: the arena of the Monarch"
+      },
+      {
+        "title": "Find the obsidian chest",
+        "subtitle": "3 levels of the 4"
+      }
+    ]
+  }
+]

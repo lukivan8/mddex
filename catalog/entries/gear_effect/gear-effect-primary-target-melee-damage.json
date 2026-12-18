@@ -1,0 +1,236 @@
+{
+  "slug": "gear-effect-primary-target-melee-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Duelist",
+  "image": "images/5005569cbce261286b7c8034274e8bcce23029a39ca28e81b8228f141e472521.png",
+  "source_url": "https://www.dungeons.tools/2/effects/duelist",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/duelist\nAutomated 2026-09-29T14:13:10.034Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/duelist\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/duelist\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/duelist | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-04T07:17:59.784Z; evidence: identity,game_data,provenance=https://www.dungeons.tools/2/effects/duelist\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Melee attacks deal 20% more damage to primary targets.",
+  "applicable_categories": [
+    "melee_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "duelist",
+    "name": "Duelist",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Melee attacks deal 20% more damage to primary targets.",
+    "category": "offensive",
+    "gear": [
+      "melee"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Melee attacks deal 20% more damage to primary targets."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Melee attacks deal 25% more damage to primary targets."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Melee attacks deal 30% more damage to primary targets."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Melee attacks deal 40% more damage to primary targets.",
+        "source_tier": "III"
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Pride of the Plains",
+        "href": "https://www.dungeons.tools/2/weapons/pride-of-the-plains",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-pride-of-the-plains"
+      },
+      {
+        "name": "Dreamruler Cover",
+        "href": "https://www.dungeons.tools/2/armor/dreamruler-cover",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-dreamruler-cover"
+      }
+    ],
+    "data_quality": [
+      "Duelist final equipment tier classified as Unique per owner correction dated 2026-10-04; original evidence retained in private source snapshots."
+    ],
+    "wikily": {
+      "source_key": "gear-effects:duelist",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/duelist",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Duelist is an attack gear effect (Tiers I, II, III).",
+      "name": "Duelist",
+      "slug": "duelist",
+      "links": {
+        "$shared": "wikily.links.a4b5a35c"
+      },
+      "tiers": [
+        {
+          "title": "Duelist I",
+          "subtitle": "Melee attacks deal 20% more damage to primary targets."
+        },
+        {
+          "title": "Duelist II",
+          "subtitle": "Melee attacks deal 25% more damage to primary targets."
+        },
+        {
+          "title": "Duelist III",
+          "subtitle": "Melee attacks deal 30% more damage to primary targets."
+        }
+      ],
+      "where": "Can roll on 15 melee weapons (Sword, Gauntlets, Claymore, Greatsword, Cookiecutter, Riftslasher, Sabre and Greataxe, plus the Unique The Burning Blade, Prime Enchanter's Gauntlets, Slaymore, The Darkshard, Pride of the Plains, Rascal's Razor and Awesomeaxe).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pride-of-the-plains",
+          "catalog_slug": "melee_weapon-pride-of-the-plains",
+          "title": "Pride of the Plains",
+          "subtitle": "Melee attacks deal 40% more damage to primary targets."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-cover",
+          "catalog_slug": "armor-dreamruler-cover",
+          "title": "Dreamruler Cover",
+          "subtitle": "Melee attacks deal 40% more damage to primary targets."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Melee attacks deal 20% more damage to primary targets.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Melee attacks deal 20% more damage to primary targets."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/5005569cbce261286b7c8034274e8bcce23029a39ca28e81b8228f141e472521.png",
+    "carriers.0.icon": "images/431d2f81fac0a31c83f78bfd54cabb0e703390b6fe50c70a6d1fe837cb4d8591.png",
+    "carriers.1.icon": "images/ee0f558aee997e484dc9009df28150eb97401ac9466c74e6121176d2175102ee.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:duelist",
+    "source_url": "https://www.dungeons.tools/2/effects/duelist",
+    "content_sha256": "3128e124fb3910c4066cde09a441c7edec2af84cf67375316dd948df25fad78f",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Primary target melee damage"
+    ],
+    "prior_descriptions": [
+      "Melee attacks deal X% more damage to primary targets."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:duelist",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/duelist",
+        "content_sha256": "9573553f54d79524351dd323a62c86b06ae2e8572c50d17131822d5033d4c4c7",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "final_equipment_tier": {
+        "author": "owner",
+        "acceptedAt": "2026-10-04T07:15:28.540Z",
+        "origin": "Explicit owner correction in chat",
+        "field": "game_data.tiers[3]",
+        "value": "unique",
+        "supersedes": "IV"
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

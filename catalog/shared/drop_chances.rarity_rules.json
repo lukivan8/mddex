@@ -1,0 +1,369 @@
+{
+  "metabot": {
+    "source_url": "https://metabot.gg/en/minecraft-dungeons-2/gear",
+    "rarity_profiles": [
+      {
+        "rarity": "common",
+        "by_source": {
+          "Enemy": 0.5,
+          "Wooden chest": 0.33299999999999996,
+          "Fancy chest": 0,
+          "Miniboss": 0,
+          "Boss": 0,
+          "Quest": 0.222
+        }
+      },
+      {
+        "rarity": "rare",
+        "by_source": {
+          "Enemy": 0.25,
+          "Wooden chest": 0.33299999999999996,
+          "Fancy chest": 0.5,
+          "Miniboss": 0.5,
+          "Boss": 0.5,
+          "Quest": 0.444
+        }
+      },
+      {
+        "rarity": "special",
+        "by_source": {
+          "Enemy": 0.2,
+          "Wooden chest": 0.267,
+          "Fancy chest": 0.4,
+          "Miniboss": 0.4,
+          "Boss": 0.33299999999999996,
+          "Quest": 0.29600000000000004
+        }
+      },
+      {
+        "rarity": "unique",
+        "by_source": {
+          "Enemy": 0.05,
+          "Wooden chest": 0.067,
+          "Fancy chest": 0.1,
+          "Miniboss": 0.1,
+          "Boss": 0.16699999999999998,
+          "Quest": 0.037000000000000005
+        }
+      }
+    ],
+    "precision": "Published rounded percentages; do not treat as exact underlying loot weights.",
+    "conditions": {
+      "difficulty": [
+        "normal",
+        "hard"
+      ],
+      "threat_level": null,
+      "threat_adjustment": "Not exposed by this source calculator."
+    },
+    "easy_rule": "Source says Easy random drops exclude Special and Unique; no redistribution inferred."
+  },
+  "wikily": {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels",
+    "threat_weights": [
+      {
+        "threat_level": 1,
+        "weights": {
+          "common": 1,
+          "rare": 0.6,
+          "special": 0,
+          "unique": 0
+        },
+        "normalized_weight_share": {
+          "common": 0.625,
+          "rare": 0.37499999999999994,
+          "special": 0,
+          "unique": 0
+        }
+      },
+      {
+        "threat_level": 2,
+        "weights": {
+          "common": 0.9,
+          "rare": 0.7,
+          "special": 0.1,
+          "unique": 0
+        },
+        "normalized_weight_share": {
+          "common": 0.5294117647058824,
+          "rare": 0.41176470588235287,
+          "special": 0.058823529411764705,
+          "unique": 0
+        }
+      },
+      {
+        "threat_level": 3,
+        "weights": {
+          "common": 0.8,
+          "rare": 0.8,
+          "special": 0.2,
+          "unique": 0
+        },
+        "normalized_weight_share": {
+          "common": 0.4444444444444445,
+          "rare": 0.4444444444444445,
+          "special": 0.11111111111111112,
+          "unique": 0
+        }
+      },
+      {
+        "threat_level": 4,
+        "weights": {
+          "common": 0.7,
+          "rare": 0.9,
+          "special": 0.3,
+          "unique": 0.1
+        },
+        "normalized_weight_share": {
+          "common": 0.35,
+          "rare": 0.45,
+          "special": 0.15,
+          "unique": 0.05
+        }
+      },
+      {
+        "threat_level": 5,
+        "weights": {
+          "common": 0.6,
+          "rare": 1,
+          "special": 0.4,
+          "unique": 0.2
+        },
+        "normalized_weight_share": {
+          "common": 0.2727272727272727,
+          "rare": 0.45454545454545453,
+          "special": 0.18181818181818182,
+          "unique": 0.09090909090909091
+        }
+      },
+      {
+        "threat_level": 6,
+        "weights": {
+          "common": 0.5,
+          "rare": 1,
+          "special": 0.5,
+          "unique": 0.3
+        },
+        "normalized_weight_share": {
+          "common": 0.2173913043478261,
+          "rare": 0.4347826086956522,
+          "special": 0.2173913043478261,
+          "unique": 0.13043478260869565
+        }
+      },
+      {
+        "threat_level": 7,
+        "weights": {
+          "common": 0.5,
+          "rare": 1,
+          "special": 0.6,
+          "unique": 0.4
+        },
+        "normalized_weight_share": {
+          "common": 0.2,
+          "rare": 0.4,
+          "special": 0.24,
+          "unique": 0.16
+        }
+      },
+      {
+        "threat_level": 8,
+        "weights": {
+          "common": 0.5,
+          "rare": 1,
+          "special": 0.7,
+          "unique": 0.5
+        },
+        "normalized_weight_share": {
+          "common": 0.18518518518518517,
+          "rare": 0.37037037037037035,
+          "special": 0.25925925925925924,
+          "unique": 0.18518518518518517
+        }
+      },
+      {
+        "threat_level": 9,
+        "weights": {
+          "common": 0.5,
+          "rare": 1,
+          "special": 0.8,
+          "unique": 0.6
+        },
+        "normalized_weight_share": {
+          "common": 0.1724137931034483,
+          "rare": 0.3448275862068966,
+          "special": 0.27586206896551724,
+          "unique": 0.20689655172413793
+        }
+      },
+      {
+        "threat_level": 10,
+        "weights": {
+          "common": 0.5,
+          "rare": 1,
+          "special": 0.9,
+          "unique": 0.7
+        },
+        "normalized_weight_share": {
+          "common": 0.16129032258064518,
+          "rare": 0.32258064516129037,
+          "special": 0.2903225806451613,
+          "unique": 0.22580645161290325
+        }
+      },
+      {
+        "threat_level": 11,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.9,
+          "special": 1,
+          "unique": 0.8
+        },
+        "normalized_weight_share": {
+          "common": 0.15625,
+          "rare": 0.28125,
+          "special": 0.3125,
+          "unique": 0.25
+        }
+      },
+      {
+        "threat_level": 12,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.8,
+          "special": 1,
+          "unique": 0.9
+        },
+        "normalized_weight_share": {
+          "common": 0.15625,
+          "rare": 0.25000000000000006,
+          "special": 0.3125,
+          "unique": 0.28125000000000006
+        }
+      },
+      {
+        "threat_level": 13,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.7,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.15625,
+          "rare": 0.21874999999999997,
+          "special": 0.3125,
+          "unique": 0.3125
+        }
+      },
+      {
+        "threat_level": 14,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.6,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16129032258064516,
+          "rare": 0.1935483870967742,
+          "special": 0.3225806451612903,
+          "unique": 0.3225806451612903
+        }
+      },
+      {
+        "threat_level": 15,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.5,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16666666666666666,
+          "rare": 0.16666666666666666,
+          "special": 0.3333333333333333,
+          "unique": 0.3333333333333333
+        }
+      },
+      {
+        "threat_level": 16,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.5,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16666666666666666,
+          "rare": 0.16666666666666666,
+          "special": 0.3333333333333333,
+          "unique": 0.3333333333333333
+        }
+      },
+      {
+        "threat_level": 17,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.5,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16666666666666666,
+          "rare": 0.16666666666666666,
+          "special": 0.3333333333333333,
+          "unique": 0.3333333333333333
+        }
+      },
+      {
+        "threat_level": 18,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.5,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16666666666666666,
+          "rare": 0.16666666666666666,
+          "special": 0.3333333333333333,
+          "unique": 0.3333333333333333
+        }
+      },
+      {
+        "threat_level": 19,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.5,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16666666666666666,
+          "rare": 0.16666666666666666,
+          "special": 0.3333333333333333,
+          "unique": 0.3333333333333333
+        }
+      },
+      {
+        "threat_level": 20,
+        "weights": {
+          "common": 0.5,
+          "rare": 0.5,
+          "special": 1,
+          "unique": 1
+        },
+        "normalized_weight_share": {
+          "common": 0.16666666666666666,
+          "rare": 0.16666666666666666,
+          "special": 0.3333333333333333,
+          "unique": 0.3333333333333333
+        }
+      }
+    ],
+    "semantics": "Source relative weights. Normalized shares are mathematical ratios of that table, not verified final item odds for every source.",
+    "drop_source_modifiers": null
+  },
+  "composition": "Profiles are separate source claims. Interaction between threat weights, difficulty and source rarity modifiers is unverified; no cross-source stacking formula is asserted."
+}

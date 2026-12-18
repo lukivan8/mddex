@@ -1,0 +1,115 @@
+{
+  "slug": "status-shadowcloaking",
+  "category": "status",
+  "type": "status",
+  "variation": "Shadowcloaking",
+  "image": "images/29d296d08d9f70b8e3ee6c3f3cfad3b4a3141de8d3bb0cbdb49a312664721708.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/shadowcloaking",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/shadowcloaking\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/shadowcloaking | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Invisible to mobs and the next attack is a critical hit, ending on the next attack or artifact use.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "shadowcloaking",
+    "name": "Shadowcloaking",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Invisible to mobs and the next attack is a critical hit, ending on the next attack or artifact use.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:shadowcloaking",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/shadowcloaking",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/ender-fog",
+          "catalog_slug": "artifact-invisibility-potion",
+          "title": "Ender Fog",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/shadowcloak",
+          "catalog_slug": "enchantment-shadowcloak",
+          "title": "Shadowcloak",
+          "subtitle": "Enchantment"
+        }
+      ],
+      "mobs": [],
+      "name": "Shadowcloaking",
+      "slug": "shadowcloaking",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Invisible to mobs and the next attack is a critical hit, ending on the next attack or artifact use.",
+      "appliedByText": "2 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/29d296d08d9f70b8e3ee6c3f3cfad3b4a3141de8d3bb0cbdb49a312664721708.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:shadowcloaking",
+    "source_url": "https://www.dungeons.tools/2/enchantments/shadowcloaking",
+    "content_sha256": "bf782afc6bceb76cc33ecfc1b98bd7334685b6a4bd11bd6f68855472940e7c53",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:shadowcloaking",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/shadowcloaking",
+        "content_sha256": "dbfa124b22c1ae665f2d861d9003d554e7b60f1ec6c99a62e1ab519a43ca3c37",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

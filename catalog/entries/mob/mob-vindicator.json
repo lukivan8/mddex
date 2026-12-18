@@ -1,0 +1,344 @@
+{
+  "slug": "mob-vindicator",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Vindicator",
+  "image": "images/6b3e95f8e59716e2d4d758e7fcc251882886956dadb0ade93cf251230be78379.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/vindicator",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/vindicator\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/vindicator\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/vindicator | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "vindicator",
+    "name": "Vindicator",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 25,
+    "speed": 900,
+    "poise": 25,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      },
+      {
+        "attack": "Area slam",
+        "damage": 7.5,
+        "splash": 5,
+        "element": null,
+        "cooldown": 5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Soul",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 25,
+        "speed": 900,
+        "poise": 25,
+        "souls": 4,
+        "damage": 7.5,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Variant I",
+        "health": 48,
+        "speed": 950,
+        "poise": 85,
+        "souls": 4,
+        "damage": 9,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Variant II",
+        "health": 64,
+        "speed": 800,
+        "poise": 100,
+        "souls": 4,
+        "damage": 12,
+        "resist": [
+          {
+            "type": "Soul",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": {
+      "$shared": "areas.ed5e7dbd"
+    },
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:vindicator",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Soul damage. Appears in 9 areas.",
+      "name": "Vindicator",
+      "slug": "vindicator",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Soul",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.32e62b9e"
+      },
+      "quests": [],
+      "weakTo": [
+        "Soul"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Camp",
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-vindicator",
+          "catalog_slug": "mob-soul-corrupted-vindicator",
+          "title": "Soul Corrupted Vindicator",
+          "subtitle": "Soul Corrupted form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-prime-enchanter",
+          "catalog_slug": "mob-the-prime-enchanter",
+          "title": "The Prime Enchanter",
+          "subtitle": "Summons it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "title": "The Supreme Evoker",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Soul x1.5",
+      "placeLinks": {
+        "$shared": "wikily.placeLinks"
+      },
+      "regionText": "Camp, Overworld and The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Camp"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+      "regions": [
+        "Camp",
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.32e62b9e"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.7f2dfd72"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.eec6029f"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/6b3e95f8e59716e2d4d758e7fcc251882886956dadb0ade93cf251230be78379.png",
+    "render": "images/9fb1c14ec901d07acb19af817192178ad3ce8623b5920cbbc2c651704d98bbf4.png",
+    "forms.0.render": "images/6b3e95f8e59716e2d4d758e7fcc251882886956dadb0ade93cf251230be78379.png",
+    "forms.1.render": "images/cab632a7b97481bd599b2d2696ac67ce2a282f1af4de142908210a542cafcb49.png",
+    "forms.2.render": "images/d82c6df9f8801d2217a043976beeed47ee3b01dd0ba3b2d5706f63731c77d703.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.5.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.6.icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png",
+    "areas.7.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.8.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:vindicator",
+    "source_url": "https://www.dungeons.tools/2/enemies/vindicator",
+    "content_sha256": "509a0bb93d7815365372d921a0a68fcb405ef888f582957d89b1f38203780190",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:vindicator",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+        "content_sha256": "76c174caa1b4fb81b59e8fd5ec27047bfe1849a8a55b3a07ba52a2521c465496",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

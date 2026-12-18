@@ -1,0 +1,102 @@
+{
+  "slug": "mob-sheep",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Sheep",
+  "image": "images/3c646a87b279bd74a19787a50e71f93d627dd1544d64af4f8ae1b1d456993e22.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/sheep",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/sheep\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sheep",
+    "name": "Sheep",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 500,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Sheep",
+        "text": "Found in Honeycomb Fields and Rainy Plains.",
+        "links": [
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/3c646a87b279bd74a19787a50e71f93d627dd1544d64af4f8ae1b1d456993e22.png",
+    "render": "images/0a17753b55d6136cda3aaf5d7afa1bc451f693fd836647190a5bf72f2d019de6.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:sheep",
+    "source_url": "https://www.dungeons.tools/2/enemies/sheep",
+    "content_sha256": "3dde28f1064fb297ac3cda4ef631ae8b877360ef48701a0860ddf6f2f6da8754",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "c6464632b7014425e6ca32bab6e98cc755c46f5c2bb29f8840eb7143aca7a3a9",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

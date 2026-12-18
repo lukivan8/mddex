@@ -1,0 +1,142 @@
+{
+  "slug": "mob-wolf",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Wolf",
+  "image": "images/f78f2e6b77d5d1001bee3c6e2b042d0d44d81d1fdd1c19d35aea8211eb6115a1.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/wolf",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/wolf\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "wolf",
+    "name": "Wolf",
+    "kind": "mob",
+    "mobKind": "companion",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 130,
+    "speed": 550,
+    "poise": null,
+    "souls": null,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.1
+      }
+    ],
+    "resist": [
+      {
+        "type": "TNT",
+        "multiplier": 0.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Companion",
+        "health": 130,
+        "speed": 550,
+        "poise": null,
+        "souls": null,
+        "damage": 5,
+        "resist": [
+          {
+            "type": "TNT",
+            "multiplier": 0.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Wild",
+        "health": 500,
+        "speed": 300,
+        "poise": null,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Wolf",
+        "text": "Summoned by the Tasty Bone talisman.",
+        "links": [
+          {
+            "name": "Tasty Bone",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/tasty-bone",
+            "catalog_slug": "talisman-bone-of-tastiness"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+        "kind": "companions"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/f78f2e6b77d5d1001bee3c6e2b042d0d44d81d1fdd1c19d35aea8211eb6115a1.png",
+    "render": "images/c48a295ec41fc4badf22db68fe2ca2f6418328cd3e5dd2de5d572a89e3fe0991.png",
+    "forms.0.render": "images/f78f2e6b77d5d1001bee3c6e2b042d0d44d81d1fdd1c19d35aea8211eb6115a1.png",
+    "forms.1.render": "images/59b099d301644b3d8c604c2cc0f452e9447dd540a414e8cc33b0c123f60b982c.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:wolf",
+    "source_url": "https://www.dungeons.tools/2/enemies/wolf",
+    "content_sha256": "2644f659b9f30300f39fd7a36a30ef3d5fbf3ca3ca6746a47ecc577b8b901f39",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "dfb868072309e5b2ef61ba58c2f4e3e09f3019e9235610f260ca636c00266302",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

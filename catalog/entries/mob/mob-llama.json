@@ -1,0 +1,110 @@
+{
+  "slug": "mob-llama",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Llama",
+  "image": "images/a8b82f839431e9c22c599b677127aaa3d23a39d42c1df2ec6612ca219b87dcf6.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/llama",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/llama\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "llama",
+    "name": "Llama",
+    "kind": "mob",
+    "mobKind": "companion",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 135,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.2
+      }
+    ],
+    "resist": [
+      {
+        "type": "TNT",
+        "multiplier": 0.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Llama",
+        "text": "Summoned by the Wonderful Wheat talisman.",
+        "links": [
+          {
+            "name": "Wonderful Wheat",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+            "catalog_slug": "talisman-wonderful-wheat"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+        "kind": "companions"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/a8b82f839431e9c22c599b677127aaa3d23a39d42c1df2ec6612ca219b87dcf6.png",
+    "render": "images/d1dc2f32a806c5bd0c7187928d7a850d74829c57641e0e697f3334cf1bc3d950.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:llama",
+    "source_url": "https://www.dungeons.tools/2/enemies/llama",
+    "content_sha256": "59829c20bfa0396cb6dc61a2f3e633325c2fdcaf90c8336119a931ecaf793cf9",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "83d7f1a53b7d78060db10b6f0fcf211222476be345d72fb1893c51efa69b19ff",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

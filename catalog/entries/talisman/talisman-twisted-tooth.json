@@ -1,0 +1,342 @@
+{
+  "slug": "talisman-twisted-tooth",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Twisted Tooth",
+  "image": "images/9787ad8607b36c6808e7ad30e622f349f5ffb91223caa3c27a9d9cf810c85e31.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/twisted-tooth",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/twisted-tooth\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "twisted-tooth",
+    "name": "Twisted Tooth",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": null,
+            "text": "Increases souls gained by 40%.",
+            "href": null
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": null,
+            "text": "Increases souls gained by 80%.",
+            "href": null
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": null,
+            "text": "Increases souls gained by 140%.",
+            "href": null
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "Down into the Deep Dark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+        "condition": "Reward for completing Down into the Deep Dark."
+      },
+      {
+        "type": "quest",
+        "name": "Down into the Deep Dark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "trigger": "repeat_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+          "catalog_slug": "talisman-twisted-tooth",
+          "title": "Twisted Tooth",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "Dungeon loot",
+            "subtitle": "1 Rare item from the loot of Dungeon"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:twisted-tooth",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+      "how": "Quest reward",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        }
+      ],
+      "kind": "Talisman",
+      "lead": "Twisted Tooth is a talisman that levels up to III.",
+      "name": "Twisted Tooth",
+      "slug": "twisted-tooth",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark"
+        }
+      ],
+      "where": "Reward for completing Down into the Deep Dark.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Increases souls gained by 40%. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Increases souls gained by 80%. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Increases souls gained by 140%. Max Level"
+        }
+      ],
+      "listLine": "Quest reward",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "",
+      "peersLabel": "More talismans",
+      "bannerChips": [],
+      "description": "",
+      "effectLinks": [],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+      "source_text": "Reward for completing Down into the Deep Dark.",
+      "sources": [
+        {
+          "type": "quest",
+          "name": "Down into the Deep Dark",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+          "condition": "Reward for completing Down into the Deep Dark."
+        },
+        {
+          "type": "quest",
+          "name": "Down into the Deep Dark",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+            "catalog_slug": "talisman-twisted-tooth",
+            "title": "Twisted Tooth",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "Dungeon loot",
+              "subtitle": "1 Rare item from the loot of Dungeon"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.bfa6e1f9"
+    },
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "map_context": [
+      {
+        "id": "down-into-the-deep-dark",
+        "ordinal": 0,
+        "name": "Down into the Deep Dark",
+        "category": "main-quest",
+        "description": "Core Quest, given by the Forager in Howling Woods.",
+        "x": 3637.8,
+        "y": 4605.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/9787ad8607b36c6808e7ad30e622f349f5ffb91223caa3c27a9d9cf810c85e31.png",
+    "levels.0.icon": "images/9787ad8607b36c6808e7ad30e622f349f5ffb91223caa3c27a9d9cf810c85e31.png",
+    "levels.1.icon": "images/fff3363146593a87b67c50f4be4b85cd372504f2d6c6ca4d20f67d743548016a.png",
+    "levels.2.icon": "images/b1b0e2fbcc90f25822354fbfe70123d6a12b4e5a8605333864317cf40cc7e1dc.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:twisted-tooth",
+    "source_url": "https://www.dungeons.tools/2/artifacts/twisted-tooth",
+    "content_sha256": "8434f70f9f43cbc24f0891fcc6d5c69e29bec76554ab2597fa70d0d7b32b7f6d",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:twisted-tooth",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/twisted-tooth",
+        "content_sha256": "c7cfcdab8bb487ad9cd2da4bcf61cf09900cacdfbd0ec0aa5c5517e02c7c863b",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "4a37568066e70406e592a8fd667d18b6a83a4207c3f9a0a763002b7ea76013d1",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

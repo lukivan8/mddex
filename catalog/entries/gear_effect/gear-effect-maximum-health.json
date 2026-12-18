@@ -1,0 +1,212 @@
+{
+  "slug": "gear-effect-maximum-health",
+  "category": "gear_effect",
+  "type": "defense",
+  "variation": "Constitution",
+  "image": "images/0c52dabf6a8a054d287c7fd4aab908616a4410ddae3957b67383826e0639cdb8.png",
+  "source_url": "https://www.dungeons.tools/2/effects/constitution",
+  "evidence_note": "Owner-provided defense screenshot; SHA-256 e7f80fed3da4b0668618d459185b59dff440e41c3d94b8c83f8305a204026691; observed 35%. The wiki effect index is contextual and does not list this effect yet. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: system-context=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/constitution\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/constitution\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/constitution | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases the player's maximum health by 30%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "constitution",
+    "name": "Constitution",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases the player's maximum health by 30%.",
+    "category": "defensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases the player's maximum health by 30%."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Increases the player's maximum health by 20%."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Increases the player's maximum health by 25%."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Increases the player's maximum health by 35%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Woodsprite Barkpiece",
+        "href": "https://www.dungeons.tools/2/armor/woodsprite-barkpiece",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-woodsprite-barkpiece"
+      },
+      {
+        "name": "Sigil of Beeswax",
+        "href": "https://www.dungeons.tools/2/artifacts/sigil-of-beeswax",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "talisman-sigil-of-beeswax"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:constitution",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/constitution",
+      "toc": [
+        {
+          "title": "Fixed effect of Unique items"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Defense effect",
+      "lead": "Constitution is a defense gear effect (Unique only).",
+      "name": "Constitution",
+      "slug": "constitution",
+      "links": [],
+      "tiers": [],
+      "where": "",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/woodsprite-barkpiece",
+          "catalog_slug": "armor-woodsprite-barkpiece",
+          "title": "Woodsprite Barkpiece",
+          "subtitle": "Increases the player's maximum health by 30%."
+        }
+      ],
+      "category": "Defense",
+      "listLine": "Increases the player's maximum health by 30%.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax level I",
+          "subtitle": "Increases the player's maximum health by 20%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax level II",
+          "subtitle": "Increases the player's maximum health by 25%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax level III",
+          "subtitle": "Increases the player's maximum health by 35%."
+        }
+      ],
+      "tierCount": "Unique only",
+      "peersLabel": "More defense effects",
+      "description": "Increases the player's maximum health by 30%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/0c52dabf6a8a054d287c7fd4aab908616a4410ddae3957b67383826e0639cdb8.png",
+    "carriers.0.icon": "images/c6dca26c53a114a405e7fcea3ef1fa5e7a760098cca46447376bb9624313ec80.png",
+    "carriers.1.icon": "images/83850638a42a5a085248f93a87c4c3f6485d4abceb9ad41a3a6bfa4ac0af5494.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:constitution",
+    "source_url": "https://www.dungeons.tools/2/effects/constitution",
+    "content_sha256": "42b3715e9dd3aededa9204156c70cc9d7740fbbe6eed32aefff57888e6dff990",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Maximum health"
+    ],
+    "prior_descriptions": [
+      "Increases the player's maximum health by X%."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:constitution",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/constitution",
+        "content_sha256": "25fec8a75870335ea5b322866b823f37e6aebc92b12e19008671ae57beccbbce",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

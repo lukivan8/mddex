@@ -1,0 +1,667 @@
+[
+  {
+    "source_key": "quests:the-illagers-from-the-rift",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+    "name": "The Illagers from the Rift",
+    "type": "Core Quest",
+    "giver": "Cartographer",
+    "giver_note": null,
+    "area": "Brave Haven",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "title": "Escape from Squid Coast",
+        "subtitle": "Core Quest 1 of 15",
+        "quest_key": "quests:escape-from-squid-coast"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+        "catalog_slug": "location-brave-haven",
+        "title": "Brave Haven",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "catalog_slug": "artifact-honey-dipper",
+          "title": "Honey Dipper",
+          "subtitle": "Common"
+        }
+      ],
+      "repeat_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax",
+          "subtitle": ""
+        }
+      ],
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "catalog_slug": "artifact-honey-dipper",
+          "title": "Honey Dipper",
+          "subtitle": "Common"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:the-illagers-from-the-rift",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "catalog_slug": "artifact-honey-dipper",
+          "title": "Honey Dipper",
+          "subtitle": "Common"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax",
+          "subtitle": ""
+        }
+      ],
+      "each": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax",
+          "subtitle": ""
+        }
+      ],
+      "lead": "Strange rifts have appeared across the Overworld, with illager hordes pouring through. The town of Brave Haven is under siege and the villagers need your help.\n\nDrive back the illager forces outside the town gates and investigate these mysterious rifts.",
+      "name": "The Illagers from the Rift",
+      "slug": "the-illagers-from-the-rift",
+      "after": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+          "title": "The Lost Merchant",
+          "subtitle": "Core Quest 3 of 15, given by the Farmer, in Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy",
+          "title": "The Creeper Candle Conspiracy",
+          "subtitle": "Side Quest, in Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "title": "Keeper of the Bees",
+          "subtitle": "Side Quest, given by the Beekeeper, in Honeycomb Fields"
+        }
+      ],
+      "first": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+          "catalog_slug": "artifact-honey-dipper",
+          "title": "Honey Dipper",
+          "subtitle": "Common"
+        }
+      ],
+      "giver": "Cartographer",
+      "order": 2,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "title": "Escape from Squid Coast",
+          "subtitle": "Core Quest 1 of 15"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "label": "The Illagers from the Rift",
+            "points": "240,4387",
+            "category": "Core Quests",
+            "description": "Core Quest, given by the Cartographer in Brave Haven."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "New Quests and New Area.",
+      "areaText": "Brave Haven",
+      "completed": "You drove the illagers away from Brave Haven and Honeycomb Farm and came face to face with the Supreme Evoker and the Grand Illusioner, leaders of the Illager High Council. Chasing after them through a rift, you entered a whole new dimension... the Sift. Now you know how they have been attacking villages out of thin air.\n\nThe Farmer may have an idea about where to search for the Illager High Council when you are ready.",
+      "giverNote": "",
+      "mapRegion": "overworld",
+      "typeLabel": "Core Quest",
+      "objectives": [
+        {
+          "title": "Reach the town gate",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Villager",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the key golem",
+          "subtitle": ""
+        },
+        {
+          "title": "Open the gate",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Villager",
+          "subtitle": ""
+        },
+        {
+          "title": "Find Honeycomb Farm",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": "5 illagers"
+        },
+        {
+          "title": "Speak to the Farmer",
+          "subtitle": ""
+        },
+        {
+          "title": "Reach the Farmer's fields",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the soul corrupted monsters",
+          "subtitle": "2 soul corrupted monsters"
+        },
+        {
+          "title": "Return to the Farmer",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Farmer",
+          "subtitle": ""
+        },
+        {
+          "title": "Investigate the illager activity",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Enter the rift",
+          "subtitle": ""
+        },
+        {
+          "title": "Explore the new dimension",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to the Overworld",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Farmer",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "nObjectives": "20",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "You drove the illagers away from Brave Haven and Honeycomb Farm and came face to face with the Supreme Evoker and the Grand Illusioner, leaders of the Illager High Council. Chasing after them through a rift, you entered a whole new dimension... the Sift. Now you know how they have been attacking villages out of thin air.\n\nThe Farmer may have an idea about where to search for the Illager High Council when you are ready."
+    },
+    "objectives": [
+      {
+        "title": "Reach the town gate",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Villager",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the key golem",
+        "subtitle": ""
+      },
+      {
+        "title": "Open the gate",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Villager",
+        "subtitle": ""
+      },
+      {
+        "title": "Find Honeycomb Farm",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": "5 illagers"
+      },
+      {
+        "title": "Speak to the Farmer",
+        "subtitle": ""
+      },
+      {
+        "title": "Reach the Farmer's fields",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the soul corrupted monsters",
+        "subtitle": "2 soul corrupted monsters"
+      },
+      {
+        "title": "Return to the Farmer",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Farmer",
+        "subtitle": ""
+      },
+      {
+        "title": "Investigate the illager activity",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Enter the rift",
+        "subtitle": ""
+      },
+      {
+        "title": "Explore the new dimension",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to the Overworld",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Farmer",
+        "subtitle": ""
+      }
+    ],
+    "completion": "You drove the illagers away from Brave Haven and Honeycomb Farm and came face to face with the Supreme Evoker and the Grand Illusioner, leaders of the Illager High Council. Chasing after them through a rift, you entered a whole new dimension... the Sift. Now you know how they have been attacking villages out of thin air.\n\nThe Farmer may have an idea about where to search for the Illager High Council when you are ready.",
+    "unlocks": "New Quests and New Area.",
+    "follow_up_quests": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "title": "The Lost Merchant",
+        "subtitle": "Core Quest 3 of 15, given by the Farmer, in Honeycomb Fields",
+        "quest_key": "quests:the-lost-merchant"
+      },
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy",
+        "title": "The Creeper Candle Conspiracy",
+        "subtitle": "Side Quest, in Honeycomb Fields",
+        "quest_key": "quests:the-creeper-candle-conspiracy"
+      },
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "title": "Keeper of the Bees",
+        "subtitle": "Side Quest, given by the Beekeeper, in Honeycomb Fields",
+        "quest_key": "quests:keeper-of-the-bees"
+      }
+    ],
+    "order": 2,
+    "bosses": [],
+    "map_region": "overworld",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "label": "The Illagers from the Rift",
+          "points": "240,4387",
+          "category": "Core Quests",
+          "description": "Core Quest, given by the Cartographer in Brave Haven."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 2,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Honeycomb Fields",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+      "catalog_slug": "location-honeycomb-fields"
+    },
+    "supplemental_evidence": {
+      "key": "the-illagers-from-the-rift",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+      "content_sha256": "5926ef269fe2dbfb29bf6a9bbcf66cb369864f005410e3752aacf3ba6027d9cf",
+      "name": "The Illagers from the Rift",
+      "recommended_level": 2,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Honeycomb Fields",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      "prerequisites": [
+        {
+          "name": "Escape from Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/escape-from-squid-coast"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Reach the town gate",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Speak to the Villager",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Find the key golem",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Open the gate",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Defeat the illagers",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Defeat the illagers",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Speak to the Villager",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 8,
+          "text": "Find Honeycomb Farm",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Defeat the illagers",
+          "action": "defeat",
+          "count": 5,
+          "targets": [
+            {
+              "name": "Pillager",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/pillager"
+            },
+            {
+              "name": "Vindicator",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/vindicator"
+            }
+          ]
+        },
+        {
+          "order": 10,
+          "text": "Speak to the Farmer",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 11,
+          "text": "Reach the Farmer's fields",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 12,
+          "text": "Defeat the soul corrupted monsters",
+          "action": "defeat",
+          "count": 2,
+          "targets": [
+            {
+              "name": "Soul Corrupted Zombie",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/zombie#soul-corrupted"
+            }
+          ]
+        },
+        {
+          "order": 13,
+          "text": "Return to the Farmer",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 14,
+          "text": "Speak to the Farmer",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 15,
+          "text": "Investigate the illager activity",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 16,
+          "text": "Defeat the illagers",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 17,
+          "text": "Enter the rift",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 18,
+          "text": "Enter the rift",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 19,
+          "text": "Explore the new dimension",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 20,
+          "text": "Defeat the illagers",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 21,
+          "text": "Return to the Overworld",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 22,
+          "text": "Speak to the Farmer",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "Objective spots of The Illagers from the Rift with a fixed position in the game data (1). Each opens on the interactive map.",
+        "links": [
+          {
+            "name": "The Illagers from the Rift",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ACA01.I10"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "8b65b59e794ce8ad6250ea5836bebec7c7acc07441fe84ea1230d1a9142ccb89",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "content_sha256": "5926ef269fe2dbfb29bf6a9bbcf66cb369864f005410e3752aacf3ba6027d9cf",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:escape-from-squid-coast"
+    ],
+    "follow_up_keys": [
+      "quests:keeper-of-the-bees",
+      "quests:the-creeper-candle-conspiracy",
+      "quests:the-lost-merchant"
+    ],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:escape-from-squid-coast"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:the-illagers-from-the-rift",
+        "field": "objective_count",
+        "wikily": 20,
+        "metabot": 22,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      },
+      {
+        "quest_key": "quests:the-illagers-from-the-rift",
+        "field": "location_role",
+        "wikily": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "metabot": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+      }
+    ]
+  }
+]

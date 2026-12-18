@@ -1,0 +1,200 @@
+{
+  "slug": "gear_effect-bowyer",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Bowyer",
+  "image": "images/c53bee87caf79bf116c000a488b550c08860a608e23b3cabb4319733f8d30ad9.png",
+  "source_url": "https://www.dungeons.tools/2/effects/bowyer",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/bowyer\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/bowyer\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/bowyer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Grants a 20% chance to gain an additional arrow when ammo is regained.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "bowyer",
+    "name": "Bowyer",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Grants a 20% chance to gain an additional arrow when ammo is regained.",
+    "category": "utility",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Grants a 20% chance to gain an additional arrow when ammo is regained."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Grants a 25% chance to gain an additional arrow when ammo is regained."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Grants a 30% chance to gain an additional arrow when ammo is regained."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Grants a 50% chance to gain an additional arrow when ammo is regained."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Packleader Paws",
+        "href": "https://www.dungeons.tools/2/armor/packleader-paws",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-packleader-paws"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:bowyer",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bowyer",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Bowyer is an utility gear effect (Tiers I, II, III).",
+      "name": "Bowyer",
+      "slug": "bowyer",
+      "links": {
+        "$shared": "wikily.links.a0a28d78"
+      },
+      "tiers": [
+        {
+          "title": "Bowyer I",
+          "subtitle": "Grants a 20% chance to gain an additional arrow when ammo is regained."
+        },
+        {
+          "title": "Bowyer II",
+          "subtitle": "Grants a 25% chance to gain an additional arrow when ammo is regained."
+        },
+        {
+          "title": "Bowyer III",
+          "subtitle": "Grants a 30% chance to gain an additional arrow when ammo is regained."
+        }
+      ],
+      "where": "Can roll on 24 armor pieces (Ranger Jacket, Ranger Leggings, Ranger Boots, Ranger Cap, Phantom Helmet, Phantom Chestplate, Phantom Pants, Phantom Boots, Realmreacher Hat, Realmreacher Robe, Realmreacher Leggings and Realmreacher Boots and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-paws",
+          "catalog_slug": "armor-packleader-paws",
+          "title": "Packleader Paws",
+          "subtitle": "Grants a 50% chance to gain an additional arrow when ammo is regained."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Grants a 20% chance to gain an additional arrow when ammo is regained.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Grants a 20% chance to gain an additional arrow when ammo is regained."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/c53bee87caf79bf116c000a488b550c08860a608e23b3cabb4319733f8d30ad9.png",
+    "carriers.0.icon": "images/5cbb7bf077326dbf8390d928078bbcf729d4ee6fb9c314c553fe416610da9e32.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:bowyer",
+    "source_url": "https://www.dungeons.tools/2/effects/bowyer",
+    "content_sha256": "3833332ed9115511d91a8352b90e3da11784ead62450e76b1a5fb2e388a76e7c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:bowyer",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bowyer",
+        "content_sha256": "81e762cc7db42543115c7fc3ed8ee4f32ae96097b60d937408a63bb964d6006c",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

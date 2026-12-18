@@ -1,0 +1,2296 @@
+{
+  "slug": "armor-twisted-warden-robe",
+  "category": "armor",
+  "type": "torso",
+  "variation": "Twisted Warden Vest",
+  "image": "images/79aa5ca1c19ed06320ad7d3e14dc13e8b0ab55dedadb294a05c622db7df0c60a.png",
+  "source_url": "https://www.dungeons.tools/2/armor/twisted-warden-vest",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nWiki completeness baseline; page revision 3798189; checked 2026-09-28T06:25:40.503Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. Same entity as previous catalog alias Twisted Warden Robe; compared artwork, wiki description and category; stable ID preserved.\nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Twisted_Warden_Vest\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/twisted-warden-vest\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+  "description": "A true master of the Deep Dark can dodge and duck without thinking.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "twisted-warden-vest",
+    "name": "Twisted Warden Vest",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A true master of the Deep Dark can dodge and duck without thinking.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Trickster",
+    "weight": null,
+    "element": null,
+    "slot": "chest",
+    "set": "Twisted Warden",
+    "baseSet": "Sculk Digger",
+    "family": null,
+    "effects": [
+      {
+        "name": "Evasion",
+        "text": "Grants a 20% chance to evade melee damage.",
+        "tier": "III",
+        "href": "https://www.dungeons.tools/2/effects/evasion",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-melee-evasion-chance"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Sculk Digger Robe",
+      "href": "https://www.dungeons.tools/2/armor/sculk-digger-robe",
+      "catalog_slug": "armor-sculk-digger-robe"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": "Sculk Digger Robe",
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": "Sculk Digger Robe",
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "type": "quest",
+        "name": "Down into the Deep Dark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+        "condition": "When Sculk Digger Robe drops with the Unique rarity, it drops as Twisted Warden Vest. Reward for the first completion of Down into the Deep Dark."
+      },
+      {
+        "type": "quest",
+        "name": "Down into the Deep Dark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+          "catalog_slug": "armor-twisted-warden-robe",
+          "title": "Twisted Warden Vest",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Sculk Digger Robe",
+        "href": "https://www.dungeons.tools/2/armor/sculk-digger-robe",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-sculk-digger-robe"
+      },
+      {
+        "name": "Twisted Warden Vest",
+        "href": "https://www.dungeons.tools/2/armor/twisted-warden-vest",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-twisted-warden-robe"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:twisted-warden-vest",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique chest",
+      "lead": "Twisted Warden Vest is the Unique version of Sculk Digger Robe. Its fixed effect is Evasion: Grants a 20% chance to evade melee damage.",
+      "name": "Twisted Warden Vest",
+      "slot": "Chest",
+      "slug": "twisted-warden-vest",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "title": "Down into the Deep Dark"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "catalog_slug": "armor-sculk-digger-robe",
+          "title": "Sculk Digger Robe"
+        }
+      ],
+      "where": "When Sculk Digger Robe drops with the Unique rarity, it drops as Twisted Warden Vest. Reward for the first completion of Down into the Deep Dark.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/evasion",
+          "catalog_slug": "gear-effect-melee-evasion-chance",
+          "title": "Evasion",
+          "subtitle": "Grants a 20% chance to evade melee damage."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "catalog_slug": "armor-sculk-digger-robe",
+          "title": "Sculk Digger Robe"
+        }
+      ],
+      "baseName": "Sculk Digger Robe",
+      "category": "Unique armor",
+      "listLine": "Evasion: Grants a 20% chance to evade melee damage.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-blindfold",
+          "catalog_slug": "armor-head-twisted-warden-hood",
+          "title": "Twisted Warden Blindfold",
+          "subtitle": "Unique helmet, the Unique version of Sculk Digger Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-tights",
+          "catalog_slug": "armor-twisted-warden-tights",
+          "title": "Twisted Warden Tights",
+          "subtitle": "Unique leggings, the Unique version of Sculk Digger Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-sneakers",
+          "catalog_slug": "armor-twisted-warden-sneakers",
+          "title": "Twisted Warden Sneakers",
+          "subtitle": "Unique boots, the Unique version of Sculk Digger Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Protection, Recovery, Evasion, Regeneration, Projectile Protection, Deflection, Prowler, Assassin, Potion Maker, Prospector, Prickly, Acrobat, Resilience, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "catalog_slug": "armor-sculk-digger-robe",
+          "title": "Sculk Digger Robe",
+          "subtitle": "Base chest"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Sculk Digger Robe.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.f20fa9b1"
+      },
+      "effectLink": [
+        {
+          "title": "Evasion"
+        }
+      ],
+      "effectName": "Evasion",
+      "peersLabel": "More Unique chest",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Sculk Digger Robe",
+      "bannerChips": [
+        {
+          "title": "Evasion"
+        }
+      ],
+      "description": "A true master of the Deep Dark can dodge and duck without thinking.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction",
+          "title": "Protection",
+          "name": "Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/recovery",
+          "catalog_slug": "gear-effect-healing-received",
+          "title": "Recovery",
+          "name": "Recovery"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration",
+          "catalog_slug": "gear-effect-out-of-combat-regeneration",
+          "title": "Regeneration",
+          "name": "Regeneration"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction",
+          "title": "Projectile Protection",
+          "name": "Projectile Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/deflection",
+          "catalog_slug": "gear-effect-projectile-deflection-chance",
+          "title": "Deflection",
+          "name": "Deflection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prowler",
+          "catalog_slug": "gear_effect-prowler",
+          "title": "Prowler",
+          "name": "Prowler"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin",
+          "catalog_slug": "gear_effect-assassin",
+          "title": "Assassin",
+          "name": "Assassin"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker",
+          "name": "Potion Maker"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prickly",
+          "catalog_slug": "gear-effect-damage-reflection",
+          "title": "Prickly",
+          "name": "Prickly"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/acrobat",
+          "catalog_slug": "gear_effect-acrobat",
+          "title": "Acrobat",
+          "name": "Acrobat"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/resilience",
+          "catalog_slug": "gear-effect-negative-status-recovery",
+          "title": "Resilience",
+          "name": "Resilience"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/stealth",
+          "catalog_slug": "gear-effect-shadowcloaking-duration",
+          "title": "Stealth",
+          "name": "Stealth"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        }
+      ],
+      "rules": "Can roll Protection, Recovery, Evasion, Regeneration, Projectile Protection, Deflection, Prowler, Assassin, Potion Maker, Prospector, Prickly, Acrobat, Resilience, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.832248b6"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+      "source_text": "When Sculk Digger Robe drops with the Unique rarity, it drops as Twisted Warden Vest. Reward for the first completion of Down into the Deep Dark.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "via_base": "armor-sculk-digger-robe",
+          "condition": "When Sculk Digger Robe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "via_base": "armor-sculk-digger-robe",
+          "condition": "When Sculk Digger Robe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "via_base": "armor-sculk-digger-robe",
+          "condition": "When Sculk Digger Robe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "via_base": "armor-sculk-digger-robe",
+          "condition": "When Sculk Digger Robe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift",
+          "via_base": "armor-sculk-digger-robe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculk Digger Robe"
+        },
+        {
+          "type": "quest",
+          "name": "Down into the Deep Dark",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+          "condition": "When Sculk Digger Robe drops with the Unique rarity, it drops as Twisted Warden Vest. Reward for the first completion of Down into the Deep Dark."
+        },
+        {
+          "type": "quest",
+          "name": "Down into the Deep Dark",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+            "catalog_slug": "armor-twisted-warden-robe",
+            "title": "Twisted Warden Vest",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Twisted Warden",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+          "catalog_slug": "mob-twisted-warden",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+          "condition": "First-clear reward of Down into the Deep Dark",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "Warden",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "condition": "First-clear reward of Down into the Deep Dark",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.bfa6e1f9"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": [
+      {
+        "id": "dungeon",
+        "ordinal": 0,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5839.4,
+        "y": 3929.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 2,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6433.3,
+        "y": 3950.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 3,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5890.6,
+        "y": 5286.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 4,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5752.3,
+        "y": 4994.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 5,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 7042.6,
+        "y": 5230.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 6,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5690.9,
+        "y": 3612.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 7,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 7544.3,
+        "y": 4149.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 8,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6218.2,
+        "y": 3361.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 9,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6535.7,
+        "y": 3811.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 10,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6638.1,
+        "y": 4574.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 11,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6848,
+        "y": 3520,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 12,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 1077.8,
+        "y": 3878.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 13,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 2081.3,
+        "y": 4595.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 14,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 1410.6,
+        "y": 4195.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 15,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 3120.6,
+        "y": 4876.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 16,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 1794.6,
+        "y": 4605.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 17,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 2823.7,
+        "y": 4272.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 18,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 2291.2,
+        "y": 4175.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 19,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3561,
+        "y": 3504.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 20,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3591.7,
+        "y": 3939.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 21,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3366.4,
+        "y": 4247,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 22,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3929.6,
+        "y": 4006.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 23,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4160,
+        "y": 3381.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 24,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3294.7,
+        "y": 4753.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 25,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4037.1,
+        "y": 4467.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 26,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4001.3,
+        "y": 4390.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 27,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4585,
+        "y": 3443.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 28,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4226.6,
+        "y": 4344.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 29,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4953.6,
+        "y": 4078.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 30,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4457,
+        "y": 4528.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 31,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5798.4,
+        "y": 1958.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 32,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5265.9,
+        "y": 2403.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 33,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5532.2,
+        "y": 1180.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 34,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5532.2,
+        "y": 576,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 35,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4876.8,
+        "y": 371.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 36,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4677.1,
+        "y": 2506.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 37,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4482.6,
+        "y": 1948.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 38,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4738.6,
+        "y": 1354.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 39,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5455.4,
+        "y": 161.30000000000018,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "down-into-the-deep-dark",
+        "ordinal": 0,
+        "name": "Down into the Deep Dark",
+        "category": "main-quest",
+        "description": "Core Quest, given by the Forager in Howling Woods.",
+        "x": 3637.8,
+        "y": 4605.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 0,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5964.8,
+        "y": 4346.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 2,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6292.5,
+        "y": 4577.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 3,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6005.8,
+        "y": 4848.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 4,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5893.1,
+        "y": 4986.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 5,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6558.7,
+        "y": 5079,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 6,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7091.2,
+        "y": 5196.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 7,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7388.2,
+        "y": 5048.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 8,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7514.3,
+        "y": 4496.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 9,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7746.6,
+        "y": 4009,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 10,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6666.2,
+        "y": 4009,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 11,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5719,
+        "y": 3517.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 12,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7270.4,
+        "y": 4480,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 13,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7383,
+        "y": 3758.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 14,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5990.4,
+        "y": 3625,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 15,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7285.8,
+        "y": 3445.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 16,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7260.2,
+        "y": 2857,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 17,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1489.9,
+        "y": 3829.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 18,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1602.6,
+        "y": 4137,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 19,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2142.7,
+        "y": 4262.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 20,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2534.4,
+        "y": 4638.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 21,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2334.7,
+        "y": 4244.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 22,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1786.9,
+        "y": 4080.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 23,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2795.5,
+        "y": 4357.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 24,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1745.9,
+        "y": 4341.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 25,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3118.1,
+        "y": 3904.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 26,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3537.9,
+        "y": 4239.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 27,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3491.8,
+        "y": 4741.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 28,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4285.4,
+        "y": 4003.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 29,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4055,
+        "y": 4265,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 30,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4997.1,
+        "y": 3604.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 31,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4433.9,
+        "y": 4285.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 32,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 5370.9,
+        "y": 3430.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 33,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4377.6,
+        "y": 4848.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 34,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4623.4,
+        "y": 4705.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 35,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4879.4,
+        "y": 2626.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 36,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4869.1,
+        "y": 691.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 37,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5345.3,
+        "y": 412.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 38,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5417,
+        "y": 942.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 39,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5455.4,
+        "y": 2345,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 40,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5173.9,
+        "y": 1239.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 41,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4195.8,
+        "y": 1751,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 42,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4766.7,
+        "y": 1743.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 43,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4976.6,
+        "y": 1996.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 44,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4741.1,
+        "y": 1008.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift-howling-woods",
+        "ordinal": 0,
+        "name": "Rift (Howling Woods)",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands, one of the Howling Woods rifts.",
+        "x": 5575.7,
+        "y": 3875.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-twisted-warden-robe",
+      "variant": "unique",
+      "base_catalog_slug": "armor-sculk-digger-robe",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Sculk Digger Robe",
+            "catalog_slug": "armor-sculk-digger-robe"
+          },
+          "pool_share": {
+            "probability": 0.0104,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00052,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0006968,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Sculk Digger Robe",
+            "catalog_slug": "armor-sculk-digger-robe"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00044500000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005963,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "Down into the Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+          "quest_key": "quests:down-into-the-deep-dark",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/79aa5ca1c19ed06320ad7d3e14dc13e8b0ab55dedadb294a05c622db7df0c60a.png",
+    "effects.0.icon": "images/85bad2e59e7d6febc1e33569cff2d929b6f090c4f0271c4d8a993c695ef87fc4.png",
+    "pair.0.icon": "images/2a5c6adff97458519d7113446bc713e751154c160bfd9cb44b9684b0f814355a.png",
+    "pair.1.icon": "images/79aa5ca1c19ed06320ad7d3e14dc13e8b0ab55dedadb294a05c622db7df0c60a.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:twisted-warden-vest",
+    "source_url": "https://www.dungeons.tools/2/armor/twisted-warden-vest",
+    "content_sha256": "098add9680f76092a49ecfc94bf3320654fcc9d091b011f21bd36aa61ebba874",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Twisted_Warden_Vest"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:twisted-warden-vest",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-vest",
+        "content_sha256": "4adf96155c01a85776aa958edaf95017277d28f5358686517cdbb2e70d491251",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "d50f8894d2c4b027aa5f033208643bdea79dffc027632abf5dbe10abfb2afce6",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "f97824f0edf5a31a3a859cbd99176196f6ccd87706b2b43fea2d9100a1cc7437",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear-effect-melee-evasion-chance",
+            "name": "Evasion"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      },
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Twisted Warden",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+              "catalog_slug": "mob-twisted-warden",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/twisted-warden",
+              "condition": "First-clear reward of Down into the Deep Dark",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "Warden",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+              "catalog_slug": "mob-warden",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+              "condition": "First-clear reward of Down into the Deep Dark",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

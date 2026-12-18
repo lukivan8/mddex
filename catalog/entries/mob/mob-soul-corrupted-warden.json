@@ -1,0 +1,146 @@
+{
+  "slug": "mob-soul-corrupted-warden",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Warden",
+  "image": "images/3e515f59b6320c0a656c47def677074e71727afe989ac58638b2090fe5085795.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-warden",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-warden\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-warden",
+    "name": "Soul Corrupted Warden",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 1500,
+    "speed": 600,
+    "poise": 1500,
+    "souls": 75,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 20,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      },
+      {
+        "attack": "Area slam",
+        "damage": 25,
+        "splash": 15,
+        "element": null,
+        "cooldown": 0.5
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 7.5,
+        "splash": null,
+        "element": null,
+        "cooldown": 4
+      },
+      {
+        "attack": "Shockwave",
+        "damage": 10,
+        "splash": null,
+        "element": "soul",
+        "cooldown": 5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.15
+      },
+      {
+        "type": "Soul",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Warden",
+      "href": "https://www.dungeons.tools/2/enemies/warden",
+      "catalog_slug": "mob-warden"
+    },
+    "areas": [
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/3e515f59b6320c0a656c47def677074e71727afe989ac58638b2090fe5085795.png",
+    "render": "images/eaf26643222c4a690522c2e5a4ddd0148a936d10d3e02ec58e150414c83cdc3d.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-warden",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-warden",
+    "content_sha256": "9a28425b1c6feec1486d4b72cf1259bb7701f9629ff9b2aec1ea5f8a574e3e2f",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}
