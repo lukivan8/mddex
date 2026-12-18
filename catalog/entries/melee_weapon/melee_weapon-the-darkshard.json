@@ -235,7 +235,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.aa0b2a26"
       },
-      "rules": "Can roll Sharpness, Finesse, Critical Hit, Critical Edge, Precision, Strength, Momentum, Knockback, Persistence, Looter, Raider, Brawler, Duelist, Bounty Hunter and Vanguard. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Sharpness, Finesse, Critical Hit, Critical Edge, Precision, Strength, Momentum, Knockback, Persistence, Looter, Raider, Brawler, Duelist, Bounty Hunter, Vanguard, Leeching Melee and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": "1 rolled",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

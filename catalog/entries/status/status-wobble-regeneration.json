@@ -1,0 +1,27 @@
+{
+  "slug": "status-wobble-regeneration",
+  "category": "status",
+  "type": "status",
+  "variation": "Wobble Regeneration",
+  "image": "images/4e6323361a4bf0881201b36e04993b5dc7ae0312f4e5ecc582ce9fbcfbc880c8.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/wobble-regeneration",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enchantments/wobble-regeneration",
+  "description": "Health is gradually restored.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "wobble-regeneration",
+    "name": "Wobble Regeneration",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Health is gradually restored.",
+    "alignment": "positive"
+  },
+  "artwork": {
+    "icon": "images/4e6323361a4bf0881201b36e04993b5dc7ae0312f4e5ecc582ce9fbcfbc880c8.png"
+  }
+}

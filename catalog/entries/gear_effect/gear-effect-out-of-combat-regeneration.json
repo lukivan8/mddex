@@ -30,37 +30,37 @@
       {
         "tier": "I",
         "talisman": false,
-        "text": "Restores health by 10% per second after 5 seconds out of combat."
+        "text": "Restores health by 1% per second after 5 seconds out of combat."
       },
       {
         "tier": "II",
         "talisman": false,
-        "text": "Restores health by 15% per second after 5 seconds out of combat."
+        "text": "Restores health by 2% per second after 5 seconds out of combat."
       },
       {
         "tier": "III",
         "talisman": false,
-        "text": "Restores health by 20% per second after 5 seconds out of combat."
+        "text": "Restores health by 3% per second after 5 seconds out of combat."
       },
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Restores health by 30% per second after 5 seconds out of combat."
+        "text": "Restores health by 5% per second after 5 seconds out of combat."
       },
       {
         "tier": "I",
         "talisman": true,
-        "text": "Restores health by 2% per second after 5 seconds out of combat."
+        "text": "Restores health by 1% per second after 5 seconds out of combat."
       },
       {
         "tier": "II",
         "talisman": true,
-        "text": "Restores health by 6% per second after 5 seconds out of combat."
+        "text": "Restores health by 3% per second after 5 seconds out of combat."
       },
       {
         "tier": "III",
         "talisman": true,
-        "text": "Restores health by 10% per second after 5 seconds out of combat."
+        "text": "Restores health by 5% per second after 5 seconds out of combat."
       }
     ],
     "carriers": [

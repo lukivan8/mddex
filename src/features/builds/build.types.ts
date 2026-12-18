@@ -18,8 +18,8 @@ export const BUILD_SLOTS = [
 ] as const;
 export type GearSlot = (typeof GEAR_SLOTS)[number];
 export type BuildSlot = (typeof BUILD_SLOTS)[number];
-export const ENCHANTMENT_COUNT = 1;
-export const EFFECT_COUNT = 3;
+export const ENCHANTMENT_COUNT = 2;
+export const EFFECT_COUNT = 4;
 export const modifierTierSchema = z.enum(["I", "II", "III", "IV"]);
 export type ModifierTier = z.infer<typeof modifierTierSchema>;
 export const MAX_ITEM_POWER = 154;
@@ -34,8 +34,22 @@ export const equippedSchema = z.object({
     .max(EFFECT_COUNT)
     .optional(),
   enchantmentTier: modifierTierSchema.nullable().optional(),
+  enchantmentTiers: z
+    .array(modifierTierSchema.nullable())
+    .max(ENCHANTMENT_COUNT)
+    .optional(),
   itemTier: modifierTierSchema.optional(),
 });
+export type EquippedGear = z.infer<typeof equippedSchema>;
+export function enchantmentTierAt(
+  gear: Pick<EquippedGear, "enchantmentTier" | "enchantmentTiers"> | null | undefined,
+  index: number,
+): ModifierTier | null | undefined {
+  if (!gear) return undefined;
+  const fromArray = gear.enchantmentTiers?.[index];
+  if (fromArray !== undefined) return fromArray;
+  return index === 0 ? gear.enchantmentTier : undefined;
+}
 export const MAX_BUILD_VARIANTS = 8;
 export const buildVariantSchema = z.object({
   id: z.string().min(1),
@@ -68,6 +82,8 @@ export const buildPreferenceSchema = z.object({
   id: z.literal("workspace"),
   activeId: z.string().nullable(),
   hideCompatibilityWarnings: z.boolean().optional(),
+  showGildedSlots: z.boolean().optional(),
+  showRefinedSlots: z.boolean().optional(),
 });
 export const isGearSlot = (slot: BuildSlot): slot is GearSlot =>
   (GEAR_SLOTS as readonly string[]).includes(slot);

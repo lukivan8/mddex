@@ -7,7 +7,7 @@ import {
   LEGACY_BUILDS_STORAGE_KEY,
   PREVIOUS_BUILDS_STORAGE_KEY,
 } from "./build.db";
-import { isCompatible } from "./build.compatibility";
+import { isCompatible, incompatibleModifiers } from "./build.compatibility";
 import { buildSchema } from "./build.types";
 import type { CatalogItem } from "../catalog/catalog.types";
 const weapon: CatalogItem = {
@@ -62,7 +62,16 @@ describe("gear modifiers", () => {
     const db = createBuildCollections(local);
     await db.builds.preload();
     const migrated = buildSchema.parse(db.builds.get(old.id));
-    expect(migrated).toEqual(old);
+    expect(migrated.slots.melee).toEqual({
+      itemSlug: "weapon",
+      enchantments: ["enchant"],
+      effects: ["first", null, "third", null],
+    });
+    expect(migrated.slots.artifact1).toEqual({
+      itemSlug: "artifact",
+      enchantments: [],
+      effects: ["one", "two", "three", null],
+    });
     expect(local.getItem(PREVIOUS_BUILDS_STORAGE_KEY)).toBe(original);
     await db.builds.cleanup();
     await db.preferences.cleanup();
@@ -80,39 +89,73 @@ describe("gear modifiers", () => {
     expect(local.getItem(PREVIOUS_BUILDS_STORAGE_KEY)).toBe("broken");
     expect(local.getItem(BUILDS_STORAGE_KEY)).toBeNull();
   });
-  it("allows one enchantment and three effects independently; clears with the item", () => {
+  it("allows two enchantments (standard + gilded) and four effects (including refined) independently; clears with the item", () => {
     let build = compose(emptyBuild(), { kind: "item", slot: "melee" }, weapon);
     const enchantment = { ...effect("enchant"), category: "enchantment" };
+    const gilded = { ...effect("gilded-enchant"), category: "enchantment" };
     build = compose(
       build,
       { kind: "enchantment", slot: "melee", index: 0 },
       enchantment,
     );
-    for (const slug of ["a", "b", "c"])
+    build = compose(
+      build,
+      { kind: "enchantment", slot: "melee", index: 1 },
+      gilded,
+    );
+    for (const slug of ["a", "b", "c", "d"])
       build = composeSelection(
         build,
         { kind: "effect", slot: "melee", index: 0 },
         effect(slug),
       );
-    expect(build.slots.melee?.effects).toEqual(["a", "b", "c"]);
-    expect(build.slots.melee?.enchantments).toEqual(["enchant"]);
+    expect(build.slots.melee?.effects).toEqual(["a", "b", "c", "d"]);
+    expect(build.slots.melee?.enchantments).toEqual([
+      "enchant",
+      "gilded-enchant",
+    ]);
     expect(() =>
       compose(
         build,
         { kind: "enchantment", slot: "melee", index: 1 },
         enchantment,
       ),
+    ).toThrow("already equipped");
+    expect(() =>
+      compose(
+        build,
+        { kind: "enchantment", slot: "melee", index: 0 },
+        gilded,
+      ),
+    ).toThrow("already equipped");
+    const duplicated = structuredClone(build);
+    duplicated.slots.melee!.enchantments = ["enchant", "enchant"];
+    expect(
+      incompatibleModifiers(
+        duplicated,
+        new Map([
+          [weapon.slug, weapon],
+          [enchantment.slug, enchantment],
+        ]),
+      ),
+    ).toEqual(["enchant cannot be equipped twice on Weapon."]);
+    expect(() =>
+      compose(
+        build,
+        { kind: "enchantment", slot: "melee", index: 2 },
+        enchantment,
+      ),
     ).toThrow();
     expect(() =>
-      compose(build, { kind: "effect", slot: "melee", index: 3 }, effect("d")),
+      compose(build, { kind: "effect", slot: "melee", index: 4 }, effect("e")),
     ).toThrow();
     expect(() =>
       composeSelection(
         build,
         { kind: "effect", slot: "melee", index: 0 },
-        effect("d"),
+        effect("e"),
       ),
-    ).toThrow("All 3 slots");
+    ).toThrow("All 4 slots");
     expect(
       compose(build, { kind: "item", slot: "melee" }, null).slots.melee,
     ).toBeNull();
@@ -178,7 +221,7 @@ describe("gear modifiers", () => {
     expect(db.builds.get(build.id)?.slots.melee).toEqual({
       itemSlug: "weapon",
       enchantments: ["second"],
-      effects: [null, null, null],
+      effects: [null, null, null, null],
     });
     expect(local.getItem(LEGACY_BUILDS_STORAGE_KEY)).toBe(original);
     expect(local.getItem(BUILDS_STORAGE_KEY)).not.toBeNull();

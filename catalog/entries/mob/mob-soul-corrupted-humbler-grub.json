@@ -1,0 +1,60 @@
+{
+  "slug": "mob-soul-corrupted-humbler-grub",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Humbler Grub",
+  "image": "images/2936fc542e3ad90940a233dd4660f762cfdf6511a6fbf9f69f890e0579550092.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-grub",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-grub",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-humbler-grub",
+    "name": "Soul Corrupted Humbler Grub",
+    "kind": "mob",
+    "mobKind": "mob",
+    "lane": "enemies",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "health": 200,
+    "speed": 550,
+    "poise": 150,
+    "souls": 50,
+    "areas": [
+      {
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "drops": [],
+    "attacks": [
+      {
+        "attack": "Arnold projectile explosion",
+        "damage": 1,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Arnold projectile puddle",
+        "damage": 3,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/2936fc542e3ad90940a233dd4660f762cfdf6511a6fbf9f69f890e0579550092.png"
+  }
+}

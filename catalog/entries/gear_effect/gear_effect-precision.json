@@ -66,6 +66,11 @@
           "artwork_key": "carriers.1.icon"
         },
         "catalog_slug": "armor-twisted-warden-sneakers"
+      },
+      {
+        "name": "Shellglass Staff",
+        "href": "https://www.dungeons.tools/2/weapons/shellglass-staff",
+        "catalog_slug": "melee_weapon-shellglass-staff"
       }
     ],
     "wikily": {

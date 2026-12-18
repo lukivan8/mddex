@@ -258,7 +258,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.100ae0b6"
       },
-      "rules": "Can roll Impact, Critical Hit, Critical Edge, Aim, Marksman, Knockback, Persistence, Looter, Raider, Sniper, Ranger and Bounty Hunter. The Rare rarity rolls 1 effect, Special 2.",
+      "rules": "Can roll Impact, Critical Hit, Critical Edge, Aim, Marksman, Knockback, Persistence, Looter, Raider, Sniper, Ranger, Bounty Hunter, Taunter and Leeching Ranged. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": "Rare 1, Special 2",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

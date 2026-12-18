@@ -22,7 +22,7 @@ import {
   ToggleButtonGroup,
   Tooltip,
 } from "@heroui/react";
-import { FolderOpen, Plus, TriangleAlert } from "lucide-react";
+import { Eye, FolderOpen, Plus, TriangleAlert } from "lucide-react";
 import { buttonVariants } from "@heroui/styles";
 import { AppHeader } from "../../components/AppHeader";
 import { loadSessionCatalog } from "../catalog/catalog.session";
@@ -52,6 +52,7 @@ import { slotRules, incompatibleModifiers } from "./build.compatibility";
 import {
   BUILD_SLOTS,
   EFFECT_COUNT,
+  enchantmentTierAt,
   type Build,
   type BuildSlot,
   type BuildTarget,
@@ -212,12 +213,22 @@ function BuildLoadingLayout({ build }: { build: Build }) {
         <div className="build-view-controls">
           <div className="build-view-actions">
             <Skeleton className="build-loading-share" />
-            <BuildVariants
-              build={build}
-              disabled
-              onSelect={() => {}}
-              onAdd={() => {}}
-            />
+            <div className="build-variants-row">
+              <BuildVariants
+                build={build}
+                disabled
+                onSelect={() => {}}
+                onAdd={() => {}}
+              />
+              <button
+                type="button"
+                disabled
+                className={`${buttonVariants({ isIconOnly: true, size: "sm", variant: "secondary" })} build-display-options-button`}
+                aria-label="Trial slot visibility"
+              >
+                <Eye size={16} />
+              </button>
+            </div>
           </div>
           <div className="build-loading-tabs">
             <span>Catalog</span>
@@ -305,6 +316,7 @@ function BuildWorkspace({
   const [query, setQuery] = useState("");
   const [type, setType] = useState("");
   const [switcher, setSwitcher] = useState(false);
+  const [displayOptionsOpen, setDisplayOptionsOpen] = useState(false);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [panel, setPanel] = useState<"catalog" | "summary">("catalog");
   const catalogVisible = panel === "catalog";
@@ -543,8 +555,14 @@ function BuildWorkspace({
   };
   const compatibilityIssues = incompatibleModifiers(build, catalogMap);
   const hideWarnings = preferences[0]?.hideCompatibilityWarnings ?? false;
+  const showGilded = preferences[0]?.showGildedSlots ?? true;
+  const showRefined = preferences[0]?.showRefinedSlots ?? true;
   const setWarningsHidden = (hidden: boolean) =>
     persist(() => setWorkspace(db, { hideCompatibilityWarnings: hidden }));
+  const toggleTrialSlots = (patch: {
+    showGildedSlots?: boolean;
+    showRefinedSlots?: boolean;
+  }) => persist(() => setWorkspace(db, patch));
   const equipped = build.slots[effectiveTarget.slot];
   const fixed = equipped
     ? uniqueEffect(catalogMap.get(equipped.itemSlug))
@@ -554,7 +572,7 @@ function BuildWorkspace({
       ? `Choose up to 3 ${effectiveTarget.slot.startsWith("artifact") ? "Artifacts" : "Talismans"}`
       : effectiveTarget.kind === "item"
         ? `Choose ${slotRules[effectiveTarget.slot].label}`
-        : `Choose ${effectiveTarget.kind === "effect" ? `up to ${EFFECT_COUNT} Effects` : "Enchantment"} for ${catalogMap.get(equipped!.itemSlug)?.variation ?? "unavailable gear"}`;
+        : `Choose ${effectiveTarget.kind === "effect" ? `up to ${EFFECT_COUNT} Effects` : effectiveTarget.index === 1 ? "Gilded Enchantment" : "Enchantment"} for ${catalogMap.get(equipped!.itemSlug)?.variation ?? "unavailable gear"}`;
   const clear = (next: BuildTarget) => {
     changeVariant((selected) => compose(selected, next, null, catalogMap));
     setAnnouncement("Slot cleared.");
@@ -618,6 +636,13 @@ function BuildWorkspace({
       .map((position) => selectedSlug(build, position))
       .filter((slug): slug is string => !!slug),
     lockedSlugs: effectiveTarget.kind === "effect" && fixed ? [fixed.slug] : [],
+    disabledSlugs:
+      effectiveTarget.kind === "enchantment" && equipped
+        ? equipped.enchantments.filter(
+            (slug, index): slug is string =>
+              index !== effectiveTarget.index && Boolean(slug),
+          )
+        : [],
     lockedEffect: effectiveTarget.kind === "effect" ? fixed : undefined,
     selectedTiers: Object.fromEntries(
       groupTargets.flatMap((position) => {
@@ -631,7 +656,7 @@ function BuildWorkspace({
                   ? gear?.itemTier
                   : position.kind === "effect"
                     ? gear?.effectTiers?.[position.index]
-                    : gear?.enchantmentTier,
+                    : enchantmentTierAt(gear, position.index),
               ],
             ]
           : [];
@@ -682,26 +707,46 @@ function BuildWorkspace({
             <ShareBuildButton build={rootBuild!} />
           )}
 
-          <BuildVariants
-            build={rootBuild!}
-            selectedId={variantId}
-            disabled={savingShared}
-            onSelect={chooseVariant}
-            onAdd={() => {
-              const added = addBuildVariant(rootBuild!, variantId);
-              changeRoot(() => added.build);
-              chooseVariant(added.variant.id);
-              setAnnouncement(
-                "Variant added. Name it for a boss fight or grinding.",
-              );
-            }}
-            onRemove={() => {
-              if (variantId)
-                changeRoot((current) => removeBuildVariant(current, variantId));
-              chooseVariant();
-              setAnnouncement("Variant deleted.");
-            }}
-          />
+          <div className="build-variants-row">
+            <BuildVariants
+              build={rootBuild!}
+              selectedId={variantId}
+              disabled={savingShared}
+              onSelect={chooseVariant}
+              onAdd={() => {
+                const added = addBuildVariant(rootBuild!, variantId);
+                changeRoot(() => added.build);
+                chooseVariant(added.variant.id);
+                setAnnouncement(
+                  "Variant added. Name it for a boss fight or grinding.",
+                );
+              }}
+              onRemove={() => {
+                if (variantId)
+                  changeRoot((current) =>
+                    removeBuildVariant(current, variantId),
+                  );
+                chooseVariant();
+                setAnnouncement("Variant deleted.");
+              }}
+            />
+            <Tooltip delay={150}>
+              <Tooltip.Trigger<"button">
+                render={(props) => (
+                  <button
+                    {...props}
+                    type="button"
+                    className={`${buttonVariants({ isIconOnly: true, size: "sm", variant: "secondary" })} build-display-options-button ${!showGilded || !showRefined ? "filtered" : ""}`}
+                    aria-label="Trial slot visibility"
+                    onClick={() => setDisplayOptionsOpen(true)}
+                  >
+                    <Eye size={16} />
+                  </button>
+                )}
+              />
+              <Tooltip.Content>Trial slot visibility</Tooltip.Content>
+            </Tooltip>
+          </div>
         </div>
 
         <ToggleButtonGroup
@@ -822,6 +867,8 @@ function BuildWorkspace({
             build={build}
             catalog={catalogMap}
             readOnly={savingShared}
+            showGilded={showGilded}
+            showRefined={showRefined}
             target={
               (mobile ? pickerOpen : catalogVisible)
                 ? effectiveTarget
@@ -899,6 +946,62 @@ function BuildWorkspace({
         }}
         onNew={newLoadout}
       />
+      <Modal.Backdrop
+        isOpen={displayOptionsOpen}
+        onOpenChange={setDisplayOptionsOpen}
+      >
+        <Modal.Container placement="center" className="build-display-modal">
+          <Modal.Dialog>
+            <Modal.Header>
+              <Modal.Heading>Trial slot visibility</Modal.Heading>
+              <Modal.CloseTrigger />
+            </Modal.Header>
+            <Modal.Body>
+              <div className="build-display-options-list">
+                <div className="build-display-option">
+                  <div>
+                    <strong>Gilded enchantment slot</strong>
+                    <p className="muted">
+                      Extra Weekly Trial enchantment on weapons and armor.
+                    </p>
+                  </div>
+                  <ToggleButton
+                    size="sm"
+                    className="build-trial-toggle gilded"
+                    isSelected={showGilded}
+                    onChange={(selected) =>
+                      toggleTrialSlots({ showGildedSlots: selected })
+                    }
+                  >
+                    {showGilded ? "Shown" : "Hidden"}
+                  </ToggleButton>
+                </div>
+                <div className="build-display-option">
+                  <div>
+                    <strong>Refined effect slot</strong>
+                    <p className="muted">
+                      Extra Daily/Weekly Trial effect on gear and artifacts.
+                    </p>
+                  </div>
+                  <ToggleButton
+                    size="sm"
+                    className="build-trial-toggle refined"
+                    isSelected={showRefined}
+                    onChange={(selected) =>
+                      toggleTrialSlots({ showRefinedSlots: selected })
+                    }
+                  >
+                    {showRefined ? "Shown" : "Hidden"}
+                  </ToggleButton>
+                </div>
+              </div>
+              <p className="muted build-display-options-note">
+                Slots that already have a modifier equipped stay visible.
+              </p>
+            </Modal.Body>
+          </Modal.Dialog>
+        </Modal.Container>
+      </Modal.Backdrop>
       {mobile && (
         <Modal.Backdrop isOpen={pickerOpen} onOpenChange={setPickerOpen}>
           <Modal.Container placement="bottom" className="build-picker-sheet">

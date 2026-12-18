@@ -154,11 +154,23 @@ for (const mobile of [false, true]) {
     await expect(common).toBeChecked();
     await soul.check();
     await page
+      .getByRole("checkbox", { name: "Sword Refined", exact: true })
+      .check();
+    await page
+      .getByRole("checkbox", { name: "Sword Gilded", exact: true })
+      .check();
+    await page
       .getByRole("checkbox", { name: "Burning Blade Soul Unique", exact: true })
       .check();
     await expect(
       page.getByRole("checkbox", { name: "Burning Blade Unique", exact: true }),
     ).toBeChecked();
+    await page
+      .getByRole("checkbox", { name: "Burning Blade Refined", exact: true })
+      .check();
+    await page
+      .getByRole("checkbox", { name: "Burning Blade Gilded", exact: true })
+      .check();
     await page.getByRole("button", { name: "Collection status" }).click();
     await page
       .getByRole("option", { name: "Missing items", exact: true })
@@ -366,8 +378,8 @@ for (const width of [1280, 390]) {
     await expect(cards.nth(0)).toHaveAttribute("aria-label", "Axe");
     await expect(cards.nth(1)).toHaveAttribute("aria-label", "Sword");
     await expect(cards.nth(2)).toHaveAttribute("aria-label", "Burning Blade");
-    await expect(cards.nth(1).getByRole("checkbox")).toHaveCount(4);
-    await expect(cards.nth(2).getByRole("checkbox")).toHaveCount(2);
+    await expect(cards.nth(1).getByRole("checkbox")).toHaveCount(6);
+    await expect(cards.nth(2).getByRole("checkbox")).toHaveCount(4);
     await expect(page.locator(".item-unique-effect")).toHaveCount(0);
     await page
       .getByRole("checkbox", { name: "Sword Soul Special", exact: true })
@@ -423,12 +435,27 @@ for (const width of [1280, 390]) {
       name: "Cycle Sword collection rarity",
       exact: true,
     });
+    const allRarities = [
+      "Common",
+      "Rare",
+      "Special",
+      "Soul Special",
+      "Refined",
+      "Gilded",
+    ];
+    // Sword currently has Soul Special checked; advance through Refined and Gilded to clear.
+    for (const rarity of ["Refined", "Gilded"]) {
+      await cycle.click({ position: { x: 60, y: 60 } });
+      await expect(
+        page.getByRole("checkbox", { name: `Sword ${rarity}`, exact: true }),
+      ).toBeChecked();
+    }
     await cycle.click({ position: { x: 60, y: 60 } });
-    for (const rarity of ["Common", "Rare", "Special", "Soul Special"])
+    for (const rarity of allRarities)
       await expect(
         page.getByRole("checkbox", { name: `Sword ${rarity}`, exact: true }),
       ).not.toBeChecked();
-    for (const rarity of ["Common", "Rare", "Special", "Soul Special"]) {
+    for (const rarity of allRarities) {
       await cycle.click({ position: { x: 60, y: 60 } });
       await expect(
         page.getByRole("checkbox", { name: `Sword ${rarity}`, exact: true }),

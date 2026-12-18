@@ -106,5 +106,11 @@
     "catalog_slug": "gear_effect-luck",
     "title": "Luck",
     "name": "Luck"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+    "catalog_slug": "gear-effect-taunter",
+    "title": "Taunter",
+    "name": "Taunter"
   }
 ]

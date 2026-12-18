@@ -4,6 +4,7 @@ import { SearchField } from "@heroui/react";
 import { ArrowLeft, GitBranch, RotateCw, X } from "lucide-react";
 import { AppHeader } from "../../components/AppHeader";
 import { AppFooter } from "../../components/AppFooter";
+import { GameVersionNotice } from "../../components/GameVersionNotice";
 import { FilterSelect } from "../collection/components/FilterToolbar";
 import {
   layoutQuestGraph,
@@ -470,6 +471,10 @@ export function QuestGraphPage({
             </p>
           </div>
         </div>
+        <GameVersionNotice
+          dataVersion="1.1.3.0"
+          note="Covers the base-game questline; quests added in The Humblers Awaken and Trial Dungeons are not mapped here yet."
+        />
         <div className="quest-toolbar">
           <SearchField
             aria-label="Find a quest"

@@ -1,0 +1,145 @@
+{
+  "slug": "armor-soulwhisperer-veil",
+  "category": "armor",
+  "type": "head",
+  "variation": "Soulwhisperer Veil",
+  "image": "images/af62e118e136bcffc64eb4a3804a2a35fc5a80cc1bd1a9fe65c7c375bc153972.png",
+  "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-veil",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-veil",
+  "description": "An elusive veil weaved with ichor. If you can't...",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soulwhisperer-veil",
+    "name": "Soulwhisperer Veil",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "An elusive veil weaved with ichor. If you can't...",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "light",
+    "element": null,
+    "slot": "head",
+    "set": "Soulwhisperer",
+    "baseSet": "Souldancer",
+    "family": null,
+    "effects": [
+      {
+        "name": "Soulmancer",
+        "text": "Soul attacks deal 20% more damage.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/soulmancer",
+        "catalog_slug": "gear-effect-soul-damage",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Souldancer Hood",
+      "href": "https://www.dungeons.tools/2/armor/souldancer-hood",
+      "catalog_slug": "armor-souldancer-hood"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Souldancer Hood",
+        "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Souldancer Hood"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-veil",
+      "effects": [
+        {
+          "name": "Cooldown",
+          "href": "https://www.dungeons.tools/2/effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction"
+        },
+        {
+          "name": "Cryomancer",
+          "href": "https://www.dungeons.tools/2/effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage"
+        },
+        {
+          "name": "Electromancer",
+          "href": "https://www.dungeons.tools/2/effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage"
+        },
+        {
+          "name": "Elemental Protection",
+          "href": "https://www.dungeons.tools/2/effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection"
+        },
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Pyromancer",
+          "href": "https://www.dungeons.tools/2/effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage"
+        },
+        {
+          "name": "Sorcerer",
+          "href": "https://www.dungeons.tools/2/effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage"
+        },
+        {
+          "name": "Soulmancer",
+          "href": "https://www.dungeons.tools/2/effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage"
+        },
+        {
+          "name": "Spiritual",
+          "href": "https://www.dungeons.tools/2/effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity"
+        },
+        {
+          "name": "Venomancer",
+          "href": "https://www.dungeons.tools/2/effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-veil",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/af62e118e136bcffc64eb4a3804a2a35fc5a80cc1bd1a9fe65c7c375bc153972.png",
+    "effects.0.icon": "images/659cd321eb50e80a268c7b7e6e7d63c5a5d4db4b8f3ad7587d73bedea8638175.png"
+  }
+}

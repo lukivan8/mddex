@@ -1,0 +1,225 @@
+{
+  "slug": "melee_weapon-safekeeper",
+  "category": "melee_weapon",
+  "type": "spears",
+  "variation": "Safekeeper",
+  "image": "images/92cc821bec74e0cfb55096beec9efa64d1f1be5dc194b5418e19b990bfeffd20.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/safekeeper",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/safekeeper",
+  "description": "An enchanted halberd with the power to conjure shields around all who need protection.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "safekeeper",
+    "name": "Safekeeper",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "An enchanted halberd with the power to conjure shields around all who need protection.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Fighter + Tank",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Shielding Smite",
+        "text": "Defeating an enemy has a 30% chance to create a Fortifying well for allies.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/enchantments/shielding-smite",
+        "catalog_slug": "enchantment-shielding-smite",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 18,
+          "stagger": 28,
+          "splash": null,
+          "range": 460,
+          "cone": null,
+          "speed": 2.222,
+          "weight": "Heavy",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 22,
+          "stagger": 28,
+          "splash": null,
+          "range": 460,
+          "cone": null,
+          "speed": 2.326,
+          "weight": "Heavy",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 26,
+          "stagger": 70,
+          "splash": null,
+          "range": 400,
+          "cone": null,
+          "speed": 1.02,
+          "weight": "Heavy",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        }
+      ],
+      "jump": {
+        "damage": 22,
+        "stagger": 37,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Halberd",
+      "href": "https://www.dungeons.tools/2/weapons/halberd",
+      "catalog_slug": "melee_weapon-halberd"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Halberd",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/weapons/safekeeper",
+      "effects": [
+        {
+          "name": "Bounty Hunter",
+          "href": "https://www.dungeons.tools/2/effects/bounty-hunter",
+          "catalog_slug": "gear_effect-bounty-hunter"
+        },
+        {
+          "name": "Brawler",
+          "href": "https://www.dungeons.tools/2/effects/brawler",
+          "catalog_slug": "gear-effect-secondary-target-melee-damage"
+        },
+        {
+          "name": "Critical Edge",
+          "href": "https://www.dungeons.tools/2/effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage"
+        },
+        {
+          "name": "Critical Hit",
+          "href": "https://www.dungeons.tools/2/effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance"
+        },
+        {
+          "name": "Duelist",
+          "href": "https://www.dungeons.tools/2/effects/duelist",
+          "catalog_slug": "gear-effect-primary-target-melee-damage"
+        },
+        {
+          "name": "Finesse",
+          "href": "https://www.dungeons.tools/2/effects/finesse",
+          "catalog_slug": "gear_effect-finesse"
+        },
+        {
+          "name": "Knockback",
+          "href": "https://www.dungeons.tools/2/effects/knockback",
+          "catalog_slug": "gear-effect-knockback"
+        },
+        {
+          "name": "Leeching Melee",
+          "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee"
+        },
+        {
+          "name": "Looter",
+          "href": "https://www.dungeons.tools/2/effects/looter",
+          "catalog_slug": "gear_effect-looter"
+        },
+        {
+          "name": "Momentum",
+          "href": "https://www.dungeons.tools/2/effects/momentum",
+          "catalog_slug": "gear_effect-momentum"
+        },
+        {
+          "name": "Persistence",
+          "href": "https://www.dungeons.tools/2/effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage"
+        },
+        {
+          "name": "Precision",
+          "href": "https://www.dungeons.tools/2/effects/precision",
+          "catalog_slug": "gear_effect-precision"
+        },
+        {
+          "name": "Raider",
+          "href": "https://www.dungeons.tools/2/effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+        },
+        {
+          "name": "Sharpness",
+          "href": "https://www.dungeons.tools/2/effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage"
+        },
+        {
+          "name": "Strength",
+          "href": "https://www.dungeons.tools/2/effects/strength",
+          "catalog_slug": "gear-effect-melee-critical-damage"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Vanguard",
+          "href": "https://www.dungeons.tools/2/effects/vanguard",
+          "catalog_slug": "gear-effect-damage-to-full-health-enemies"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/weapons/safekeeper",
+      "basis": "Standard melee weapon enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/92cc821bec74e0cfb55096beec9efa64d1f1be5dc194b5418e19b990bfeffd20.png",
+    "effects.0.icon": "images/f1de009454782cceae4393d80ef76d782e23e47318db1415208bea5049fdd30b.png"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "pet-baby-nuzzle-pet",
+  "category": "pet",
+  "type": "pet",
+  "variation": "Baby Nuzzle Pet",
+  "image": "images/fec8bd648081bac1921c8a2ee4645efcb93522eabeb93e27b1b841a804fdea31.png",
+  "source_url": "https://www.dungeons.tools/2/cosmetics/baby-nuzzle-pet",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/cosmetics/baby-nuzzle-pet",
+  "description": "This adorable friend will follow you across dimensions and nuzzle up to your feet when you're sleeping.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "baby-nuzzle-pet",
+    "name": "Baby Nuzzle Pet",
+    "kind": "pet",
+    "lane": "cosmetics",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "This adorable friend will follow you across dimensions and nuzzle up to your feet when you're sleeping.",
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": []
+  },
+  "artwork": {
+    "icon": "images/fec8bd648081bac1921c8a2ee4645efcb93522eabeb93e27b1b841a804fdea31.png"
+  }
+}

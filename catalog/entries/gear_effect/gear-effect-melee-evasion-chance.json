@@ -45,8 +45,7 @@
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Grants a 20% chance to evade melee damage.",
-        "source_tier": "III"
+        "text": "Grants a 30% chance to evade melee damage."
       }
     ],
     "carriers": [

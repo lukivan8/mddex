@@ -270,7 +270,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.989edb7c"
       },
-      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Bully, Looter, Raider, Reaper and Shackler. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Bully, Looter, Raider, Reaper, Shackler, Leeching Melee and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": "1 rolled",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

@@ -45,8 +45,7 @@
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Melee attacks deal 40% more damage to primary targets.",
-        "source_tier": "III"
+        "text": "Melee attacks deal 40% more damage to primary targets."
       }
     ],
     "carriers": [

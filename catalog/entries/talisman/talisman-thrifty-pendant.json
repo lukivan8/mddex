@@ -41,7 +41,7 @@
         "effects": [
           {
             "name": "Slinger of Bling",
-            "text": "Grants up to a 25% damage bonus based on emeralds held, effective to a maximum of 7,000 emeralds.",
+            "text": "Grants up to a 25% damage bonus based on emeralds held, effective to a maximum of 50,000 emeralds.",
             "href": "https://www.dungeons.tools/2/effects/slinger-of-bling",
             "catalog_slug": "gear_effect-slinger-of-bling"
           }
@@ -56,7 +56,7 @@
         "effects": [
           {
             "name": "Slinger of Bling",
-            "text": "Grants up to a 40% damage bonus based on emeralds held, effective to a maximum of 8,000 emeralds.",
+            "text": "Grants up to a 40% damage bonus based on emeralds held, effective to a maximum of 200,000 emeralds.",
             "href": "https://www.dungeons.tools/2/effects/slinger-of-bling",
             "catalog_slug": "gear_effect-slinger-of-bling"
           }
@@ -71,7 +71,7 @@
         "effects": [
           {
             "name": "Slinger of Bling",
-            "text": "Grants up to a 50% damage bonus based on emeralds held, effective to a maximum of 9,000 emeralds.",
+            "text": "Grants up to a 50% damage bonus based on emeralds held, effective to a maximum of 500,000 emeralds.",
             "href": "https://www.dungeons.tools/2/effects/slinger-of-bling",
             "catalog_slug": "gear_effect-slinger-of-bling"
           }

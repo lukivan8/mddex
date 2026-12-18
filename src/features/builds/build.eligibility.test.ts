@@ -127,9 +127,9 @@ describe("published gear eligibility", () => {
       replacement,
       map,
     );
-    expect(next.slots.torso?.effects).toEqual([null, effect.slug]);
-    expect(next.slots.torso?.effectTiers).toEqual([null, "II"]);
-    expect(next.slots.torso?.enchantments).toEqual([null]);
+    expect(next.slots.torso?.effects).toEqual([null, effect.slug, null, null]);
+    expect(next.slots.torso?.effectTiers).toEqual([null, "II", null, null]);
+    expect(next.slots.torso?.enchantments).toEqual([null, null]);
     expect(next.slots.torso?.enchantmentTier).toBeNull();
   });
   it("preserves fixed unique effects outside the random pool", () => {

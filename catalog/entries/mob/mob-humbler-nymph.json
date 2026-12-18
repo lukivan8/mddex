@@ -1,0 +1,54 @@
+{
+  "slug": "mob-humbler-nymph",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Humbler Nymph",
+  "image": "images/08c80d3a09bbe352fd52e127ba7077a7fb1069d8adbea2ce6fc9c8e0e8558afe.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/humbler-nymph",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/humbler-nymph",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "humbler-nymph",
+    "name": "Humbler Nymph",
+    "kind": "mob",
+    "mobKind": "mob",
+    "lane": "enemies",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "health": 25,
+    "speed": 700,
+    "poise": 15,
+    "souls": 4,
+    "areas": [
+      {
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "drops": [],
+    "attacks": [
+      {
+        "attack": "Light attack",
+        "damage": 3,
+        "splash": null,
+        "element": null,
+        "cooldown": 1
+      },
+      {
+        "attack": "Final hit",
+        "damage": 2,
+        "splash": null,
+        "element": null,
+        "cooldown": 1
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/08c80d3a09bbe352fd52e127ba7077a7fb1069d8adbea2ce6fc9c8e0e8558afe.png"
+  }
+}

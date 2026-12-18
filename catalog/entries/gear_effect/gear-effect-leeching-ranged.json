@@ -1,0 +1,72 @@
+{
+  "slug": "gear-effect-leeching-ranged",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Leeching Ranged",
+  "image": "images/f2e7255b3e2d3580a3259fbbd2407fe165bbca6a0f2c30d7ab8fca062e29bc45.png",
+  "source_url": "https://www.dungeons.tools/2/effects/leeching-ranged",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/leeching-ranged Tier percentages from https://metabot.gg/en/minecraft-dungeons-2/effects/leeching-ranged (game files v1.2.2.0); Unique 20% also on https://wikily.gg/minecraft-dungeons-2/gear-effects/leeching-ranged.",
+  "applicable_categories": [
+    "ranged_weapon"
+  ],
+  "description": "Converts 1% amount of ranged damage dealt into health.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "leeching-ranged",
+    "name": "Leeching Ranged",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Converts 1% amount of ranged damage dealt into health.",
+    "category": "offensive",
+    "gear": [
+      "Ranged"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Converts 1% amount of ranged damage dealt into health."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Converts 5% amount of ranged damage dealt into health."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Converts 10% amount of ranged damage dealt into health."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Converts 5% amount of ranged damage dealt into health."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Converts 10% amount of ranged damage dealt into health."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Converts 15% amount of ranged damage dealt into health."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Branch of Bristlecap",
+        "href": "https://www.dungeons.tools/2/artifacts/branch-of-bristlecap",
+        "catalog_slug": "talisman-branch-of-bristlecap"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/f2e7255b3e2d3580a3259fbbd2407fe165bbca6a0f2c30d7ab8fca062e29bc45.png"
+  }
+}

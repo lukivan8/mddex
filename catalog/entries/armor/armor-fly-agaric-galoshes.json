@@ -207,7 +207,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.1ffb2243"
       },
-      "rules": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience, Luck and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

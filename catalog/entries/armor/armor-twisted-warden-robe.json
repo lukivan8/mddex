@@ -314,9 +314,15 @@
           "catalog_slug": "gear_effect-luck",
           "title": "Luck",
           "name": "Luck"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+          "catalog_slug": "gear-effect-taunter",
+          "title": "Taunter",
+          "name": "Taunter"
         }
       ],
-      "rules": "Can roll Protection, Recovery, Evasion, Regeneration, Projectile Protection, Deflection, Prowler, Assassin, Potion Maker, Prospector, Prickly, Acrobat, Resilience, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Protection, Recovery, Regeneration, Projectile Protection, Deflection, Prowler, Assassin, Potion Maker, Prospector, Prickly, Acrobat, Resilience, Stealth, Luck and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions",
       "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."

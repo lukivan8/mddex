@@ -1,0 +1,64 @@
+{
+  "slug": "mob-humbler-mite",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Humbler Mite",
+  "image": "images/cdeb886a8f6686c92ee074a404ba41e736755ec8557cade0e94d951fe8b54886.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/humbler-mite",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/humbler-mite",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "humbler-mite",
+    "name": "Humbler Mite",
+    "kind": "mob",
+    "mobKind": "mob",
+    "lane": "enemies",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "health": 1,
+    "speed": 900,
+    "poise": 30,
+    "souls": 4,
+    "areas": [
+      {
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "drops": [],
+    "attacks": [
+      {
+        "attack": "Death prop",
+        "damage": 15,
+        "splash": null,
+        "element": "blast",
+        "cooldown": null
+      },
+      {
+        "attack": "Explode self",
+        "damage": 15,
+        "splash": null,
+        "element": "blast",
+        "cooldown": 10
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 2
+      },
+      {
+        "type": "Melee",
+        "multiplier": 1.2
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/cdeb886a8f6686c92ee074a404ba41e736755ec8557cade0e94d951fe8b54886.png"
+  }
+}

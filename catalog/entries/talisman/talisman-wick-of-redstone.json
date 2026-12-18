@@ -1,0 +1,89 @@
+{
+  "slug": "talisman-wick-of-redstone",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Wick of Redstone",
+  "image": "images/74ab43cd287a254cc3e81c22254dfa907fb099a75e05d098b888eecb4d0137a0.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/wick-of-redstone",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/wick-of-redstone",
+  "description": "Grants a 25% chance to drop double TNTs and all blast damage dealt is increased by 15%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "wick-of-redstone",
+    "name": "Wick of Redstone",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": 1,
+        "xp": 18480,
+        "effects": [
+          {
+            "text": "Grants a 25% chance to drop double TNTs and all blast damage dealt is increased by 15%.",
+            "name": "TNTLove",
+            "href": "https://www.dungeons.tools/2/effects/tntlove",
+            "catalog_slug": "gear-effect-tntlove"
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "xp": 73920,
+        "effects": [
+          {
+            "text": "Grants a 50% chance to drop double TNTs and all blast damage dealt is increased by 20%.",
+            "name": "TNTLove",
+            "href": "https://www.dungeons.tools/2/effects/tntlove",
+            "catalog_slug": "gear-effect-tntlove"
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "xp": null,
+        "effects": [
+          {
+            "text": "Grants a 75% chance to drop double TNTs and all blast damage dealt is increased by 30%.",
+            "name": "TNTLove",
+            "href": "https://www.dungeons.tools/2/effects/tntlove",
+            "catalog_slug": "gear-effect-tntlove"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "Yawn of the Behemoth",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/yawn-of-the-behemoth",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/wick-of-redstone",
+        "condition": "Reward for the first completion of Yawn of the Behemoth."
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/74ab43cd287a254cc3e81c22254dfa907fb099a75e05d098b888eecb4d0137a0.png"
+  }
+}

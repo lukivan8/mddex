@@ -1,0 +1,130 @@
+{
+  "slug": "armor-burrow-bruiser-chestplate",
+  "category": "armor",
+  "type": "torso",
+  "variation": "Burrow Bruiser Chestplate",
+  "image": "images/6921dd3bf3c66cd3fe97e536ba3a73d57a6c8d755ecec2506f94a727911ffbb3.png",
+  "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
+  "description": "A chestplate made of thick humbler husk and padded with Sift materials to shrug off attacking swarms like you just don't care.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "burrow-bruiser-chestplate",
+    "name": "Burrow Bruiser Chestplate",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A chestplate made of thick humbler husk and padded with Sift materials to shrug off attacking swarms like you just don't care.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": "torso",
+    "set": "Burrow Bruiser",
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Imago Armor",
+      "href": "https://www.dungeons.tools/2/armor/imago-armor",
+      "catalog_slug": "armor-imago-armor"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
+        "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": null
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
+      "effects": [
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Potion Maker",
+          "href": "https://www.dungeons.tools/2/effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction"
+        },
+        {
+          "name": "Prickly",
+          "href": "https://www.dungeons.tools/2/effects/prickly",
+          "catalog_slug": "gear-effect-damage-reflection"
+        },
+        {
+          "name": "Projectile Protection",
+          "href": "https://www.dungeons.tools/2/effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Protection",
+          "href": "https://www.dungeons.tools/2/effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction"
+        },
+        {
+          "name": "Recovery",
+          "href": "https://www.dungeons.tools/2/effects/recovery",
+          "catalog_slug": "gear-effect-healing-received"
+        },
+        {
+          "name": "Regeneration",
+          "href": "https://www.dungeons.tools/2/effects/regeneration",
+          "catalog_slug": "gear-effect-out-of-combat-regeneration"
+        },
+        {
+          "name": "Resilience",
+          "href": "https://www.dungeons.tools/2/effects/resilience",
+          "catalog_slug": "gear-effect-negative-status-recovery"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/6921dd3bf3c66cd3fe97e536ba3a73d57a6c8d755ecec2506f94a727911ffbb3.png"
+  }
+}

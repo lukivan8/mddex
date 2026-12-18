@@ -1,0 +1,413 @@
+{
+  "slug": "location-fungal-sporefields",
+  "category": "location",
+  "type": "location",
+  "variation": "Fungal Sporefields",
+  "image": "images/459db5f47ca8051510900cfa9a4885a18542e50e62539d98144b0960eaaaee0f.png",
+  "source_url": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/locations/fungal-sporefields",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "fungal-sporefields",
+    "name": "Fungal Sporefields",
+    "kind": "location",
+    "lane": "locations",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "level": 36,
+    "subAreas": [],
+    "mobs": [
+      {
+        "name": "Humbler Nymph",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-nymph",
+        "catalog_slug": "mob-humbler-nymph"
+      },
+      {
+        "name": "Bloombud",
+        "href": "https://www.dungeons.tools/2/enemies/bloombud",
+        "catalog_slug": "mob-bloombud"
+      },
+      {
+        "name": "Humbler Grub",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-grub",
+        "catalog_slug": "mob-humbler-grub"
+      },
+      {
+        "name": "Stalker",
+        "href": "https://www.dungeons.tools/2/enemies/stalker",
+        "catalog_slug": "mob-stalker"
+      },
+      {
+        "name": "Roamroot",
+        "href": "https://www.dungeons.tools/2/enemies/roamroot",
+        "catalog_slug": "mob-roamroot"
+      },
+      {
+        "name": "Scavenger",
+        "href": "https://www.dungeons.tools/2/enemies/scavenger",
+        "catalog_slug": "mob-scavenger"
+      },
+      {
+        "name": "Humbler Mite",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-mite",
+        "catalog_slug": "mob-humbler-mite"
+      },
+      {
+        "name": "Nester",
+        "href": "https://www.dungeons.tools/2/enemies/nester",
+        "catalog_slug": "mob-nester"
+      },
+      {
+        "name": "Vindicator",
+        "href": "https://www.dungeons.tools/2/enemies/vindicator",
+        "catalog_slug": "mob-vindicator"
+      },
+      {
+        "name": "Pollinator",
+        "href": "https://www.dungeons.tools/2/enemies/pollinator",
+        "catalog_slug": "mob-pollinator"
+      },
+      {
+        "name": "Sentinel",
+        "href": "https://www.dungeons.tools/2/enemies/sentinel",
+        "catalog_slug": "mob-sentinel"
+      },
+      {
+        "name": "Pillager",
+        "href": "https://www.dungeons.tools/2/enemies/pillager",
+        "catalog_slug": "mob-pillager"
+      },
+      {
+        "name": "Sprout",
+        "href": "https://www.dungeons.tools/2/enemies/sprout",
+        "catalog_slug": "mob-sprout"
+      },
+      {
+        "name": "Seedling",
+        "href": "https://www.dungeons.tools/2/enemies/seedling",
+        "catalog_slug": "mob-seedling"
+      },
+      {
+        "name": "Hurler",
+        "href": "https://www.dungeons.tools/2/enemies/hurler",
+        "catalog_slug": "mob-hurler"
+      },
+      {
+        "name": "Fusefly",
+        "href": "https://www.dungeons.tools/2/enemies/fusefly",
+        "catalog_slug": "mob-fusefly"
+      },
+      {
+        "name": "Hunter",
+        "href": "https://www.dungeons.tools/2/enemies/hunter",
+        "catalog_slug": "mob-hunter"
+      },
+      {
+        "name": "Ravager",
+        "href": "https://www.dungeons.tools/2/enemies/ravager",
+        "catalog_slug": "mob-ravager"
+      },
+      {
+        "name": "Geomancer",
+        "href": "https://www.dungeons.tools/2/enemies/geomancer",
+        "catalog_slug": "mob-geomancer"
+      },
+      {
+        "name": "Royal Guard",
+        "href": "https://www.dungeons.tools/2/enemies/royal-guard",
+        "catalog_slug": "mob-royal-guard"
+      },
+      {
+        "name": "Enchanter",
+        "href": "https://www.dungeons.tools/2/enemies/enchanter",
+        "catalog_slug": "mob-enchanter"
+      },
+      {
+        "name": "Trapper",
+        "href": "https://www.dungeons.tools/2/enemies/trapper",
+        "catalog_slug": "mob-trapper"
+      },
+      {
+        "name": "Blub",
+        "href": "https://www.dungeons.tools/2/enemies/blub",
+        "catalog_slug": "mob-blub"
+      },
+      {
+        "name": "Enderman",
+        "href": "https://www.dungeons.tools/2/enemies/enderman",
+        "catalog_slug": "mob-enderman"
+      },
+      {
+        "name": "Dartback",
+        "href": "https://www.dungeons.tools/2/enemies/dartback",
+        "catalog_slug": "mob-dartback"
+      },
+      {
+        "name": "Soul Corrupted Dartback",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-dartback",
+        "catalog_slug": "mob-soul-corrupted-dartback"
+      },
+      {
+        "name": "Humbler Burrower",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-burrower",
+        "catalog_slug": "mob-humbler-burrower"
+      },
+      {
+        "name": "Soul Corrupted Humbler Burrower",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-burrower",
+        "catalog_slug": "mob-soul-corrupted-humbler-burrower"
+      },
+      {
+        "name": "Harmonizer",
+        "href": "https://www.dungeons.tools/2/enemies/harmonizer",
+        "catalog_slug": "mob-harmonizer"
+      },
+      {
+        "name": "Soul Corrupted Harmonizer",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-harmonizer",
+        "catalog_slug": "mob-soul-corrupted-harmonizer"
+      },
+      {
+        "name": "Soul Corrupted Enderman",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-enderman",
+        "catalog_slug": "mob-soul-corrupted-enderman"
+      },
+      {
+        "name": "Key Golem",
+        "href": "https://www.dungeons.tools/2/enemies/key-golem",
+        "catalog_slug": "mob-key-golem"
+      },
+      {
+        "name": "Soul Corrupted Enchanter",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-enchanter",
+        "catalog_slug": "mob-soul-corrupted-enchanter"
+      },
+      {
+        "name": "Soul Corrupted Geomancer",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-geomancer",
+        "catalog_slug": "mob-soul-corrupted-geomancer"
+      },
+      {
+        "name": "Soul Corrupted Humbler Nymph",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-nymph",
+        "catalog_slug": "mob-soul-corrupted-humbler-nymph"
+      },
+      {
+        "name": "Soul Corrupted Hunter",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-hunter",
+        "catalog_slug": "mob-soul-corrupted-hunter"
+      },
+      {
+        "name": "Soul Corrupted Pillager",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-pillager",
+        "catalog_slug": "mob-soul-corrupted-pillager"
+      },
+      {
+        "name": "Soul Corrupted Ravager",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-ravager",
+        "catalog_slug": "mob-soul-corrupted-ravager"
+      },
+      {
+        "name": "Soul Corrupted Royal Guard",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-royal-guard",
+        "catalog_slug": "mob-soul-corrupted-royal-guard"
+      },
+      {
+        "name": "Soul Corrupted Scavenger",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-scavenger",
+        "catalog_slug": "mob-soul-corrupted-scavenger"
+      },
+      {
+        "name": "Soul Corrupted Stalker",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-stalker",
+        "catalog_slug": "mob-soul-corrupted-stalker"
+      },
+      {
+        "name": "Soul Corrupted Trapper",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-trapper",
+        "catalog_slug": "mob-soul-corrupted-trapper"
+      },
+      {
+        "name": "Soul Corrupted Vindicator",
+        "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-vindicator",
+        "catalog_slug": "mob-soul-corrupted-vindicator"
+      }
+    ],
+    "minibosses": [],
+    "arena": null,
+    "loot": [
+      {
+        "name": "Decoy Dummy",
+        "href": "https://www.dungeons.tools/2/artifacts/decoy-dummy",
+        "catalog_slug": "artifact-decoy-dummy"
+      },
+      {
+        "name": "Corrupted Beacon",
+        "href": "https://www.dungeons.tools/2/artifacts/corrupted-beacon",
+        "catalog_slug": "artifact-corrupted-beacon"
+      },
+      {
+        "name": "Creeper Candle",
+        "href": "https://www.dungeons.tools/2/artifacts/creeper-candle",
+        "catalog_slug": "artifact-creeper-candle"
+      },
+      {
+        "name": "Fighting Fungus",
+        "href": "https://www.dungeons.tools/2/artifacts/fighting-fungus",
+        "catalog_slug": "artifact-fighting-fungus"
+      },
+      {
+        "name": "Pouch of Poison",
+        "href": "https://www.dungeons.tools/2/artifacts/pouch-of-poison",
+        "catalog_slug": "artifact-pouch-of-poison"
+      },
+      {
+        "name": "Toxic Cane",
+        "href": "https://www.dungeons.tools/2/artifacts/toxic-cane",
+        "catalog_slug": "artifact-toxic-cane"
+      },
+      {
+        "name": "Battlestaff",
+        "href": "https://www.dungeons.tools/2/weapons/battlestaff",
+        "catalog_slug": "melee_weapon-battlestaff"
+      },
+      {
+        "name": "Bow",
+        "href": "https://www.dungeons.tools/2/weapons/bow",
+        "catalog_slug": "ranged_weapon-bow"
+      },
+      {
+        "name": "Burrow Bruiser Boots",
+        "href": "https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
+        "catalog_slug": "armor-burrow-bruiser-boots"
+      },
+      {
+        "name": "Burrow Bruiser Chestplate",
+        "href": "https://www.dungeons.tools/2/armor/burrow-bruiser-chestplate",
+        "catalog_slug": "armor-burrow-bruiser-chestplate"
+      },
+      {
+        "name": "Burrow Bruiser Helmet",
+        "href": "https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
+        "catalog_slug": "armor-burrow-bruiser-helmet"
+      },
+      {
+        "name": "Burrow Bruiser Shinguards",
+        "href": "https://www.dungeons.tools/2/armor/burrow-bruiser-shinguards",
+        "catalog_slug": "armor-burrow-bruiser-shinguards"
+      },
+      {
+        "name": "Greataxe",
+        "href": "https://www.dungeons.tools/2/weapons/greataxe",
+        "catalog_slug": "melee_weapon-greataxe"
+      },
+      {
+        "name": "Greatsword",
+        "href": "https://www.dungeons.tools/2/weapons/greatsword",
+        "catalog_slug": "melee_weapon-greatsword"
+      },
+      {
+        "name": "Halberd",
+        "href": "https://www.dungeons.tools/2/weapons/halberd",
+        "catalog_slug": "melee_weapon-halberd"
+      },
+      {
+        "name": "Battle Hammer",
+        "href": "https://www.dungeons.tools/2/weapons/battle-hammer",
+        "catalog_slug": "melee_weapon-battle-hammer"
+      },
+      {
+        "name": "Heavy Crossbow",
+        "href": "https://www.dungeons.tools/2/weapons/heavy-crossbow",
+        "catalog_slug": "ranged_weapon-heavy-crossbow"
+      },
+      {
+        "name": "Pickaxe",
+        "href": "https://www.dungeons.tools/2/weapons/pickaxe",
+        "catalog_slug": "melee_weapon-pickaxe"
+      },
+      {
+        "name": "Rapid Crossbow",
+        "href": "https://www.dungeons.tools/2/weapons/rapid-crossbow",
+        "catalog_slug": "ranged_weapon-rapid-crossbow"
+      },
+      {
+        "name": "Scatter Crossbow",
+        "href": "https://www.dungeons.tools/2/weapons/scatter-crossbow",
+        "catalog_slug": "ranged_weapon-scatter-crossbow"
+      },
+      {
+        "name": "Staff",
+        "href": "https://www.dungeons.tools/2/weapons/staff",
+        "catalog_slug": "melee_weapon-staff"
+      },
+      {
+        "name": "Souldancer Shoes",
+        "href": "https://www.dungeons.tools/2/armor/souldancer-shoes",
+        "catalog_slug": "armor-souldancer-shoes"
+      },
+      {
+        "name": "Souldancer Robe",
+        "href": "https://www.dungeons.tools/2/armor/souldancer-robe",
+        "catalog_slug": "armor-souldancer-robe"
+      },
+      {
+        "name": "Souldancer Hood",
+        "href": "https://www.dungeons.tools/2/armor/souldancer-hood",
+        "catalog_slug": "armor-souldancer-hood"
+      },
+      {
+        "name": "Souldancer Leggings",
+        "href": "https://www.dungeons.tools/2/armor/souldancer-leggings",
+        "catalog_slug": "armor-souldancer-leggings"
+      },
+      {
+        "name": "Protector Boots",
+        "href": "https://www.dungeons.tools/2/armor/protector-boots",
+        "catalog_slug": "armor-protector-boots"
+      },
+      {
+        "name": "Protector Chestplate",
+        "href": "https://www.dungeons.tools/2/armor/protector-chestplate",
+        "catalog_slug": "armor-protector-chestplate"
+      },
+      {
+        "name": "Protector Helmet",
+        "href": "https://www.dungeons.tools/2/armor/protector-helmet",
+        "catalog_slug": "armor-protector-helmet"
+      },
+      {
+        "name": "Protector Shinguards",
+        "href": "https://www.dungeons.tools/2/armor/protector-shinguards",
+        "catalog_slug": "armor-legs-protector-shinguards"
+      },
+      {
+        "name": "Needle Knife",
+        "href": "https://www.dungeons.tools/2/weapons/needle-knife",
+        "catalog_slug": "melee_weapon-needle-knife"
+      },
+      {
+        "name": "Longsword",
+        "href": "https://www.dungeons.tools/2/weapons/longsword",
+        "catalog_slug": "melee_weapon-longsword"
+      },
+      {
+        "name": "Sword",
+        "href": "https://www.dungeons.tools/2/weapons/sword",
+        "catalog_slug": "melee_weapon-sword"
+      },
+      {
+        "name": "Trickbow",
+        "href": "https://www.dungeons.tools/2/weapons/trickbow",
+        "catalog_slug": "ranged_weapon-trickbow"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/459db5f47ca8051510900cfa9a4885a18542e50e62539d98144b0960eaaaee0f.png"
+  }
+}

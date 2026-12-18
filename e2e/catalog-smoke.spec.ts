@@ -100,13 +100,21 @@ test("real catalog entries render cleanly without runtime errors", async ({ page
   const pageErrors: string[] = [];
   page.on("pageerror", (error) => pageErrors.push(error.message));
 
+  await page.goto("/collection");
+  await expect(
+    page.locator(".catalog-body > div:not(.collection-skeleton) .item-card").first(),
+  ).toBeVisible();
+
   for (const entry of targets) {
     const url = itemPath({
       slug: entry.slug,
       category: entry.category,
       game_data: { slug: entry.game_data?.slug },
     });
-    await page.goto(url);
+    await page.evaluate((nextUrl) => {
+      window.history.pushState({}, "", nextUrl);
+      window.dispatchEvent(new PopStateEvent("popstate"));
+    }, url);
     await expect(page.locator("h1")).toHaveText(entry.variation);
     expect(
       await page.evaluate(

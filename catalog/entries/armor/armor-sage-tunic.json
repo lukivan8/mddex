@@ -207,7 +207,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.15d35f93"
       },
-      "rules": "Can roll Protection, Swiftness, Evasion, Projectile Protection, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Protection, Swiftness, Evasion, Projectile Protection, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth, Luck and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": null,
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

@@ -369,9 +369,21 @@
           "catalog_slug": "gear-effect-damage-to-full-health-enemies",
           "title": "Vanguard",
           "name": "Vanguard"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+          "catalog_slug": "gear-effect-taunter",
+          "title": "Taunter",
+          "name": "Taunter"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/leeching-ranged",
+          "catalog_slug": "gear-effect-leeching-ranged",
+          "title": "Leeching Ranged",
+          "name": "Leeching Ranged"
         }
       ],
-      "rules": "Can roll Impact, Critical Hit, Critical Edge, Aim, Marksman, Knockback, Persistence, Sharpshooter, Looter, Raider, Sniper, Ranger, Bounty Hunter and Vanguard. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Critical Hit, Critical Edge, Aim, Marksman, Knockback, Persistence, Sharpshooter, Looter, Raider, Sniper, Ranger, Bounty Hunter, Vanguard, Taunter and Leeching Ranged. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": "1 rolled",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions",
       "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."

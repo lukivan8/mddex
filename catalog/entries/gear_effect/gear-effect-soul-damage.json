@@ -54,6 +54,11 @@
           "artwork_key": "carriers.0.icon"
         },
         "catalog_slug": "melee_weapon-sculker-s-bane"
+      },
+      {
+        "name": "Soulwhisperer Veil",
+        "href": "https://www.dungeons.tools/2/armor/soulwhisperer-veil",
+        "catalog_slug": "armor-soulwhisperer-veil"
       }
     ],
     "wikily": {

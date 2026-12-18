@@ -1,0 +1,228 @@
+{
+  "slug": "melee_weapon-shellglass-staff",
+  "category": "melee_weapon",
+  "type": "staves",
+  "variation": "Shellglass Staff",
+  "image": "images/973e3df5cbb4db2931fb224e201452844c2fbdf3fb6582f0804e44aadff0a318.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/shellglass-staff",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/shellglass-staff",
+  "description": "A fighting cane made from humbler shellglass that always hits its target.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "shellglass-staff",
+    "name": "Shellglass Staff",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A fighting cane made from humbler shellglass that always hits its target.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Fighter + Trickster",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Precision",
+        "text": "Increases chance of critical hits with melee attacks by 25%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/precision",
+        "catalog_slug": "gear_effect-precision",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 14,
+          "stagger": 40,
+          "splash": null,
+          "range": 300,
+          "cone": null,
+          "speed": 1.923,
+          "weight": "Light",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 2
+        },
+        {
+          "damage": 14,
+          "stagger": 40,
+          "splash": null,
+          "range": 300,
+          "cone": null,
+          "speed": 1.724,
+          "weight": "Light",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 2
+        },
+        {
+          "damage": 26,
+          "stagger": 90,
+          "splash": null,
+          "range": 420,
+          "cone": null,
+          "speed": 1.25,
+          "weight": "Light",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        }
+      ],
+      "jump": {
+        "damage": 24,
+        "stagger": 60,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Light"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Staff",
+      "href": "https://www.dungeons.tools/2/weapons/staff",
+      "catalog_slug": "melee_weapon-staff"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Staff",
+        "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Staff"
+      },
+      {
+        "type": "quest",
+        "name": "A Maze of Rifts",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-maze-of-rifts",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/shellglass-staff",
+        "condition": "Reward for the first completion of A Maze of Rifts."
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/weapons/shellglass-staff",
+      "effects": [
+        {
+          "name": "Bounty Hunter",
+          "href": "https://www.dungeons.tools/2/effects/bounty-hunter",
+          "catalog_slug": "gear_effect-bounty-hunter"
+        },
+        {
+          "name": "Critical Edge",
+          "href": "https://www.dungeons.tools/2/effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage"
+        },
+        {
+          "name": "Critical Hit",
+          "href": "https://www.dungeons.tools/2/effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance"
+        },
+        {
+          "name": "Duelist",
+          "href": "https://www.dungeons.tools/2/effects/duelist",
+          "catalog_slug": "gear-effect-primary-target-melee-damage"
+        },
+        {
+          "name": "Finesse",
+          "href": "https://www.dungeons.tools/2/effects/finesse",
+          "catalog_slug": "gear_effect-finesse"
+        },
+        {
+          "name": "Knockback",
+          "href": "https://www.dungeons.tools/2/effects/knockback",
+          "catalog_slug": "gear-effect-knockback"
+        },
+        {
+          "name": "Leeching Melee",
+          "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee"
+        },
+        {
+          "name": "Looter",
+          "href": "https://www.dungeons.tools/2/effects/looter",
+          "catalog_slug": "gear_effect-looter"
+        },
+        {
+          "name": "Persistence",
+          "href": "https://www.dungeons.tools/2/effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage"
+        },
+        {
+          "name": "Precision",
+          "href": "https://www.dungeons.tools/2/effects/precision",
+          "catalog_slug": "gear_effect-precision"
+        },
+        {
+          "name": "Raider",
+          "href": "https://www.dungeons.tools/2/effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+        },
+        {
+          "name": "Sharpness",
+          "href": "https://www.dungeons.tools/2/effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage"
+        },
+        {
+          "name": "Strength",
+          "href": "https://www.dungeons.tools/2/effects/strength",
+          "catalog_slug": "gear-effect-melee-critical-damage"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Vanguard",
+          "href": "https://www.dungeons.tools/2/effects/vanguard",
+          "catalog_slug": "gear-effect-damage-to-full-health-enemies"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/weapons/shellglass-staff",
+      "basis": "Standard melee weapon enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/973e3df5cbb4db2931fb224e201452844c2fbdf3fb6582f0804e44aadff0a318.png",
+    "effects.0.icon": "images/3aacfac71136b24c59d6e38015e47ef2127d7c370a6fb84969f14afc26401ce1.png"
+  }
+}

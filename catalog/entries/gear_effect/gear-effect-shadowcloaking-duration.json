@@ -45,8 +45,7 @@
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Shadowcloaking lasts 45% longer.",
-        "source_tier": "III"
+        "text": "Shadowcloaking lasts 45% longer."
       }
     ],
     "carriers": [

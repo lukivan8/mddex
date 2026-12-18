@@ -25,17 +25,17 @@
       {
         "tier": "I",
         "talisman": false,
-        "text": "Carry 20% more ammo."
+        "text": "Carry 10% more ammo."
       },
       {
         "tier": "II",
         "talisman": false,
-        "text": "Carry 40% more ammo."
+        "text": "Carry 15% more ammo."
       },
       {
         "tier": "III",
         "talisman": false,
-        "text": "Carry 60% more ammo."
+        "text": "Carry 20% more ammo."
       },
       {
         "tier": "unique",

@@ -1,0 +1,118 @@
+{
+  "slug": "artifact-decoy-dummy",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Decoy Dummy",
+  "image": "images/e46ed24fc7a3c757fb7a51c76835fccc8339f6942cc2a8b14f20d05b35847a40.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/decoy-dummy",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/decoy-dummy Cooldown and soul cost from https://metabot.gg/en/minecraft-dungeons-2/artifacts/decoy-dummy (game files v1.2.2.0).",
+  "description": "Draws the attention of enemies as you escape or ambush. The dummy has its own pool of health, but none of your charisma.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "decoy-dummy",
+    "name": "Decoy Dummy",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Draws the attention of enemies as you escape or ambush. The dummy has its own pool of health, but none of your charisma.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Tank",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 15,
+      "soul_cost": 10,
+      "input": "Instant"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": null,
+        "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "quest",
+        "name": "A Choir of Singers",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-choir-of-singers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/decoy-dummy",
+        "condition": "Reward for the first completion of A Choir of Singers (Special rarity)."
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/artifacts/decoy-dummy",
+      "effects": [
+        {
+          "name": "Cooldown",
+          "href": "https://www.dungeons.tools/2/effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction"
+        },
+        {
+          "name": "Cryomancer",
+          "href": "https://www.dungeons.tools/2/effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage"
+        },
+        {
+          "name": "Electromancer",
+          "href": "https://www.dungeons.tools/2/effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage"
+        },
+        {
+          "name": "Pyromancer",
+          "href": "https://www.dungeons.tools/2/effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage"
+        },
+        {
+          "name": "Sorcerer",
+          "href": "https://www.dungeons.tools/2/effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage"
+        },
+        {
+          "name": "Soulmancer",
+          "href": "https://www.dungeons.tools/2/effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage"
+        },
+        {
+          "name": "Spiritual",
+          "href": "https://www.dungeons.tools/2/effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Venomancer",
+          "href": "https://www.dungeons.tools/2/effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    }
+  },
+  "artwork": {
+    "icon": "images/e46ed24fc7a3c757fb7a51c76835fccc8339f6942cc2a8b14f20d05b35847a40.png"
+  }
+}

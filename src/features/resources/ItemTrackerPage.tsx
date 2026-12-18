@@ -55,6 +55,8 @@ const labels: Record<TrackerMark, string> = {
   soul_rare: "Soul Rare",
   soul_special: "Soul Special",
   soul_unique: "Soul Unique",
+  refined: "Refined",
+  gilded: "Gilded",
   collected: "Collected",
 };
 function GearName({
@@ -228,8 +230,12 @@ export function ItemTrackerPage({
   const baseMarks: TrackerMark[] =
     category === "talisman" || category === "enchantment"
       ? ["collected"]
-      : ["common", "rare", "special"];
-  const uniqueMarks: TrackerMark[] = ["unique"];
+      : soul
+        ? ["common", "rare", "special", "refined", "gilded"]
+        : ["common", "rare", "special", "refined"];
+  const uniqueMarks: TrackerMark[] = soul
+    ? ["unique", "refined", "gilded"]
+    : ["unique", "refined"];
   function openSharePreview() {
     if (!catalog) return;
     setShareImage(undefined);
@@ -380,8 +386,8 @@ export function ItemTrackerPage({
               Item tracker<span className="accent">.</span>
             </h1>
             <p className="muted">
-              Keep track of your collection, from common gear to unique and soul
-              variants.
+              Keep track of your collection, from common gear to unique, soul,
+              refined, and gilded variants.
             </p>
           </div>
           <Button
@@ -621,7 +627,9 @@ export function ItemTrackerPage({
                           <td key={mark}>
                             <div className="tracker-rarity-checks">
                               {checkbox(family.unique, mark)}
-                              {soul && checkbox(family.unique, soulMark(mark))}
+                              {soul &&
+                                mark === "unique" &&
+                                checkbox(family.unique, soulMark(mark))}
                             </div>
                           </td>
                         ))}
@@ -646,14 +654,16 @@ export function ItemTrackerPage({
                   {paired && (
                     <>
                       <td />
-                      <td>
-                        <div className="tracker-rarity-checks">
-                          <span>{columnTotal("unique", true)}</span>
-                          {soul && (
-                            <span>{columnTotal("soul_unique", true)}</span>
-                          )}
-                        </div>
-                      </td>
+                      {uniqueMarks.map((mark) => (
+                        <td key={mark}>
+                          <div className="tracker-rarity-checks">
+                            <span>{columnTotal(mark, true)}</span>
+                            {soul && mark === "unique" && (
+                              <span>{columnTotal("soul_unique", true)}</span>
+                            )}
+                          </div>
+                        </td>
+                      ))}
                     </>
                   )}
                 </tr>

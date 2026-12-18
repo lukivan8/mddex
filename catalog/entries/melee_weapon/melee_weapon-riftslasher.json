@@ -274,7 +274,7 @@
       "effects": {
         "$shared": "rollable_effects.effects.005a4f18"
       },
-      "rules": "Can roll Sharpness, Finesse, Critical Hit, Critical Edge, Precision, Strength, Knockback, Persistence, Looter, Raider, Duelist, Bounty Hunter and Vanguard. The Rare rarity rolls 1 effect, Special 2.",
+      "rules": "Can roll Sharpness, Finesse, Critical Hit, Critical Edge, Precision, Strength, Knockback, Persistence, Looter, Raider, Duelist, Bounty Hunter, Vanguard, Leeching Melee and Taunter. The Rare rarity rolls 1 effect, Special 2.",
       "effect_count_text": "Rare 1, Special 2",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions"
     },

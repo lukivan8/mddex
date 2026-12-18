@@ -384,9 +384,21 @@
           "catalog_slug": "gear-effect-chained-on-hit",
           "title": "Shackler",
           "name": "Shackler"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee",
+          "title": "Leeching Melee",
+          "name": "Leeching Melee"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/taunter",
+          "catalog_slug": "gear-effect-taunter",
+          "title": "Taunter",
+          "name": "Taunter"
         }
       ],
-      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Bully, Looter, Raider, Brawler, Reaper and Shackler. As a Unique it rolls 1 effect besides its fixed one.",
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Momentum, Knockback, Persistence, Bully, Looter, Brawler, Reaper, Shackler, Leeching Melee and Taunter. As a Unique it rolls 1 effect besides its fixed one.",
       "effect_count_text": "1 rolled",
       "completeness": "source-listed per item; absent entries are not independently verified exclusions",
       "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."

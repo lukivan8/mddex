@@ -77,6 +77,8 @@ export function isCompatible(
     )
       return false;
     if (target.kind === "enchantment") {
+      // Weekly Trial Gilded gear (index 1) can carry any of the 32 enchantments.
+      if (target.index === 1) return true;
       const slots = item.game_data?.slots;
       if (
         Array.isArray(slots) &&
@@ -125,6 +127,16 @@ export function incompatibleModifiers(
           (kind === "effect" && index === 0 && slug === fixed?.slug)
         )
           return;
+        if (
+          kind === "enchantment" &&
+          index > 0 &&
+          slugs.slice(0, index).includes(slug)
+        ) {
+          issues.push(
+            `${modifier.variation} cannot be equipped twice on ${equipment.variation}.`,
+          );
+          return;
+        }
         const target = { kind, slot, index } as BuildTarget;
         if (!isCompatible(modifier, target, equipment))
           issues.push(

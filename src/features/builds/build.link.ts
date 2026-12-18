@@ -13,9 +13,9 @@ import {
 const MAX_BYTES = 32_768;
 const payloadSchema = z.tuple([
   z.string().max(80),
-  z.array(z.string().min(1).max(256)).max(60),
+  z.array(z.string().min(1).max(256)).max(80),
   z
-    .array(z.array(z.number().int().min(0).max(60)).min(1).max(5).nullable())
+    .array(z.array(z.number().int().min(0).max(80)).min(1).max(7).nullable())
     .length(BUILD_SLOTS.length),
   z
     .array(
@@ -23,6 +23,7 @@ const payloadSchema = z.tuple([
         .pick({
           effectTiers: true,
           enchantmentTier: true,
+          enchantmentTiers: true,
           itemTier: true,
           power: true,
         })
@@ -108,6 +109,7 @@ export async function encodeBuildLink(build: Build): Promise<string> {
       ...Array.from({ length: EFFECT_COUNT }, (_, index) =>
         reference(supportsEffects(slot) ? gear.effects[index] : null),
       ),
+      reference(isGearSlot(slot) ? gear.enchantments[1] : null),
     ];
     while (row.length > 1 && row.at(-1) === 0) row.pop();
     return row;
@@ -117,12 +119,16 @@ export async function encodeBuildLink(build: Build): Promise<string> {
     return gear &&
       (gear.effectTiers ||
         gear.enchantmentTier !== undefined ||
+        gear.enchantmentTiers ||
         gear.itemTier ||
         gear.power !== undefined)
       ? {
           ...(gear.effectTiers ? { effectTiers: gear.effectTiers } : {}),
           ...(gear.enchantmentTier !== undefined
             ? { enchantmentTier: gear.enchantmentTier }
+            : {}),
+          ...(gear.enchantmentTiers
+            ? { enchantmentTiers: gear.enchantmentTiers }
             : {}),
           ...(gear.itemTier ? { itemTier: gear.itemTier } : {}),
           ...(gear.power !== undefined ? { power: gear.power } : {}),
@@ -196,12 +202,20 @@ export async function decodeBuildLink(token: string): Promise<Build> {
       }
       const itemSlug = resolve(row[0]);
       const enchantment = resolve(row[1] ?? 0);
-      const effects = [2, 3, 4].map((position) => resolve(row[position] ?? 0));
+      const gildedEnchantment = resolve(row[6] ?? 0);
+      const enchantments = [enchantment, gildedEnchantment];
+      const effects = [2, 3, 4, 5].map((position) =>
+        resolve(row[position] ?? 0),
+      );
       if (
         !itemSlug ||
-        (!isGearSlot(slot) && enchantment) ||
+        (!isGearSlot(slot) && (enchantment || gildedEnchantment)) ||
         (!supportsEffects(slot) && effects.some(Boolean)) ||
         (chosen?.enchantmentTier && (!isGearSlot(slot) || !enchantment)) ||
+        chosen?.enchantmentTiers?.some(
+          (tier, position) =>
+            tier && (!isGearSlot(slot) || !enchantments[position]),
+        ) ||
         (chosen?.itemTier && !slot.startsWith("talisman")) ||
         chosen?.effectTiers?.some(
           (tier, position) =>
@@ -211,7 +225,7 @@ export async function decodeBuildLink(token: string): Promise<Build> {
         throw new Error();
       build.slots[slot] = {
         itemSlug,
-        enchantments: isGearSlot(slot) ? [enchantment] : [],
+        enchantments: isGearSlot(slot) ? enchantments : [],
         effects: supportsEffects(slot) ? effects.slice(0, EFFECT_COUNT) : [],
         ...chosen,
       };

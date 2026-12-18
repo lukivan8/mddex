@@ -7,7 +7,9 @@ import { uniqueEffect } from "../build.unique";
 import { selectedTier } from "../build.tiers";
 import type { ModifierTier } from "../build.types";
 import {
+  ENCHANTMENT_COUNT,
   EFFECT_COUNT,
+  enchantmentTierAt,
   supportsEffects,
   supportsItemPower,
   isGearSlot,
@@ -25,10 +27,16 @@ function GearSlotCard({
   onClear,
   readOnly,
   catalogPending,
+  showGilded = true,
+  showRefined = true,
 }: BoardProps & { slot: BuildSlot }) {
   const equipped = build.slots[slot];
   const item = equipped ? catalog.get(equipped.itemSlug) : undefined;
   const fixed = uniqueEffect(item);
+  const visibleEnchantments =
+    showGilded || !!equipped?.enchantments[1] ? ENCHANTMENT_COUNT : 1;
+  const visibleEffects =
+    showRefined || !!equipped?.effects[3] ? EFFECT_COUNT : 3;
   const tierFor = (slug?: string | null, tier?: ModifierTier | null) => {
     const modifier = slug ? catalog.get(slug) : undefined;
     return modifier ? selectedTier(modifier, tier)?.tier : undefined;
@@ -105,50 +113,60 @@ function GearSlotCard({
           className={`gear-modifiers ${isGearSlot(slot) ? "with-enchantment" : ""}`}
         >
           {isGearSlot(slot) && (
-            <ModifierButton
-              slot={slot}
-              kind="enchantment"
-              index={0}
-              equipped={!!equipped}
-              slug={equipped?.enchantments[0]}
-              tier={tierFor(
-                equipped?.enchantments[0],
-                equipped?.enchantmentTier,
-              )}
-              catalog={catalog}
-              target={target}
-              readOnly={readOnly}
-              catalogPending={catalogPending}
-              onTarget={onTarget}
-            />
+            <div className="gear-modifier-group gear-enchantments">
+              {Array.from({ length: visibleEnchantments }, (_, index) => (
+                <ModifierButton
+                  key={`enchantment-${index}`}
+                  slot={slot}
+                  kind="enchantment"
+                  index={index}
+                  equipped={!!equipped}
+                  slug={equipped?.enchantments[index]}
+                  tier={tierFor(
+                    equipped?.enchantments[index],
+                    enchantmentTierAt(equipped, index),
+                  )}
+                  gilded={index === 1}
+                  catalog={catalog}
+                  target={target}
+                  readOnly={readOnly}
+                  catalogPending={catalogPending}
+                  onTarget={onTarget}
+                />
+              ))}
+            </div>
           )}
-          {supportsEffects(slot) &&
-            Array.from({ length: EFFECT_COUNT }, (_, index) => (
-              <ModifierButton
-                key={index}
-                slot={slot}
-                kind="effect"
-                index={index}
-                equipped={!!equipped}
-                slug={equipped?.effects[index]}
-                catalog={catalog}
-                target={target}
-                readOnly={readOnly}
-                catalogPending={catalogPending}
-                locked={index === 0 && !!fixed}
-                tier={
-                  index === 0 && fixed
-                    ? typeof fixed.game_data?.fixed_tier === "string"
-                      ? fixed.game_data.fixed_tier
-                      : "unique"
-                    : tierFor(
-                        equipped?.effects[index],
-                        equipped?.effectTiers?.[index],
-                      )
-                }
-                onTarget={onTarget}
-              />
-            ))}
+          {supportsEffects(slot) && (
+            <div className="gear-modifier-group gear-effects">
+              {Array.from({ length: visibleEffects }, (_, index) => (
+                <ModifierButton
+                  key={index}
+                  slot={slot}
+                  kind="effect"
+                  index={index}
+                  equipped={!!equipped}
+                  slug={equipped?.effects[index]}
+                  catalog={catalog}
+                  target={target}
+                  readOnly={readOnly}
+                  catalogPending={catalogPending}
+                  locked={index === 0 && !!fixed}
+                  refined={index === 3}
+                  tier={
+                    index === 0 && fixed
+                      ? typeof fixed.game_data?.fixed_tier === "string"
+                        ? fixed.game_data.fixed_tier
+                        : "unique"
+                      : tierFor(
+                          equipped?.effects[index],
+                          equipped?.effectTiers?.[index],
+                        )
+                  }
+                  onTarget={onTarget}
+                />
+              ))}
+            </div>
+          )}
         </div>
       )}
     </div>
@@ -166,6 +184,8 @@ function ModifierButton({
   readOnly,
   catalogPending,
   locked = false,
+  gilded = false,
+  refined = false,
   tier,
 }: Pick<
   BoardProps,
@@ -177,16 +197,28 @@ function ModifierButton({
   equipped: boolean;
   slug?: string | null;
   locked?: boolean;
+  gilded?: boolean;
+  refined?: boolean;
   tier?: string;
 }) {
   const item = slug ? catalog.get(slug) : undefined;
   const label =
-    item?.variation ?? (slug ? `Unavailable ${kind}` : `Empty ${kind}`);
-  const selected = target?.kind === kind && target.slot === slot;
+    item?.variation ??
+    (slug
+      ? `Unavailable ${kind}`
+      : gilded
+        ? "Empty gilded enchantment"
+        : refined
+          ? "Empty refined effect"
+          : `Empty ${kind}`);
+  const selected =
+    target?.kind === kind &&
+    target.slot === slot &&
+    (kind === "effect" || target.index === index);
   const choose = () => {
     if (!equipped) onTarget({ kind: "item", slot });
     else if (kind === "enchantment" && isGearSlot(slot))
-      onTarget({ kind, slot, index: 0 });
+      onTarget({ kind, slot, index });
     else onTarget({ kind: "effect", slot, index });
   };
   return (
@@ -197,8 +229,8 @@ function ModifierButton({
             {...props}
             type="button"
             disabled={readOnly}
-            className={`modifier-button ${kind} ${selected ? "active" : ""} ${locked ? "unique-effect" : ""}`}
-            aria-label={`${slotRules[slot].label} ${kind} ${index + 1}: ${label}${locked ? " (unique effect, locked)" : ""}`}
+            className={`modifier-button ${kind} ${selected ? "active" : ""} ${locked ? "unique-effect" : ""} ${gilded ? "gilded-slot" : ""} ${refined ? "refined-slot" : ""}`}
+            aria-label={`${slotRules[slot].label} ${gilded ? "gilded " : refined ? "refined " : ""}${kind} ${index + 1}: ${label}${locked ? " (unique effect, locked)" : ""}`}
             aria-pressed={selected}
             onClick={choose}
           >
@@ -234,6 +266,8 @@ function ModifierButton({
 type BoardProps = {
   readOnly?: boolean;
   catalogPending?: boolean;
+  showGilded?: boolean;
+  showRefined?: boolean;
   build: Build;
   catalog: ReadonlyMap<string, CatalogItem>;
   target?: BuildTarget;

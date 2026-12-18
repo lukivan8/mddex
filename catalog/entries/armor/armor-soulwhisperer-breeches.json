@@ -1,0 +1,145 @@
+{
+  "slug": "armor-soulwhisperer-breeches",
+  "category": "armor",
+  "type": "legs",
+  "variation": "Soulwhisperer Breeches",
+  "image": "images/3ffb9150af02f148fb1baec05b83415f01c53038aa49f6efc8f1727c90714101.png",
+  "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
+  "description": "An eerie pair of breeches infused with ichor. ...whispers, you...",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soulwhisperer-breeches",
+    "name": "Soulwhisperer Breeches",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "An eerie pair of breeches infused with ichor. ...whispers, you...",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "light",
+    "element": null,
+    "slot": "legs",
+    "set": "Soulwhisperer",
+    "baseSet": "Souldancer",
+    "family": null,
+    "effects": [
+      {
+        "name": "Spiritual",
+        "text": "Increases Soul capacity by 50%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/spiritual",
+        "catalog_slug": "gear-effect-soul-capacity",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Souldancer Leggings",
+      "href": "https://www.dungeons.tools/2/armor/souldancer-leggings",
+      "catalog_slug": "armor-souldancer-leggings"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "via": "Souldancer Leggings",
+        "catalog_slug": "location-fungal-sporefields"
+      },
+      {
+        "type": "area",
+        "name": "Burrows",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/burrows",
+        "via": "Souldancer Leggings"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
+      "effects": [
+        {
+          "name": "Cooldown",
+          "href": "https://www.dungeons.tools/2/effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction"
+        },
+        {
+          "name": "Cryomancer",
+          "href": "https://www.dungeons.tools/2/effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage"
+        },
+        {
+          "name": "Electromancer",
+          "href": "https://www.dungeons.tools/2/effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage"
+        },
+        {
+          "name": "Elemental Protection",
+          "href": "https://www.dungeons.tools/2/effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection"
+        },
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Pyromancer",
+          "href": "https://www.dungeons.tools/2/effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage"
+        },
+        {
+          "name": "Sorcerer",
+          "href": "https://www.dungeons.tools/2/effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage"
+        },
+        {
+          "name": "Soulmancer",
+          "href": "https://www.dungeons.tools/2/effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage"
+        },
+        {
+          "name": "Spiritual",
+          "href": "https://www.dungeons.tools/2/effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity"
+        },
+        {
+          "name": "Venomancer",
+          "href": "https://www.dungeons.tools/2/effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-breeches",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/3ffb9150af02f148fb1baec05b83415f01c53038aa49f6efc8f1727c90714101.png",
+    "effects.0.icon": "images/55dd9c51d5be38b0e5015f0faf1a685da8696e507ac17d82f27b73f68875aee7.png"
+  }
+}

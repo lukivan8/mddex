@@ -76,7 +76,7 @@ it("infers Common, Rare, and Special costs from selected effects", () => {
   expect(buildEnchantmentCost(build, catalog).points).toBe(0);
 });
 
-it("flags costs above 99 points without capping the shard count", () => {
+it("excludes Weekly Trial gilded enchantments from point and shard costs", () => {
   const build = emptyBuild();
   for (const slot of GEAR_SLOTS)
     build.slots[slot] = withEnchantment(slot, unique.slug, "III").slots[slot];
@@ -85,7 +85,14 @@ it("flags costs above 99 points without capping the shard count", () => {
     shards: 18,
     overLimit: false,
   });
-  // An extra selection represents future loadouts with more enchantable slots.
+  // Gilded enchantment (index 1) comes built-in from Weekly Trials and costs 0 points/shards.
+  build.slots.melee!.enchantments[1] = enchantment.slug;
+  expect(buildEnchantmentCost(build, catalog)).toEqual({
+    points: 90,
+    shards: 18,
+    overLimit: false,
+  });
+  // An extra non-gilded selection represents future loadouts exceeding 99 points.
   build.slots.melee!.enchantments.push(enchantment.slug);
   expect(buildEnchantmentCost(build, catalog)).toEqual({
     points: 105,

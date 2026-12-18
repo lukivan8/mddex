@@ -42,8 +42,7 @@
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Increases healing given to yourself and allies by 50%.",
-        "source_tier": "III"
+        "text": "Increases healing given to yourself and allies by 50%."
       }
     ],
     "carriers": [

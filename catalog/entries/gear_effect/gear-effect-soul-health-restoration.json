@@ -57,6 +57,11 @@
           "artwork_key": "carriers.0.icon"
         },
         "catalog_slug": "melee_weapon-cacaphonous-cleaver"
+      },
+      {
+        "name": "Soulwhisperer Cloak",
+        "href": "https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
+        "catalog_slug": "armor-soulwhisperer-cloak"
       }
     ],
     "wikily": {

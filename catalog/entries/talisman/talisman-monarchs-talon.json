@@ -1,0 +1,89 @@
+{
+  "slug": "talisman-monarchs-talon",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Monarch's Talon",
+  "image": "images/bae3787065d05050d118fbad29bd5c9a51dfa9bcd03d666f10ff342f095c9267.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/monarchs-talon",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/monarchs-talon",
+  "description": "Converts a small amount of melee damage dealt into health.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "monarchs-talon",
+    "name": "Monarch's Talon",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": 1,
+        "xp": 18480,
+        "effects": [
+          {
+            "text": "Converts 5% amount of melee damage dealt into health.",
+            "name": "Leeching Melee",
+            "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+            "catalog_slug": "gear-effect-leeching-melee"
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "xp": 73920,
+        "effects": [
+          {
+            "text": "Converts 10% amount of melee damage dealt into health.",
+            "name": "Leeching Melee",
+            "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+            "catalog_slug": "gear-effect-leeching-melee"
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "xp": null,
+        "effects": [
+          {
+            "text": "Converts 15% amount of melee damage dealt into health.",
+            "name": "Leeching Melee",
+            "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+            "catalog_slug": "gear-effect-leeching-melee"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "The Humblers Awaken",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-humblers-awaken",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/monarchs-talon",
+        "condition": "Reward for the first completion of The Humblers Awaken."
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/bae3787065d05050d118fbad29bd5c9a51dfa9bcd03d666f10ff342f095c9267.png"
+  }
+}

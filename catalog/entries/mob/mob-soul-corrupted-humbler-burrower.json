@@ -1,0 +1,71 @@
+{
+  "slug": "mob-soul-corrupted-humbler-burrower",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Humbler Burrower",
+  "image": "images/ce203b27956171f43a9197a2f4f660265bbe03ba6c92c16b8b6cca9938057a2d.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-burrower",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/soul-corrupted-humbler-burrower",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-humbler-burrower",
+    "name": "Soul Corrupted Humbler Burrower",
+    "kind": "mob",
+    "mobKind": "mob",
+    "lane": "enemies",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "health": 800,
+    "speed": 300,
+    "poise": 1400,
+    "souls": 75,
+    "areas": [
+      {
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "drops": [],
+    "attacks": [
+      {
+        "attack": "Poison spears",
+        "damage": 10,
+        "splash": null,
+        "element": null,
+        "cooldown": 3
+      },
+      {
+        "attack": "Unbury attack",
+        "damage": 25,
+        "splash": 15,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 0.05
+      },
+      {
+        "type": "Ranged",
+        "multiplier": 0.8
+      }
+    ],
+    "minions": [
+      {
+        "name": "Humbler Mite",
+        "href": "https://www.dungeons.tools/2/enemies/humbler-mite",
+        "catalog_slug": "mob-humbler-mite"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/ce203b27956171f43a9197a2f4f660265bbe03ba6c92c16b8b6cca9938057a2d.png"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "talisman-branch-of-bristlecap",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Branch of Bristlecap",
+  "image": "images/280eb18168000ca103ec73d1e2ce61076e7f7d850d01f9ee2d08ac982e1782d9.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/branch-of-bristlecap",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/branch-of-bristlecap",
+  "description": "Converts a small amount of ranged damage dealt into health.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "branch-of-bristlecap",
+    "name": "Branch of Bristlecap",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": 1,
+        "xp": 18480,
+        "effects": [
+          {
+            "text": "Converts 5% amount of ranged damage dealt into health.",
+            "name": "Leeching Ranged",
+            "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
+            "catalog_slug": "gear-effect-leeching-ranged"
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "xp": 73920,
+        "effects": [
+          {
+            "text": "Converts 10% amount of ranged damage dealt into health.",
+            "name": "Leeching Ranged",
+            "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
+            "catalog_slug": "gear-effect-leeching-ranged"
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "xp": null,
+        "effects": [
+          {
+            "text": "Converts 15% amount of ranged damage dealt into health.",
+            "name": "Leeching Ranged",
+            "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
+            "catalog_slug": "gear-effect-leeching-ranged"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "A Choir of Singers",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-choir-of-singers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/branch-of-bristlecap",
+        "condition": "Reward for the first completion of A Choir of Singers."
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/280eb18168000ca103ec73d1e2ce61076e7f7d850d01f9ee2d08ac982e1782d9.png"
+  }
+}

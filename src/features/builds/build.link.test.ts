@@ -6,13 +6,14 @@ it("round trips every slot, sparse modifiers, Unicode names and unknown slugs", 
   const build = emptyBuild("火 🔥 Shared loadout");
   build.slots.melee = {
     itemSlug: "melee-sword",
-    enchantments: ["fire"],
-    effects: ["damage", null, "third"],
+    enchantments: ["fire", "gilded-ice"],
+    effects: ["damage", null, "third", "refined-fourth"],
+    enchantmentTiers: ["III", "II"],
   };
   build.slots.artifact1 = {
     itemSlug: "unknown-artifact",
     enchantments: [],
-    effects: [null, "damage", null],
+    effects: [null, "damage", null, null],
   };
   build.slots.talisman3 = {
     itemSlug: "unknown-talisman",
@@ -66,10 +67,15 @@ it("opens legacy three-effect links with all three effects", async () => {
   const build = await decodeBuildLink(oldToken);
   expect(build.slots.melee).toEqual({
     itemSlug: "weapon",
-    enchantments: ["enchant"],
-    effects: ["first", "second", "third"],
+    enchantments: ["enchant", null],
+    effects: ["first", "second", "third", null],
   });
-  expect(build.slots.artifact1?.effects).toEqual(["second", "first", "third"]);
+  expect(build.slots.artifact1?.effects).toEqual([
+    "second",
+    "first",
+    "third",
+    null,
+  ]);
   const currentToken = await encodeBuildLink(build);
   expect((await decodeBuildLink(currentToken)).slots).toEqual(build.slots);
 });
@@ -96,14 +102,14 @@ it("round trips powers on gear, artifacts and talismans without changing old bui
   const build = emptyBuild();
   build.slots.melee = {
     itemSlug: "hammer",
-    enchantments: [null],
-    effects: [null, null, null],
+    enchantments: [null, null],
+    effects: [null, null, null, null],
     power: 154,
   };
   build.slots.artifact1 = {
     itemSlug: "flute",
     enchantments: [],
-    effects: [null, null, null],
+    effects: [null, null, null, null],
     power: 72,
   };
   build.slots.talisman1 = {

@@ -1,0 +1,44 @@
+{
+  "slug": "cape-nacreous-cape",
+  "category": "cape",
+  "type": "cape",
+  "variation": "Nacreous Cape",
+  "image": "images/d71f62de4a56969cf2d6341ecc91fd7eb83de270b8d80697d7c46cca988d4b49.png",
+  "source_url": "https://www.dungeons.tools/2/cosmetics/nacreous-cape",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/cosmetics/nacreous-cape",
+  "description": "A shimmering cape that flows like ichor over your shoulders.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "nacreous-cape",
+    "name": "Nacreous Cape",
+    "kind": "cape",
+    "lane": "cosmetics",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A shimmering cape that flows like ichor over your shoulders.",
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": []
+  },
+  "artwork": {
+    "icon": "images/d71f62de4a56969cf2d6341ecc91fd7eb83de270b8d80697d7c46cca988d4b49.png"
+  }
+}

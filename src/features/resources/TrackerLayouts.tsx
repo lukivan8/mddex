@@ -17,6 +17,8 @@ const labels: Partial<Record<TrackerMark, string>> = {
   unique: "Unique",
   soul_special: "Soul",
   soul_unique: "Soul",
+  refined: "Refined",
+  gilded: "Gilded",
   collected: "Collected",
 };
 export function TrackerLayouts({
@@ -133,6 +135,8 @@ export function TrackerLayouts({
     "rare",
     "special",
     "unique",
+    "refined",
+    "gilded",
     "collected",
   ].filter((mark) =>
     items.some((item) => trackerMarks(item).includes(mark as TrackerMark)),

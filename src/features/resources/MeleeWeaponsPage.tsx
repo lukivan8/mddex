@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { AppHeader } from "../../components/AppHeader";
 import { AppFooter } from "../../components/AppFooter";
+import { GameVersionNotice } from "../../components/GameVersionNotice";
 import { CatalogPicker } from "../builds/components/CatalogPicker";
 import { ItemArtwork } from "../builds/components/ItemArtwork";
 import type { CatalogItem } from "../catalog/catalog.types";
@@ -618,6 +619,10 @@ export function MeleeWeaponsPage({
             <p className="mr-deck">{variant.description}</p>
           </div>
         </header>
+        <GameVersionNotice
+          dataVersion="1.1.3.0"
+          note="Frame timings for base-game weapons still apply; the 10 weapons added in The Humblers Awaken are not in this chart yet."
+        />
         {variant.id === "reference" && (
           <>
             <div className="mr-desk">

@@ -2,7 +2,7 @@ import { expect, it } from "vitest";
 import type { CatalogItem } from "../catalog/catalog.types";
 import { compose, emptyBuild } from "./build.service";
 import { composeSelection } from "./build.selection";
-import { availableTiers, selectedTier } from "./build.tiers";
+import { availableTiers, gildedTiers, selectedTier } from "./build.tiers";
 import { buildSummary } from "./build.summary";
 import { uniqueEffectCatalog, withUniqueEffects } from "./build.unique";
 import { encodeBuildLink, decodeBuildLink } from "./build.link";
@@ -83,17 +83,17 @@ it("offers only published equipment tiers, sorted numerically, and defaults to t
 
 it("selects the max tier from the row and updates explicit tiers without toggling or consuming another slot", () => {
   let build = composeSelection(equipWeapon(), target, effect, catalog);
-  expect(build.slots.melee?.effectTiers).toEqual(["III", null, null]);
+  expect(build.slots.melee?.effectTiers).toEqual(["III", null, null, null]);
   build = composeSelection(build, target, effect, catalog, "I");
-  expect(build.slots.melee?.effects).toEqual([effect.slug, null, null]);
-  expect(build.slots.melee?.effectTiers).toEqual(["I", null, null]);
+  expect(build.slots.melee?.effects).toEqual([effect.slug, null, null, null]);
+  expect(build.slots.melee?.effectTiers).toEqual(["I", null, null, null]);
   build = composeSelection(build, target, effect, catalog, "II");
   expect(
     buildSummary(build, catalog)[0].entries[0].contributions[0].description,
   ).toContain("15%");
   build = composeSelection(build, target, effect, catalog);
-  expect(build.slots.melee?.effects).toEqual([null, null, null]);
-  expect(build.slots.melee?.effectTiers).toEqual([null, null, null]);
+  expect(build.slots.melee?.effects).toEqual([null, null, null, null]);
+  expect(build.slots.melee?.effectTiers).toEqual([null, null, null, null]);
   expect(() =>
     compose(
       equipWeapon(),
@@ -116,8 +116,13 @@ it("preserves tiers through unique normalization, equipment replacement, and loc
     effectTiers: ["II", "I"],
   };
   const fixed = withUniqueEffects(old, lookup);
-  expect(fixed.slots.melee?.effects).toEqual([effect.slug, other.slug, null]);
-  expect(fixed.slots.melee?.effectTiers).toEqual([null, "II", null]);
+  expect(fixed.slots.melee?.effects).toEqual([
+    effect.slug,
+    other.slug,
+    null,
+    null,
+  ]);
+  expect(fixed.slots.melee?.effectTiers).toEqual([null, "II", null, null]);
   const groups = buildSummary(fixed, lookup);
   expect(groups[0].entries[0].contributions[0]).toMatchObject({
     description: "Reduces rolling cooldown by 40%.",
@@ -134,7 +139,7 @@ it("preserves tiers through unique normalization, equipment replacement, and loc
     weapon,
     lookup,
   );
-  expect(ordinary.slots.melee?.effectTiers).toEqual([null, "II", null]);
+  expect(ordinary.slots.melee?.effectTiers).toEqual([null, "II", null, null]);
 });
 
 it("renders different tiers as separate contributions and resolves legacy choices to max", () => {
@@ -309,13 +314,13 @@ it("supports a fourth published tier through selection, summary, and shared link
     "IV",
   ]);
   let build = composeSelection(equipWeapon(), target, recovery, lookup);
-  expect(build.slots.melee?.effectTiers).toEqual(["IV", null, null]);
+  expect(build.slots.melee?.effectTiers).toEqual(["IV", null, null, null]);
   expect(
     buildSummary(build, lookup)[0].entries[0].contributions[0].description,
   ).toContain("40%");
   build = composeSelection(build, target, recovery, lookup, "I");
   build = composeSelection(build, target, recovery, lookup, "IV");
-  expect(build.slots.melee?.effects).toEqual([recovery.slug, null, null]);
+  expect(build.slots.melee?.effects).toEqual([recovery.slug, null, null, null]);
   expect((await decodeBuildLink(await encodeBuildLink(build))).slots).toEqual(
     build.slots,
   );
@@ -340,12 +345,37 @@ it("keeps both manual effect tiers when adding or repairing an innate effect", (
     effect.slug,
     second.slug,
     third.slug,
+    null,
   ]);
-  expect(changed.slots.melee?.effectTiers).toEqual([null, "II", "III"]);
+  expect(changed.slots.melee?.effectTiers).toEqual([null, "II", "III", null]);
   build.slots.melee!.itemSlug = unique.slug;
   const repaired = withUniqueEffects(build, lookup);
   expect(repaired.slots.melee?.effects).toEqual(changed.slots.melee?.effects);
   expect(repaired.slots.melee?.effectTiers).toEqual(
     changed.slots.melee?.effectTiers,
   );
+});
+
+it("limits the Weekly Trial gilded enchantment to tiers II and III", () => {
+  const gilded = { kind: "enchantment", slot: "melee", index: 1 } as const;
+  expect(gildedTiers(enchantment).map((entry) => entry.tier)).toEqual([
+    "II",
+    "III",
+  ]);
+  expect(() =>
+    compose(equipWeapon(), gilded, enchantment, catalog, "I"),
+  ).toThrow("This tier is not available");
+  const chosen = compose(equipWeapon(), gilded, enchantment, catalog, "II");
+  expect(chosen.slots.melee?.enchantmentTiers?.[1]).toBe("II");
+  const defaulted = compose(equipWeapon(), gilded, enchantment, catalog);
+  expect(defaulted.slots.melee?.enchantmentTiers?.[1]).toBe("III");
+  // The ordinary enchantment slot still accepts tier I.
+  const ordinary = compose(
+    equipWeapon(),
+    { kind: "enchantment", slot: "melee", index: 0 },
+    enchantment,
+    catalog,
+    "I",
+  );
+  expect(ordinary.slots.melee?.enchantmentTier).toBe("I");
 });
