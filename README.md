@@ -1,39 +1,47 @@
+<p align="center">
+  <a href="https://mddex.net"><img src="docs/assets/banner.svg" alt="MDDEX — Minecraft Dungeons 2 Build Maker and Item Catalog" width="100%"></a>
+</p>
+
+<h2 align="center"><a href="https://mddex.net">Open the app → mddex.net</a></h2>
+<p align="center"><strong>Plan loadouts, compare weapons, and browse the catalog right in your browser — no account required.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/lukivan8/mddex/actions/workflows/ci.yml"><img src="https://github.com/lukivan8/mddex/actions/workflows/ci.yml/badge.svg" alt="Verify"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0e7490" alt="License: MIT"></a>
+  <a href="catalog/README.md"><img src="https://img.shields.io/badge/catalog-591%20entries-0e7490" alt="Catalog: 591 entries"></a>
+  <img src="https://img.shields.io/badge/storage-local--first-0e7490" alt="Local-first">
+</p>
+
 # MDDEX
 
-**[mddex.net](https://mddex.net)** — a free build maker and item catalog for Minecraft Dungeons 2. Plan a loadout, compare gear, track your collection, share builds.
+**A free, open-source build maker and item catalog for Minecraft Dungeons 2.** Plan loadouts, compare melee and ranged movesets, track item collection and quests, and share builds with a link. Builds and tracker progress stay in your browser; only share links and community posts use the server.
 
-MDDEX is open source and built to be changed by its community. **You do not need to know how to code to contribute**: describe what you want to an AI coding agent and it does the rest, including sending your change to the project.
+**You do not need to know how to code to contribute:** describe what you want to an AI coding agent and it handles the setup, edits, checks, and pull request for you.
 
-Unofficial fan project. Not affiliated with Mojang or Microsoft.
+## What is inside
+
+- **Build maker.** Equip melee, ranged, armor, artifacts, enchantments, and gear effects with live eligibility rules, soul/cooldown costs, and stacked summary stats.
+- **Item catalog & dossiers.** Browse **591 entries** (weapons, armor, artifacts, talismans, enchantments, effects, mobs, locations, cosmetics) with power scaling, drop sources, and side-by-side weapon comparison.
+- **Resources & trackers.** Track collected gear, plan farm routes, follow the quest dependency graph, and explore Soul Storm routes and melee charts.
+- **Share & community.** Export builds as compact share links or publish them to the community board.
+- **In-repo catalog.** Every item, mob, location, and image lives as plain JSON and WebP/PNG files under `catalog/` — no CMS or database account needed to edit game data.
 
 ## Contribute with an AI agent
 
-1. Install an AI coding agent that can work with files on your computer, for example [Claude Code](https://claude.com/claude-code) or [Codex](https://openai.com/codex).
+1. Install an AI coding agent that can work with files on your computer, such as [Claude Code](https://claude.com/claude-code) or [Codex](https://openai.com/codex).
 2. Open it in an empty folder and paste:
 
    > Clone https://github.com/lukivan8/mddex, read AGENTS.md and set the project up. Then help me with this: **(describe your idea, fix or correction here)**
 
-3. The agent sets everything up, makes the change and gives you a local address to open in your browser so you can see it.
-4. When you are happy, tell it to submit. It will ask you to sign in to GitHub once (a free account is enough), then send your change as a proposal and give you a link.
-5. Automatic checks run, the maintainer reviews it, and once merged it goes live on mddex.net.
+3. The agent sets everything up, makes the change, and gives you a local address to open in your browser so you can inspect the result.
+4. When you are happy, tell it to submit. It asks you to sign in to GitHub once (a free account is enough), runs the checks, and opens a pull request with a link.
+5. Automatic checks run, the maintainer reviews it, and once merged it goes live on [mddex.net](https://mddex.net).
 
-Good first contributions: fix a wrong stat or description, add a missing item or image, improve a page layout, add a small feature to the build maker or tracker.
+Good first contributions: fix a wrong stat or description, add a missing item or image, improve a page layout, or add a small feature to the build maker or tracker. Just want to report something? [Open an issue](https://github.com/lukivan8/mddex/issues/new/choose) — no tools needed.
 
-Just want to report something? [Open an issue](https://github.com/lukivan8/mddex/issues/new/choose) — no tools needed.
+## Run it locally
 
-## How review works
-
-| Change | Review |
-| --- | --- |
-| Catalog data (items, stats, images) | Automatic validation, quick review. Goes live when the maintainer publishes the catalog. |
-| How the site looks and works | Automatic tests, normal review. |
-| Sharing, community builds, the server, saved-data formats, project automation | Thorough review. These can break things for everyone, so they take longer. |
-
-Every proposal is labelled automatically with its review level. The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Run it yourself
-
-Needs [Node.js](https://nodejs.org) 22 (see `.nvmrc`). No accounts, keys or database setup.
+Needs [Node.js](https://nodejs.org) 22 (see [`.nvmrc`](.nvmrc)). No accounts, API keys, or external database setup required.
 
 ```sh
 git clone https://github.com/lukivan8/mddex.git
@@ -43,24 +51,32 @@ npm run setup
 npm run dev
 ```
 
-Open the address it prints. The app runs with the catalog from the `catalog/` folder, so what you see is what is in your copy.
+- **App:** `http://localhost:3000`
+- **Local catalog server:** `http://localhost:3050/latest.json` (auto-rebuilds when you edit files under `catalog/`)
 
-## Make your own version
+## How review works
 
-You are free to copy MDDEX and run your own site with your own changes. See [docs/run-your-own.md](docs/run-your-own.md).
+Every pull request is automatically labelled with its risk level from [`.github/review-levels.json`](.github/review-levels.json):
 
-## What is in here
+| Label | Scope | Review |
+| --- | --- | --- |
+| `review: catalog` | `catalog/` data and images only | Automatic schema & smoke checks, quick review. Goes live when the maintainer publishes the catalog. |
+| `review: standard` | UI, build maker, catalog pages, resources | Automatic tests, normal review. |
+| `review: careful` | Sharing, community, server, storage formats, migrations, automation, rules | Thorough review to protect saved loadouts, shared links, and site security. |
+
+## Repository layout
 
 | Folder | Contents |
 | --- | --- |
-| `catalog/` | Every item, mob, location and effect as plain files, with images. [How it works](catalog/README.md). |
-| `src/` | The website: build maker, catalog pages, resources, community builds. |
-| `e2e/` | Browser tests. |
-| `tools/` | Catalog build and validation, review-level rules. |
-| `docs/` | [App reference](docs/app-reference.md), [architecture](docs/architecture.md), [maintaining](docs/maintaining.md). |
+| `catalog/` | Every item, mob, location, and effect as plain files, plus images. See [`catalog/README.md`](catalog/README.md). |
+| `src/` | TanStack Start + React + TypeScript + HeroUI + Tailwind CSS application on Cloudflare Workers. |
+| `e2e/` | Playwright browser tests (including a real-catalog smoke test). |
+| `tools/` | Deterministic catalog build/validation, review-level classifier, and harness checks. |
+| `scripts/` | Local dev server (`dev.mjs`), screenshot helper (`screenshot.mjs`), setup doctor, and PR submitter. |
+| `docs/` | App reference, architecture, self-hosting, and maintainer docs. |
 
-Built with TanStack Start, React, TypeScript, HeroUI and Tailwind CSS, running on Cloudflare Workers. Builds and collections are stored in your browser; only sharing links and community builds use the server.
+[App reference](docs/app-reference.md) · [Architecture](docs/architecture.md) · [Catalog guide](catalog/README.md) · [Contributing](CONTRIBUTING.md) · [Run your own](docs/run-your-own.md) · [Maintaining](docs/maintaining.md)
 
-## Licence
+---
 
-Code: [MIT](LICENSE). Game content (names, stats, artwork) belongs to its owners and is not covered — see [NOTICE.md](NOTICE.md).
+Code: [MIT](LICENSE). Game content (names, stats, artwork) belongs to its owners and is not covered — see [NOTICE.md](NOTICE.md). Unofficial fan project; not affiliated with Mojang or Microsoft.
