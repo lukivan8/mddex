@@ -22,8 +22,8 @@ jobs:
         if: github.ref != 'refs/heads/main'
         run: |
           echo "Run this workflow from the main branch." && exit 1
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
       - run: node tools/catalog/build.mjs --check
@@ -35,8 +35,8 @@ jobs:
     timeout-minutes: 60
     environment: catalog-production
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
       - run: node tools/catalog/publish.mjs
