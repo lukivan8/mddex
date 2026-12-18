@@ -1,6 +1,6 @@
 // Decide how carefully a change must be reviewed, from the list of changed files.
-// The rules live in .github/review-levels.json. Used by `npm run review-level`,
-// `npm run submit` and the "Review level" GitHub workflow.
+// The rules live in .github/review-levels.json. Used by `npm run review-level`
+// and `npm run submit`.
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
