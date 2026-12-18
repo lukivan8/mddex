@@ -1391,9 +1391,18 @@ h1 {
 .gear-modifiers {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 6px;
+  align-items: center;
+  gap: 8px;
   padding: 0 10px 10px;
+}
+.gear-modifier-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.gear-modifiers.with-enchantment .gear-enchantments {
+  padding-right: 8px;
+  border-right: 1px solid var(--border);
 }
 .modifier-button.gilded-slot {
   border-color: color-mix(in srgb, #f5b544 55%, var(--border));
@@ -1417,20 +1426,27 @@ h1 {
   color: #4dd0e1;
 }
 @media (max-width: 520px) {
-  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) {
-    gap: 5px;
-    padding: 0 8px 8px;
+  .build-board .gear-modifiers.with-enchantment:has(.gilded-slot, .refined-slot) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 0 8px 10px;
   }
-  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .modifier-button {
+  .build-board .gear-modifiers.with-enchantment:has(.gilded-slot, .refined-slot) .gear-enchantments {
+    width: 100%;
+    padding-right: 0;
+    padding-bottom: 6px;
+    border-right: 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  }
+  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .gear-effects {
+    gap: 4px;
+  }
+  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .modifier-button.effect {
     width: 30px;
     height: 30px;
     min-width: 30px;
     padding: 3px;
-  }
-  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .modifier-button.effect {
-    width: 28px;
-    height: 28px;
-    min-width: 28px;
   }
 }
 .game-version-notice {

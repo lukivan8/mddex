@@ -112,55 +112,61 @@ function GearSlotCard({
         <div
           className={`gear-modifiers ${isGearSlot(slot) ? "with-enchantment" : ""}`}
         >
-          {isGearSlot(slot) &&
-            Array.from({ length: visibleEnchantments }, (_, index) => (
-              <ModifierButton
-                key={`enchantment-${index}`}
-                slot={slot}
-                kind="enchantment"
-                index={index}
-                equipped={!!equipped}
-                slug={equipped?.enchantments[index]}
-                tier={tierFor(
-                  equipped?.enchantments[index],
-                  enchantmentTierAt(equipped, index),
-                )}
-                gilded={index === 1}
-                catalog={catalog}
-                target={target}
-                readOnly={readOnly}
-                catalogPending={catalogPending}
-                onTarget={onTarget}
-              />
-            ))}
-          {supportsEffects(slot) &&
-            Array.from({ length: visibleEffects }, (_, index) => (
-              <ModifierButton
-                key={index}
-                slot={slot}
-                kind="effect"
-                index={index}
-                equipped={!!equipped}
-                slug={equipped?.effects[index]}
-                catalog={catalog}
-                target={target}
-                readOnly={readOnly}
-                catalogPending={catalogPending}
-                locked={index === 0 && !!fixed}
-                refined={index === 3}
-                tier={
-                  index === 0 && fixed
-                    ? typeof fixed.game_data?.fixed_tier === "string"
-                      ? fixed.game_data.fixed_tier
-                      : "unique"
-                    : tierFor(
-                        equipped?.effects[index],
-                        equipped?.effectTiers?.[index],
-                      )
-                }
-                onTarget={onTarget}
-              />
-            ))}
+          {isGearSlot(slot) && (
+            <div className="gear-modifier-group gear-enchantments">
+              {Array.from({ length: visibleEnchantments }, (_, index) => (
+                <ModifierButton
+                  key={`enchantment-${index}`}
+                  slot={slot}
+                  kind="enchantment"
+                  index={index}
+                  equipped={!!equipped}
+                  slug={equipped?.enchantments[index]}
+                  tier={tierFor(
+                    equipped?.enchantments[index],
+                    enchantmentTierAt(equipped, index),
+                  )}
+                  gilded={index === 1}
+                  catalog={catalog}
+                  target={target}
+                  readOnly={readOnly}
+                  catalogPending={catalogPending}
+                  onTarget={onTarget}
+                />
+              ))}
+            </div>
+          )}
+          {supportsEffects(slot) && (
+            <div className="gear-modifier-group gear-effects">
+              {Array.from({ length: visibleEffects }, (_, index) => (
+                <ModifierButton
+                  key={index}
+                  slot={slot}
+                  kind="effect"
+                  index={index}
+                  equipped={!!equipped}
+                  slug={equipped?.effects[index]}
+                  catalog={catalog}
+                  target={target}
+                  readOnly={readOnly}
+                  catalogPending={catalogPending}
+                  locked={index === 0 && !!fixed}
+                  refined={index === 3}
+                  tier={
+                    index === 0 && fixed
+                      ? typeof fixed.game_data?.fixed_tier === "string"
+                        ? fixed.game_data.fixed_tier
+                        : "unique"
+                      : tierFor(
+                          equipped?.effects[index],
+                          equipped?.effectTiers?.[index],
+                        )
+                  }
+                  onTarget={onTarget}
+                />
+              ))}
+            </div>
+          )}
         </div>
       )}
     </div>
