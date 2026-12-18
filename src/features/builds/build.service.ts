@@ -50,7 +50,12 @@ export function duplicateBuild(db: BuildCollections, id: string) {
 }
 export function setWorkspace(
   db: BuildCollections,
-  patch: { activeId?: string; hideCompatibilityWarnings?: boolean },
+  patch: {
+    activeId?: string;
+    hideCompatibilityWarnings?: boolean;
+    showGildedSlots?: boolean;
+    showRefinedSlots?: boolean;
+  },
 ) {
   return db.preferences.has("workspace")
     ? db.preferences.update("workspace", (p) => {

@@ -82,6 +82,8 @@ export const buildPreferenceSchema = z.object({
   id: z.literal("workspace"),
   activeId: z.string().nullable(),
   hideCompatibilityWarnings: z.boolean().optional(),
+  showGildedSlots: z.boolean().optional(),
+  showRefinedSlots: z.boolean().optional(),
 });
 export const isGearSlot = (slot: BuildSlot): slot is GearSlot =>
   (GEAR_SLOTS as readonly string[]).includes(slot);

@@ -544,8 +544,14 @@ function BuildWorkspace({
   };
   const compatibilityIssues = incompatibleModifiers(build, catalogMap);
   const hideWarnings = preferences[0]?.hideCompatibilityWarnings ?? false;
+  const showGilded = preferences[0]?.showGildedSlots ?? false;
+  const showRefined = preferences[0]?.showRefinedSlots ?? false;
   const setWarningsHidden = (hidden: boolean) =>
     persist(() => setWorkspace(db, { hideCompatibilityWarnings: hidden }));
+  const toggleTrialSlots = (patch: {
+    showGildedSlots?: boolean;
+    showRefinedSlots?: boolean;
+  }) => persist(() => setWorkspace(db, patch));
   const equipped = build.slots[effectiveTarget.slot];
   const fixed = equipped
     ? uniqueEffect(catalogMap.get(equipped.itemSlug))
@@ -819,10 +825,35 @@ function BuildWorkspace({
               </Button>
             </div>
           )}
+          <div className="build-trial-toggles" role="group" aria-label="Trial gear slots">
+            <span className="eyebrow">Trial slots</span>
+            <ToggleButton
+              size="sm"
+              className="build-trial-toggle gilded"
+              isSelected={showGilded}
+              onChange={(selected) =>
+                toggleTrialSlots({ showGildedSlots: selected })
+              }
+            >
+              Gilded (+1 enchant)
+            </ToggleButton>
+            <ToggleButton
+              size="sm"
+              className="build-trial-toggle refined"
+              isSelected={showRefined}
+              onChange={(selected) =>
+                toggleTrialSlots({ showRefinedSlots: selected })
+              }
+            >
+              Refined (+1 effect)
+            </ToggleButton>
+          </div>
           <BuildBoard
             build={build}
             catalog={catalogMap}
             readOnly={savingShared}
+            showGilded={showGilded}
+            showRefined={showRefined}
             target={
               (mobile ? pickerOpen : catalogVisible)
                 ? effectiveTarget

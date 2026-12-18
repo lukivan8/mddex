@@ -27,10 +27,16 @@ function GearSlotCard({
   onClear,
   readOnly,
   catalogPending,
+  showGilded = false,
+  showRefined = false,
 }: BoardProps & { slot: BuildSlot }) {
   const equipped = build.slots[slot];
   const item = equipped ? catalog.get(equipped.itemSlug) : undefined;
   const fixed = uniqueEffect(item);
+  const visibleEnchantments =
+    showGilded || !!equipped?.enchantments[1] ? ENCHANTMENT_COUNT : 1;
+  const visibleEffects =
+    showRefined || !!equipped?.effects[3] ? EFFECT_COUNT : 3;
   const tierFor = (slug?: string | null, tier?: ModifierTier | null) => {
     const modifier = slug ? catalog.get(slug) : undefined;
     return modifier ? selectedTier(modifier, tier)?.tier : undefined;
@@ -107,7 +113,7 @@ function GearSlotCard({
           className={`gear-modifiers ${isGearSlot(slot) ? "with-enchantment" : ""}`}
         >
           {isGearSlot(slot) &&
-            Array.from({ length: ENCHANTMENT_COUNT }, (_, index) => (
+            Array.from({ length: visibleEnchantments }, (_, index) => (
               <ModifierButton
                 key={`enchantment-${index}`}
                 slot={slot}
@@ -128,7 +134,7 @@ function GearSlotCard({
               />
             ))}
           {supportsEffects(slot) &&
-            Array.from({ length: EFFECT_COUNT }, (_, index) => (
+            Array.from({ length: visibleEffects }, (_, index) => (
               <ModifierButton
                 key={index}
                 slot={slot}
@@ -254,6 +260,8 @@ function ModifierButton({
 type BoardProps = {
   readOnly?: boolean;
   catalogPending?: boolean;
+  showGilded?: boolean;
+  showRefined?: boolean;
   build: Build;
   catalog: ReadonlyMap<string, CatalogItem>;
   target?: BuildTarget;

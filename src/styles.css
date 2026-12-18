@@ -1401,6 +1401,38 @@ h1 {
 .modifier-button.refined-slot {
   border-style: dashed;
 }
+.build-trial-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.build-trial-toggle.gilded[data-selected="true"] {
+  border-color: color-mix(in srgb, #f5b544 65%, var(--border));
+  color: #f5b544;
+}
+.build-trial-toggle.refined[data-selected="true"] {
+  border-color: color-mix(in srgb, #4dd0e1 65%, var(--border));
+  color: #4dd0e1;
+}
+@media (max-width: 520px) {
+  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) {
+    gap: 5px;
+    padding: 0 8px 8px;
+  }
+  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .modifier-button {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    padding: 3px;
+  }
+  .build-board .gear-modifiers:has(.gilded-slot, .refined-slot) .modifier-button.effect {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+  }
+}
 .game-version-notice {
   display: flex;
   align-items: flex-start;
