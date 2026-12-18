@@ -53,6 +53,10 @@ npm run dev
 - **App:** `http://localhost:3000`
 - **Local catalog server:** `http://localhost:3050/latest.json` (auto-rebuilds when you edit files under `catalog/`)
 
+## Make your own version
+
+You are free to fork MDDEX and host your own site with your own changes or custom catalog. See [docs/run-your-own.md](docs/run-your-own.md).
+
 ## How review works
 
 Changes are reviewed according to the risk tiers in [`.github/review-levels.json`](.github/review-levels.json) (`npm run review-level`):
