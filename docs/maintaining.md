@@ -13,17 +13,15 @@ These are not stored in the repository and must be set in GitHub's settings:
 
 ## Reviewing a pull request
 
-Keep reviews simple and proportional to the risk label posted by the **Review level** workflow:
+Keep reviews simple and proportional to the risk level defined in `.github/review-levels.json` (appended to PR descriptions by `npm run submit`, or run `npm run review-level` locally):
 
 1. **Unblock CI (first-time contributors only):** click **Approve and run** on the `Verify` workflow in the PR if it is waiting for approval.
 2. **Read the PR description:** check *What changed*, *How it was checked* (including anything NOT checked), *Screenshots*, and *Sources*.
 3. **Review by level:**
-   - `review: catalog` — data only. Read the diff, click the `source_url` to confirm the facts, verify `Verify` is green, merge, then run **Publish catalog** below.
-   - `review: standard` — interface and features. Skim the diff and screenshots; if you want to try it locally, run `gh pr checkout <number> && npm run dev`. Merge when `Verify` is green.
-   - `review: careful` — sharing, community, server, storage formats, migrations, dependencies, automation or the rules. Read every line. Compatibility with existing shared links and saved loadouts matters more than the feature.
+   - `catalog` — data only. Read the diff, click the `source_url` to confirm the facts, verify `Verify` is green, merge, then run **Publish catalog** below.
+   - `standard` — interface and features. Skim the diff and screenshots; if you want to try it locally, run `gh pr checkout <number> && npm run dev`. Merge when `Verify` is green.
+   - `careful` — sharing, community, server, storage formats, migrations, dependencies, automation or the rules. Read every line. Compatibility with existing shared links and saved loadouts matters more than the feature.
 4. **Fold in agent feedback:** if the PR's *Agent feedback* section mentions a point where the agent got stuck, update `AGENTS.md` or the relevant skill so the next contributor doesn't hit it.
-
-The level is computed from `.github/review-levels.json` on `main`, so a pull request cannot lower its own level.
 
 ## Deploying the app
 

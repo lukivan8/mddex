@@ -55,13 +55,13 @@ npm run dev
 
 ## How review works
 
-Every pull request is automatically labelled with its risk level from [`.github/review-levels.json`](.github/review-levels.json):
+Changes are reviewed according to the risk tiers in [`.github/review-levels.json`](.github/review-levels.json) (`npm run review-level`):
 
-| Label | Scope | Review |
+| Level | Scope | Review |
 | --- | --- | --- |
-| `review: catalog` | `catalog/` data and images only | Automatic schema & smoke checks, quick review. Goes live when the maintainer publishes the catalog. |
-| `review: standard` | UI, build maker, catalog pages, resources | Automatic tests, normal review. |
-| `review: careful` | Sharing, community, server, storage formats, migrations, automation, rules | Thorough review to protect saved loadouts, shared links, and site security. |
+| `catalog` | `catalog/` data and images only | Automatic schema & smoke checks, quick review. Goes live when the maintainer publishes the catalog. |
+| `standard` | UI, build maker, catalog pages, resources | Automatic tests, normal review. |
+| `careful` | Sharing, community, server, storage formats, migrations, automation, rules | Thorough review to protect saved loadouts, shared links, and site security. |
 
 ## Repository layout
 
