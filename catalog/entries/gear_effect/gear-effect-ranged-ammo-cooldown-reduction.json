@@ -45,8 +45,7 @@
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Reduces ranged ammo cooldown time by 35%.",
-        "source_tier": "III"
+        "text": "Reduces ranged ammo cooldown time by 35%."
       }
     ],
     "carriers": [

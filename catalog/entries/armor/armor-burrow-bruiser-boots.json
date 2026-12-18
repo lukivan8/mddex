@@ -1,0 +1,123 @@
+{
+  "slug": "armor-burrow-bruiser-boots",
+  "category": "armor",
+  "type": "feet",
+  "variation": "Burrow Bruiser Boots",
+  "image": "images/df272abf07f961aaf18cdfd1497ecfa17d73429824bf3dc2529065a46f2ce603.png",
+  "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
+  "description": "Effect",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "burrow-bruiser-boots",
+    "name": "Burrow Bruiser Boots",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Effect",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": "feet",
+    "set": "Burrow Bruiser",
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Imago Boots",
+      "href": "https://www.dungeons.tools/2/armor/imago-boots",
+      "catalog_slug": "armor-imago-boots"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
+      "effects": [
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Potion Maker",
+          "href": "https://www.dungeons.tools/2/effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction"
+        },
+        {
+          "name": "Prickly",
+          "href": "https://www.dungeons.tools/2/effects/prickly",
+          "catalog_slug": "gear-effect-damage-reflection"
+        },
+        {
+          "name": "Projectile Protection",
+          "href": "https://www.dungeons.tools/2/effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Protection",
+          "href": "https://www.dungeons.tools/2/effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction"
+        },
+        {
+          "name": "Recovery",
+          "href": "https://www.dungeons.tools/2/effects/recovery",
+          "catalog_slug": "gear-effect-healing-received"
+        },
+        {
+          "name": "Regeneration",
+          "href": "https://www.dungeons.tools/2/effects/regeneration",
+          "catalog_slug": "gear-effect-out-of-combat-regeneration"
+        },
+        {
+          "name": "Resilience",
+          "href": "https://www.dungeons.tools/2/effects/resilience",
+          "catalog_slug": "gear-effect-negative-status-recovery"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/df272abf07f961aaf18cdfd1497ecfa17d73429824bf3dc2529065a46f2ce603.png"
+  }
+}

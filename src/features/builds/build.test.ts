@@ -135,8 +135,8 @@ describe("local builds", () => {
     let b = compose(emptyBuild(), { kind: "item", slot: "melee" }, catalog[0]);
     b = compose(b, { kind: "item", slot: "head" }, catalog[3]);
     b = compose(b, { kind: "enchantment", slot: "head", index: 0 }, catalog[9]);
-    expect(b.slots.head?.enchantments).toEqual(["Fire"]);
-    expect(b.slots.melee?.enchantments).toEqual([null]);
+    expect(b.slots.head?.enchantments).toEqual(["Fire", null]);
+    expect(b.slots.melee?.enchantments).toEqual([null, null]);
     b = compose(
       b,
       { kind: "enchantment", slot: "head", index: 0 },

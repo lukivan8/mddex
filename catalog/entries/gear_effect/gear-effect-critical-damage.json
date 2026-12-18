@@ -38,6 +38,11 @@
         "tier": "III",
         "talisman": false,
         "text": "All critical hits deal 30% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "All critical hits deal 40% more damage."
       }
     ],
     "carriers": [],

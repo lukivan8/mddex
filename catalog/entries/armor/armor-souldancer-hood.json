@@ -1,0 +1,128 @@
+{
+  "slug": "armor-souldancer-hood",
+  "category": "armor",
+  "type": "head",
+  "variation": "Souldancer Hood",
+  "image": "images/1dc880cbb95c7c5aa9c31cf24a5dde5b038e3c34183425fcfc62c3454a06b6c3.png",
+  "source_url": "https://www.dungeons.tools/2/armor/souldancer-hood",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/souldancer-hood",
+  "description": "Souldancer Robe",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "souldancer-hood",
+    "name": "Souldancer Hood",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Souldancer Robe",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Mage",
+    "weight": "light",
+    "element": null,
+    "slot": "head",
+    "set": "Souldancer",
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Soulwhisperer Veil",
+      "href": "https://www.dungeons.tools/2/armor/soulwhisperer-veil",
+      "catalog_slug": "armor-soulwhisperer-veil"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/souldancer-hood",
+      "effects": [
+        {
+          "name": "Cooldown",
+          "href": "https://www.dungeons.tools/2/effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction"
+        },
+        {
+          "name": "Cryomancer",
+          "href": "https://www.dungeons.tools/2/effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage"
+        },
+        {
+          "name": "Electromancer",
+          "href": "https://www.dungeons.tools/2/effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage"
+        },
+        {
+          "name": "Elemental Protection",
+          "href": "https://www.dungeons.tools/2/effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection"
+        },
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Pyromancer",
+          "href": "https://www.dungeons.tools/2/effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage"
+        },
+        {
+          "name": "Sorcerer",
+          "href": "https://www.dungeons.tools/2/effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage"
+        },
+        {
+          "name": "Soulmancer",
+          "href": "https://www.dungeons.tools/2/effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage"
+        },
+        {
+          "name": "Spiritual",
+          "href": "https://www.dungeons.tools/2/effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity"
+        },
+        {
+          "name": "Venomancer",
+          "href": "https://www.dungeons.tools/2/effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/souldancer-hood",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/1dc880cbb95c7c5aa9c31cf24a5dde5b038e3c34183425fcfc62c3454a06b6c3.png"
+  }
+}

@@ -1390,9 +1390,47 @@ h1 {
 /* Keep the familiar equipment cards and a single compact modifier row. */
 .gear-modifiers {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   gap: 6px;
   padding: 0 10px 10px;
+}
+.modifier-button.gilded-slot {
+  border-color: color-mix(in srgb, #f5b544 55%, var(--border));
+}
+.modifier-button.refined-slot {
+  border-style: dashed;
+}
+.game-version-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--surface) 88%, var(--accent) 12%);
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.game-version-notice-icon {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--accent);
+}
+.game-version-notice-text {
+  margin: 0;
+}
+.game-version-notice-badge {
+  display: inline-block;
+  margin-right: 4px;
+  padding: 1px 7px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-radius: 999px;
+  color: var(--foreground);
+  font-size: 0.78rem;
+  font-weight: 600;
 }
 .modifier-button {
   position: relative;

@@ -414,6 +414,18 @@
 .tracker-catalog-mark .tracker-soul_unique {
   --rarity-color: #c5a5f0;
 }
+.tracker-catalog-mark .tracker-refined {
+  --rarity-color: #4dd0e1;
+}
+.tracker-catalog-mark .tracker-gilded {
+  --rarity-color: #f5b544;
+}
+.tracker-column-refined {
+  color: #4dd0e1;
+}
+.tracker-column-gilded {
+  color: #f5b544;
+}
 .tracker-catalog-mark .tracker-check:checked {
   background-color: var(--rarity-color);
   border-color: var(--rarity-color);

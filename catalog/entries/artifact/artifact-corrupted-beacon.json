@@ -37,9 +37,11 @@
     "ranged": null,
     "artifact": {
       "cooldown": 7,
-      "soul_cost": 0,
+      "soul_cost": 6,
       "category": "offensive",
-      "input": "Channeling"
+      "input": "Channeling",
+      "damage": 18,
+      "tick": 0.3
     },
     "levels": null,
     "summons": null,

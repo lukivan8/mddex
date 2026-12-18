@@ -1,0 +1,204 @@
+{
+  "slug": "melee_weapon-needle-knife",
+  "category": "melee_weapon",
+  "type": "daggers",
+  "variation": "Needle Knife",
+  "image": "images/ebe7c2dd6bdabe0feeb870257db054737ddecbc028843703713c98665f705828.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/needle-knife",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/needle-knife",
+  "description": "Bounty Hunter",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "needle-knife",
+    "name": "Needle Knife",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Bounty Hunter",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Fighter + Trickster",
+    "weight": "light",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": {
+      "combo": [
+        {
+          "damage": 16,
+          "stagger": 18,
+          "splash": null,
+          "range": 300,
+          "cone": null,
+          "speed": 4.0,
+          "weight": "Light",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 16,
+          "stagger": 18,
+          "splash": null,
+          "range": 300,
+          "cone": null,
+          "speed": 3.448,
+          "weight": "Light",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 24,
+          "stagger": 34,
+          "splash": null,
+          "range": 350,
+          "cone": null,
+          "speed": 1.724,
+          "weight": "Light",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        }
+      ],
+      "jump": {
+        "damage": 20,
+        "stagger": 37,
+        "splash": null,
+        "range": 200,
+        "weight": "Light"
+      },
+      "combo_reset": null
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Leech Needle Unique melee weapon · hit 24",
+      "href": "https://www.dungeons.tools/2/weapons/leech-needle",
+      "catalog_slug": "melee_weapon-leech-needle"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/weapons/needle-knife",
+      "effects": [
+        {
+          "name": "Bounty Hunter",
+          "href": "https://www.dungeons.tools/2/effects/bounty-hunter",
+          "catalog_slug": "gear_effect-bounty-hunter"
+        },
+        {
+          "name": "Critical Edge",
+          "href": "https://www.dungeons.tools/2/effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage"
+        },
+        {
+          "name": "Critical Hit",
+          "href": "https://www.dungeons.tools/2/effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance"
+        },
+        {
+          "name": "Duelist",
+          "href": "https://www.dungeons.tools/2/effects/duelist",
+          "catalog_slug": "gear-effect-primary-target-melee-damage"
+        },
+        {
+          "name": "Finesse",
+          "href": "https://www.dungeons.tools/2/effects/finesse",
+          "catalog_slug": "gear_effect-finesse"
+        },
+        {
+          "name": "Knockback",
+          "href": "https://www.dungeons.tools/2/effects/knockback",
+          "catalog_slug": "gear-effect-knockback"
+        },
+        {
+          "name": "Leeching Melee",
+          "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee"
+        },
+        {
+          "name": "Looter",
+          "href": "https://www.dungeons.tools/2/effects/looter",
+          "catalog_slug": "gear_effect-looter"
+        },
+        {
+          "name": "Persistence",
+          "href": "https://www.dungeons.tools/2/effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage"
+        },
+        {
+          "name": "Precision",
+          "href": "https://www.dungeons.tools/2/effects/precision",
+          "catalog_slug": "gear_effect-precision"
+        },
+        {
+          "name": "Raider",
+          "href": "https://www.dungeons.tools/2/effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+        },
+        {
+          "name": "Sharpness",
+          "href": "https://www.dungeons.tools/2/effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage"
+        },
+        {
+          "name": "Strength",
+          "href": "https://www.dungeons.tools/2/effects/strength",
+          "catalog_slug": "gear-effect-melee-critical-damage"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Vanguard",
+          "href": "https://www.dungeons.tools/2/effects/vanguard",
+          "catalog_slug": "gear-effect-damage-to-full-health-enemies"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/weapons/needle-knife",
+      "basis": "Standard melee weapon enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/ebe7c2dd6bdabe0feeb870257db054737ddecbc028843703713c98665f705828.png"
+  }
+}

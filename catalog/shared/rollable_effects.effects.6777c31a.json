@@ -46,5 +46,11 @@
     "catalog_slug": "gear-effect-souls-gained",
     "title": "Reaper",
     "name": "Reaper"
+  },
+  {
+    "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+    "catalog_slug": "gear-effect-leeching-melee",
+    "title": "Leeching Melee",
+    "name": "Leeching Melee"
   }
 ]

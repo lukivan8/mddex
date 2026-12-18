@@ -45,6 +45,11 @@ export const recommendedBosses = [
     name: "Sculk Monstrosity",
     slug: "mob-sculk-monstrosity",
   },
+  {
+    location: "fungal-sporefields",
+    name: "Humbler Imago",
+    slug: "mob-humbler-imago",
+  },
 ] as const;
 export function recommendedBoss(
   source: Pick<ItemSource, "type" | "name" | "catalog_slug">,
@@ -112,8 +117,9 @@ export function buildFarmItems(slots: Build["slots"]) {
     const add = (slug: string, label: string) =>
       items.set(slug, [...(items.get(slug) ?? []), label]);
     add(gear.itemSlug, slot.replace(/(artifact|talisman)(\d)/, "$1 $2"));
-    for (const slug of gear.enchantments)
-      if (slug) add(slug, `${slot} enchantment`);
+    for (const [index, slug] of gear.enchantments.entries())
+      // Weekly Trial Gilded enchantments (index 1) drop built-in on gear, not as books.
+      if (slug && index === 0) add(slug, `${slot} enchantment`);
   }
   return [...items].map(([slug, slots]) => ({
     slug,

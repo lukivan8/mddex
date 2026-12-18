@@ -27,22 +27,22 @@
       {
         "tier": "I",
         "talisman": false,
-        "text": "Companions take 5% less damage."
+        "text": "Companions take 4% less damage."
       },
       {
         "tier": "II",
         "talisman": false,
-        "text": "Companions take 10% less damage."
+        "text": "Companions take 8% less damage."
       },
       {
         "tier": "III",
         "talisman": false,
-        "text": "Companions take 15% less damage."
+        "text": "Companions take 12% less damage."
       },
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Companions take 20% less damage."
+        "text": "Companions take 18% less damage."
       }
     ],
     "carriers": [

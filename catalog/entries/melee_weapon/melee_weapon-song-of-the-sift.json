@@ -1,0 +1,202 @@
+{
+  "slug": "melee_weapon-song-of-the-sift",
+  "category": "melee_weapon",
+  "type": "spears",
+  "variation": "Song of the Sift",
+  "image": "images/5950093b827e31a19756d9ea8abb6b22af0674c51699560edf860402310cc6e8.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/song-of-the-sift",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/song-of-the-sift",
+  "description": "Lance",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "song-of-the-sift",
+    "name": "Song of the Sift",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Lance",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Fighter + Tank",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Cow Stampede",
+        "text": "Slamming into enemies deals damage and knocks them back.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/enchantments/cow-stampede",
+        "catalog_slug": "enchantment-cow-stampede",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 24,
+          "stagger": 30,
+          "splash": null,
+          "range": 500,
+          "cone": null,
+          "speed": 3.125,
+          "weight": "Medium",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 30,
+          "stagger": 55,
+          "splash": null,
+          "range": 520,
+          "cone": null,
+          "speed": 0.98,
+          "weight": "Medium",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        }
+      ],
+      "jump": {
+        "damage": 24,
+        "stagger": 37,
+        "splash": null,
+        "range": 230,
+        "weight": "Medium"
+      },
+      "combo_reset": null
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Lance",
+      "href": "https://www.dungeons.tools/2/weapons/lance",
+      "catalog_slug": "melee_weapon-lance"
+    },
+    "uniqueVariant": null,
+    "sources": [],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/weapons/song-of-the-sift",
+      "effects": [
+        {
+          "name": "Bounty Hunter",
+          "href": "https://www.dungeons.tools/2/effects/bounty-hunter",
+          "catalog_slug": "gear_effect-bounty-hunter"
+        },
+        {
+          "name": "Brawler",
+          "href": "https://www.dungeons.tools/2/effects/brawler",
+          "catalog_slug": "gear-effect-secondary-target-melee-damage"
+        },
+        {
+          "name": "Critical Edge",
+          "href": "https://www.dungeons.tools/2/effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage"
+        },
+        {
+          "name": "Critical Hit",
+          "href": "https://www.dungeons.tools/2/effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance"
+        },
+        {
+          "name": "Duelist",
+          "href": "https://www.dungeons.tools/2/effects/duelist",
+          "catalog_slug": "gear-effect-primary-target-melee-damage"
+        },
+        {
+          "name": "Finesse",
+          "href": "https://www.dungeons.tools/2/effects/finesse",
+          "catalog_slug": "gear_effect-finesse"
+        },
+        {
+          "name": "Knockback",
+          "href": "https://www.dungeons.tools/2/effects/knockback",
+          "catalog_slug": "gear-effect-knockback"
+        },
+        {
+          "name": "Leeching Melee",
+          "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee"
+        },
+        {
+          "name": "Looter",
+          "href": "https://www.dungeons.tools/2/effects/looter",
+          "catalog_slug": "gear_effect-looter"
+        },
+        {
+          "name": "Momentum",
+          "href": "https://www.dungeons.tools/2/effects/momentum",
+          "catalog_slug": "gear_effect-momentum"
+        },
+        {
+          "name": "Persistence",
+          "href": "https://www.dungeons.tools/2/effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage"
+        },
+        {
+          "name": "Precision",
+          "href": "https://www.dungeons.tools/2/effects/precision",
+          "catalog_slug": "gear_effect-precision"
+        },
+        {
+          "name": "Raider",
+          "href": "https://www.dungeons.tools/2/effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+        },
+        {
+          "name": "Sharpness",
+          "href": "https://www.dungeons.tools/2/effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage"
+        },
+        {
+          "name": "Strength",
+          "href": "https://www.dungeons.tools/2/effects/strength",
+          "catalog_slug": "gear-effect-melee-critical-damage"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Vanguard",
+          "href": "https://www.dungeons.tools/2/effects/vanguard",
+          "catalog_slug": "gear-effect-damage-to-full-health-enemies"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/weapons/song-of-the-sift",
+      "basis": "Standard melee weapon enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/5950093b827e31a19756d9ea8abb6b22af0674c51699560edf860402310cc6e8.png",
+    "effects.0.icon": "images/889736c8c991608e44b27179b1a48eaa8158c7274f60c49b751f7c4195350744.png"
+  }
+}

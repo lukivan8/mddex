@@ -24,17 +24,17 @@
       {
         "tier": "I",
         "talisman": true,
-        "text": null
+        "text": "Grants a 10% damage increase while health is above 95%."
       },
       {
         "tier": "II",
         "talisman": true,
-        "text": null
+        "text": "Grants a 20% damage increase while health is above 85%."
       },
       {
         "tier": "III",
         "talisman": true,
-        "text": null
+        "text": "Grants a 40% damage increase while health is above 75%."
       }
     ],
     "carriers": [

@@ -24,17 +24,17 @@
       {
         "tier": "I",
         "talisman": true,
-        "text": null
+        "text": "Grants up to a 25% damage bonus based on emeralds held, effective to a maximum of 50000 emeralds."
       },
       {
         "tier": "II",
         "talisman": true,
-        "text": null
+        "text": "Grants up to a 40% damage bonus based on emeralds held, effective to a maximum of 200000 emeralds."
       },
       {
         "tier": "III",
         "talisman": true,
-        "text": null
+        "text": "Grants up to a 50% damage bonus based on emeralds held, effective to a maximum of 500000 emeralds."
       }
     ],
     "carriers": [

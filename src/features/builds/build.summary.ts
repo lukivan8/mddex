@@ -1,5 +1,5 @@
 import type { CatalogItem } from "../catalog/catalog.types";
-import { BUILD_SLOTS, type Build } from "./build.types";
+import { BUILD_SLOTS, enchantmentTierAt, type Build } from "./build.types";
 import { slotRules } from "./build.compatibility";
 import {
   availableTiers,
@@ -113,17 +113,14 @@ export function buildSummary(
         unique: !!innate,
       });
     }
-    for (const slug of gear.enchantments)
+    for (const [index, slug] of gear.enchantments.entries())
       if (slug) {
         const item = catalog.get(slug);
+        const tier = enchantmentTierAt(gear, index);
         add("Enchantments", slug, {
-          source,
-          description: item
-            ? tierDescription(item, gear.enchantmentTier)
-            : undefined,
-          tier: item
-            ? selectedTier(item, gear.enchantmentTier)?.tier
-            : undefined,
+          source: index === 1 ? `${source} · Gilded` : source,
+          description: item ? tierDescription(item, tier) : undefined,
+          tier: item ? selectedTier(item, tier)?.tier : undefined,
         });
       }
   }

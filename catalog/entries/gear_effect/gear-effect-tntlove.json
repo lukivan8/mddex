@@ -1,0 +1,52 @@
+{
+  "slug": "gear-effect-tntlove",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "TNTLove",
+  "image": "images/d5226d4641fb2c4134a18116ca75727cc88aba2221ae064745a4d7615c7f4148.png",
+  "source_url": "https://www.dungeons.tools/2/effects/tntlove",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/effects/tntlove",
+  "description": "Wick of Redstone",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "tntlove",
+    "name": "TNTLove",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Wick of Redstone",
+    "category": "offensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Grants a 25% chance to drop double TNTs and all blast damage dealt is increased by 15%."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Grants a 50% chance to drop double TNTs and all blast damage dealt is increased by 20%."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Grants a 75% chance to drop double TNTs and all blast damage dealt is increased by 30%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Wick of Redstone",
+        "href": "https://www.dungeons.tools/2/artifacts/wick-of-redstone",
+        "catalog_slug": "talisman-wick-of-redstone"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/d5226d4641fb2c4134a18116ca75727cc88aba2221ae064745a4d7615c7f4148.png"
+  }
+}

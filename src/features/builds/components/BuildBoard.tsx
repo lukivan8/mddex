@@ -7,7 +7,9 @@ import { uniqueEffect } from "../build.unique";
 import { selectedTier } from "../build.tiers";
 import type { ModifierTier } from "../build.types";
 import {
+  ENCHANTMENT_COUNT,
   EFFECT_COUNT,
+  enchantmentTierAt,
   supportsEffects,
   supportsItemPower,
   isGearSlot,
@@ -104,24 +106,27 @@ function GearSlotCard({
         <div
           className={`gear-modifiers ${isGearSlot(slot) ? "with-enchantment" : ""}`}
         >
-          {isGearSlot(slot) && (
-            <ModifierButton
-              slot={slot}
-              kind="enchantment"
-              index={0}
-              equipped={!!equipped}
-              slug={equipped?.enchantments[0]}
-              tier={tierFor(
-                equipped?.enchantments[0],
-                equipped?.enchantmentTier,
-              )}
-              catalog={catalog}
-              target={target}
-              readOnly={readOnly}
-              catalogPending={catalogPending}
-              onTarget={onTarget}
-            />
-          )}
+          {isGearSlot(slot) &&
+            Array.from({ length: ENCHANTMENT_COUNT }, (_, index) => (
+              <ModifierButton
+                key={`enchantment-${index}`}
+                slot={slot}
+                kind="enchantment"
+                index={index}
+                equipped={!!equipped}
+                slug={equipped?.enchantments[index]}
+                tier={tierFor(
+                  equipped?.enchantments[index],
+                  enchantmentTierAt(equipped, index),
+                )}
+                gilded={index === 1}
+                catalog={catalog}
+                target={target}
+                readOnly={readOnly}
+                catalogPending={catalogPending}
+                onTarget={onTarget}
+              />
+            ))}
           {supportsEffects(slot) &&
             Array.from({ length: EFFECT_COUNT }, (_, index) => (
               <ModifierButton
@@ -136,6 +141,7 @@ function GearSlotCard({
                 readOnly={readOnly}
                 catalogPending={catalogPending}
                 locked={index === 0 && !!fixed}
+                refined={index === 3}
                 tier={
                   index === 0 && fixed
                     ? typeof fixed.game_data?.fixed_tier === "string"
@@ -166,6 +172,8 @@ function ModifierButton({
   readOnly,
   catalogPending,
   locked = false,
+  gilded = false,
+  refined = false,
   tier,
 }: Pick<
   BoardProps,
@@ -177,16 +185,28 @@ function ModifierButton({
   equipped: boolean;
   slug?: string | null;
   locked?: boolean;
+  gilded?: boolean;
+  refined?: boolean;
   tier?: string;
 }) {
   const item = slug ? catalog.get(slug) : undefined;
   const label =
-    item?.variation ?? (slug ? `Unavailable ${kind}` : `Empty ${kind}`);
-  const selected = target?.kind === kind && target.slot === slot;
+    item?.variation ??
+    (slug
+      ? `Unavailable ${kind}`
+      : gilded
+        ? "Empty gilded enchantment"
+        : refined
+          ? "Empty refined effect"
+          : `Empty ${kind}`);
+  const selected =
+    target?.kind === kind &&
+    target.slot === slot &&
+    (kind === "effect" || target.index === index);
   const choose = () => {
     if (!equipped) onTarget({ kind: "item", slot });
     else if (kind === "enchantment" && isGearSlot(slot))
-      onTarget({ kind, slot, index: 0 });
+      onTarget({ kind, slot, index });
     else onTarget({ kind: "effect", slot, index });
   };
   return (
@@ -197,8 +217,8 @@ function ModifierButton({
             {...props}
             type="button"
             disabled={readOnly}
-            className={`modifier-button ${kind} ${selected ? "active" : ""} ${locked ? "unique-effect" : ""}`}
-            aria-label={`${slotRules[slot].label} ${kind} ${index + 1}: ${label}${locked ? " (unique effect, locked)" : ""}`}
+            className={`modifier-button ${kind} ${selected ? "active" : ""} ${locked ? "unique-effect" : ""} ${gilded ? "gilded-slot" : ""} ${refined ? "refined-slot" : ""}`}
+            aria-label={`${slotRules[slot].label} ${gilded ? "gilded " : refined ? "refined " : ""}${kind} ${index + 1}: ${label}${locked ? " (unique effect, locked)" : ""}`}
             aria-pressed={selected}
             onClick={choose}
           >

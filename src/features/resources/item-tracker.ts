@@ -19,6 +19,8 @@ export type TrackerMark =
   | "soul_rare"
   | "soul_special"
   | "soul_unique"
+  | "refined"
+  | "gilded"
   | "collected";
 export type TrackerFamily = {
   id: string;
@@ -40,9 +42,13 @@ export function trackerMarks(item: CatalogItem): TrackerMark[] {
     : (["common", "rare", "special"].filter(
         (mark) => !listed.length || listed.includes(mark),
       ) as TrackerMark[]);
-  if (["melee_weapon", "ranged_weapon", "armor"].includes(item.category))
+  if (["melee_weapon", "ranged_weapon", "armor"].includes(item.category)) {
     if (unique) marks.push("soul_unique");
     else if (marks.includes("special")) marks.push("soul_special");
+    marks.push("refined", "gilded");
+  } else if (item.category === "artifact") {
+    marks.push("refined");
+  }
   return marks;
 }
 function linkedSlug(value: unknown): string | undefined {

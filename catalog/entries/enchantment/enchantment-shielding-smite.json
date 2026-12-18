@@ -12,10 +12,10 @@
     "ranged_weapon"
   ],
   "tier_effects": {
-    "1": "Defeating an enemy has a 10% chance to create a Fortifying well for allies.",
-    "2": "Defeating an enemy has a 20% chance to create a Fortifying well for allies.",
-    "3": "Defeating an enemy has a 40% chance to create a Fortifying well for allies.",
-    "unique": "Defeating an enemy has a 60% chance to create a Fortifying well for allies."
+    "1": "Defeating an enemy has a 5% chance to create a Fortifying well for allies.",
+    "2": "Defeating an enemy has a 10% chance to create a Fortifying well for allies.",
+    "3": "Defeating an enemy has a 20% chance to create a Fortifying well for allies.",
+    "unique": "Defeating an enemy has a 30% chance to create a Fortifying well for allies."
   },
   "game_data": {
     "schema_version": 1,
@@ -39,25 +39,25 @@
       {
         "tier": "I",
         "name": null,
-        "text": "Defeating an enemy has a 10% chance to create a Fortifying well for allies.",
+        "text": "Defeating an enemy has a 5% chance to create a Fortifying well for allies.",
         "cooldown": null
       },
       {
         "tier": "II",
         "name": null,
-        "text": "Defeating an enemy has a 20% chance to create a Fortifying well for allies.",
+        "text": "Defeating an enemy has a 10% chance to create a Fortifying well for allies.",
         "cooldown": null
       },
       {
         "tier": "III",
         "name": null,
-        "text": "Defeating an enemy has a 40% chance to create a Fortifying well for allies.",
+        "text": "Defeating an enemy has a 20% chance to create a Fortifying well for allies.",
         "cooldown": null
       },
       {
         "tier": "unique",
         "name": null,
-        "text": "Defeating an enemy has a 60% chance to create a Fortifying well for allies.",
+        "text": "Defeating an enemy has a 30% chance to create a Fortifying well for allies.",
         "cooldown": null
       }
     ],

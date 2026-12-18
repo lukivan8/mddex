@@ -1,0 +1,138 @@
+{
+  "slug": "armor-soulwhisperer-cloak",
+  "category": "armor",
+  "type": "torso",
+  "variation": "Soulwhisperer Cloak",
+  "image": "images/7a715c7981225aa510f4bf609fd6c02ee183743c053f941919a2a2420ce05f97.png",
+  "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
+  "description": "Souldancer Robe",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soulwhisperer-cloak",
+    "name": "Soulwhisperer Cloak",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Souldancer Robe",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "light",
+    "element": null,
+    "slot": "torso",
+    "set": "Soulwhisperer",
+    "baseSet": "Souldancer",
+    "family": null,
+    "effects": [
+      {
+        "name": "Alchemist",
+        "text": "Restores 7% of max health for each soul gathered.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/alchemist",
+        "catalog_slug": "gear-effect-soul-health-restoration",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Souldancer Robe",
+      "href": "https://www.dungeons.tools/2/armor/souldancer-robe",
+      "catalog_slug": "armor-souldancer-robe"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
+      "effects": [
+        {
+          "name": "Cooldown",
+          "href": "https://www.dungeons.tools/2/effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction"
+        },
+        {
+          "name": "Cryomancer",
+          "href": "https://www.dungeons.tools/2/effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage"
+        },
+        {
+          "name": "Electromancer",
+          "href": "https://www.dungeons.tools/2/effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage"
+        },
+        {
+          "name": "Elemental Protection",
+          "href": "https://www.dungeons.tools/2/effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection"
+        },
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Pyromancer",
+          "href": "https://www.dungeons.tools/2/effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage"
+        },
+        {
+          "name": "Sorcerer",
+          "href": "https://www.dungeons.tools/2/effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage"
+        },
+        {
+          "name": "Soulmancer",
+          "href": "https://www.dungeons.tools/2/effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage"
+        },
+        {
+          "name": "Spiritual",
+          "href": "https://www.dungeons.tools/2/effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity"
+        },
+        {
+          "name": "Venomancer",
+          "href": "https://www.dungeons.tools/2/effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/soulwhisperer-cloak",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/7a715c7981225aa510f4bf609fd6c02ee183743c053f941919a2a2420ce05f97.png",
+    "effects.0.icon": "images/3defbaecc0a1edb8201bed792909cf6b21e0af5d3e1c5d4a77cc43fb190082d9.png"
+  }
+}

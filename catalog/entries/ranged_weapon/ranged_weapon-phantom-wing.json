@@ -33,7 +33,7 @@
     "effects": [
       {
         "name": "Jumpshot",
-        "text": "Increases jump shot damage dealt by 6%.",
+        "text": "Increases jump shot damage dealt by 50%.",
         "tier": "unique",
         "href": "https://www.dungeons.tools/2/effects/jumpshot",
         "icon": {

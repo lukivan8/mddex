@@ -1,0 +1,214 @@
+{
+  "slug": "melee_weapon-leech-needle",
+  "category": "melee_weapon",
+  "type": "daggers",
+  "variation": "Leech Needle",
+  "image": "images/5730de4c9875948caf506b6f28bbf01d9cde78585522cbcf2ca2599745a7ca3e.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/leech-needle",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/leech-needle",
+  "description": "Needle Knife",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "leech-needle",
+    "name": "Leech Needle",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Needle Knife",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Fighter + Trickster",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Leeching Melee",
+        "text": "Converts a significant amount of melee damage dealt into health.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+        "catalog_slug": "gear-effect-leeching-melee",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 16,
+          "stagger": 18,
+          "splash": null,
+          "range": 300,
+          "cone": null,
+          "speed": 4.0,
+          "weight": "Medium",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 16,
+          "stagger": 18,
+          "splash": null,
+          "range": 300,
+          "cone": null,
+          "speed": 3.571,
+          "weight": "Medium",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 24,
+          "stagger": 34,
+          "splash": null,
+          "range": 350,
+          "cone": null,
+          "speed": 1.724,
+          "weight": "Medium",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        }
+      ],
+      "jump": {
+        "damage": 20,
+        "stagger": 37,
+        "splash": null,
+        "range": 200,
+        "weight": "Medium"
+      },
+      "combo_reset": null
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Needle Knife",
+      "href": "https://www.dungeons.tools/2/weapons/needle-knife",
+      "catalog_slug": "melee_weapon-needle-knife"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/weapons/leech-needle",
+      "effects": [
+        {
+          "name": "Bounty Hunter",
+          "href": "https://www.dungeons.tools/2/effects/bounty-hunter",
+          "catalog_slug": "gear_effect-bounty-hunter"
+        },
+        {
+          "name": "Critical Edge",
+          "href": "https://www.dungeons.tools/2/effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage"
+        },
+        {
+          "name": "Critical Hit",
+          "href": "https://www.dungeons.tools/2/effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance"
+        },
+        {
+          "name": "Duelist",
+          "href": "https://www.dungeons.tools/2/effects/duelist",
+          "catalog_slug": "gear-effect-primary-target-melee-damage"
+        },
+        {
+          "name": "Finesse",
+          "href": "https://www.dungeons.tools/2/effects/finesse",
+          "catalog_slug": "gear_effect-finesse"
+        },
+        {
+          "name": "Knockback",
+          "href": "https://www.dungeons.tools/2/effects/knockback",
+          "catalog_slug": "gear-effect-knockback"
+        },
+        {
+          "name": "Leeching Melee",
+          "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee"
+        },
+        {
+          "name": "Looter",
+          "href": "https://www.dungeons.tools/2/effects/looter",
+          "catalog_slug": "gear_effect-looter"
+        },
+        {
+          "name": "Persistence",
+          "href": "https://www.dungeons.tools/2/effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage"
+        },
+        {
+          "name": "Precision",
+          "href": "https://www.dungeons.tools/2/effects/precision",
+          "catalog_slug": "gear_effect-precision"
+        },
+        {
+          "name": "Raider",
+          "href": "https://www.dungeons.tools/2/effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+        },
+        {
+          "name": "Sharpness",
+          "href": "https://www.dungeons.tools/2/effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage"
+        },
+        {
+          "name": "Strength",
+          "href": "https://www.dungeons.tools/2/effects/strength",
+          "catalog_slug": "gear-effect-melee-critical-damage"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Vanguard",
+          "href": "https://www.dungeons.tools/2/effects/vanguard",
+          "catalog_slug": "gear-effect-damage-to-full-health-enemies"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/weapons/leech-needle",
+      "basis": "Standard melee weapon enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/5730de4c9875948caf506b6f28bbf01d9cde78585522cbcf2ca2599745a7ca3e.png",
+    "effects.0.icon": "images/4ab38c4793b95c49831b3bb98112cd10adf308a6676ac0b747636c04c9ef6004.png"
+  }
+}

@@ -54,7 +54,7 @@
       "artwork_key": "render"
     },
     "description": null,
-    "health": 1200,
+    "health": 1000,
     "speed": 550,
     "poise": 700,
     "souls": 50,

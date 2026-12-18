@@ -1,0 +1,214 @@
+{
+  "slug": "melee_weapon-halberd",
+  "category": "melee_weapon",
+  "type": "spears",
+  "variation": "Halberd",
+  "image": "images/09ddfa66af944d8fbd3f5dc142fc7fc71b71b9c3a1936c46d3ee54f32dde18a7.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/halberd",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/weapons/halberd",
+  "description": "Bounty Hunter",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "halberd",
+    "name": "Halberd",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Bounty Hunter",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Fighter + Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": {
+      "combo": [
+        {
+          "damage": 18,
+          "stagger": 28,
+          "splash": null,
+          "range": 460,
+          "cone": null,
+          "speed": 2.222,
+          "weight": "Heavy",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 22,
+          "stagger": 28,
+          "splash": null,
+          "range": 460,
+          "cone": null,
+          "speed": 2.326,
+          "weight": "Heavy",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        },
+        {
+          "damage": 26,
+          "stagger": 70,
+          "splash": null,
+          "range": 400,
+          "cone": null,
+          "speed": 1.163,
+          "weight": "Heavy",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 1
+        }
+      ],
+      "jump": {
+        "damage": 22,
+        "stagger": 35,
+        "splash": null,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": null
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Safekeeper Unique melee weapon · hit 26",
+      "href": "https://www.dungeons.tools/2/weapons/safekeeper",
+      "catalog_slug": "melee_weapon-safekeeper"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/weapons/halberd",
+      "effects": [
+        {
+          "name": "Bounty Hunter",
+          "href": "https://www.dungeons.tools/2/effects/bounty-hunter",
+          "catalog_slug": "gear_effect-bounty-hunter"
+        },
+        {
+          "name": "Brawler",
+          "href": "https://www.dungeons.tools/2/effects/brawler",
+          "catalog_slug": "gear-effect-secondary-target-melee-damage"
+        },
+        {
+          "name": "Critical Edge",
+          "href": "https://www.dungeons.tools/2/effects/critical-edge",
+          "catalog_slug": "gear-effect-critical-damage"
+        },
+        {
+          "name": "Critical Hit",
+          "href": "https://www.dungeons.tools/2/effects/critical-hit",
+          "catalog_slug": "gear-effect-critical-chance"
+        },
+        {
+          "name": "Duelist",
+          "href": "https://www.dungeons.tools/2/effects/duelist",
+          "catalog_slug": "gear-effect-primary-target-melee-damage"
+        },
+        {
+          "name": "Finesse",
+          "href": "https://www.dungeons.tools/2/effects/finesse",
+          "catalog_slug": "gear_effect-finesse"
+        },
+        {
+          "name": "Knockback",
+          "href": "https://www.dungeons.tools/2/effects/knockback",
+          "catalog_slug": "gear-effect-knockback"
+        },
+        {
+          "name": "Leeching Melee",
+          "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+          "catalog_slug": "gear-effect-leeching-melee"
+        },
+        {
+          "name": "Looter",
+          "href": "https://www.dungeons.tools/2/effects/looter",
+          "catalog_slug": "gear_effect-looter"
+        },
+        {
+          "name": "Momentum",
+          "href": "https://www.dungeons.tools/2/effects/momentum",
+          "catalog_slug": "gear_effect-momentum"
+        },
+        {
+          "name": "Persistence",
+          "href": "https://www.dungeons.tools/2/effects/persistence",
+          "catalog_slug": "gear-effect-missing-health-damage"
+        },
+        {
+          "name": "Precision",
+          "href": "https://www.dungeons.tools/2/effects/precision",
+          "catalog_slug": "gear_effect-precision"
+        },
+        {
+          "name": "Raider",
+          "href": "https://www.dungeons.tools/2/effects/raider",
+          "catalog_slug": "gear-effect-higher-rarity-loot-chance"
+        },
+        {
+          "name": "Sharpness",
+          "href": "https://www.dungeons.tools/2/effects/sharpness",
+          "catalog_slug": "gear-effect-melee-damage"
+        },
+        {
+          "name": "Strength",
+          "href": "https://www.dungeons.tools/2/effects/strength",
+          "catalog_slug": "gear-effect-melee-critical-damage"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        },
+        {
+          "name": "Vanguard",
+          "href": "https://www.dungeons.tools/2/effects/vanguard",
+          "catalog_slug": "gear-effect-damage-to-full-health-enemies"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/weapons/halberd",
+      "basis": "Standard melee weapon enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/09ddfa66af944d8fbd3f5dc142fc7fc71b71b9c3a1936c46d3ee54f32dde18a7.png"
+  }
+}

@@ -52,6 +52,7 @@ import { slotRules, incompatibleModifiers } from "./build.compatibility";
 import {
   BUILD_SLOTS,
   EFFECT_COUNT,
+  enchantmentTierAt,
   type Build,
   type BuildSlot,
   type BuildTarget,
@@ -554,7 +555,7 @@ function BuildWorkspace({
       ? `Choose up to 3 ${effectiveTarget.slot.startsWith("artifact") ? "Artifacts" : "Talismans"}`
       : effectiveTarget.kind === "item"
         ? `Choose ${slotRules[effectiveTarget.slot].label}`
-        : `Choose ${effectiveTarget.kind === "effect" ? `up to ${EFFECT_COUNT} Effects` : "Enchantment"} for ${catalogMap.get(equipped!.itemSlug)?.variation ?? "unavailable gear"}`;
+        : `Choose ${effectiveTarget.kind === "effect" ? `up to ${EFFECT_COUNT} Effects` : effectiveTarget.index === 1 ? "Gilded Enchantment" : "Enchantment"} for ${catalogMap.get(equipped!.itemSlug)?.variation ?? "unavailable gear"}`;
   const clear = (next: BuildTarget) => {
     changeVariant((selected) => compose(selected, next, null, catalogMap));
     setAnnouncement("Slot cleared.");
@@ -631,7 +632,7 @@ function BuildWorkspace({
                   ? gear?.itemTier
                   : position.kind === "effect"
                     ? gear?.effectTiers?.[position.index]
-                    : gear?.enchantmentTier,
+                    : enchantmentTierAt(gear, position.index),
               ],
             ]
           : [];

@@ -8,6 +8,7 @@ import {
   supportsEffects,
   supportsItemPower,
   isGearSlot,
+  enchantmentTierAt,
   type Build,
   type BuildTarget,
   type BuildSlot,
@@ -93,7 +94,14 @@ export function compose(
     const old = next.slots[target.slot];
     const oldFixed = old ? uniqueEffect(catalog.get(old.itemSlug)) : undefined;
     const fixed = item ? uniqueEffect(item) : undefined;
-    const effects = old?.effects ?? Array(EFFECT_COUNT).fill(null);
+    const effects = Array.from(
+      { length: EFFECT_COUNT },
+      (_, index) => old?.effects[index] ?? null,
+    );
+    const enchantments = Array.from(
+      { length: ENCHANTMENT_COUNT },
+      (_, index) => old?.enchantments[index] ?? null,
+    );
     const keptIndices = effects.flatMap((slug, index) =>
       slug && slug !== oldFixed?.slug && slug !== fixed?.slug ? [index] : [],
     );
@@ -114,9 +122,7 @@ export function compose(
             ? { power: old.power }
             : {}),
           ...(itemTier ? { itemTier } : {}),
-          enchantments: isGearSlot(target.slot)
-            ? (old?.enchantments ?? Array(ENCHANTMENT_COUNT).fill(null))
-            : [],
+          enchantments: isGearSlot(target.slot) ? enchantments : [],
           effects: supportsEffects(target.slot)
             ? fixed
               ? [
@@ -134,6 +140,14 @@ export function compose(
           ...(old?.enchantmentTier !== undefined && isGearSlot(target.slot)
             ? { enchantmentTier: old.enchantmentTier }
             : {}),
+          ...(old?.enchantmentTiers && isGearSlot(target.slot)
+            ? {
+                enchantmentTiers: Array.from(
+                  { length: ENCHANTMENT_COUNT },
+                  (_, index) => old.enchantmentTiers![index] ?? null,
+                ),
+              }
+            : {}),
           ...(old?.effectTiers && supportsEffects(target.slot)
             ? {
                 effectTiers: fixed
@@ -145,10 +159,13 @@ export function compose(
                       ...Array(EFFECT_COUNT).fill(null),
                     ].slice(0, EFFECT_COUNT)
                   : oldFixed
-                    ? old.effectTiers.map((value, index) =>
-                        index === 0 ? null : value,
+                    ? Array.from({ length: EFFECT_COUNT }, (_, index) =>
+                        index === 0 ? null : (old.effectTiers![index] ?? null),
                       )
-                    : old.effectTiers,
+                    : Array.from(
+                        { length: EFFECT_COUNT },
+                        (_, index) => old.effectTiers![index] ?? null,
+                      ),
               }
             : {}),
         }
@@ -167,7 +184,8 @@ export function compose(
           )
         )
           return slug;
-        equipped.enchantmentTier = null;
+        if (index === 0) equipped.enchantmentTier = null;
+        if (equipped.enchantmentTiers) equipped.enchantmentTiers[index] = null;
         return null;
       });
       equipped.effects = equipped.effects.map((slug, index) => {
@@ -199,6 +217,9 @@ export function compose(
       throw new Error("Choose equipment and a valid modifier position first.");
     const modifiers =
       target.kind === "effect" ? gear.effects : gear.enchantments;
+    const expectedLen =
+      target.kind === "effect" ? EFFECT_COUNT : ENCHANTMENT_COUNT;
+    while (modifiers.length < expectedLen) modifiers.push(null);
     const fixed = uniqueEffect(catalog.get(gear.itemSlug));
     if (
       target.kind === "effect" &&
@@ -219,12 +240,27 @@ export function compose(
       : null;
     if (target.kind === "effect" && (chosenTier || gear.effectTiers)) {
       gear.effectTiers ??= Array(EFFECT_COUNT).fill(null);
-      gear.effectTiers![target.index] = chosenTier ?? null;
+      while (gear.effectTiers.length < EFFECT_COUNT)
+        gear.effectTiers.push(null);
+      gear.effectTiers[target.index] = chosenTier ?? null;
     } else if (
       target.kind === "enchantment" &&
-      (chosenTier || gear.enchantmentTier !== undefined)
+      (chosenTier ||
+        gear.enchantmentTier !== undefined ||
+        gear.enchantmentTiers !== undefined)
     ) {
-      gear.enchantmentTier = chosenTier ?? null;
+      if (target.index === 0) {
+        gear.enchantmentTier = chosenTier ?? null;
+      }
+      if (target.index > 0 || gear.enchantmentTiers) {
+        gear.enchantmentTiers ??= Array.from(
+          { length: ENCHANTMENT_COUNT },
+          (_, index) => enchantmentTierAt(gear, index) ?? null,
+        );
+        while (gear.enchantmentTiers.length < ENCHANTMENT_COUNT)
+          gear.enchantmentTiers.push(null);
+        gear.enchantmentTiers[target.index] = chosenTier ?? null;
+      }
     }
   }
   next.updatedAt = new Date().toISOString();

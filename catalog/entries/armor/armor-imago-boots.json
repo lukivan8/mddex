@@ -1,0 +1,133 @@
+{
+  "slug": "armor-imago-boots",
+  "category": "armor",
+  "type": "feet",
+  "variation": "Imago Boots",
+  "image": "images/a64884165602cadae97f3338acc26eeb28a1410aabc190515993ed6aa5edd94b.png",
+  "source_url": "https://www.dungeons.tools/2/armor/imago-boots",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/imago-boots",
+  "description": "Burrow Bruiser Boots",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "imago-boots",
+    "name": "Imago Boots",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Burrow Bruiser Boots",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": "feet",
+    "set": "Imago",
+    "baseSet": "Burrow Bruiser",
+    "family": null,
+    "effects": [
+      {
+        "name": "Constitution",
+        "text": "Increases the player's maximum health by 30%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/constitution",
+        "catalog_slug": "gear-effect-maximum-health",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        }
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Burrow Bruiser Boots",
+      "href": "https://www.dungeons.tools/2/armor/burrow-bruiser-boots",
+      "catalog_slug": "armor-burrow-bruiser-boots"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/imago-boots",
+      "effects": [
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Potion Maker",
+          "href": "https://www.dungeons.tools/2/effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction"
+        },
+        {
+          "name": "Prickly",
+          "href": "https://www.dungeons.tools/2/effects/prickly",
+          "catalog_slug": "gear-effect-damage-reflection"
+        },
+        {
+          "name": "Projectile Protection",
+          "href": "https://www.dungeons.tools/2/effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Protection",
+          "href": "https://www.dungeons.tools/2/effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction"
+        },
+        {
+          "name": "Recovery",
+          "href": "https://www.dungeons.tools/2/effects/recovery",
+          "catalog_slug": "gear-effect-healing-received"
+        },
+        {
+          "name": "Regeneration",
+          "href": "https://www.dungeons.tools/2/effects/regeneration",
+          "catalog_slug": "gear-effect-out-of-combat-regeneration"
+        },
+        {
+          "name": "Resilience",
+          "href": "https://www.dungeons.tools/2/effects/resilience",
+          "catalog_slug": "gear-effect-negative-status-recovery"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/imago-boots",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/a64884165602cadae97f3338acc26eeb28a1410aabc190515993ed6aa5edd94b.png",
+    "effects.0.icon": "images/0c52dabf6a8a054d287c7fd4aab908616a4410ddae3957b67383826e0639cdb8.png"
+  }
+}

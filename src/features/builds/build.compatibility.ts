@@ -77,6 +77,8 @@ export function isCompatible(
     )
       return false;
     if (target.kind === "enchantment") {
+      // Weekly Trial Gilded gear (index 1) can carry any of the 32 enchantments.
+      if (target.index === 1) return true;
       const slots = item.game_data?.slots;
       if (
         Array.isArray(slots) &&

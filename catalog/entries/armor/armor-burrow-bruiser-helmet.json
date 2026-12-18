@@ -1,0 +1,123 @@
+{
+  "slug": "armor-burrow-bruiser-helmet",
+  "category": "armor",
+  "type": "head",
+  "variation": "Burrow Bruiser Helmet",
+  "image": "images/d0e05a3e77d39bb73aaf65bdf715d7095e7e64270852794aef29969d3142dd13.png",
+  "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
+  "description": "Effect",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "burrow-bruiser-helmet",
+    "name": "Burrow Bruiser Helmet",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Effect",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Tank",
+    "weight": "heavy",
+    "element": null,
+    "slot": "head",
+    "set": "Burrow Bruiser",
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Imago Visor",
+      "href": "https://www.dungeons.tools/2/armor/imago-visor",
+      "catalog_slug": "armor-imago-visor"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "rollable_effects": {
+      "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
+      "effects": [
+        {
+          "name": "Luck",
+          "href": "https://www.dungeons.tools/2/effects/luck",
+          "catalog_slug": "gear_effect-luck"
+        },
+        {
+          "name": "Potion Maker",
+          "href": "https://www.dungeons.tools/2/effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction"
+        },
+        {
+          "name": "Prickly",
+          "href": "https://www.dungeons.tools/2/effects/prickly",
+          "catalog_slug": "gear-effect-damage-reflection"
+        },
+        {
+          "name": "Projectile Protection",
+          "href": "https://www.dungeons.tools/2/effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction"
+        },
+        {
+          "name": "Prospector",
+          "href": "https://www.dungeons.tools/2/effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance"
+        },
+        {
+          "name": "Protection",
+          "href": "https://www.dungeons.tools/2/effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction"
+        },
+        {
+          "name": "Recovery",
+          "href": "https://www.dungeons.tools/2/effects/recovery",
+          "catalog_slug": "gear-effect-healing-received"
+        },
+        {
+          "name": "Regeneration",
+          "href": "https://www.dungeons.tools/2/effects/regeneration",
+          "catalog_slug": "gear-effect-out-of-combat-regeneration"
+        },
+        {
+          "name": "Resilience",
+          "href": "https://www.dungeons.tools/2/effects/resilience",
+          "catalog_slug": "gear-effect-negative-status-recovery"
+        },
+        {
+          "name": "Taunter",
+          "href": "https://www.dungeons.tools/2/effects/taunter",
+          "catalog_slug": "gear-effect-taunter"
+        }
+      ],
+      "completeness": "source-listed per item from dungeons.tools v1.2.2.0"
+    },
+    "enchantment_options": {
+      "source_url": "https://www.dungeons.tools/2/armor/burrow-bruiser-helmet",
+      "basis": "Standard armor enchantment pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    }
+  },
+  "artwork": {
+    "icon": "images/d0e05a3e77d39bb73aaf65bdf715d7095e7e64270852794aef29969d3142dd13.png"
+  }
+}

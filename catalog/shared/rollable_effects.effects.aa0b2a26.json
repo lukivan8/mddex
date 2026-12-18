@@ -88,5 +88,11 @@
     "catalog_slug": "gear-effect-damage-to-full-health-enemies",
     "title": "Vanguard",
     "name": "Vanguard"
+  },
+  {
+    "href": "https://www.dungeons.tools/2/effects/leeching-melee",
+    "catalog_slug": "gear-effect-leeching-melee",
+    "title": "Leeching Melee",
+    "name": "Leeching Melee"
   }
 ]

@@ -1,0 +1,104 @@
+{
+  "slug": "mob-humbler-imago",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Humbler Imago",
+  "image": "images/30de55f24b102128ca5832c87dd5e6a9d3b65a45fcede4354051c8a5c4c086b3.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/humbler-imago",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/enemies/humbler-imago",
+  "description": "Fungal Sporefields",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "humbler-imago",
+    "name": "Humbler Imago",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Fungal Sporefields",
+    "health": 3900,
+    "speed": null,
+    "poise": null,
+    "souls": 200,
+    "areas": [
+      {
+        "name": "Fungal Sporefields",
+        "href": "https://www.dungeons.tools/2/locations/fungal-sporefields",
+        "catalog_slug": "location-fungal-sporefields"
+      }
+    ],
+    "drops": [],
+    "attacks": [
+      {
+        "attack": "Limb impact front ripple",
+        "damage": 16,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Magma ripple",
+        "damage": 16,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Flick left",
+        "damage": 17,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Spear",
+        "damage": 2,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Flick right",
+        "damage": 17,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Flick middle",
+        "damage": 17,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Turrets",
+        "damage": 10,
+        "splash": 5,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Turrets (bolts)",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Toxic sky middle",
+        "damage": 5,
+        "splash": null,
+        "element": "poison",
+        "cooldown": null
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/30de55f24b102128ca5832c87dd5e6a9d3b65a45fcede4354051c8a5c4c086b3.png"
+  }
+}

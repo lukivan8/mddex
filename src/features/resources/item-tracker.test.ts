@@ -41,9 +41,16 @@ it("pairs base gear with uniques without tracking the base's unique rarity twice
     "rare",
     "special",
     "soul_special",
+    "refined",
+    "gilded",
   ]);
-  expect(trackerMarks(unique)).toEqual(["unique", "soul_unique"]);
-  expect(familyKeys(families[0])).toHaveLength(6);
+  expect(trackerMarks(unique)).toEqual([
+    "unique",
+    "soul_unique",
+    "refined",
+    "gilded",
+  ]);
+  expect(familyKeys(families[0])).toHaveLength(10);
 });
 it("keeps unpaired uniques and excludes unavailable items and reference definitions", () => {
   const hidden = {
@@ -63,7 +70,7 @@ it("tracks artifact rarities and talisman collection separately from soul varian
       category: "artifact",
       game_data: { rarities: ["rare", "special"] },
     }),
-  ).toEqual(["rare", "special"]);
+  ).toEqual(["rare", "special", "refined"]);
   expect(trackerMarks({ ...base, category: "talisman" })).toEqual([
     "collected",
   ]);
@@ -154,7 +161,14 @@ it("soul variants satisfy Special or Unique and migrate older soul saves", () =>
 
 it("cycles cards through cumulative rarities then clears only that item", () => {
   let saved = new Set([markKey(unique, "unique")]);
-  for (const mark of ["common", "rare", "special", "soul_special"] as const) {
+  for (const mark of [
+    "common",
+    "rare",
+    "special",
+    "soul_special",
+    "refined",
+    "gilded",
+  ] as const) {
     saved = cycleTrackerItem(saved, base);
     expect(saved.has(markKey(base, mark))).toBe(true);
     expect(saved.has(markKey(unique, "unique"))).toBe(true);
@@ -163,8 +177,10 @@ it("cycles cards through cumulative rarities then clears only that item", () => 
   expect(
     trackerMarks(base).every((mark) => !saved.has(markKey(base, mark))),
   ).toBe(true);
-  saved = cycleTrackerItem(saved, unique);
-  expect(saved.has(markKey(unique, "soul_unique"))).toBe(true);
+  for (const mark of ["soul_unique", "refined", "gilded"] as const) {
+    saved = cycleTrackerItem(saved, unique);
+    expect(saved.has(markKey(unique, mark))).toBe(true);
+  }
   saved = cycleTrackerItem(saved, unique);
   expect(saved.size).toBe(0);
 });

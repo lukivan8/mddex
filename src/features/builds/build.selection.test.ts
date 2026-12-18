@@ -72,18 +72,27 @@ describe("group selection", () => {
         item("weapon", "melee_weapon"),
       );
       const original = structuredClone(build);
-      for (const slug of ["one", "two", "three"])
+      const slugs =
+        target.kind === "effect"
+          ? ["one", "two", "three", "four"]
+          : ["one", "two", "three"];
+      for (const slug of slugs)
         build = composeSelection(build, target, item(slug, category));
       if (target.kind === "effect")
-        expect(build.slots.melee?.effects).toEqual(["three", "one", "two"]);
+        expect(build.slots.melee?.effects).toEqual([
+          "four",
+          "one",
+          "two",
+          "three",
+        ]);
       else expect(build.slots[target.slot]?.itemSlug).toBe("one");
       expect(() =>
-        composeSelection(build, target, item("four", category)),
-      ).toThrow("All 3 slots");
+        composeSelection(build, target, item("five", category)),
+      ).toThrow(`All ${slugs.length} slots`);
       build = composeSelection(build, target, item("two", category));
-      build = composeSelection(build, target, item("four", category));
+      build = composeSelection(build, target, item("five", category));
       expect(JSON.stringify(build.slots)).not.toContain('"two"');
-      expect(JSON.stringify(build.slots)).toContain('"four"');
+      expect(JSON.stringify(build.slots)).toContain('"five"');
       build = composeSelection(build, target, null);
       expect(build.slots).toEqual(original.slots);
     },
@@ -145,6 +154,14 @@ describe("published enchantment compatibility", () => {
         enchantment,
       ),
     ).toThrow("does not fit");
-    expect(build.slots.head?.enchantments).toEqual([null]);
+    expect(build.slots.head?.enchantments).toEqual([null, null]);
+    // Gilded enchantment slot (index 1) accepts any enchantment regardless of normal slot pool.
+    expect(
+      composeSelection(
+        build,
+        { kind: "enchantment", slot: "head", index: 1 },
+        enchantment,
+      ).slots.head?.enchantments[1],
+    ).toBe("shared");
   });
 });

@@ -10,7 +10,12 @@ import { normalizeDetailItem } from "../catalog-details/catalog-detail.loader";
 import { itemPath } from "../catalog-details/catalog-detail.model";
 import { getBuildCollections } from "../builds/build.db";
 import { setWorkspace } from "../builds/build.service";
-import { type Build, type BuildSlot, isGearSlot } from "../builds/build.types";
+import {
+  type Build,
+  type BuildSlot,
+  enchantmentTierAt,
+  isGearSlot,
+} from "../builds/build.types";
 import { slotRules } from "../builds/build.compatibility";
 import { selectedTier } from "../builds/build.tiers";
 import {
@@ -111,26 +116,29 @@ export function CommunityEquipment({
               const gear = resolved.slots[slot];
               const item = gear ? catalog.get(gear.itemSlug) : undefined;
               const fixed = uniqueEffect(item);
-              const enchantment =
-                gear && isGearSlot(slot) && gear.enchantments[0]
-                  ? catalog.get(gear.enchantments[0])
-                  : undefined;
+              const enchantments =
+                gear && isGearSlot(slot)
+                  ? gear.enchantments.flatMap((slug, index) => {
+                      const enchantment = slug ? catalog.get(slug) : undefined;
+                      return enchantment
+                        ? [
+                            {
+                              item: enchantment,
+                              tier: selectedTier(
+                                enchantment,
+                                enchantmentTierAt(gear, index),
+                                item?.category,
+                              )?.tier,
+                              kind: "enchantment",
+                              unique: false,
+                            },
+                          ]
+                        : [];
+                    })
+                  : [];
               const modifiers = gear
                 ? [
-                    ...(enchantment
-                      ? [
-                          {
-                            item: enchantment,
-                            tier: selectedTier(
-                              enchantment,
-                              gear.enchantmentTier,
-                              item?.category,
-                            )?.tier,
-                            kind: "enchantment",
-                            unique: false,
-                          },
-                        ]
-                      : []),
+                    ...enchantments,
                     ...gear.effects.flatMap((slug, index) => {
                       const modifier = slug ? catalog.get(slug) : undefined;
                       const unique = index === 0 && !!fixed;

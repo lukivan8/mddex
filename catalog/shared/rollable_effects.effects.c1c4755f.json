@@ -52,5 +52,11 @@
     "catalog_slug": "gear_effect-bounty-hunter",
     "title": "Bounty Hunter",
     "name": "Bounty Hunter"
+  },
+  {
+    "href": "https://www.dungeons.tools/2/effects/leeching-ranged",
+    "catalog_slug": "gear-effect-leeching-ranged",
+    "title": "Leeching Ranged",
+    "name": "Leeching Ranged"
   }
 ]

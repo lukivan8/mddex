@@ -45,8 +45,7 @@
       {
         "tier": "unique",
         "talisman": false,
-        "text": "Increases all healing received by 40%.",
-        "source_tier": "III"
+        "text": "Increases all healing received by 40%."
       }
     ],
     "carriers": [

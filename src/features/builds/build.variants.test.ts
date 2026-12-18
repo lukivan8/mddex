@@ -15,8 +15,8 @@ function seeded() {
   build.slots.melee = {
     itemSlug: "hammer",
     power: 100,
-    enchantments: ["fire"],
-    effects: ["attack", null, null],
+    enchantments: ["fire", null],
+    effects: ["attack", null, null, null],
     effectTiers: ["III"],
     enchantmentTier: "II",
   };

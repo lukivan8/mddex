@@ -1,0 +1,81 @@
+{
+  "slug": "talisman-humbler-brooch",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Humbler Brooch",
+  "image": "images/972cf5bfc4e98518eaf7f0f7a484ce34fdff92c36ec76dd67f97ef7be519691b.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/humbler-brooch",
+  "evidence_note": "Imported from dungeons.tools v1.2.2.0 (The Humblers Awaken DLC): https://www.dungeons.tools/2/artifacts/humbler-brooch",
+  "description": "Melee hits increase melee damage by 5%, up to a maximum of 80%. The bonus is lost if no melee damage is dealt for 1 seconds.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "humbler-brooch",
+    "name": "Humbler Brooch",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": 1,
+        "xp": 18480,
+        "effects": [
+          {
+            "text": "Melee hits increase melee damage by 5%, up to a maximum of 80%. The bonus is lost if no melee damage is dealt for 1 seconds.",
+            "name": "Successive Hits",
+            "href": "https://www.dungeons.tools/2/effects/successive-hits",
+            "catalog_slug": "gear-effect-successive-hits"
+          }
+        ]
+      },
+      {
+        "level": 2,
+        "xp": 73920,
+        "effects": [
+          {
+            "text": "Melee hits increase melee damage by 7%, up to a maximum of 100%. The bonus is lost if no melee damage is dealt for 3 seconds.",
+            "name": "Successive Hits",
+            "href": "https://www.dungeons.tools/2/effects/successive-hits",
+            "catalog_slug": "gear-effect-successive-hits"
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "xp": null,
+        "effects": [
+          {
+            "text": "Melee hits increase melee damage by 10%, up to a maximum of 120%. The bonus is lost if no melee damage is dealt for 5 seconds.",
+            "name": "Successive Hits",
+            "href": "https://www.dungeons.tools/2/effects/successive-hits",
+            "catalog_slug": "gear-effect-successive-hits"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": []
+  },
+  "artwork": {
+    "icon": "images/972cf5bfc4e98518eaf7f0f7a484ce34fdff92c36ec76dd67f97ef7be519691b.png"
+  }
+}

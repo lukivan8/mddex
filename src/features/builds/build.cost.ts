@@ -1,6 +1,11 @@
 import type { CatalogItem } from "../catalog/catalog.types";
 import { selectedTier } from "./build.tiers";
-import { GEAR_SLOTS, type Build, type ModifierTier } from "./build.types";
+import {
+  GEAR_SLOTS,
+  enchantmentTierAt,
+  type Build,
+  type ModifierTier,
+} from "./build.types";
 
 export const ENCHANTMENT_POINT_LIMIT = 99;
 
@@ -38,13 +43,15 @@ export function buildEnchantmentCost(
             ? COSTS.rare
             : COSTS.common;
 
-    for (const slug of gear.enchantments) {
-      if (!slug) continue;
+    for (const [index, slug] of gear.enchantments.entries()) {
+      // Weekly Trial Gilded enchantments (index 1) drop built-in at no point or shard cost.
+      if (!slug || index === 1) continue;
       const enchantment = catalog.get(slug);
+      const chosenTier = enchantmentTierAt(gear, index);
       const tier =
         (enchantment
-          ? selectedTier(enchantment, gear.enchantmentTier)?.tier
-          : gear.enchantmentTier) ?? "III";
+          ? selectedTier(enchantment, chosenTier)?.tier
+          : chosenTier) ?? "III";
       const level = TIER_LEVEL[tier];
       if (!level) continue;
       points += costs.slice(0, level).reduce((sum, cost) => sum + cost, 0);
