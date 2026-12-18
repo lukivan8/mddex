@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
   <title id="title">MDDEX — Minecraft Dungeons 2 Build Maker and Item Catalog</title>
-  <desc id="desc">Free, local-first build maker, item catalog, and gear tracker for Minecraft Dungeons 2 at mddex.net.</desc>
+  <desc id="desc">Free community build maker, item catalog, and gear tracker for Minecraft Dungeons 2 at mddex.net.</desc>
   <defs>
     <clipPath id="card-clip">
       <rect width="1280" height="420" rx="24"/>
@@ -12,34 +12,46 @@
     <g font-family="DejaVu Sans,Arial,sans-serif">
       <text x="56" y="68" fill="#8ea3a8" font-size="15" letter-spacing="3">MINECRAFT DUNGEONS 2</text>
       <text x="52" y="150" fill="#7de3f4" font-size="68" font-weight="700">mddex<tspan fill="#e8f1f3" font-weight="400">.net</tspan></text>
-      <text x="56" y="207" fill="#e8f1f3" font-size="27">Build maker &amp; item catalog</text>
-      <text x="56" y="245" fill="#e8f1f3" font-size="27">built for the community</text>
-      <text x="56" y="291" fill="#8ea3a8" font-size="17">Pick gear → stack effects → share builds</text>
+      <text x="56" y="207" fill="#e8f1f3" font-size="27">Free build maker &amp; item catalog</text>
+      <text x="56" y="245" fill="#e8f1f3" font-size="27">for the community</text>
+      <text x="56" y="291" fill="#8ea3a8" font-size="17">Plan loadouts · Compare weapons · Share builds</text>
 
       <rect x="56" y="335" width="132" height="36" rx="18" fill="#7de3f4"/>
       <text x="122" y="358" text-anchor="middle" fill="#0b1113" font-size="14" font-weight="700">Build Maker</text>
 
-      <rect x="199" y="335" width="142" height="36" rx="18" fill="#16292f" stroke="#25434c"/>
-      <text x="270" y="358" text-anchor="middle" fill="#d7eef2" font-size="14">591 Entries</text>
+      <rect x="199" y="335" width="166" height="36" rx="18" fill="#16292f" stroke="#25434c"/>
+      <text x="282" y="358" text-anchor="middle" fill="#d7eef2" font-size="14">591 Items &amp; Mobs</text>
 
-      <rect x="352" y="335" width="144" height="36" rx="18" fill="#16292f" stroke="#25434c"/>
-      <text x="424" y="358" text-anchor="middle" fill="#d7eef2" font-size="14">Open Source</text>
+      <rect x="376" y="335" width="144" height="36" rx="18" fill="#16292f" stroke="#25434c"/>
+      <text x="448" y="358" text-anchor="middle" fill="#d7eef2" font-size="14">Free &amp; Open</text>
 
       <rect x="668" y="46" width="556" height="328" rx="18" fill="#111a1d" stroke="#22343a"/>
-      <text x="694" y="82" fill="#8ea3a8" font-size="13" letter-spacing="1.5">LOCAL-FIRST ARCHITECTURE</text>
-      <line x1="694" y1="102" x2="1198" y2="102" stroke="#1e2f35"/>
+      <text x="696" y="82" fill="#8ea3a8" font-size="13" letter-spacing="1.5">LOADOUT PLANNER</text>
+      <rect x="1096" y="62" width="102" height="28" rx="14" fill="#16292f" stroke="#25434c"/>
+      <text x="1147" y="81" text-anchor="middle" fill="#7de3f4" font-size="13" font-weight="700">mddex.net</text>
+      <line x1="696" y1="104" x2="1198" y2="104" stroke="#1e2f35"/>
 
-      <text x="694" y="138" fill="#e8f1f3" font-size="18">Edit catalog JSON or UI locally, submit in one command</text>
+      <text x="696" y="142" fill="#e8f1f3" font-size="21" font-weight="700">Prospector's Crit Build</text>
+      <text x="696" y="168" fill="#8ea3a8" font-size="15">Saved in your browser · Shareable with one link</text>
 
-      <rect x="694" y="160" width="504" height="40" rx="8" fill="#16292f"/>
-      <text x="710" y="186" fill="#7de3f4" font-family="DejaVu Sans Mono,monospace" font-size="16">npm run dev  →  http://localhost:3000</text>
+      <rect x="696" y="192" width="502" height="34" rx="8" fill="#152126"/>
+      <text x="712" y="214" fill="#8ea3a8" font-size="14">Melee</text>
+      <text x="822" y="214" fill="#e8f1f3" font-size="15" font-weight="700">The Prospector's Pick</text>
+      <text x="1182" y="214" text-anchor="end" fill="#7de3f4" font-size="13">Unique</text>
 
-      <g font-family="DejaVu Sans Mono,monospace" font-size="15">
-        <text x="710" y="238" fill="#8ea3a8">catalog<tspan x="852" fill="#e8f1f3">591 entries · 719 images</tspan></text>
-        <text x="710" y="270" fill="#8ea3a8">storage<tspan x="852" fill="#e8f1f3">Browser IndexedDB (no login)</tspan></text>
-        <text x="710" y="302" fill="#8ea3a8">stack<tspan x="852" fill="#e8f1f3">React · TanStack · Workers</tspan></text>
-        <text x="710" y="334" fill="#8ea3a8">agents<tspan x="852" fill="#7de3f4">AGENTS.md → npm run submit</tspan></text>
-      </g>
+      <rect x="696" y="234" width="502" height="34" rx="8" fill="#152126"/>
+      <text x="712" y="256" fill="#8ea3a8" font-size="14">Ranged</text>
+      <text x="822" y="256" fill="#e8f1f3" font-size="15" font-weight="700">Shooting Star</text>
+      <text x="1182" y="256" text-anchor="end" fill="#7de3f4" font-size="13">Unique</text>
+
+      <rect x="696" y="276" width="502" height="34" rx="8" fill="#152126"/>
+      <text x="712" y="298" fill="#8ea3a8" font-size="14">Armor</text>
+      <text x="822" y="298" fill="#e8f1f3" font-size="15" font-weight="700">Monstrosity Armor</text>
+      <text x="1182" y="298" text-anchor="end" fill="#8ea3a8" font-size="13">Set Bonus</text>
+
+      <rect x="696" y="318" width="502" height="34" rx="8" fill="#152126"/>
+      <text x="712" y="340" fill="#8ea3a8" font-size="14">Extras</text>
+      <text x="822" y="340" fill="#d7eef2" font-size="14">3 Artifacts · Enchantments · Gear Effects</text>
     </g>
   </g>
 </svg>
