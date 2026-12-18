@@ -26,6 +26,7 @@
     "db:migrate:remote": "wrangler d1 migrations apply mddex-builds --remote",
     "setup": "npm run db:migrate:local",
     "doctor": "node scripts/doctor.mjs",
+    "screenshot": "node scripts/screenshot.mjs",
     "submit": "node scripts/submit.mjs",
     "review-level": "node tools/review/classify.mjs"
   },

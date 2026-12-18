@@ -13,6 +13,7 @@
       "Bash(npm run catalog:check)",
       "Bash(npm run catalog:build)",
       "Bash(npm run review-level)",
+      "Bash(npm run screenshot:*)",
       "Bash(npm run submit:*)",
       "Bash(npx playwright test:*)",
       "Bash(npx playwright install chromium)",

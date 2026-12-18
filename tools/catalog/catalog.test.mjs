@@ -18,8 +18,17 @@ it("the catalog in this repository is valid and builds a release the app accepts
   const summary = validateRelease({ latest: release.latest, manifest: release.manifest, readFile: (path) => bytes.get(path) });
   expect(summary.entries).toBe(source.catalog.length);
   // The app must be able to read exactly what would be published.
-  const parsed = catalogSchema.safeParse(JSON.parse(bytes.get("catalog-index.json")));
-  expect(parsed.success).toBe(true);
+  const index = JSON.parse(bytes.get("catalog-index.json"));
+  const parsed = catalogSchema.safeParse(index);
+  if (!parsed.success) {
+    const details = parsed.error.issues.slice(0, 20).map((issue) => {
+      const entryIndex = typeof issue.path[0] === "number" ? issue.path[0] : -1;
+      const slug = entryIndex >= 0 ? index[entryIndex]?.slug ?? `#${entryIndex}` : "(root)";
+      const field = issue.path.slice(entryIndex >= 0 ? 1 : 0).join(".") || "(entry)";
+      return `  - ${slug} [${field}]: ${issue.message}`;
+    });
+    expect.fail(`catalog-index.json failed app schema validation:\n${details.join("\n")}`);
+  }
 }, 60_000);
 
 it("building twice gives the same version", () => {

@@ -1,6 +1,6 @@
 ---
 name: mddex-release
-description: Prepare a versioned MDDEX release, validate it, and commit or push only the scope authorized by the user.
+description: Maintainer only: prepare a versioned MDDEX release, validate it, and commit or push only the scope authorized by the user.
 ---
 
 # mddex-release

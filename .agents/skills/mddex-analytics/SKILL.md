@@ -1,6 +1,6 @@
 ---
 name: mddex-analytics
-description: Read MDDEX production analytics or regenerate local reports with the existing reporting scripts and privacy/sampling definitions.
+description: Maintainer only: read MDDEX production analytics or regenerate local reports with the existing reporting scripts and privacy/sampling definitions.
 ---
 
 # mddex-analytics
