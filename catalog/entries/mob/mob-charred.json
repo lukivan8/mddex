@@ -1,0 +1,133 @@
+{
+  "slug": "mob-charred",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Charred",
+  "image": "images/710cd5e793f5cce56edebfd26f7ea8399931081e966016e58147452ea4212921.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/charred",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/charred\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "charred",
+    "name": "Charred",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 42,
+    "speed": 300,
+    "poise": 28,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 12,
+        "splash": null,
+        "element": "fire",
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      },
+      {
+        "type": "Fire",
+        "multiplier": 0.75
+      },
+      {
+        "type": "Frost",
+        "multiplier": 1.25
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 42,
+        "speed": 300,
+        "poise": 28,
+        "souls": 4,
+        "damage": 12,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          },
+          {
+            "type": "Fire",
+            "multiplier": 0.75
+          },
+          {
+            "type": "Frost",
+            "multiplier": 1.25
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Zombie",
+      "href": "https://www.dungeons.tools/2/enemies/zombie",
+      "catalog_slug": "mob-zombie"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/710cd5e793f5cce56edebfd26f7ea8399931081e966016e58147452ea4212921.png",
+    "render": "images/d091378660b93aa97692b6cb425a1fc5a10f780f10d02a13585aa269bb055348.png",
+    "forms.0.render": "images/710cd5e793f5cce56edebfd26f7ea8399931081e966016e58147452ea4212921.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:charred",
+    "source_url": "https://www.dungeons.tools/2/enemies/charred",
+    "content_sha256": "fe1e969071099cc51f836e4d20da4af4f9ce2acd7ce280d8115b96edb9de5ae5",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

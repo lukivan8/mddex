@@ -1,0 +1,547 @@
+{
+  "slug": "mob-soul-corrupted-witch",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Witch",
+  "image": "images/713af5bd093b2b5f055488e997bfbff3b5d26f56858593c65d623f449137355b.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-witch",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-witch\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-witch",
+    "name": "Soul Corrupted Witch",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "Corruption in the Woods",
+        "questId": "CA02_B",
+        "step": 4156,
+        "place": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "regions": [],
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Witch Revived",
+        "questId": "CA02_B_BR",
+        "step": 1859,
+        "place": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "regions": [],
+        "catalog_slug": "location-howling-woods"
+      }
+    ],
+    "minions": [
+      {
+        "name": "Cave Spider",
+        "href": "https://www.dungeons.tools/2/enemies/cave-spider",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-cave-spider"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 1200,
+    "speed": 550,
+    "poise": 700,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 50,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.15
+      },
+      {
+        "type": "Elemental",
+        "multiplier": 0.75
+      }
+    ],
+    "forms": [
+      {
+        "label": "Boss fight",
+        "health": 1200,
+        "speed": 550,
+        "poise": 700,
+        "souls": 50,
+        "damage": 50,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.15
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.75
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Base",
+        "health": 800,
+        "speed": 550,
+        "poise": 800,
+        "souls": 50,
+        "damage": 50,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.15
+          },
+          {
+            "type": "Elemental",
+            "multiplier": 0.75
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Soul Corrupted Witch",
+      "href": "https://www.dungeons.tools/2/enemies/soul-corrupted-witch",
+      "catalog_slug": "mob-soul-corrupted-witch"
+    },
+    "areas": [
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-witch",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Witch. Takes x1.15 Explosion damage. Takes only x0.75 Elemental damage. Appears in 1 area.",
+      "name": "Soul Corrupted Witch",
+      "slug": "soul-corrupted-witch",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.15",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Elemental",
+          "taken": "x0.75",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Outdoors in the quests Corruption in the Woods and The Witch Revived."
+        }
+      ],
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+          "title": "Corruption in the Woods",
+          "subtitle": "Core Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived",
+          "title": "The Witch Revived",
+          "subtitle": "Side Quest"
+        }
+      ],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Ranged",
+            "Poison",
+            "Poisoned"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged and Poison damage, 3 projectiles in a row, applies Poisoned."
+        },
+        {
+          "chips": [
+            "Explosion"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Explosion damage, knocks back."
+        },
+        {
+          "chips": [
+            "Ranged",
+            "Poison",
+            "Poisoned"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged and Poison damage, applies Poisoned."
+        },
+        {
+          "chips": [],
+          "title": "Knockback",
+          "subtitle": "Knocks back targets around it."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/witch",
+          "catalog_slug": "mob-witch",
+          "title": "Witch",
+          "subtitle": "Base form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/cave-spider",
+          "catalog_slug": "mob-cave-spider",
+          "title": "Cave Spider",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/slime",
+          "catalog_slug": "mob-slime",
+          "title": "Slime",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+          "catalog_slug": "melee_weapon-sculk-claws",
+          "title": "Sculker Claws",
+          "subtitle": "First-clear reward of The Witch Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/heavy-crossbow",
+          "catalog_slug": "ranged_weapon-heavy-crossbow",
+          "title": "Heavy Crossbow",
+          "subtitle": "First-clear reward of Corruption in the Woods"
+        }
+      ],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Freezing, Slasher, Life Leech, Bubble Shield, Orb Caster, Swiftness, Persistence and Sniper.",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+          "catalog_slug": "status-poisoned",
+          "title": "Poisoned",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Explosion x1.15",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+          "title": "Corruption in the Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived",
+          "title": "The Witch Revived"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Elemental x0.75",
+      "appliesText": "Poisoned",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.15",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.75",
+          "subtitle": "Elemental damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods",
+          "subtitle": "Outdoors in the quests Corruption in the Woods and The Witch Revived."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+          "catalog_slug": "melee_weapon-sculk-claws",
+          "title": "Sculker Claws",
+          "subtitle": "First-clear reward of The Witch Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/heavy-crossbow",
+          "catalog_slug": "ranged_weapon-heavy-crossbow",
+          "title": "Heavy Crossbow",
+          "subtitle": "First-clear reward of Corruption in the Woods"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.mob"
+    },
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Freezing, Slasher, Life Leech, Bubble Shield, Orb Caster, Swiftness, Persistence and Sniper.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Freezing",
+        "Slasher",
+        "Sniper",
+        "Swiftness",
+        "Persistence",
+        "Orb Caster",
+        "Life Leech",
+        "Bubble Shield"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "map_context": [
+      {
+        "id": "soul-corrupted-witch",
+        "ordinal": 0,
+        "name": "Soul Corrupted Witch",
+        "category": "boss",
+        "description": "Arena in Howling Woods, fought in Corruption in the Woods.",
+        "x": 3572.2,
+        "y": 4601.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+        "catalog_slug": "mob-soul-corrupted-witch",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ]
+  },
+  "artwork": {
+    "minions.0.icon": "images/85e97a4e893f4154aa56fafd4da993117b1e2b2000dec3b2bebee19f76bd9fce.png",
+    "icon": "images/713af5bd093b2b5f055488e997bfbff3b5d26f56858593c65d623f449137355b.png",
+    "render": "images/7fbbabac9f216b5a09479cd580ac8dc1da5a84faccb2d3328f3438edf7a138d5.png",
+    "forms.0.render": "images/713af5bd093b2b5f055488e997bfbff3b5d26f56858593c65d623f449137355b.png",
+    "forms.1.render": "images/713af5bd093b2b5f055488e997bfbff3b5d26f56858593c65d623f449137355b.png",
+    "areas.0.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.1.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-witch",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-witch",
+    "content_sha256": "ca2fa5da4d41539a189772da045a0509e80469af051920dc27084fa6e8482e84",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-witch",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+        "content_sha256": "8fc9ccaa50439d5db0eefa54d5ddf8ee51646d69c62632cf26fc4f6b1540730b",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "14bcbf72823bcf5402f1067c4a3940b7d87eb6682e09e340c2efa511b0e8b1e8",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

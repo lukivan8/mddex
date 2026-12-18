@@ -1,0 +1,320 @@
+{
+  "slug": "enchantment-poison-fog",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Poison Fog",
+  "image": "images/b54fcdc64323474e9a3219c732a96a73d3313df563801686ea0ffc01b798ba11.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/poison-fog",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nPre-release preview evidence; not verified against the final release build.\nSpreadsheet SHA-256 24187ecc1cb58198b4197594e70faf2d812b918e53857b5312ed6e961a7c4739; Sheet1!A19:D19. Compared with individual wiki tables; cited upstream footage: https://www.youtube.com/watch?v=YAZPH5VPilE. Source independence not assumed.\nAutomated 2026-09-28T06:09:04.100Z; evidence: identity,description,applicable_categories,tier_effects=https://minecraft.wiki/w/Dungeons_II:Poison_Fog\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/poison-fog\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+  "description": "Wave deals 10% of weapon damage and poisons mobs for a time.",
+  "applicable_categories": [
+    "melee_weapon"
+  ],
+  "tier_effects": {
+    "1": "Wave deals 10% of weapon damage and poisons mobs for a time.",
+    "2": "Wave deals 20% of weapon damage and poisons mobs for a time.",
+    "3": "Wave deals 30% of weapon damage and poisons mobs for a time."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "poison-fog",
+    "name": "Poison Fog",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Jump attacks and final hits create a wave of poison that damages enemies and poisons them for a time.",
+    "summary": "Wave deals 10% of weapon damage and poisons mobs for a time.",
+    "category": "offensive",
+    "slots": [
+      "MeleeWeapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Wave deals 10% of weapon damage and poisons mobs for a time.",
+        "cooldown": 0.75
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Wave deals 20% of weapon damage and poisons mobs for a time.",
+        "cooldown": 0.75
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Wave deals 30% of weapon damage and poisons mobs for a time.",
+        "cooldown": 0.75
+      }
+    ],
+    "book": {
+      "name": "Poison Fog",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": {
+        "$shared": "book.sources.enchantment"
+      }
+    },
+    "wikily": {
+      "source_key": "enchantments:poison-fog",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        }
+      ],
+      "kind": "Attack enchantment",
+      "lead": "Poison Fog is an attack enchantment that goes on melee items.",
+      "name": "Poison Fog",
+      "slug": "poison-fog",
+      "links": {
+        "$shared": "wikily.links.enchantment"
+      },
+      "where": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons.",
+      "goesOn": "Melee",
+      "levels": [
+        {
+          "title": "Poison Fog I",
+          "subtitle": "Wave deals 10% of weapon damage and poisons mobs for a time."
+        },
+        {
+          "title": "Poison Fog II",
+          "subtitle": "Wave deals 20% of weapon damage and poisons mobs for a time."
+        },
+        {
+          "title": "Poison Fog III",
+          "subtitle": "Wave deals 30% of weapon damage and poisons mobs for a time."
+        }
+      ],
+      "bookNote": "The Poison Fog enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [],
+      "category": "Attack",
+      "listLine": "Jump attacks and final hits create a wave of poison that damages enemies and poisons them for a time.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Melee",
+      "peersLabel": "More attack enchantments",
+      "description": "Jump attacks and final hits create a wave of poison that damages enemies and poisons them for a time."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+      "source_text": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons.",
+      "sources": {
+        "$shared": "book.sources.enchantment"
+      },
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.c949d66f"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/b54fcdc64323474e9a3219c732a96a73d3313df563801686ea0ffc01b798ba11.png",
+    "book.icon": "images/b54fcdc64323474e9a3219c732a96a73d3313df563801686ea0ffc01b798ba11.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:poison-fog",
+    "source_url": "https://www.dungeons.tools/2/enchantments/poison-fog",
+    "content_sha256": "ab41001d6b26fe606236a625d961c19a93a10128024b3dc1727e4569ab4d9c3a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [
+      "Jump attacks and Final hits create a wave of poison that damages enemies and poisons them for a time"
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Poison_Fog"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:poison-fog",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+        "content_sha256": "294c859550222649194fc732457f2865c85295179cd6787a75fff80ebb935f96",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "3743080111a41797520f56ba7d7bfdbb3b6917f30d45be6d6d7238f1045612c8",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Honeycomb Fields",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Howling Woods",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+              "catalog_slug": "location-howling-woods",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "The Deep Dark",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Frozen Highlands",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+              "catalog_slug": "location-frozen-highlands",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Rainy Plains",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+              "catalog_slug": "location-rainy-plains",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Singer's Meadow",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+              "catalog_slug": "location-singers-meadow",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Humbler Huskland",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+              "catalog_slug": "location-humbler-huskland",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Ravines",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+              "catalog_slug": "location-ravines",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Lullaby Hills",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+              "catalog_slug": "location-lullaby-hills",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            },
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+              "condition": "The Poison Fog book drops in the loot of Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "books",
+              "name": "Enchantment book pool",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

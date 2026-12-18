@@ -1,0 +1,350 @@
+{
+  "slug": "mob-soul-corrupted-skeleton",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Skeleton",
+  "image": "images/1a842eff088e5b53d922bfac0c585885e78e97af3bc592b4554f5b03088b4ecd.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-skeleton",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-skeleton\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-skeleton",
+    "name": "Soul Corrupted Skeleton",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 200,
+    "speed": 400,
+    "poise": 200,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Ranged attack",
+        "damage": 10,
+        "splash": null,
+        "element": null,
+        "cooldown": 1.25
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 200,
+        "speed": 400,
+        "poise": 200,
+        "souls": 50,
+        "damage": 10,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Variant I",
+        "health": 233,
+        "speed": 400,
+        "poise": 250,
+        "souls": 50,
+        "damage": 10,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Variant II",
+        "health": 266,
+        "speed": 400,
+        "poise": 266,
+        "souls": 50,
+        "damage": 10,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Skeleton",
+      "href": "https://www.dungeons.tools/2/enemies/skeleton",
+      "catalog_slug": "mob-skeleton"
+    },
+    "areas": [
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-skeleton",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Skeleton. Takes x1.5 Explosion damage. Appears in 2 areas.",
+      "name": "Soul Corrupted Skeleton",
+      "slug": "soul-corrupted-skeleton",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/skeleton",
+          "catalog_slug": "mob-skeleton",
+          "title": "Skeleton",
+          "subtitle": "Base form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Slasher.",
+      "statuses": [],
+      "weakText": "Explosion x1.5",
+      "placeLinks": [],
+      "regionText": "Overworld",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Slasher.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Slasher"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/1a842eff088e5b53d922bfac0c585885e78e97af3bc592b4554f5b03088b4ecd.png",
+    "render": "images/8f6e6933efb1e3380f23ed93d52127352b47fcfe36bcddc56321d7a1fc758cbe.png",
+    "forms.0.render": "images/1a842eff088e5b53d922bfac0c585885e78e97af3bc592b4554f5b03088b4ecd.png",
+    "forms.1.render": "images/6ae6b4b7f0807cb712353df3d8d0848c28c2ed08c05a4a4a612b50091cdb2dba.png",
+    "forms.2.render": "images/5e56984617070187ac55dd91c85afdec04c525960ea400a9342c91f4535493a2.png",
+    "areas.0.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-skeleton",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-skeleton",
+    "content_sha256": "569ebc062acf402cef8acaf79fd1d705b998f5a93f7342a1d8c045afc4847337",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-skeleton",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton",
+        "content_sha256": "674301b76712d91ca98f75e31a52e70d9e83920798263cbe483e38442f357541",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

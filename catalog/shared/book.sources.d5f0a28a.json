@@ -1,0 +1,34 @@
+[
+  {
+    "type": "dungeon",
+    "name": "Frozen Highlands Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+    "entrance_area": "Frozen Highlands",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Howling Woods Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+    "entrance_area": "Howling Woods",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Honeycomb Fields Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+    "entrance_area": "Honeycomb Fields",
+    "destination": "Dungeon"
+  },
+  {
+    "type": "dungeon",
+    "name": "Rainy Plains Dungeons",
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+    "entrance_area": "Rainy Plains",
+    "destination": "Dungeon"
+  }
+]

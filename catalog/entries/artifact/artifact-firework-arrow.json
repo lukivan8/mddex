@@ -1,0 +1,882 @@
+{
+  "slug": "artifact-firework-arrow",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Firework Arrow",
+  "image": "images/cec6c11f862aa0deddc07e53e337236b87537be8209c201acc4d47f5cc9fc309.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/firework-arrow",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/firework-arrow\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "The explosive power of the TNT combined with the high velocity movement of an arrow, what could possibly go wrong?",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "firework-arrow",
+    "name": "Firework Arrow",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "The explosive power of the TNT combined with the high velocity movement of an arrow, what could possibly go wrong?",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Ranger",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 5,
+      "soul_cost": 20,
+      "category": null,
+      "input": "OneShot"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": null,
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": null,
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+        "condition": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast."
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+          "catalog_slug": "artifact-firework-arrow",
+          "title": "Firework Arrow",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 7",
+            "subtitle": "Redstone Mine Launcher, Flaming Quiver, Cinder Scepter, Pouch of Ember, Firework Arrow, Blaze Bangle and Creeper Candle"
+          },
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Monstrosity Stompers, Monstrosity Armor, Monstrosity Greaves and Monstrosity Horns"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:firework-arrow",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+      "toc": [
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Firework Arrow is an artifact. Its cooldown is 5 s. Using it costs 20 souls.",
+      "name": "Firework Arrow",
+      "slug": "firework-arrow",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "title": "The Redstone Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+          "catalog_slug": "location-squid-coast",
+          "title": "Squid Coast"
+        }
+      ],
+      "where": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast.",
+      "summons": [],
+      "costText": "20 souls",
+      "foodNote": "",
+      "listLine": "5 s cooldown, 20 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Aim, Marksman, Sharpshooter, Cryomancer, Sniper, Spiritual, Ranger and Quiver. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [],
+      "areasText": "Honeycomb Fields, Humbler Huskland, Brave Haven",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.8526fd8d"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "",
+      "bannerChips": [],
+      "description": "The explosive power of the TNT combined with the high velocity movement of an arrow, what could possibly go wrong?",
+      "rarityCount": "3 rarities",
+      "cooldownText": "5 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+      "effects": {
+        "$shared": "rollable_effects.effects.cfe8f250"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Aim, Marksman, Sharpshooter, Cryomancer, Sniper, Spiritual, Ranger and Quiver. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+      "source_text": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow"
+        },
+        {
+          "type": "quest",
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+          "condition": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast."
+        },
+        {
+          "type": "area",
+          "name": "Squid Coast",
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+          "catalog_slug": "location-squid-coast",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+          "condition": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast."
+        },
+        {
+          "type": "quest",
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+            "catalog_slug": "artifact-firework-arrow",
+            "title": "Firework Arrow",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 7",
+              "subtitle": "Redstone Mine Launcher, Flaming Quiver, Cinder Scepter, Pouch of Ember, Firework Arrow, Blaze Bangle and Creeper Candle"
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Monstrosity Stompers, Monstrosity Armor, Monstrosity Greaves and Monstrosity Horns"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+          "condition": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast.",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.26a94e3c"
+    },
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": [
+      {
+        "id": "town-merchant-brave-haven",
+        "ordinal": 0,
+        "name": "Town Merchant (Brave Haven)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after The Lost Merchant.",
+        "x": 498.7,
+        "y": 3824.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-frozen-fortress",
+        "ordinal": 0,
+        "name": "Town Merchant (Frozen Fortress)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after Hiking Frozen Highlands.",
+        "x": 6909.4,
+        "y": 4121.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-little-howl-hamlet",
+        "ordinal": 0,
+        "name": "Town Merchant (Little Howl Hamlet)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here from the objective \"Return to the Overworld\" of The Silence in Little Howl on.",
+        "x": 3912.7,
+        "y": 3815.8999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-puddle-pond",
+        "ordinal": 0,
+        "name": "Town Merchant (Puddle Pond)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after Wading Rainy Plains.",
+        "x": 4448.8,
+        "y": 2573.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "town-merchant-woodcutter-s-outpost",
+        "ordinal": 0,
+        "name": "Town Merchant (Woodcutter's Outpost)",
+        "category": "town-merchant",
+        "description": "Purchase items of different rarity levels. Here after The Missing Note Blocks.",
+        "x": 5135.4,
+        "y": 3893.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        },
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "id": "the-redstone-monstrosity-revived",
+        "ordinal": 0,
+        "name": "The Redstone Monstrosity Revived",
+        "category": "side-quest",
+        "description": "Side Quest, given by the Boss Totem in Lullaby Hills.",
+        "x": 5235.2,
+        "y": 2588.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 0,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Squid Coast.",
+        "x": 683.5,
+        "y": 1830.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+        "catalog_slug": "location-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/camp",
+        "map": "camp",
+        "coordinate_frame": {
+          "width": 4096,
+          "height": 4096
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-firework-arrow",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-firework-arrow",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Firework Arrow",
+            "catalog_slug": "artifact-firework-arrow"
+          },
+          "pool_share": {
+            "probability": 0.048,
+            "source_percent": "4.8%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/firework-arrow",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Firework Arrow",
+            "catalog_slug": "artifact-firework-arrow"
+          },
+          "pool_share": {
+            "probability": 0.026000000000000002,
+            "source_percent": "2.6%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.026000000000000002,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.026000000000000002,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.026000000000000002,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.026000000000000002,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/firework-arrow",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/cec6c11f862aa0deddc07e53e337236b87537be8209c201acc4d47f5cc9fc309.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:firework-arrow",
+    "source_url": "https://www.dungeons.tools/2/artifacts/firework-arrow",
+    "content_sha256": "86c1344d76c8b0deac3c20f25251dcc4d257b777be81a500b3a3ddd97d8391c2",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:firework-arrow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+        "content_sha256": "0f7f1e74eec7dce3b1821b32ed0595422bdcf288e77996b943edec934f1aefe3",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "8bba73c8783161866078ed4e355a07136da51560cb27b75b89b7f5f85afdd379",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/firework-arrow",
+        "content_sha256": "f4bf053ea29af51dfd8ac4dbaa1a6b54787d7203e738529ba2ac542047977c52",
+        "source_page_sha256": "ed7c251d2e96e1843fbcbc0dbd3a849ecb1ce3490350d9b8a4502e5611900a6e",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+              "condition": "Found in the loot of Honeycomb Fields, Humbler Huskland and Brave Haven. Sold by the Town Merchant. Reward for the first completion of The Redstone Monstrosity Revived (one of 7 possible rewards). Found in a chest in Squid Coast.",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": null,
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow"
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Firework Arrow",
+                "catalog_slug": "artifact-firework-arrow"
+              },
+              "pool_share": {
+                "probability": 0.05,
+                "source_percent": "5%",
+                "denominator": "One item selected from this area item pool, across all artifact rarities.",
+                "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+                "armor_piece_allocation": null
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/firework-arrow",
+              "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

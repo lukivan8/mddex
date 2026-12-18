@@ -1,0 +1,1044 @@
+{
+  "slug": "armor-monstrosity-horns",
+  "category": "armor",
+  "type": "head",
+  "variation": "Monstrosity Horns",
+  "image": "images/99cf3073ab10f3a211a2a310194a34c1c175496ec1744f23bac29611ad750ce9.png",
+  "source_url": "https://www.dungeons.tools/2/armor/monstrosity-horns",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/monstrosity-horns\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+  "description": "A monstrous mask for the hardheaded warrior with a fiery temper.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "monstrosity-horns",
+    "name": "Monstrosity Horns",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A monstrous mask for the hardheaded warrior with a fiery temper.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "heavy",
+    "element": "fire",
+    "slot": "helmet",
+    "set": "Monstrosity",
+    "baseSet": "Redstone",
+    "family": null,
+    "effects": [
+      {
+        "name": "Pyromancer",
+        "text": "Fire attacks deal 20% more damage.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/pyromancer",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-fire-damage"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Redstone Helmet",
+      "href": "https://www.dungeons.tools/2/armor/redstone-helmet",
+      "catalog_slug": "armor-head-redstone-helmet"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": "Redstone Helmet",
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "area",
+        "name": "Cinder Crags",
+        "href": "https://www.dungeons.tools/2/locations/cinder-crags",
+        "via": "Redstone Helmet",
+        "catalog_slug": "location-cinder-crags"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": "Redstone Helmet",
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+        "condition": "When Redstone Helmet drops with the Unique rarity, it drops as Monstrosity Horns. Reward for the first completion of The Redstone Monstrosity Revived (one of 4 possible rewards)."
+      },
+      {
+        "type": "quest",
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+          "catalog_slug": "armor-monstrosity-horns",
+          "title": "Monstrosity Horns",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 7",
+            "subtitle": "Redstone Mine Launcher, Flaming Quiver, Cinder Scepter, Pouch of Ember, Firework Arrow, Blaze Bangle and Creeper Candle"
+          },
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Monstrosity Stompers, Monstrosity Armor, Monstrosity Greaves and Monstrosity Horns"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Redstone Helmet",
+        "href": "https://www.dungeons.tools/2/armor/redstone-helmet",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-head-redstone-helmet"
+      },
+      {
+        "name": "Monstrosity Horns",
+        "href": "https://www.dungeons.tools/2/armor/monstrosity-horns",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-monstrosity-horns"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:monstrosity-horns",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique helmet",
+      "lead": "Monstrosity Horns is the Unique version of Redstone Helmet. Its fixed effect is Pyromancer: Fire attacks deal 20% more damage.",
+      "name": "Monstrosity Horns",
+      "slot": "Helmet",
+      "slug": "monstrosity-horns",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "title": "The Redstone Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "catalog_slug": "armor-head-redstone-helmet",
+          "title": "Redstone Helmet"
+        }
+      ],
+      "where": "When Redstone Helmet drops with the Unique rarity, it drops as Monstrosity Horns. Reward for the first completion of The Redstone Monstrosity Revived (one of 4 possible rewards).",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage",
+          "title": "Pyromancer",
+          "subtitle": "Fire attacks deal 20% more damage."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "catalog_slug": "armor-head-redstone-helmet",
+          "title": "Redstone Helmet"
+        }
+      ],
+      "baseName": "Redstone Helmet",
+      "category": "Unique armor",
+      "listLine": "Pyromancer: Fire attacks deal 20% more damage.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-armor",
+          "catalog_slug": "armor-monstrosity-armor",
+          "title": "Monstrosity Armor",
+          "subtitle": "Unique chest, the Unique version of Redstone Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-greaves",
+          "catalog_slug": "armor-monstrosity-greaves",
+          "title": "Monstrosity Greaves",
+          "subtitle": "Unique leggings, the Unique version of Redstone Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-stompers",
+          "catalog_slug": "armor-monstrosity-stompers",
+          "title": "Monstrosity Stompers",
+          "subtitle": "Unique boots, the Unique version of Redstone Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "catalog_slug": "armor-head-redstone-helmet",
+          "title": "Redstone Helmet",
+          "subtitle": "Base helmet"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Redstone Helmet.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6f5e5ff2"
+      },
+      "effectLink": [
+        {
+          "title": "Pyromancer"
+        }
+      ],
+      "effectName": "Pyromancer",
+      "peersLabel": "More Unique helmet",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Redstone Helmet",
+      "bannerChips": [
+        {
+          "title": "Pyromancer"
+        }
+      ],
+      "description": "A monstrous mask for the hardheaded warrior with a fiery temper.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/protection",
+          "catalog_slug": "gear-effect-damage-reduction",
+          "title": "Protection",
+          "name": "Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction",
+          "title": "Cooldown",
+          "name": "Cooldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/recovery",
+          "catalog_slug": "gear-effect-healing-received",
+          "title": "Recovery",
+          "name": "Recovery"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/regeneration",
+          "catalog_slug": "gear-effect-out-of-combat-regeneration",
+          "title": "Regeneration",
+          "name": "Regeneration"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction",
+          "title": "Projectile Protection",
+          "name": "Projectile Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage",
+          "title": "Sorcerer",
+          "name": "Sorcerer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage",
+          "title": "Electromancer",
+          "name": "Electromancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage",
+          "title": "Soulmancer",
+          "name": "Soulmancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage",
+          "title": "Venomancer",
+          "name": "Venomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection",
+          "title": "Elemental Protection",
+          "name": "Elemental Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker",
+          "name": "Potion Maker"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prickly",
+          "catalog_slug": "gear-effect-damage-reflection",
+          "title": "Prickly",
+          "name": "Prickly"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage",
+          "title": "Cryomancer",
+          "name": "Cryomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity",
+          "title": "Spiritual",
+          "name": "Spiritual"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/resilience",
+          "catalog_slug": "gear-effect-negative-status-recovery",
+          "title": "Resilience",
+          "name": "Resilience"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        }
+      ],
+      "rules": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+      "source_text": "When Redstone Helmet drops with the Unique rarity, it drops as Monstrosity Horns. Reward for the first completion of The Redstone Monstrosity Revived (one of 4 possible rewards).",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "via_base": "armor-head-redstone-helmet",
+          "condition": "When Redstone Helmet drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "via_base": "armor-head-redstone-helmet",
+          "condition": "When Redstone Helmet drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "via_base": "armor-head-redstone-helmet",
+          "condition": "When Redstone Helmet drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "via_base": "armor-head-redstone-helmet",
+          "condition": "When Redstone Helmet drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift",
+          "via_base": "armor-head-redstone-helmet",
+          "inherited": true,
+          "condition": "Unique rarity variant of Redstone Helmet"
+        },
+        {
+          "type": "quest",
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+          "condition": "When Redstone Helmet drops with the Unique rarity, it drops as Monstrosity Horns. Reward for the first completion of The Redstone Monstrosity Revived (one of 4 possible rewards)."
+        },
+        {
+          "type": "quest",
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+            "catalog_slug": "armor-monstrosity-horns",
+            "title": "Monstrosity Horns",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 7",
+              "subtitle": "Redstone Mine Launcher, Flaming Quiver, Cinder Scepter, Pouch of Ember, Firework Arrow, Blaze Bangle and Creeper Candle"
+            },
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Monstrosity Stompers, Monstrosity Armor, Monstrosity Greaves and Monstrosity Horns"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.26a94e3c"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.9204bc74"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-monstrosity-horns",
+      "variant": "unique",
+      "base_catalog_slug": "armor-head-redstone-helmet",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Cinder Crags",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/cinder-crags",
+          "catalog_slug": "location-cinder-crags",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Redstone Helmet",
+            "catalog_slug": "armor-head-redstone-helmet"
+          },
+          "pool_share": {
+            "probability": 0.1429,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.007145,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0095743,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.01429,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.01429,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Redstone Helmet",
+            "catalog_slug": "armor-head-redstone-helmet"
+          },
+          "pool_share": {
+            "probability": 0.0104,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00052,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0006968,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Redstone Helmet",
+            "catalog_slug": "armor-head-redstone-helmet"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00044500000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005963,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Redstone Monstrosity Revived",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+          "quest_key": "quests:the-redstone-monstrosity-revived",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/99cf3073ab10f3a211a2a310194a34c1c175496ec1744f23bac29611ad750ce9.png",
+    "effects.0.icon": "images/63480590e891af03bd66f7d072c8e220b7f29cb04a5084ab8307632c0a73a3f5.png",
+    "pair.0.icon": "images/e86e45418a0af9b16b3f6e80099155af71d2b6c00fa4608fbde117447ed5e523.png",
+    "pair.1.icon": "images/99cf3073ab10f3a211a2a310194a34c1c175496ec1744f23bac29611ad750ce9.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:monstrosity-horns",
+    "source_url": "https://www.dungeons.tools/2/armor/monstrosity-horns",
+    "content_sha256": "5411f2cbd8e807fe37d2f80512729e15499e9eacb29eb9eab425900153f4da8d",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:monstrosity-horns",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-horns",
+        "content_sha256": "85e0feb6f79dbfb91a415f9cd2a71cd9be723bac3e7281cb64a1dcf649b0a683",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "951c27afb2398a5b7cf14212f0d99623696c1ec8d31de3a5a03534c3a58bf5c0",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "3e10632ae804c3492686c32cf83ce340dfaf4ae547e2bb90cfd981b6d794e534",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear-effect-fire-damage",
+            "name": "Pyromancer"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      },
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

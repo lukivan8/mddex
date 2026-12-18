@@ -1,0 +1,222 @@
+{
+  "slug": "gear-effect-melee-critical-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Strength",
+  "image": "images/268578fbace7109e361dd283ecfc697390d49c08e45222c6f48b7add7bcc6871.png",
+  "source_url": "https://www.dungeons.tools/2/effects/strength",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/strength\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/strength\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/strength | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Critical hits with melee weapons deal 15% more damage.",
+  "applicable_categories": [
+    "melee_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "strength",
+    "name": "Strength",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Critical hits with melee weapons deal 15% more damage.",
+    "category": "offensive",
+    "gear": [
+      "melee"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Critical hits with melee weapons deal 15% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Critical hits with melee weapons deal 20% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Critical hits with melee weapons deal 25% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Critical hits with melee weapons deal 45% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Twisted Warden Blindfold",
+        "href": "https://www.dungeons.tools/2/armor/twisted-warden-blindfold",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-head-twisted-warden-hood"
+      },
+      {
+        "name": "Monstrosity Stompers",
+        "href": "https://www.dungeons.tools/2/armor/monstrosity-stompers",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-monstrosity-stompers"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:strength",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/strength",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Strength is an attack gear effect (Tiers I, II, III).",
+      "name": "Strength",
+      "slug": "strength",
+      "links": {
+        "$shared": "wikily.links.4291683a"
+      },
+      "tiers": [
+        {
+          "title": "Strength I",
+          "subtitle": "Critical hits with melee weapons deal 15% more damage."
+        },
+        {
+          "title": "Strength II",
+          "subtitle": "Critical hits with melee weapons deal 20% more damage."
+        },
+        {
+          "title": "Strength III",
+          "subtitle": "Critical hits with melee weapons deal 25% more damage."
+        }
+      ],
+      "where": "Can roll on 23 melee weapons (Sword, Gauntlets, Rapier, Claymore, Greatsword, Wolf Claws, Double Sickles, Cookiecutter, Riftslasher, Sabre and Greataxe, plus the Unique The Burning Blade, Prime Enchanter's Gauntlets, Venomous Fangs, The Thousand Cuts, Slaymore, The Darkshard, Sculker Claws, Sift Sickles, Pride of the Plains, Sculker's Bane, Rascal's Razor and Awesomeaxe).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/twisted-warden-blindfold",
+          "catalog_slug": "armor-head-twisted-warden-hood",
+          "title": "Twisted Warden Blindfold",
+          "subtitle": "Critical hits with melee weapons deal 45% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monstrosity-stompers",
+          "catalog_slug": "armor-monstrosity-stompers",
+          "title": "Monstrosity Stompers",
+          "subtitle": "Critical hits with melee weapons deal 45% more damage."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Critical hits with melee weapons deal 15% more damage.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Critical hits with melee weapons deal 15% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/268578fbace7109e361dd283ecfc697390d49c08e45222c6f48b7add7bcc6871.png",
+    "carriers.0.icon": "images/b93b0df946519ad040976f2268832259aa9effa904bb4fd6fd47ba484d28e894.png",
+    "carriers.1.icon": "images/ce1cca5353dbdc86cd945496b3d66680590e43e7c4ab0099847eeb75a8d09b96.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:strength",
+    "source_url": "https://www.dungeons.tools/2/effects/strength",
+    "content_sha256": "f30d7aca50511ae3ecf40f20cfbec0c4b36bbefa973b12bce6c60a2691d0eb35",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Melee critical damage"
+    ],
+    "prior_descriptions": [
+      "Critical hits with melee weapons deal X% more damage."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:strength",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/strength",
+        "content_sha256": "61119519c095ef36d4427a47d39b69898be9942e9f84b33312b4500dddd9c97c",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

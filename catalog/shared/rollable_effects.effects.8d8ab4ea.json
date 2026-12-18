@@ -1,0 +1,44 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+    "catalog_slug": "gear_effect-totem-radius",
+    "title": "Totem Radius",
+    "name": "Totem Radius"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+    "catalog_slug": "gear-effect-potion-cooldown-reduction",
+    "title": "Potion Maker",
+    "name": "Potion Maker"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+    "catalog_slug": "gear-effect-additional-emerald-chance",
+    "title": "Prospector",
+    "name": "Prospector"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+    "catalog_slug": "gear-effect-positive-status-duration",
+    "title": "Ally",
+    "name": "Ally"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+    "catalog_slug": "gear-effect-negative-status-duration",
+    "title": "Tainted",
+    "name": "Tainted"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+    "catalog_slug": "gear-effect-healing-given",
+    "title": "Healer",
+    "name": "Healer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+    "catalog_slug": "gear_effect-luck",
+    "title": "Luck",
+    "name": "Luck"
+  }
+]

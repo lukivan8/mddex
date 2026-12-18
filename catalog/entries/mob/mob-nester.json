@@ -1,0 +1,296 @@
+{
+  "slug": "mob-nester",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Nester",
+  "image": "images/88b4d708834f274717c0f051078b6751c8cbab2fcd4c7a14ad1e20aa564210cf.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/nester",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/nester\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/nester\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/nester | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "nester",
+    "name": "Nester",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 55,
+    "speed": 700,
+    "poise": 60,
+    "souls": 8,
+    "attacks": [
+      {
+        "attack": "Multi hit melee attack",
+        "damage": 7,
+        "splash": null,
+        "element": null,
+        "cooldown": 2
+      },
+      {
+        "attack": "Melee attack",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 2
+      }
+    ],
+    "resist": [
+      {
+        "type": "Elemental",
+        "multiplier": 1.25
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:nester",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/nester",
+      "kind": "Mob",
+      "lead": "Takes x1.25 Elemental damage. Appears in 7 areas.",
+      "name": "Nester",
+      "slug": "nester",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Elemental",
+          "taken": "x1.25",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.ce985506"
+      },
+      "quests": [],
+      "weakTo": [
+        "Elemental"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-nester",
+          "catalog_slug": "mob-soul-corrupted-nester",
+          "title": "Soul Corrupted Nester",
+          "subtitle": "Soul Corrupted form"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/harmonizer",
+          "catalog_slug": "mob-harmonizer",
+          "title": "Harmonizer",
+          "subtitle": "Summons it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-harmonizer",
+          "catalog_slug": "mob-soul-corrupted-harmonizer",
+          "title": "Soul Corrupted Harmonizer",
+          "subtitle": "Summons it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Elemental x1.25",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.25",
+          "subtitle": "Elemental damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/nester",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.ce985506"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.mob"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/nester",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/88b4d708834f274717c0f051078b6751c8cbab2fcd4c7a14ad1e20aa564210cf.png",
+    "render": "images/c4ef1eb8dd57f7a1c32ece077fbb3b31f9227189d5d7b666cd33b528de742f4b.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:nester",
+    "source_url": "https://www.dungeons.tools/2/enemies/nester",
+    "content_sha256": "b4f792d39a6a6449c56a591ae311d8b73831df694eaf2b5bbd4977c650cdf553",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:nester",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/nester",
+        "content_sha256": "aea650411be42278b0d223626e40a46890ee24d56eacc2e08e74999e04e4d957",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

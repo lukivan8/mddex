@@ -1,0 +1,272 @@
+{
+  "slug": "gear_effect-momentum",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Momentum",
+  "image": "images/ccb567817bd1f1741dd642f85a18700e0e115d2a33faa40f743e28a66425a770.png",
+  "source_url": "https://www.dungeons.tools/2/effects/momentum",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/momentum\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/momentum\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/momentum | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases chance to stagger enemies on hit by 20%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "momentum",
+    "name": "Momentum",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases chance to stagger enemies on hit by 20%.",
+    "category": "offensive",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases chance to stagger enemies on hit by 20%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases chance to stagger enemies on hit by 30%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases chance to stagger enemies on hit by 40%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases chance to stagger enemies on hit by 60%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Lunar Sickle",
+        "href": "https://www.dungeons.tools/2/weapons/lunar-sickle",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-lunar-sickle"
+      },
+      {
+        "name": "Rover Gaiters",
+        "href": "https://www.dungeons.tools/2/armor/rover-gaiters",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-rover-leggings"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:momentum",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/momentum",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Momentum is an attack gear effect (Tiers I, II, III).",
+      "name": "Momentum",
+      "slug": "momentum",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/war-hammer",
+          "catalog_slug": "melee_weapon-war-hammer",
+          "title": "War Hammer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/claymore",
+          "catalog_slug": "melee_weapon-claymore",
+          "title": "Claymore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/greatsword",
+          "catalog_slug": "melee_weapon-greatsword",
+          "title": "Greatsword"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/glaive",
+          "catalog_slug": "melee_weapon-glaive",
+          "title": "Glaive"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/clobberer",
+          "catalog_slug": "melee_weapon-club",
+          "title": "Clobberer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mob-mallet",
+          "catalog_slug": "melee_weapon-mob-mallet",
+          "title": "Mob Mallet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/shovel",
+          "catalog_slug": "melee_weapon-shovel",
+          "title": "Shovel"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mace",
+          "catalog_slug": "melee_weapon-mace",
+          "title": "Mace"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/battle-hammer",
+          "catalog_slug": "melee_weapon-battle-hammer",
+          "title": "Battle Hammer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/heavy-crossbow",
+          "catalog_slug": "ranged_weapon-heavy-crossbow",
+          "title": "Heavy Crossbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-close-ranger",
+          "catalog_slug": "ranged_weapon-the-close-ranger",
+          "title": "The Close Ranger"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/humbler-heartstring",
+          "catalog_slug": "ranged_weapon-humbler-heartstring",
+          "title": "Humbler Heartstring"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Momentum I",
+          "subtitle": "Increases chance to stagger enemies on hit by 20%."
+        },
+        {
+          "title": "Momentum II",
+          "subtitle": "Increases chance to stagger enemies on hit by 30%."
+        },
+        {
+          "title": "Momentum III",
+          "subtitle": "Increases chance to stagger enemies on hit by 40%."
+        }
+      ],
+      "where": "Can roll on 18 melee weapons (War Hammer, Claymore, Greatsword, Glaive, Clobberer, Mob Mallet, Shovel, Mace and Battle Hammer and their Unique versions) and 3 ranged weapons (Heavy Crossbow, plus the Unique The Close Ranger and Humbler Heartstring).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/lunar-sickle",
+          "catalog_slug": "melee_weapon-lunar-sickle",
+          "title": "Lunar Sickle",
+          "subtitle": "Increases chance to stagger enemies on hit by 60%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rover-gaiters",
+          "catalog_slug": "armor-rover-leggings",
+          "title": "Rover Gaiters",
+          "subtitle": "Increases chance to stagger enemies on hit by 60%."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Increases chance to stagger enemies on hit by 20%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Increases chance to stagger enemies on hit by 20%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/ccb567817bd1f1741dd642f85a18700e0e115d2a33faa40f743e28a66425a770.png",
+    "carriers.0.icon": "images/3b61fec3df170bbda927cb2385f38c82cc01fce4facbef06fcd297a8e7c0e267.png",
+    "carriers.1.icon": "images/bc86062f54fe2555aaa974eb2f3a383fc4c7000b608cefd0c80369ca22e5030b.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:momentum",
+    "source_url": "https://www.dungeons.tools/2/effects/momentum",
+    "content_sha256": "4282f1dcddda305c966d4f713f668c4856834c3a9661b8c1dc2985b397555c9d",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:momentum",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/momentum",
+        "content_sha256": "2895323f726fad85c7462019b5501ab364ebcbb7598426413b8f3616506da252",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

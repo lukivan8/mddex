@@ -1,0 +1,198 @@
+[
+  {
+    "source_key": "skin-list:esperanza",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Esperanza Skin",
+    "slug": "esperanza",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:greta",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Greta Skin",
+    "slug": "greta",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:darian",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Darian Skin",
+    "slug": "darian",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:eshe",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Eshe Skin",
+    "slug": "eshe",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:violet",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Violet Skin",
+    "slug": "violet",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:nuru",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Nuru Skin",
+    "slug": "nuru",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:qamar",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Qamar Skin",
+    "slug": "qamar",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:valorie",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Valorie Skin",
+    "slug": "valorie",
+    "unlock": "Default skin"
+  },
+  {
+    "source_key": "skin-list:tank",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Kellen Skin",
+    "slug": "tank",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:healer",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Flores Skin",
+    "slug": "healer",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:ranger",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Ren Skin",
+    "slug": "ranger",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:javier",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Javier Skin",
+    "slug": "javier",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:brown",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Edson Skin",
+    "slug": "brown",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:gray",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Tula Skin",
+    "slug": "gray",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:green",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Pim Skin",
+    "slug": "green",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:mint",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Raven Skin",
+    "slug": "mint",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:pink",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Stella Skin",
+    "slug": "pink",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:plum",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Riggs Skin",
+    "slug": "plum",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:purple",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Gaston Skin",
+    "slug": "purple",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:silver",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Gubbis Skin",
+    "slug": "silver",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:yellow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Mats Skin",
+    "slug": "yellow",
+    "unlock": "Available to everyone"
+  },
+  {
+    "source_key": "skin-list:fancyvalorie",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Fancy Valorie Skin",
+    "slug": "fancyvalorie",
+    "unlock": "Deluxe Edition"
+  },
+  {
+    "source_key": "skin-list:healerdeluxe",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Fancy Flores Skin",
+    "slug": "healerdeluxe",
+    "unlock": "Deluxe Edition"
+  },
+  {
+    "source_key": "skin-list:rangerdeluxe",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Fancy Ren Skin",
+    "slug": "rangerdeluxe",
+    "unlock": "Deluxe Edition"
+  },
+  {
+    "source_key": "skin-list:tankdeluxe",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Fancy Kellen Skin",
+    "slug": "tankdeluxe",
+    "unlock": "Deluxe Edition"
+  },
+  {
+    "source_key": "skin-list:adventuresteve",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Adventure Steve Skin",
+    "slug": "adventuresteve",
+    "unlock": ""
+  },
+  {
+    "source_key": "skin-list:adventurealex",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Adventure Alex Skin",
+    "slug": "adventurealex",
+    "unlock": ""
+  },
+  {
+    "source_key": "skin-list:pizzachef",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/skins",
+    "name": "Pizza Cook Skin",
+    "slug": "pizzachef",
+    "unlock": ""
+  }
+]

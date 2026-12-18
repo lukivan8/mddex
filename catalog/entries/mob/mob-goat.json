@@ -1,0 +1,97 @@
+{
+  "slug": "mob-goat",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Goat",
+  "image": "images/21de284e085bebb54f3c552d199efa9dd71f44a1873bba010fd747c3aba0c50c.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/goat",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/goat\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "goat",
+    "name": "Goat",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 500,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Goat",
+        "text": "Found in Frozen Highlands.",
+        "links": [
+          {
+            "name": "Frozen Highlands",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/21de284e085bebb54f3c552d199efa9dd71f44a1873bba010fd747c3aba0c50c.png",
+    "render": "images/a861d303a43d1da1299d1ff2b2408a3d8797965b7d4b377aafaccafabe9de90f.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:goat",
+    "source_url": "https://www.dungeons.tools/2/enemies/goat",
+    "content_sha256": "d99b6daae300ce6897e9bbe0787d6b77c0c001ffa6b4030034a42b2c88d7cf6b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "4636c381afebd269c37926c9590e7c356a5bdff8e56b66f67dbe3f527a293932",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

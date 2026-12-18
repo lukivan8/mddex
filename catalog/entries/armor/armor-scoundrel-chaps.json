@@ -1,0 +1,620 @@
+{
+  "slug": "armor-scoundrel-chaps",
+  "category": "armor",
+  "type": "legs",
+  "variation": "Scoundrel Chaps",
+  "image": "images/7cb191bf4ee982d21ae538a0cde3f6930a353daaabc6cc6eba1160b92fd9586d.png",
+  "source_url": "https://www.dungeons.tools/2/armor/scoundrel-chaps",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/scoundrel-chaps\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps",
+  "description": "A pair of lethal leggings with thigh guards designed for one-handed reloads.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "scoundrel-chaps",
+    "name": "Scoundrel Chaps",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A pair of lethal leggings with thigh guards designed for one-handed reloads.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Trickster",
+    "weight": "light",
+    "element": null,
+    "slot": "leggings",
+    "set": "Scoundrel",
+    "baseSet": "Scamp",
+    "family": null,
+    "effects": [
+      {
+        "name": "Reload",
+        "text": "Reduces time between shots with ranged weapons by 40%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/reload",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-ranged-shot-speed"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Scamp Leggings",
+      "href": "https://www.dungeons.tools/2/armor/scamp-leggings",
+      "catalog_slug": "armor-legs-scamp-leggings"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Scamp Leggings",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": "Scamp Leggings",
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Scamp Leggings",
+        "href": "https://www.dungeons.tools/2/armor/scamp-leggings",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "leggings",
+        "hit": null,
+        "catalog_slug": "armor-legs-scamp-leggings"
+      },
+      {
+        "name": "Scoundrel Chaps",
+        "href": "https://www.dungeons.tools/2/armor/scoundrel-chaps",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "leggings",
+        "hit": null,
+        "catalog_slug": "armor-scoundrel-chaps"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:scoundrel-chaps",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique leggings",
+      "lead": "Scoundrel Chaps is the Unique version of Scamp Leggings. Its fixed effect is Reload: Reduces time between shots with ranged weapons by 40%.",
+      "name": "Scoundrel Chaps",
+      "slot": "Leggings",
+      "slug": "scoundrel-chaps",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scamp-leggings",
+          "catalog_slug": "armor-legs-scamp-leggings",
+          "title": "Scamp Leggings"
+        }
+      ],
+      "where": "When Scamp Leggings drops with the Unique rarity, it drops as Scoundrel Chaps.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/reload",
+          "catalog_slug": "gear-effect-ranged-shot-speed",
+          "title": "Reload",
+          "subtitle": "Reduces time between shots with ranged weapons by 40%."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scamp-leggings",
+          "catalog_slug": "armor-legs-scamp-leggings",
+          "title": "Scamp Leggings"
+        }
+      ],
+      "baseName": "Scamp Leggings",
+      "category": "Unique armor",
+      "listLine": "Reload: Reduces time between shots with ranged weapons by 40%.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-cowl",
+          "catalog_slug": "armor-scoundrel-cowl",
+          "title": "Scoundrel Cowl",
+          "subtitle": "Unique helmet, the Unique version of Scamp Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-blazer",
+          "catalog_slug": "armor-scoundrel-blazer",
+          "title": "Scoundrel Blazer",
+          "subtitle": "Unique chest, the Unique version of Scamp Jacket"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-sneakers",
+          "catalog_slug": "armor-scoundrel-sneakers",
+          "title": "Scoundrel Sneakers",
+          "subtitle": "Unique boots, the Unique version of Scamp Sneakers"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Evasion, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scamp-leggings",
+          "catalog_slug": "armor-legs-scamp-leggings",
+          "title": "Scamp Leggings",
+          "subtitle": "Base leggings"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Scamp Leggings.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.9f1b7acd"
+      },
+      "effectLink": [
+        {
+          "title": "Reload"
+        }
+      ],
+      "effectName": "Reload",
+      "peersLabel": "More Unique leggings",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Scamp Leggings",
+      "bannerChips": [
+        {
+          "title": "Reload"
+        }
+      ],
+      "description": "A pair of lethal leggings with thigh guards designed for one-handed reloads.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps",
+      "effects": {
+        "$shared": "rollable_effects.effects.11baaa68"
+      },
+      "rules": "Can roll Evasion, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps",
+      "source_text": "When Scamp Leggings drops with the Unique rarity, it drops as Scoundrel Chaps.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scamp-leggings",
+          "via_base": "armor-legs-scamp-leggings",
+          "condition": "When Scamp Leggings drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scamp-leggings",
+          "via_base": "armor-legs-scamp-leggings",
+          "condition": "When Scamp Leggings drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-scoundrel-chaps",
+      "variant": "unique",
+      "base_catalog_slug": "armor-legs-scamp-leggings",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Scamp Leggings",
+            "catalog_slug": "armor-legs-scamp-leggings"
+          },
+          "pool_share": {
+            "probability": 0.0104,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00052,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0006968,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Scamp Leggings",
+            "catalog_slug": "armor-legs-scamp-leggings"
+          },
+          "pool_share": {
+            "probability": 0.0086,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00043000000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005762,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008600000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008600000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/7cb191bf4ee982d21ae538a0cde3f6930a353daaabc6cc6eba1160b92fd9586d.png",
+    "effects.0.icon": "images/089fc7b118322ba00c44a85143df47f75be0a24d6c8861868b6330990a9aba89.png",
+    "pair.0.icon": "images/3180f26b997d508a5f0a70c59aad7703eff39da79992a21e40b54f7801cfe52e.png",
+    "pair.1.icon": "images/7cb191bf4ee982d21ae538a0cde3f6930a353daaabc6cc6eba1160b92fd9586d.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:scoundrel-chaps",
+    "source_url": "https://www.dungeons.tools/2/armor/scoundrel-chaps",
+    "content_sha256": "30fd52c522cdeb197d3dd31379604ee6c1296370b28ff6cb17de5f7a77ae80ec",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:scoundrel-chaps",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-chaps",
+        "content_sha256": "529c8caa759e024fd339e575ca9e3bdb44ab051cb97e1964c0676b9f5b82b04e",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "dff49e6ce4e203c467e5388a6c8930dffae7b40d19b682804ede9cdc53c588a2",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "slug": "mob-soul-corrupted-baby-zombie",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Baby Zombie",
+  "image": "images/644450ea2f4bdf35d04f14287aa6c80ed5db34c6370783595807d878a0f56530.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-baby-zombie",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-baby-zombie\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-baby-zombie",
+    "name": "Soul Corrupted Baby Zombie",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 133,
+    "speed": 850,
+    "poise": 133,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 7,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Baby Zombie",
+      "href": "https://www.dungeons.tools/2/enemies/baby-zombie",
+      "catalog_slug": "mob-baby-zombie"
+    },
+    "areas": [
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      }
+    ],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-baby-zombie",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Baby Zombie. Takes x1.5 Explosion damage. Appears in 2 areas.",
+      "name": "Soul Corrupted Baby Zombie",
+      "slug": "soul-corrupted-baby-zombie",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress, Ice Cave, Ice Caves and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie",
+          "catalog_slug": "mob-baby-zombie",
+          "title": "Baby Zombie",
+          "subtitle": "Base form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Sniper.",
+      "statuses": [],
+      "weakText": "Explosion x1.5",
+      "placeLinks": [],
+      "regionText": "Overworld",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Inside Frozen Fortress, Ice Cave, Ice Caves and Shipwreck."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Inside Orange Tower."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Sniper.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Sniper"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/644450ea2f4bdf35d04f14287aa6c80ed5db34c6370783595807d878a0f56530.png",
+    "render": "images/21ca64541023bee1f1edd3c60990b40ce5853b1d01672e23a236eb0feafb17b2.png",
+    "areas.0.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-baby-zombie",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-baby-zombie",
+    "content_sha256": "35341f9cf1502091c01688accd28585fcf0eee0b0762c4a9ec4d88f17751425a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-baby-zombie",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+        "content_sha256": "0a458fd150bf158b06bd088c826190a3b45d671a620be716400eb3b2df616fc0",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

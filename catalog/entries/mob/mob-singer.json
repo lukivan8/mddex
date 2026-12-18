@@ -1,0 +1,109 @@
+{
+  "slug": "mob-singer",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Singer",
+  "image": "images/5e4d7efb089a77ccd0887110a41c08f670d08af7cd261f8ac4b8a38178186b27.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/singer",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/singer\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/npcs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "singer",
+    "name": "Singer",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 125,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Singer",
+        "text": "In Singer's Meadow. Gives Lost Harmonies, A Monstrosity in the Meadow and Rage of the Sifters.",
+        "links": [
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Lost Harmonies",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies"
+          },
+          {
+            "name": "A Monstrosity in the Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow"
+          },
+          {
+            "name": "Rage of the Sifters",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/rage-of-the-sifters"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/npcs",
+        "kind": "npcs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/5e4d7efb089a77ccd0887110a41c08f670d08af7cd261f8ac4b8a38178186b27.png",
+    "render": "images/dcf75906c1f220def544e52e258a23ac0c73af05516e9555c9719052f5ff81d2.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:singer",
+    "source_url": "https://www.dungeons.tools/2/enemies/singer",
+    "content_sha256": "cee6615a19b0e373e20963dc50c5a8046b65394270952b9e488334df251e218a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "b6655ec44b58d3725ff429343399ff51045d6b82b5a44a56f1226d1f5c44e3d9",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

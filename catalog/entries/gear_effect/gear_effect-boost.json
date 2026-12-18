@@ -1,0 +1,206 @@
+{
+  "slug": "gear_effect-boost",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Boost",
+  "image": "images/a6a9415c552d31a8923773bba115630e726868ddc0442318f6c3a5a150053da9.png",
+  "source_url": "https://www.dungeons.tools/2/effects/boost",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/boost\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/boost\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/boost | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases duration of positive statuses applied to you by 20%.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "boost",
+    "name": "Boost",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases duration of positive statuses applied to you by 20%.",
+    "category": "utility",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases duration of positive statuses applied to you by 20%."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Increases duration of positive statuses applied to you by 10%."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Increases duration of positive statuses applied to you by 15%."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Increases duration of positive statuses applied to you by 25%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Mad Sifter Slacks",
+        "href": "https://www.dungeons.tools/2/armor/mad-sifter-slacks",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-mad-sifter-slacks"
+      },
+      {
+        "name": "Sculk Badge",
+        "href": "https://www.dungeons.tools/2/artifacts/sculk-badge",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "talisman-sculk-badge"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:boost",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/boost",
+      "toc": [
+        {
+          "title": "Fixed effect of Unique items"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Boost is an utility gear effect (Unique only).",
+      "name": "Boost",
+      "slug": "boost",
+      "links": [],
+      "tiers": [],
+      "where": "",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-slacks",
+          "catalog_slug": "armor-mad-sifter-slacks",
+          "title": "Mad Sifter Slacks",
+          "subtitle": "Increases duration of positive statuses applied to you by 20%."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Increases duration of positive statuses applied to you by 20%.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+          "catalog_slug": "talisman-sculk-badge",
+          "title": "Sculk Badge level I",
+          "subtitle": "Increases duration of positive statuses applied to you by 10%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+          "catalog_slug": "talisman-sculk-badge",
+          "title": "Sculk Badge level II",
+          "subtitle": "Increases duration of positive statuses applied to you by 15%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+          "catalog_slug": "talisman-sculk-badge",
+          "title": "Sculk Badge level III",
+          "subtitle": "Increases duration of positive statuses applied to you by 25%."
+        }
+      ],
+      "tierCount": "Unique only",
+      "peersLabel": "More utility effects",
+      "description": "Increases duration of positive statuses applied to you by 20%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/a6a9415c552d31a8923773bba115630e726868ddc0442318f6c3a5a150053da9.png",
+    "carriers.0.icon": "images/e99f1a8cf742ca07a76a02701bde06922832141ab8d0ae0a695cdead2d03e53d.png",
+    "carriers.1.icon": "images/5371676d7d571ec9b629c02c866c73e4e41a94ae5a49cd72eb709109a27a89e3.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:boost",
+    "source_url": "https://www.dungeons.tools/2/effects/boost",
+    "content_sha256": "20aa5068bb91585647caff302db7c3b8c50b4db140871715cef1a34460bb9de5",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:boost",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/boost",
+        "content_sha256": "fd4095072878bc878dc4a6a9c106a882208448b37d58922f3e5902d6ba0846a7",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

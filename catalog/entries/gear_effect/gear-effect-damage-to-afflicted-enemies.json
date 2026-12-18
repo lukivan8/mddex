@@ -1,0 +1,203 @@
+{
+  "slug": "gear-effect-damage-to-afflicted-enemies",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Bully",
+  "image": "images/00ca723b68a1e5108c45d3a4dd06c07bea0af0fdb2a7f4c67f35b96206f88641.png",
+  "source_url": "https://www.dungeons.tools/2/effects/bully",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/bully\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/bully\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/bully | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Deal 25% more damage to enemies affected by a negative status.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "bully",
+    "name": "Bully",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Deal 25% more damage to enemies affected by a negative status.",
+    "category": "offensive",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Deal 25% more damage to enemies affected by a negative status."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Deal 35% more damage to enemies affected by a negative status."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Deal 50% more damage to enemies affected by a negative status."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Deal 50% more damage to enemies affected by a negative status."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Monarch Talons",
+        "href": "https://www.dungeons.tools/2/armor/monarch-talons",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-monarch-talons"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:bully",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bully",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Bully is an attack gear effect (Tiers I, II, III).",
+      "name": "Bully",
+      "slug": "bully",
+      "links": {
+        "$shared": "wikily.links.5382695c"
+      },
+      "tiers": [
+        {
+          "title": "Bully I",
+          "subtitle": "Deal 25% more damage to enemies affected by a negative status."
+        },
+        {
+          "title": "Bully II",
+          "subtitle": "Deal 35% more damage to enemies affected by a negative status."
+        },
+        {
+          "title": "Bully III",
+          "subtitle": "Deal 50% more damage to enemies affected by a negative status."
+        }
+      ],
+      "where": "Can roll on 14 melee weapons (Double Daggers, Pickaxe, Rapier, Meat Cleaver, Shovel, Sabre, Battle Hammer and Greataxe, plus the Unique The Prospector's Pick, Cacaphonous Cleaver, Lullaby Blade, Diamond Shovel, Emerald Hammer and Awesomeaxe) and 2 ranged weapons (Scatter Crossbow and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons",
+          "catalog_slug": "armor-monarch-talons",
+          "title": "Monarch Talons",
+          "subtitle": "Deal 50% more damage to enemies affected by a negative status."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Deal 25% more damage to enemies affected by a negative status.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Deal 25% more damage to enemies affected by a negative status."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/00ca723b68a1e5108c45d3a4dd06c07bea0af0fdb2a7f4c67f35b96206f88641.png",
+    "carriers.0.icon": "images/cacfbe5b3fa1a91f5f41a82403a0042b85351866249bd86c96863785d7f5454f.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:bully",
+    "source_url": "https://www.dungeons.tools/2/effects/bully",
+    "content_sha256": "e5f88838e9d629450c5ccb0c9ec380dba53fe3d9da40155f01fb11f081a8d14a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Damage to afflicted enemies"
+    ],
+    "prior_descriptions": [
+      "Deal X% more damage to enemies affected by a negative status."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:bully",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bully",
+        "content_sha256": "569ec5c259837aa64797dcd89f5588324b227eeb4916d657d0be91b046a0308e",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

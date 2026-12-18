@@ -1,0 +1,127 @@
+{
+  "slug": "mob-echo-golem",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Echo Golem",
+  "image": "images/07bcb0803aa352069535a2fe54bd027b5f27d5fc8f428d43340b7ee405c364ec.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/echo-golem",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/echo-golem\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/npcs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "echo-golem",
+    "name": "Echo Golem",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 200,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Echo Golem",
+        "text": "In Humbler Huskland, Lullaby Hills and Singer's Meadow. Gives Wobble Run, Breaking Camps, A Dip in Ichor Springs, A Friend till the End and Lonesome in Lullaby Hills.",
+        "links": [
+          {
+            "name": "Humbler Huskland",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Wobble Run",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/wobble-run"
+          },
+          {
+            "name": "Breaking Camps",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps"
+          },
+          {
+            "name": "A Dip in Ichor Springs",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs"
+          },
+          {
+            "name": "A Friend till the End",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-friend-till-the-end"
+          },
+          {
+            "name": "Lonesome in Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/lonesome-in-lullaby-hills"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/npcs",
+        "kind": "npcs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/07bcb0803aa352069535a2fe54bd027b5f27d5fc8f428d43340b7ee405c364ec.png",
+    "render": "images/8e5236987f380b40f52afcb2712ffe08f3f6667ba13c3d133b83b8f77bb91273.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:echo-golem",
+    "source_url": "https://www.dungeons.tools/2/enemies/echo-golem",
+    "content_sha256": "3271503d0a64c7f40b2707808678bdd9897abc33e0f5142e811de536ca369587",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "61819b91afbc573ca78e46aed52711f3ef984f55c2bea6da4243d0cbbd910308",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

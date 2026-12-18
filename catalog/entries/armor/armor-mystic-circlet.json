@@ -1,0 +1,1112 @@
+{
+  "slug": "armor-mystic-circlet",
+  "category": "armor",
+  "type": "head",
+  "variation": "Mystic Circlet",
+  "image": "images/24e8cf168ca40f562f09ad1cfde159268b49111498caa49281bed8eb1230a31f.png",
+  "source_url": "https://www.dungeons.tools/2/armor/mystic-circlet",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/mystic-circlet\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+  "description": "A Magician’s circlet with an obsidian stone scavenged from a broken portal.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "mystic-circlet",
+    "name": "Mystic Circlet",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A Magician’s circlet with an obsidian stone scavenged from a broken portal.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special",
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "light",
+    "element": null,
+    "slot": "helmet",
+    "set": "Mystic",
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Oracle Crown",
+      "href": "https://www.dungeons.tools/2/armor/oracle-crown",
+      "catalog_slug": "armor-head-oracle-crown"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": null,
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": null,
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "quest",
+        "name": "Escape from Squid Coast",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+        "condition": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity)."
+      },
+      {
+        "type": "quest",
+        "name": "Escape from Squid Coast",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "catalog_slug": "armor-mystic-circlet",
+          "title": "Mystic Circlet",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Mystic Robe, Mystic Circlet, Mystic Boots and Mystic Leggings, Common"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Mystic Circlet",
+        "href": "https://www.dungeons.tools/2/armor/mystic-circlet",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-mystic-circlet"
+      },
+      {
+        "name": "Oracle Crown",
+        "href": "https://www.dungeons.tools/2/armor/oracle-crown",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-head-oracle-crown"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:mystic-circlet",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+      "toc": [
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Helmet",
+      "lead": "Mystic Circlet is helmet armor that drops as Common, Rare, Special or Unique. Its Unique version is Oracle Crown.",
+      "name": "Mystic Circlet",
+      "slot": "Helmet",
+      "slug": "mystic-circlet",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "title": "Escape from Squid Coast"
+        }
+      ],
+      "where": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity).",
+      "effects": [],
+      "baseLink": [],
+      "baseName": "",
+      "category": "Armor",
+      "listLine": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity).",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-robe",
+          "catalog_slug": "armor-mystic-robe",
+          "title": "Mystic Robe",
+          "subtitle": "Chest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-leggings",
+          "catalog_slug": "armor-mystic-leggings",
+          "title": "Mystic Leggings",
+          "subtitle": "Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-boots",
+          "catalog_slug": "armor-mystic-boots",
+          "title": "Mystic Boots",
+          "subtitle": "Boots"
+        }
+      ],
+      "rarities": "Common, Rare, Special and Unique",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Prospector, Cryomancer, Spiritual and Luck. The Rare rarity rolls 1 effect, Special 2.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown",
+          "subtitle": "Unique version, fixed effect Electromancer"
+        }
+      ],
+      "areasText": "Honeycomb Fields, The Deep Dark, Brave Haven, Deep Dark dungeons",
+      "kindShort": "Armor",
+      "matchNote": "These pieces drop in the same areas as Mystic Circlet.",
+      "rarityTag": "Common to Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.armor"
+      },
+      "effectLink": [],
+      "effectName": "",
+      "peersLabel": "More helmet",
+      "questMates": [],
+      "uniqueLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown"
+        }
+      ],
+      "uniqueName": "Oracle Crown",
+      "versionTag": "",
+      "bannerChips": [],
+      "description": "A Magician’s circlet with an obsidian stone scavenged from a broken portal.",
+      "rarityCount": "3 rarities"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+      "effects": {
+        "$shared": "rollable_effects.effects.armor"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Prospector, Cryomancer, Spiritual and Luck. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+      "source_text": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity).",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet"
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet"
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "quest",
+          "name": "Escape from Squid Coast",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "condition": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity)."
+        },
+        {
+          "type": "quest",
+          "name": "Escape from Squid Coast",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+            "catalog_slug": "armor-mystic-circlet",
+            "title": "Mystic Circlet",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Mystic Robe, Mystic Circlet, Mystic Boots and Mystic Leggings, Common"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "condition": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity).",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.1fd52a0a"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.a1fb80bb"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-mystic-circlet",
+      "variant": "base_non_unique",
+      "base_catalog_slug": "armor-mystic-circlet",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Mystic Circlet",
+            "catalog_slug": "armor-mystic-circlet"
+          },
+          "pool_share": {
+            "probability": 0.0119,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.011305,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.011102700000000002,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.01071,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.01071,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00595,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0039626999999999996,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.002975,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0039626999999999996,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.00595,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.00595,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00238,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0031773000000000005,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.00476,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.00476,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Mystic Circlet",
+            "catalog_slug": "armor-mystic-circlet"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.008454999999999999,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.0083037,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.00801,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.00801,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00445,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0029636999999999997,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.002225,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0029636999999999997,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.00445,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.00445,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.0017800000000000001,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0023763,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.0035600000000000002,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.0035600000000000002,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/24e8cf168ca40f562f09ad1cfde159268b49111498caa49281bed8eb1230a31f.png",
+    "pair.0.icon": "images/24e8cf168ca40f562f09ad1cfde159268b49111498caa49281bed8eb1230a31f.png",
+    "pair.1.icon": "images/7e6754075f5ee28bf0095a60152f80c9d56653cadd3e236982ea1d40e4e5c3f0.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:mystic-circlet",
+    "source_url": "https://www.dungeons.tools/2/armor/mystic-circlet",
+    "content_sha256": "788b5e2b9090dd8f12dba0b1e7b0eecfc91777c17f3bee625d377be2fecef202",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:mystic-circlet",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+        "content_sha256": "fd2587f367a4ba5ea67efafe3d0c43c2ca637a5d80067d472fc43f64b0234126",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "cc625e0ec4afe7e54113bb16b4ef771d7bd05ef03ad38e3022280e4050b5aabd",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "2c503a2d17e70cac48cfcf59a3e4b8145163e00ab5db0b02779b0516690c8631",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+              "condition": "Found in the loot of Honeycomb Fields, The Deep Dark, Brave Haven and Deep Dark dungeons. Sold by the Town Merchant. Reward for the first completion of Escape from Squid Coast (one of 4 possible rewards, Common rarity).",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": null,
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet"
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Mystic Circlet",
+                "catalog_slug": "armor-mystic-circlet"
+              },
+              "pool_share": {
+                "probability": 0.0125,
+                "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+                "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+                "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "any_non_unique",
+                  "probability": 0.011875,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.95,
+                  "formula": "pool_share × (1 − unique_given_base)",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "any_non_unique",
+                  "probability": 0.011662500000000001,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.933,
+                  "formula": "pool_share × (1 − unique_given_base)",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "any_non_unique",
+                  "probability": 0.011250000000000001,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.9,
+                  "formula": "pool_share × (1 − unique_given_base)",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "any_non_unique",
+                  "probability": 0.011250000000000001,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.9,
+                  "formula": "pool_share × (1 − unique_given_base)",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                }
+              ],
+              "rarity_breakdown": [
+                {
+                  "rarity": "common",
+                  "by_drop_source": {
+                    "regular_enemy": {
+                      "probability": 0.00625,
+                      "rarity_given_base": 0.5,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "wooden_chest": {
+                      "probability": 0.0041624999999999995,
+                      "rarity_given_base": 0.33299999999999996,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "fancy_chest": {
+                      "probability": 0,
+                      "rarity_given_base": 0,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "miniboss": {
+                      "probability": 0,
+                      "rarity_given_base": 0,
+                      "denominator": "One item drop, not a kill."
+                    }
+                  }
+                },
+                {
+                  "rarity": "rare",
+                  "by_drop_source": {
+                    "regular_enemy": {
+                      "probability": 0.003125,
+                      "rarity_given_base": 0.25,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "wooden_chest": {
+                      "probability": 0.0041624999999999995,
+                      "rarity_given_base": 0.33299999999999996,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "fancy_chest": {
+                      "probability": 0.00625,
+                      "rarity_given_base": 0.5,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "miniboss": {
+                      "probability": 0.00625,
+                      "rarity_given_base": 0.5,
+                      "denominator": "One item drop, not a kill."
+                    }
+                  }
+                },
+                {
+                  "rarity": "special",
+                  "by_drop_source": {
+                    "regular_enemy": {
+                      "probability": 0.0025000000000000005,
+                      "rarity_given_base": 0.2,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "wooden_chest": {
+                      "probability": 0.0033375,
+                      "rarity_given_base": 0.267,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "fancy_chest": {
+                      "probability": 0.005000000000000001,
+                      "rarity_given_base": 0.4,
+                      "denominator": "One item drop, not a kill."
+                    },
+                    "miniboss": {
+                      "probability": 0.005000000000000001,
+                      "rarity_given_base": 0.4,
+                      "denominator": "One item drop, not a kill."
+                    }
+                  }
+                }
+              ],
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

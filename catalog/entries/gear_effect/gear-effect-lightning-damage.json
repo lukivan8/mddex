@@ -1,0 +1,219 @@
+{
+  "slug": "gear-effect-lightning-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Electromancer",
+  "image": "images/9d350fd3bb1a1c38aacec0bd1280e1efd5bccd85bbae28d23e5e05b25f0a0573.png",
+  "source_url": "https://www.dungeons.tools/2/effects/electromancer",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/electromancer\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Lightning attacks deal 10% more damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "electromancer",
+    "name": "Electromancer",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Lightning attacks deal 10% more damage.",
+    "category": "offensive",
+    "gear": [
+      "artifact"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Lightning attacks deal 10% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Lightning attacks deal 15% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Lightning attacks deal 20% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Lightning attacks deal 25% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Stormcaller",
+        "href": "https://www.dungeons.tools/2/weapons/stormcaller",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-stormcaller"
+      },
+      {
+        "name": "Oracle Crown",
+        "href": "https://www.dungeons.tools/2/armor/oracle-crown",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-head-oracle-crown"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:electromancer",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Electromancer is an attack gear effect (Tiers I, II, III).",
+      "name": "Electromancer",
+      "slug": "electromancer",
+      "links": {
+        "$shared": "wikily.links.8b87e7fa"
+      },
+      "tiers": [
+        {
+          "title": "Electromancer I",
+          "subtitle": "Lightning attacks deal 10% more damage."
+        },
+        {
+          "title": "Electromancer II",
+          "subtitle": "Lightning attacks deal 15% more damage."
+        },
+        {
+          "title": "Electromancer III",
+          "subtitle": "Lightning attacks deal 20% more damage."
+        }
+      ],
+      "where": "Can roll on 64 armor pieces (Steel Wool Sweater, Steel Wool Leggings, Steel Wool Boots, Steel Wool Cap, Mystic Circlet, Mystic Robe, Mystic Leggings, Mystic Boots, Realmreacher Hat, Realmreacher Robe, Realmreacher Leggings, Realmreacher Boots, Mushroom Cap, Mushroom Robe, Mushroom Leggings, Mushroom Boots, Sifter Hood, Sifter Robe, Sifter Leggings, Sifter Boots, Redstone Helmet, Redstone Chestplate, Redstone Shinguards, Redstone Boots, Sorcerer Hat, Sorcerer Robe, Sorcerer Leggings, Sorcerer Boots, Sculker Mask, Sculker Robe, Sculker Slacks and Sculker Boots and their Unique versions) and every artifact.",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller",
+          "subtitle": "Lightning attacks deal 25% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-crown",
+          "catalog_slug": "armor-head-oracle-crown",
+          "title": "Oracle Crown",
+          "subtitle": "Lightning attacks deal 25% more damage."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Lightning attacks deal 10% more damage.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Lightning attacks deal 10% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/9d350fd3bb1a1c38aacec0bd1280e1efd5bccd85bbae28d23e5e05b25f0a0573.png",
+    "carriers.0.icon": "images/83bdaa92ba41c7c71d751afa8e06034a16b368a8fb290a0ce8e465b9e1d13a5a.png",
+    "carriers.1.icon": "images/7e6754075f5ee28bf0095a60152f80c9d56653cadd3e236982ea1d40e4e5c3f0.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:electromancer",
+    "source_url": "https://www.dungeons.tools/2/effects/electromancer",
+    "content_sha256": "468693530f0d4d0e6f34247a328d0bd53ab91e2d50acca9c53cb40d0b6292170",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Lightning damage"
+    ],
+    "prior_descriptions": [
+      "Lightning attacks deal X% more damage."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:electromancer",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+        "content_sha256": "c9909f6e108d8383c23d64707a1496fd136a1be111ddc95d6b4b99728b25f3e9",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

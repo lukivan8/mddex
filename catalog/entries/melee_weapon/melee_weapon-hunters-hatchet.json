@@ -1,0 +1,852 @@
+{
+  "slug": "melee_weapon-hunters-hatchet",
+  "category": "melee_weapon",
+  "type": "axes",
+  "variation": "Hunter's Hatchet",
+  "image": "images/cc08d2ab4a86918ef1b08866c847e2e15c0078c985eaa6027b18452932ca562b.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/hunters-hatchet",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/hunters-hatchet\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+  "description": "For the experienced hunter who knows how to fletch their own arrows.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "hunters-hatchet",
+    "name": "Hunter's Hatchet",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "For the experienced hunter who knows how to fletch their own arrows.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Ranger",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Fletcher",
+        "text": "Reduces ranged ammo cooldown time by 35%.",
+        "tier": "III",
+        "href": "https://www.dungeons.tools/2/effects/fletcher",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-ranged-ammo-cooldown-reduction"
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 14,
+          "stagger": 27.5,
+          "splash": 0.3,
+          "range": 200,
+          "cone": 70,
+          "speed": 1,
+          "weight": "Medium",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        },
+        {
+          "damage": 14,
+          "stagger": 27.5,
+          "splash": 0.3,
+          "range": 200,
+          "cone": 70,
+          "speed": 1.3,
+          "weight": "Medium",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        },
+        {
+          "damage": 21,
+          "stagger": 45,
+          "splash": 0.3,
+          "range": 350,
+          "cone": 180,
+          "speed": 1,
+          "weight": "Heavy",
+          "knockback": 700,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee"
+        }
+      ],
+      "jump": {
+        "damage": 22,
+        "stagger": 42.5,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Axe",
+      "href": "https://www.dungeons.tools/2/weapons/axe",
+      "catalog_slug": "melee_weapon-axe"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": "Axe",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": "Axe",
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Axe",
+        "catalog_slug": "location-humbler-huskland"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Axe",
+        "href": "https://www.dungeons.tools/2/weapons/axe",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 22,
+        "catalog_slug": "melee_weapon-axe"
+      },
+      {
+        "name": "Hunter's Hatchet",
+        "href": "https://www.dungeons.tools/2/weapons/hunters-hatchet",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 21,
+        "catalog_slug": "melee_weapon-hunters-hatchet"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:hunters-hatchet",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique melee weapon",
+      "lead": "Hunter's Hatchet is the Unique version of the Axe. Its fixed effect is Fletcher: Reduces ranged ammo cooldown time by 35%.",
+      "name": "Hunter's Hatchet",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+          "catalog_slug": "melee_weapon-hunters-hatchet",
+          "title": "Hunter's Hatchet"
+        }
+      ],
+      "slug": "hunters-hatchet",
+      "links": [],
+      "where": "When Axe drops with the Unique rarity, it drops as Hunter's Hatchet.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/fletcher",
+          "catalog_slug": "gear-effect-ranged-ammo-cooldown-reduction",
+          "title": "Fletcher",
+          "subtitle": "Reduces ranged ammo cooldown time by 35%."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe",
+          "subtitle": "Base melee weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe"
+        }
+      ],
+      "listLine": "Fletcher: Reduces ranged ammo cooldown time by 35%.",
+      "rarities": "Unique",
+      "rollText": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider, Reaper and Pack Leader. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Melee",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.7d45a58b"
+      },
+      "baseWeapon": "Axe",
+      "effectLink": [
+        {
+          "title": "Fletcher"
+        }
+      ],
+      "effectName": "Fletcher",
+      "peersLabel": "More Unique melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Axe",
+      "attackFacts": [],
+      "attackLinks": [],
+      "attacksText": "",
+      "bannerChips": [
+        {
+          "title": "Fletcher"
+        }
+      ],
+      "description": "For the experienced hunter who knows how to fletch their own arrows.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [],
+      "sourceQuests": [],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+          "catalog_slug": "melee_weapon-hunters-hatchet",
+          "title": "Hunter's Hatchet",
+          "subtitle": "Unique only, fixed effect Fletcher"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+      "effects": {
+        "$shared": "rollable_effects.effects.56294f7b"
+      },
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider, Reaper and Pack Leader. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+      "source_text": "When Axe drops with the Unique rarity, it drops as Hunter's Hatchet.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "via_base": "melee_weapon-axe",
+          "condition": "When Axe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "via_base": "melee_weapon-axe",
+          "condition": "When Axe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "via_base": "melee_weapon-axe",
+          "condition": "When Axe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "via_base": "melee_weapon-axe",
+          "condition": "When Axe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-axe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Axe"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-axe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Axe"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-axe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Axe"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-axe",
+          "inherited": true,
+          "condition": "Unique rarity variant of Axe"
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.61d0ebdd"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-hunters-hatchet",
+      "variant": "unique",
+      "base_catalog_slug": "melee_weapon-axe",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Axe",
+            "catalog_slug": "melee_weapon-axe"
+          },
+          "pool_share": {
+            "probability": 0.0357,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017850000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023919,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Axe",
+            "catalog_slug": "melee_weapon-axe"
+          },
+          "pool_share": {
+            "probability": 0.0333,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0016650000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0022311,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0033300000000000005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0033300000000000005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Axe",
+            "catalog_slug": "melee_weapon-axe"
+          },
+          "pool_share": {
+            "probability": 0.0256,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00128,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0017152000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/cc08d2ab4a86918ef1b08866c847e2e15c0078c985eaa6027b18452932ca562b.png",
+    "effects.0.icon": "images/2d40df2d0645a033f60c7e131766391c6d44f5621a8d302960e0fddf90615971.png",
+    "pair.0.icon": "images/b477aed2443425ea2f301091b34b05af752f0558d9aec67965d0081de2d4ab04.png",
+    "pair.1.icon": "images/cc08d2ab4a86918ef1b08866c847e2e15c0078c985eaa6027b18452932ca562b.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:hunters-hatchet",
+    "source_url": "https://www.dungeons.tools/2/weapons/hunters-hatchet",
+    "content_sha256": "0e060c61fee7b8f18b592e2c602892d41d6bb6f2811b1757c97cde3c43ab04b6",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:hunters-hatchet",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+        "content_sha256": "d0564a7a8cbefbb0412ac832c288e9c38b1b46bb4514b27a4cc6546138dd0666",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "0def2572ac6c5b360358408c747c5911b6bcb57f2a4331f6a5d25e78c4cf47c2",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "da36d3c4c3a6d7221e6fed511d3832827278a8e295c50b9de1a024bd95b2cdfe",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

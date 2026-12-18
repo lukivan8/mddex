@@ -1,0 +1,97 @@
+{
+  "slug": "mob-pigeon",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Pigeon",
+  "image": "images/7f2ba7479fc20f701d6a05be53a035c3966d18c25e69f4b348e6310832274260.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/pigeon",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/pigeon\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "pigeon",
+    "name": "Pigeon",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 200,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Pigeon",
+        "text": "Found in Brave Haven.",
+        "links": [
+          {
+            "name": "Brave Haven",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/7f2ba7479fc20f701d6a05be53a035c3966d18c25e69f4b348e6310832274260.png",
+    "render": "images/85cc1b78728153e585edd3c62bf194a4f359abfbaa8daa1b0f8f5b953769e947.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:pigeon",
+    "source_url": "https://www.dungeons.tools/2/enemies/pigeon",
+    "content_sha256": "fd4d94b79fe470c9e9188ed9c801b98177d0245d6044487076d7573e6b8d816c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "9e3e3142e5a89ffffdb710e8296da0b2bbe91ca5e1c223114c9a0af4eb2d1b75",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

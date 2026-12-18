@@ -1,0 +1,960 @@
+{
+  "slug": "ranged_weapon-the-shackler",
+  "category": "ranged_weapon",
+  "type": "crossbows",
+  "variation": "The Shackler",
+  "image": "images/ae9ce82dc1c44c3dec7243531a0b2348cffe03d76e52d58472bf532a87c16fc3.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/the-shackler",
+  "evidence_note": "Wiki completeness baseline; page revision 3779517; checked 2026-09-28T06:25:32.442Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:The_Shackler\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/the-shackler\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+  "description": "Shoot chains at enemies to pin them to the ground. Nobody escapes the Shackler!",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "the-shackler",
+    "name": "The Shackler",
+    "kind": "ranged",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Shoot chains at enemies to pin them to the ground. Nobody escapes the Shackler!",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Fighter",
+    "weight": "light",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": "crossbow",
+    "effects": [
+      {
+        "name": "Shackler",
+        "text": "Attacks have a 30% chance to inflict the Chained status on hits.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/shackler",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-chained-on-hit"
+      }
+    ],
+    "melee": null,
+    "ranged": {
+      "range": 750,
+      "ammo": 15,
+      "reload": 1.5,
+      "fire_rate": 0.6,
+      "charge_time": null,
+      "charge_required": false,
+      "charge_damage": 2.5,
+      "volleys": 1,
+      "projectiles": [
+        {
+          "count": 1,
+          "damage": 24,
+          "stagger": 35.1,
+          "spread": 25,
+          "speed": 5000,
+          "pierce": false
+        }
+      ],
+      "damage_factor": 1
+    },
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Crossbow",
+      "href": "https://www.dungeons.tools/2/weapons/crossbow",
+      "catalog_slug": "ranged_weapon-crossbow"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": "Crossbow",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Crossbow",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": "Crossbow",
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Crossbow",
+        "href": "https://www.dungeons.tools/2/weapons/crossbow",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "ranged",
+        "slot": null,
+        "hit": 24,
+        "catalog_slug": "ranged_weapon-crossbow"
+      },
+      {
+        "name": "The Shackler",
+        "href": "https://www.dungeons.tools/2/weapons/the-shackler",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "ranged",
+        "slot": null,
+        "hit": 24,
+        "catalog_slug": "ranged_weapon-the-shackler"
+      }
+    ],
+    "wikily": {
+      "source_key": "ranged-weapons:the-shackler",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Attacks"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique ranged weapon",
+      "lead": "The Shackler is the Unique version of the Crossbow. Its fixed effect is Shackler: Attacks have a 30% chance to inflict the Chained status on hits.",
+      "name": "The Shackler",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+          "catalog_slug": "ranged_weapon-the-shackler",
+          "title": "The Shackler"
+        }
+      ],
+      "slug": "the-shackler",
+      "links": [],
+      "where": "When Crossbow drops with the Unique rarity, it drops as The Shackler.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shackler",
+          "catalog_slug": "gear-effect-chained-on-hit",
+          "title": "Shackler",
+          "subtitle": "Attacks have a 30% chance to inflict the Chained status on hits."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "catalog_slug": "ranged_weapon-crossbow",
+          "title": "Crossbow",
+          "subtitle": "Base ranged weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "catalog_slug": "ranged_weapon-crossbow",
+          "title": "Crossbow"
+        }
+      ],
+      "listLine": "Shackler: Attacks have a 30% chance to inflict the Chained status on hits.",
+      "rarities": "Unique",
+      "rollText": "Can roll Impact, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider, Bounty Hunter and Vanguard. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Ranged",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.f9f164fc"
+      },
+      "baseWeapon": "Crossbow",
+      "effectLink": [
+        {
+          "title": "Shackler"
+        }
+      ],
+      "effectName": "Shackler",
+      "peersLabel": "More Unique ranged weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Crossbow",
+      "attackFacts": [
+        {
+          "label": "Base ammo capacity",
+          "value": "15 (before effects)"
+        },
+        {
+          "label": "Standard attack",
+          "value": "1 projectile in one volley (before effects)."
+        }
+      ],
+      "attackLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+          "catalog_slug": "gear_effect-quiver",
+          "title": "Quiver ammo capacity effect"
+        }
+      ],
+      "attacksText": "Base ammo capacity: 15 (before effects). Standard attack: 1 projectile in one volley (before effects).",
+      "bannerChips": [
+        {
+          "title": "Shackler"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+          "catalog_slug": "gear_effect-quiver",
+          "title": "Applies Quiver ammo capacity effect"
+        }
+      ],
+      "description": "Shoot chains at enemies to pin them to the ground. Nobody escapes the Shackler!",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [],
+      "sourceQuests": [],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "catalog_slug": "ranged_weapon-crossbow",
+          "title": "Crossbow",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+          "catalog_slug": "ranged_weapon-the-shackler",
+          "title": "The Shackler",
+          "subtitle": "Unique only, fixed effect Shackler"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+      "effects": {
+        "$shared": "rollable_effects.effects.464959e3"
+      },
+      "rules": "Can roll Impact, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider, Bounty Hunter and Vanguard. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.ranged_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+      "source_text": "When Crossbow drops with the Unique rarity, it drops as The Shackler.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "via_base": "ranged_weapon-crossbow",
+          "condition": "When Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "via_base": "ranged_weapon-crossbow",
+          "condition": "When Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+          "via_base": "ranged_weapon-crossbow",
+          "condition": "When Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines",
+          "via_base": "ranged_weapon-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Crossbow"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines",
+          "via_base": "ranged_weapon-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Crossbow"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines",
+          "via_base": "ranged_weapon-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Crossbow"
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.387d25d2"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "ranged_weapon-the-shackler",
+      "variant": "unique",
+      "base_catalog_slug": "ranged_weapon-crossbow",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Crossbow",
+            "catalog_slug": "ranged_weapon-crossbow"
+          },
+          "pool_share": {
+            "probability": 0.0476,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00238,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0031892000000000005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00476,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00476,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Crossbow",
+            "catalog_slug": "ranged_weapon-crossbow"
+          },
+          "pool_share": {
+            "probability": 0.04,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00268,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Crossbow",
+            "catalog_slug": "ranged_weapon-crossbow"
+          },
+          "pool_share": {
+            "probability": 0.0256,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00128,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0017152000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00256,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/ae9ce82dc1c44c3dec7243531a0b2348cffe03d76e52d58472bf532a87c16fc3.png",
+    "effects.0.icon": "images/48c993f4694c06c565f4b4855837201a33e55ec33b4a6ad9c5919574f5b05145.png",
+    "pair.0.icon": "images/2d58455a9b5a74ad0a10b7b2c7ee05c207364ac2a803acba8a2f82da7ff59bf8.png",
+    "pair.1.icon": "images/ae9ce82dc1c44c3dec7243531a0b2348cffe03d76e52d58472bf532a87c16fc3.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "ranged:the-shackler",
+    "source_url": "https://www.dungeons.tools/2/weapons/the-shackler",
+    "content_sha256": "b54e6f649902ec6056e1b7be3d0ec533f7e4d500444f2f29006e66ad13b56e62",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:The_Shackler"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "ranged-weapons:the-shackler",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+        "content_sha256": "a1de44c7aac9da6c945f7c9ad3a896743bc88cdee350a4e5fe8a3993618f511e",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "2c279338b9b38ed1fa3ccbd7b1ae04da55c8679cf6b9f31a73610acc3f437def",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "a4f631f5b38ca56bf68db00edac12dbdef5569ce812fb00428f24fec8d0d17ba",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": "Crossbow",
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/crossbow",
+              "via_base": "ranged_weapon-crossbow",
+              "condition": "When Crossbow drops with Unique rarity",
+              "inherited": true
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Crossbow",
+                "catalog_slug": "ranged_weapon-crossbow"
+              },
+              "pool_share": {
+                "probability": 0.05,
+                "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+                "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+                "armor_piece_allocation": null
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "unique",
+                  "probability": 0.0025000000000000005,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.05,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "unique",
+                  "probability": 0.0033500000000000005,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.067,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "unique",
+                  "probability": 0.005000000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "unique",
+                  "probability": 0.005000000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

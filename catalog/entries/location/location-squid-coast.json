@@ -1,0 +1,315 @@
+{
+  "slug": "location-squid-coast",
+  "category": "location",
+  "type": "location",
+  "variation": "Squid Coast",
+  "image": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png",
+  "source_url": "https://www.dungeons.tools/2/locations/squid-coast",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/locations/squid-coast\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/npcs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ambushes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/minecart-stations | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/fast-travel | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/sift-tides | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/bosses | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantsmith | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/areas/ravines | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/areas | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/interactive-map | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/interactive-map/sift | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/interactive-map/camp\nAutomated 2026-09-30T20:25:08.360Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/npcs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ambushes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/minecart-stations | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/fast-travel | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/sift-tides | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/bosses | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantsmith | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/areas/ravines | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/areas | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/interactive-map | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/interactive-map/sift | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/interactive-map/camp\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "squid-coast",
+    "name": "Squid Coast",
+    "kind": "location",
+    "lane": "locations",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "level": 1,
+    "subAreas": [],
+    "mobs": [
+      {
+        "name": "Zombie",
+        "href": "https://www.dungeons.tools/2/enemies/zombie",
+        "share": 0.24,
+        "catalog_slug": "mob-zombie"
+      },
+      {
+        "name": "Vindicator",
+        "href": "https://www.dungeons.tools/2/enemies/vindicator",
+        "share": 0.16,
+        "catalog_slug": "mob-vindicator"
+      },
+      {
+        "name": "Skeleton",
+        "href": "https://www.dungeons.tools/2/enemies/skeleton",
+        "share": 0.11,
+        "catalog_slug": "mob-skeleton"
+      },
+      {
+        "name": "Pillager",
+        "href": "https://www.dungeons.tools/2/enemies/pillager",
+        "share": 0.11,
+        "catalog_slug": "mob-pillager"
+      },
+      {
+        "name": "Baby Zombie",
+        "href": "https://www.dungeons.tools/2/enemies/baby-zombie",
+        "share": 0.07,
+        "catalog_slug": "mob-baby-zombie"
+      },
+      {
+        "name": "Vanguard",
+        "href": "https://www.dungeons.tools/2/enemies/vanguard",
+        "share": 0.07,
+        "catalog_slug": "mob-vanguard"
+      },
+      {
+        "name": "Spider",
+        "href": "https://www.dungeons.tools/2/enemies/spider",
+        "share": 0.07,
+        "catalog_slug": "mob-spider"
+      },
+      {
+        "name": "Chicken Jockey",
+        "href": "https://www.dungeons.tools/2/enemies/chicken-jockey",
+        "share": 0.05,
+        "catalog_slug": "mob-chicken-jockey"
+      },
+      {
+        "name": "Spider Jockey",
+        "href": "https://www.dungeons.tools/2/enemies/spider-jockey",
+        "share": 0.05,
+        "catalog_slug": "mob-spider-jockey"
+      },
+      {
+        "name": "Enchanter",
+        "href": "https://www.dungeons.tools/2/enemies/enchanter",
+        "share": 0.03,
+        "catalog_slug": "mob-enchanter"
+      },
+      {
+        "name": "Ravager",
+        "href": "https://www.dungeons.tools/2/enemies/ravager",
+        "share": 0.01,
+        "catalog_slug": "mob-ravager"
+      },
+      {
+        "name": "Geomancer",
+        "href": "https://www.dungeons.tools/2/enemies/geomancer",
+        "share": 0.01,
+        "catalog_slug": "mob-geomancer"
+      },
+      {
+        "name": "Royal Guard",
+        "href": "https://www.dungeons.tools/2/enemies/royal-guard",
+        "share": 0.01,
+        "catalog_slug": "mob-royal-guard"
+      },
+      {
+        "name": "Bogged",
+        "href": "https://www.dungeons.tools/2/enemies/bogged",
+        "share": 0,
+        "catalog_slug": "mob-bogged"
+      },
+      {
+        "name": "Stray",
+        "href": "https://www.dungeons.tools/2/enemies/stray",
+        "share": 0,
+        "catalog_slug": "mob-stray"
+      }
+    ],
+    "minibosses": [],
+    "arena": [],
+    "loot": [],
+    "reference_context": {
+      "$shared": "reference_context.location"
+    },
+    "wikily": {
+      "source_key": "areas:squid-coast",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+      "gear": [],
+      "lead": "Squid Coast is an area of Camp.",
+      "mobs": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie",
+          "catalog_slug": "mob-baby-zombie",
+          "title": "Baby Zombie",
+          "subtitle": "During Escape from Squid Coast"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/pillager",
+          "catalog_slug": "mob-pillager",
+          "title": "Pillager",
+          "subtitle": "During Escape from Squid Coast"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/skeleton",
+          "catalog_slug": "mob-skeleton",
+          "title": "Skeleton",
+          "subtitle": "Outdoors and during Escape from Squid Coast"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/spider",
+          "catalog_slug": "mob-spider",
+          "title": "Spider",
+          "subtitle": "During Escape from Squid Coast"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/vanguard",
+          "catalog_slug": "mob-vanguard",
+          "title": "Vanguard",
+          "subtitle": "During Escape from Squid Coast from threat level 3"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/vindicator",
+          "catalog_slug": "mob-vindicator",
+          "title": "Vindicator",
+          "subtitle": "During Escape from Squid Coast"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/zombie",
+          "catalog_slug": "mob-zombie",
+          "title": "Zombie",
+          "subtitle": "Outdoors and during Escape from Squid Coast"
+        }
+      ],
+      "name": "Squid Coast",
+      "slug": "squid-coast",
+      "books": {
+        "$shared": "wikily.books"
+      },
+      "nRift": "0",
+      "bosses": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "points": {
+        "frame": [
+          4096,
+          4096
+        ],
+        "groups": []
+      },
+      "quests": [],
+      "region": "Camp",
+      "entries": [],
+      "nQuests": "0",
+      "lootNone": "The loot of Squid Coast holds no gear, only enchantment books.",
+      "mobsNone": "",
+      "nDungeon": "0",
+      "stations": [],
+      "mapRegion": "camp",
+      "merchants": [],
+      "nStations": "0",
+      "questsNone": "No quest is given in Squid Coast.",
+      "merchantsNone": "No merchant stands in Squid Coast."
+    },
+    "location_context": {
+      "$shared": "location_context"
+    },
+    "map_context": [
+      {
+        "id": "chest",
+        "ordinal": 0,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Squid Coast.",
+        "x": 683.5,
+        "y": 1830.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+        "catalog_slug": "location-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/camp",
+        "map": "camp",
+        "coordinate_frame": {
+          "width": 4096,
+          "height": 4096
+        }
+      }
+    ],
+    "quest_graph": {
+      "$shared": "quest_graph"
+    },
+    "drop_chance_context": {
+      "$shared": "drop_chance_context"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "location:squid-coast",
+    "source_url": "https://www.dungeons.tools/2/locations/squid-coast",
+    "content_sha256": "ddaa1941d8506fc467265c5965822dd4fd9e69a04f022a06fade7a1761dc1efc",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a2c7de8666ec7ad880409d4fbcacd120409bfc3806269c4164d21bb1e358a742",
+        "fields": [
+          "wikily",
+          "reference_context",
+          "location_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_graph",
+          "location_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "894132ed6bcb4ea70209e87a32af5917a4efdb23e8b3e0d4ff2430b9c69d2e8a",
+        "fields": [
+          "drop_chance_context"
+        ],
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

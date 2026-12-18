@@ -1,0 +1,658 @@
+{
+  "slug": "armor-monarch-talons",
+  "category": "armor",
+  "type": "feet",
+  "variation": "Monarch Talons",
+  "image": "images/cacfbe5b3fa1a91f5f41a82403a0042b85351866249bd86c96863785d7f5454f.png",
+  "source_url": "https://www.dungeons.tools/2/armor/monarch-talons",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/monarch-talons\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A pair of regal boots with sharp talons. Be the top of the ecosystem in every dimension.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "monarch-talons",
+    "name": "Monarch Talons",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A pair of regal boots with sharp talons. Be the top of the ecosystem in every dimension.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "light",
+    "element": null,
+    "slot": "boots",
+    "set": "Monarch",
+    "baseSet": "Sculker",
+    "family": null,
+    "effects": [
+      {
+        "name": "Bully",
+        "text": "Deal 50% more damage to enemies affected by a negative status.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/bully",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-damage-to-afflicted-enemies"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Sculker Boots",
+      "href": "https://www.dungeons.tools/2/armor/sculker-boots",
+      "catalog_slug": "armor-sculker-boots"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "via": "Sculker Boots",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": "Sculker Boots",
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Sculker Boots",
+        "href": "https://www.dungeons.tools/2/armor/sculker-boots",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-sculker-boots"
+      },
+      {
+        "name": "Monarch Talons",
+        "href": "https://www.dungeons.tools/2/armor/monarch-talons",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-monarch-talons"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:monarch-talons",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique boots",
+      "lead": "Monarch Talons is the Unique version of Sculker Boots. Its fixed effect is Bully: Deal 50% more damage to enemies affected by a negative status.",
+      "name": "Monarch Talons",
+      "slot": "Boots",
+      "slug": "monarch-talons",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculker-boots",
+          "catalog_slug": "armor-sculker-boots",
+          "title": "Sculker Boots"
+        }
+      ],
+      "where": "When Sculker Boots drops with the Unique rarity, it drops as Monarch Talons.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bully",
+          "catalog_slug": "gear-effect-damage-to-afflicted-enemies",
+          "title": "Bully",
+          "subtitle": "Deal 50% more damage to enemies affected by a negative status."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculker-boots",
+          "catalog_slug": "armor-sculker-boots",
+          "title": "Sculker Boots"
+        }
+      ],
+      "baseName": "Sculker Boots",
+      "category": "Unique armor",
+      "listLine": "Bully: Deal 50% more damage to enemies affected by a negative status.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-crown",
+          "catalog_slug": "armor-monarch-crown",
+          "title": "Monarch Crown",
+          "subtitle": "Unique helmet, the Unique version of Sculker Mask"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-mantle",
+          "catalog_slug": "armor-monarch-mantle",
+          "title": "Monarch Mantle",
+          "subtitle": "Unique chest, the Unique version of Sculker Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-sash",
+          "catalog_slug": "armor-monarch-sash",
+          "title": "Monarch Sash",
+          "subtitle": "Unique leggings, the Unique version of Sculker Slacks"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Cooldown, Evasion, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Deflection, Prowler, Assassin, Prospector, Cryomancer, Acrobat, Spiritual, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculker-boots",
+          "catalog_slug": "armor-sculker-boots",
+          "title": "Sculker Boots",
+          "subtitle": "Base boots"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Sculker Boots.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.066a060f"
+      },
+      "effectLink": [
+        {
+          "title": "Bully"
+        }
+      ],
+      "effectName": "Bully",
+      "peersLabel": "More Unique boots",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Sculker Boots",
+      "bannerChips": [
+        {
+          "title": "Bully"
+        }
+      ],
+      "description": "A pair of regal boots with sharp talons. Be the top of the ecosystem in every dimension.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons",
+      "effects": {
+        "$shared": "rollable_effects.effects.e719c7c0"
+      },
+      "rules": "Can roll Cooldown, Evasion, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Deflection, Prowler, Assassin, Prospector, Cryomancer, Acrobat, Spiritual, Stealth and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons",
+      "source_text": "When Sculker Boots drops with the Unique rarity, it drops as Monarch Talons.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculker-boots",
+          "via_base": "armor-sculker-boots",
+          "condition": "When Sculker Boots drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculker-boots",
+          "via_base": "armor-sculker-boots",
+          "condition": "When Sculker Boots drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sculker-boots",
+          "via_base": "armor-sculker-boots",
+          "condition": "When Sculker Boots drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift",
+          "via_base": "armor-sculker-boots",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculker Boots"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift",
+          "via_base": "armor-sculker-boots",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculker Boots"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift",
+          "via_base": "armor-sculker-boots",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculker Boots"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift",
+          "via_base": "armor-sculker-boots",
+          "inherited": true,
+          "condition": "Unique rarity variant of Sculker Boots"
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.1e4e7859"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-monarch-talons",
+      "variant": "unique",
+      "base_catalog_slug": "armor-sculker-boots",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Sculker Boots",
+            "catalog_slug": "armor-sculker-boots"
+          },
+          "pool_share": {
+            "probability": 0.0104,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00052,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0006968,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "recommended_level": 26,
+          "farmable": true,
+          "base_item": {
+            "name": "Sculker Boots",
+            "catalog_slug": "armor-sculker-boots"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00044500000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005963,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/cacfbe5b3fa1a91f5f41a82403a0042b85351866249bd86c96863785d7f5454f.png",
+    "effects.0.icon": "images/00ca723b68a1e5108c45d3a4dd06c07bea0af0fdb2a7f4c67f35b96206f88641.png",
+    "pair.0.icon": "images/f18b60e0349cd7b8327c355898d32fc2c7949cccdfa9ca5fae9936cf07069afc.png",
+    "pair.1.icon": "images/cacfbe5b3fa1a91f5f41a82403a0042b85351866249bd86c96863785d7f5454f.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:monarch-talons",
+    "source_url": "https://www.dungeons.tools/2/armor/monarch-talons",
+    "content_sha256": "f91e6dc4ab7499c4c8ef74f15ce7426f0ba4a47526fc7c572c24a4d4b38fbca0",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:monarch-talons",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-talons",
+        "content_sha256": "ef770ac7c58a2efeffa58d4f2a271e1a97bb8bd5d328c6183ca60b95962b0722",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "33a73044939bd825844dc56edcfe3b36a1cad17019158e56529d94f820a5e862",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "79ac100b47a2210a75e5447949e0bdb353de4cb7467d7b265b219f969c032089",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

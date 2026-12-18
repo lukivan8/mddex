@@ -1,0 +1,602 @@
+{
+  "slug": "armor-dreamruler-slippers",
+  "category": "armor",
+  "type": "feet",
+  "variation": "Dreamruler Slippers",
+  "image": "images/ee251b40e1516a1d4cd5baf5da99ba96015e709e06279718a15a2f0dd0ccd0a7.png",
+  "source_url": "https://www.dungeons.tools/2/armor/dreamruler-slippers",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/dreamruler-slippers\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A pair of slippers so cozy you’ll roll out of bed and jump into battle!",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "dreamruler-slippers",
+    "name": "Dreamruler Slippers",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A pair of slippers so cozy you’ll roll out of bed and jump into battle!",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Trickster",
+    "weight": null,
+    "element": null,
+    "slot": "boots",
+    "set": "Dreamruler",
+    "baseSet": "Phantom",
+    "family": null,
+    "effects": [
+      {
+        "name": "Finesse",
+        "text": "Increases attack damage by 35% when jumping or rolling.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/finesse",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear_effect-finesse"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Phantom Boots",
+      "href": "https://www.dungeons.tools/2/armor/phantom-boots",
+      "catalog_slug": "armor-feet-phantom-boots"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": "Phantom Boots",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Phantom Boots",
+        "catalog_slug": "location-humbler-huskland"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Phantom Boots",
+        "href": "https://www.dungeons.tools/2/armor/phantom-boots",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-feet-phantom-boots"
+      },
+      {
+        "name": "Dreamruler Slippers",
+        "href": "https://www.dungeons.tools/2/armor/dreamruler-slippers",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-dreamruler-slippers"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:dreamruler-slippers",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique boots",
+      "lead": "Dreamruler Slippers is the Unique version of Phantom Boots. Its fixed effect is Finesse: Increases attack damage by 35% when jumping or rolling.",
+      "name": "Dreamruler Slippers",
+      "slot": "Boots",
+      "slug": "dreamruler-slippers",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots"
+        }
+      ],
+      "where": "When Phantom Boots drops with the Unique rarity, it drops as Dreamruler Slippers.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/finesse",
+          "catalog_slug": "gear_effect-finesse",
+          "title": "Finesse",
+          "subtitle": "Increases attack damage by 35% when jumping or rolling."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots"
+        }
+      ],
+      "baseName": "Phantom Boots",
+      "category": "Unique armor",
+      "listLine": "Finesse: Increases attack damage by 35% when jumping or rolling.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-crown",
+          "catalog_slug": "armor-dreamruler-crown",
+          "title": "Dreamruler Crown",
+          "subtitle": "Unique helmet, the Unique version of Phantom Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-cover",
+          "catalog_slug": "armor-dreamruler-cover",
+          "title": "Dreamruler Cover",
+          "subtitle": "Unique chest, the Unique version of Phantom Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas",
+          "catalog_slug": "armor-dreamruler-pyjamas",
+          "title": "Dreamruler Pyjamas",
+          "subtitle": "Unique leggings, the Unique version of Phantom Pants"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Speed, Evasion, Projectile Protection, Fletcher, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth, Luck and Bowyer. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "catalog_slug": "armor-feet-phantom-boots",
+          "title": "Phantom Boots",
+          "subtitle": "Base boots"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Phantom Boots.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.7d3b671c"
+      },
+      "effectLink": [
+        {
+          "title": "Finesse"
+        }
+      ],
+      "effectName": "Finesse",
+      "peersLabel": "More Unique boots",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Phantom Boots",
+      "bannerChips": [
+        {
+          "title": "Finesse"
+        }
+      ],
+      "description": "A pair of slippers so cozy you’ll roll out of bed and jump into battle!",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+      "effects": {
+        "$shared": "rollable_effects.effects.4e14e8b0"
+      },
+      "rules": "Can roll Speed, Evasion, Projectile Protection, Fletcher, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth, Luck and Bowyer. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+      "source_text": "When Phantom Boots drops with the Unique rarity, it drops as Dreamruler Slippers.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "via_base": "armor-feet-phantom-boots",
+          "condition": "When Phantom Boots drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-boots",
+          "via_base": "armor-feet-phantom-boots",
+          "condition": "When Phantom Boots drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-dreamruler-slippers",
+      "variant": "unique",
+      "base_catalog_slug": "armor-feet-phantom-boots",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Phantom Boots",
+            "catalog_slug": "armor-feet-phantom-boots"
+          },
+          "pool_share": {
+            "probability": 0.0083,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.000415,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005561,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00083,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00083,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Phantom Boots",
+            "catalog_slug": "armor-feet-phantom-boots"
+          },
+          "pool_share": {
+            "probability": 0.0064,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00032,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00042880000000000007,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/ee251b40e1516a1d4cd5baf5da99ba96015e709e06279718a15a2f0dd0ccd0a7.png",
+    "effects.0.icon": "images/635a8f4efb642c2f8d7920c0c98dd9d9881982e987a9f54919df36a4a019397e.png",
+    "pair.0.icon": "images/deea7aaf6cce44ddf4caacc33e557fb552a99721b61a3ba6c73dc3d6a7027cc2.png",
+    "pair.1.icon": "images/ee251b40e1516a1d4cd5baf5da99ba96015e709e06279718a15a2f0dd0ccd0a7.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:dreamruler-slippers",
+    "source_url": "https://www.dungeons.tools/2/armor/dreamruler-slippers",
+    "content_sha256": "c1d073ee389705cc4233080cc9ff4e462842c3196df87a19cd4118b27cec50ef",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:dreamruler-slippers",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+        "content_sha256": "8effb9cb5117da34be57a47d08a8abcf2a57086581ca69369593aeccfc30f763",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "0ccc38be7ac336413f3e2373a57009b1345abd99dbbd86b01815bf9435efbb61",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

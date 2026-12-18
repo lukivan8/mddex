@@ -1,0 +1,110 @@
+{
+  "slug": "gear_effect-healthy-strike",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Healthy Strike",
+  "image": "images/ab7b3441814d3f49cd9950c484e09aefb49497cc5d414b55bdf0fc110e842558.png",
+  "source_url": "https://www.dungeons.tools/2/effects/healthy-strike",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/healthy-strike\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "healthy-strike",
+    "name": "Healthy Strike",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "category": "offensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": null
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": null
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": null
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Tendrils of the Sprout",
+        "href": "https://www.dungeons.tools/2/artifacts/tendrils-of-the-sprout",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "talisman-tendrils-of-the-sprout"
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/ab7b3441814d3f49cd9950c484e09aefb49497cc5d414b55bdf0fc110e842558.png",
+    "carriers.0.icon": "images/cbfc771d09688d7da75727f08167cea22eb587feb84d190bb38d8d72473c47c4.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:healthy-strike",
+    "source_url": "https://www.dungeons.tools/2/effects/healthy-strike",
+    "content_sha256": "e7594ac7359735c4e6afb9b9aa8f49147f58a09e0eaa259f737049a9689ebac9",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

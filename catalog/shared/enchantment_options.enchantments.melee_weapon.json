@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Fire Aspect",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/fire-aspect",
+    "catalog_slug": "enchantment-fire-aspect",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/fire-aspect",
+    "slots": "Melee"
+  },
+  {
+    "name": "Poison Fog",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+    "catalog_slug": "enchantment-poison-fog",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/poison-fog",
+    "slots": "Melee"
+  },
+  {
+    "name": "Shockwave",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+    "catalog_slug": "enchantment-shockwave",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+    "slots": "Melee"
+  },
+  {
+    "name": "Frost Crescent",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/frost-crescent",
+    "catalog_slug": "enchantment-frost-crescent",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/frost-crescent",
+    "slots": "Melee"
+  },
+  {
+    "name": "Lightning Surge",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/lightning-surge",
+    "catalog_slug": "enchantment-lightning-surge",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/lightning-surge",
+    "slots": "Melee"
+  },
+  {
+    "name": "Soul Blast",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+    "catalog_slug": "enchantment-soul-blast",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+    "slots": "Melee"
+  },
+  {
+    "name": "Tempo Theft",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+    "catalog_slug": "enchantment-tempo-theft",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Healing Smite",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/healing-smite",
+    "catalog_slug": "enchantment-healing-smite",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/healing-smite",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Crash Landing",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/crash-landing",
+    "catalog_slug": "enchantment-crash-landing",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/crash-landing",
+    "slots": "Melee"
+  },
+  {
+    "name": "Shadowcloak",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/shadowcloak",
+    "catalog_slug": "enchantment-shadowcloak",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shadowcloak",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Swirling",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/swirling",
+    "catalog_slug": "enchantment-swirling",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/swirling",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Ender Mines",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-mines",
+    "catalog_slug": "enchantment-ender-mines",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-mines",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Thundering",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/thundering",
+    "catalog_slug": "enchantment-thundering",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/thundering",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Shielding Smite",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/shielding-smite",
+    "catalog_slug": "enchantment-shielding-smite",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shielding-smite",
+    "slots": "Melee and Ranged"
+  }
+]

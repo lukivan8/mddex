@@ -1,0 +1,48 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Frozen Highlands Rifts."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Honeycomb Fields Rifts."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Howling Woods Rifts."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "title": "Humbler Huskland",
+    "subtitle": "Outdoors. Humbler Huskland Dungeons."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "title": "Lullaby Hills",
+    "subtitle": "Outdoors. Lullaby Hills Dungeons."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Rainy Plains Rifts."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "title": "Singer's Meadow",
+    "subtitle": "Outdoors. Singer's Meadow Dungeons."
+  },
+  {
+    "title": "Soul Imbalance",
+    "subtitle": "In multiplayer, while a party member is downed, it also appears in Frozen Highlands, Honeycomb Fields, Howling Woods, Humbler Huskland, Lullaby Hills, Rainy Plains and Singer's Meadow."
+  }
+]

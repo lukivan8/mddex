@@ -1,0 +1,313 @@
+{
+  "slug": "mob-hurler",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Hurler",
+  "image": "images/a3cc864abc997547d21a1ed66e22dbd3be398b5c89931daef4b451176955a946.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/hurler",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/hurler\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/hurler\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/hurler | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "hurler",
+    "name": "Hurler",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 45,
+    "speed": 850,
+    "poise": 60,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 12,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.2
+      },
+      {
+        "type": "Melee",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:hurler",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/hurler",
+      "kind": "Mob",
+      "lead": "Takes x1.2 Explosion damage. Takes only x0.8 Melee damage. Appears in 7 areas.",
+      "name": "Hurler",
+      "slug": "hurler",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.2",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Melee",
+          "taken": "x0.8",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.6eccb156"
+      },
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee",
+            "Slowed"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage, applies Slowed."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/slowed",
+          "catalog_slug": "status-slowed",
+          "title": "Slowed",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Explosion x1.2",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "The Sift",
+      "resistText": "Melee x0.8",
+      "appliesText": "Slowed",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.2",
+          "subtitle": "Explosion damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.8",
+          "subtitle": "Melee damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/hurler",
+      "regions": [
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.6eccb156"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.mob"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/hurler",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/a3cc864abc997547d21a1ed66e22dbd3be398b5c89931daef4b451176955a946.png",
+    "render": "images/63babb677d31099d325cbc7ab0f12c3e9342b13ff0eaaf58b2ef19ee70b9bb7d.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.2.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:hurler",
+    "source_url": "https://www.dungeons.tools/2/enemies/hurler",
+    "content_sha256": "8e9e76dc44ca9a2e0b5db7d2e5edb0aa6df79d3bc60af3948777989e54b20fde",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:hurler",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/hurler",
+        "content_sha256": "51f6578be5bb3012ba463f7acb114ea1a1ff888d76b9d97b563792a4a38946fe",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

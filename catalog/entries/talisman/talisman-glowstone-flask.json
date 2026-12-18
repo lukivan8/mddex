@@ -1,0 +1,342 @@
+{
+  "slug": "talisman-glowstone-flask",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Glowstone Flask",
+  "image": "images/3f89505e04e6539027fb7ce97e6432d20a4224d86ab7a0a5cdec3a4a1738d4dc.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/glowstone-flask",
+  "evidence_note": "Wiki completeness baseline; page revision 3795699; checked 2026-09-28T06:25:48.263Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Glowstone_Flask\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/glowstone-flask\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-04T07:57:09.987Z; evidence: identity=https://www.dungeons.tools/2/artifacts/glowstone-flask | identity=https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask\nAutomated 2026-10-09T15:26:19.736Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "glowstone-flask",
+    "name": "Glowstone Flask",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": "Potion Maker",
+            "text": "Reduces potion cooldown time by 10%.",
+            "href": "https://www.dungeons.tools/2/effects/potion-maker",
+            "catalog_slug": "gear-effect-potion-cooldown-reduction"
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": "Potion Maker",
+            "text": "Reduces potion cooldown time by 15%.",
+            "href": "https://www.dungeons.tools/2/effects/potion-maker",
+            "catalog_slug": "gear-effect-potion-cooldown-reduction"
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": "Potion Maker",
+            "text": "Reduces potion cooldown time by 25%.",
+            "href": "https://www.dungeons.tools/2/effects/potion-maker",
+            "catalog_slug": "gear-effect-potion-cooldown-reduction"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "dungeon",
+        "name": "The Deep Dark",
+        "catalog_slug": "location-the-deep-dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+        "note": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run).",
+        "condition": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run).",
+        "directions": "In a rare dungeon room with four torches, interact with all four to reveal the talisman.",
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:glowstone-flask",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+      "how": "Chest",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Gear effect"
+        }
+      ],
+      "kind": "Secret Talisman",
+      "lead": "Glowstone Flask is a secret talisman that levels up to III.",
+      "name": "Glowstone Flask",
+      "slug": "glowstone-flask",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeon"
+        }
+      ],
+      "where": "Found in a chest in one of the tiles the Deep Dark dungeon levels are built from. Part of the Secret Talismans collection.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Reduces potion cooldown time by 10%. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Reduces potion cooldown time by 15%. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Reduces potion cooldown time by 25%. Max Level"
+        }
+      ],
+      "listLine": "Potion Maker",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "Potion Maker",
+      "peersLabel": "More secret talismans",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker"
+        }
+      ],
+      "description": "",
+      "effectLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker",
+          "subtitle": ""
+        }
+      ],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+      "source_text": "Found in a chest in one of the tiles the Deep Dark dungeon levels are built from. Part of the Secret Talismans collection.",
+      "sources": [
+        {
+          "type": "dungeon",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+          "note": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run).",
+          "condition": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run).",
+          "directions": "In a rare dungeon room with four torches, interact with all four to reveal the talisman.",
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/3f89505e04e6539027fb7ce97e6432d20a4224d86ab7a0a5cdec3a4a1738d4dc.png",
+    "levels.0.icon": "images/3f89505e04e6539027fb7ce97e6432d20a4224d86ab7a0a5cdec3a4a1738d4dc.png",
+    "levels.1.icon": "images/cff4fcca44ef998bd0dd3053a1dbee9a97b20f7abe635c5a2d6326f87e34ec0f.png",
+    "levels.2.icon": "images/8fa2e9f821dac58b39b457535118ba64fbbd8e3d2ca18d2805385817cb13671d.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:glowstone-flask",
+    "source_url": "https://www.dungeons.tools/2/artifacts/glowstone-flask",
+    "content_sha256": "4b58f5ffa2968d3138a922765874e6d73676f6e5f3018af68f5466faf10c6825",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Glowstone_Flask"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:glowstone-flask",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+        "content_sha256": "2c62db0a0f1535f6e856531c56897a23009206a6fd479efa8a366fffca660168",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "e10dd4612318555f8d7a06be73313a1ad85ca95be51a0819a4794bc6dc586cba",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "talisman_location": {
+        "author": "owner",
+        "acceptedAt": "2026-10-04T07:52:30.448Z",
+        "origin": "Owner-approved directions from pasted video transcript",
+        "field": "game_data.sources",
+        "sources": [
+          {
+            "type": "chest",
+            "href": null,
+            "via": null,
+            "name": "In a rare dungeon room with four torches, interact with all four to reveal the talisman."
+          }
+        ],
+        "original_sources": [
+          {
+            "type": "chest",
+            "name": "Talisman chest",
+            "href": null,
+            "via": null
+          }
+        ],
+        "transcript_artifact": "talisman-locations-transcript.txt",
+        "source_caveats": [
+          "Transcript follows a guide by Pitch; original video URL was not supplied.",
+          "Visual pointing and uncertain alternate boss-drop claims were not used.",
+          "Transcript says any dungeon; existing Wikily evidence specifies Deep Dark. Display direction does not assert a disputed region."
+        ]
+      },
+      "specific_drop_locations": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "sources": [
+          {
+            "type": "dungeon",
+            "name": "The Deep Dark",
+            "catalog_slug": "location-the-deep-dark",
+            "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+            "note": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run).",
+            "condition": "A talisman chest in one of the rooms the Deep Dark dungeon levels can be built from (not in every run).",
+            "directions": "In a rare dungeon room with four torches, interact with all four to reveal the talisman.",
+            "probability": null
+          }
+        ],
+        "previous_sources": [
+          {
+            "type": "dungeon",
+            "href": null,
+            "via": null,
+            "name": "In a rare dungeon room with four torches, interact with all four to reveal the talisman.",
+            "source_type": "chest"
+          }
+        ],
+        "previous_acquisition_sources": [],
+        "rule": "Associate this talisman with the canonical Deep Dark location. Keep the conditional chest-room note and existing directions; the room is not present in every run.",
+        "field_evidence": {
+          "location": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+          "conditional_note": "Owner-supplied screenshot and explicit correction",
+          "directions": "Prior owner-approved transcript"
+        }
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

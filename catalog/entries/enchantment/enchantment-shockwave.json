@@ -1,0 +1,278 @@
+{
+  "slug": "enchantment-shockwave",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Shockwave",
+  "image": "images/debb4c9fd5bd819c274e52052f4ef2692ec1165d118d1f75af01d90b8b3ab439.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/shockwave",
+  "evidence_note": "Owner explicitly authorizes publication of unconfirmed evidence. Sheet-only provisional entry from MCD2 Enchantment List.xlsx, origin unknown; not listed on the current wiki index. Do not imply wiki corroboration. Original file hash and row evidence retained privately.\nAutomated 2026-09-28T06:30:04.203Z; evidence: catalog-context=https://minecraft.wiki/w/Dungeons_II:Enchantment\nOwner-provided Discord correction, received 2026-09-28T20:34:16.705Z: Lyme - Last Jarona [LCTD] reports Shockwave applicability as melee_weapon and acknowledges spreadsheet categorization errors. This is provisional compiler testimony, not independent wiki confirmation. No dedicated wiki entity page available. Stable identity retained.\nAutomated 2026-09-28T20:34:37.634Z; evidence: identity-context=https://minecraft.wiki/w/Dungeons_II:Enchantment\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/shockwave\nAutomated 2026-09-30T13:01:32.135Z; evidence: game_data=https://www.dungeons.tools/2/enchantments/shockwave\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+  "description": "Shockwave deals 20% of weapon damage and increases knockback by 125%.",
+  "applicable_categories": [
+    "melee_weapon"
+  ],
+  "tier_effects": {
+    "1": "Shockwave deals 20% of weapon damage and increases knockback by 125%.",
+    "2": "Shockwave deals 35% of weapon damage and increases knockback by 150%.",
+    "3": "Shockwave deals 50% of weapon damage and increases knockback by 175%.",
+    "unique": "Shockwave deals 20% of weapon damage and increases knockback by 200%."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "shockwave",
+    "name": "Shockwave",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Jump attacks and final hits create a shockwave that damages enemies and knocks them back.",
+    "summary": "Shockwave deals 20% of weapon damage and increases knockback by 125%.",
+    "category": "offensive",
+    "slots": [
+      "MeleeWeapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Shockwave deals 20% of weapon damage and increases knockback by 125%.",
+        "cooldown": 0.75
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Shockwave deals 35% of weapon damage and increases knockback by 150%.",
+        "cooldown": 0.75
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Shockwave deals 50% of weapon damage and increases knockback by 175%.",
+        "cooldown": 0.75
+      },
+      {
+        "tier": "unique",
+        "name": null,
+        "text": "Shockwave deals 20% of weapon damage and increases knockback by 200%.",
+        "cooldown": 0.75
+      }
+    ],
+    "book": {
+      "name": "Shockwave",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": {
+        "$shared": "book.sources.d5f0a28a"
+      }
+    },
+    "wikily": {
+      "source_key": "enchantments:shockwave",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        },
+        {
+          "title": "On Unique items"
+        }
+      ],
+      "kind": "Attack enchantment",
+      "lead": "Shockwave is an attack enchantment that goes on melee items.",
+      "name": "Shockwave",
+      "slug": "shockwave",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantsmith",
+          "title": "Enchantsmith"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        }
+      ],
+      "where": "The Shockwave book drops in the loot of Deep Dark dungeons.",
+      "goesOn": "Melee",
+      "levels": [
+        {
+          "title": "Shockwave I",
+          "subtitle": "Shockwave deals 20% of weapon damage and increases knockback by 125%."
+        },
+        {
+          "title": "Shockwave II",
+          "subtitle": "Shockwave deals 35% of weapon damage and increases knockback by 150%."
+        },
+        {
+          "title": "Shockwave III",
+          "subtitle": "Shockwave deals 50% of weapon damage and increases knockback by 175%."
+        }
+      ],
+      "bookNote": "The Shockwave enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/diamond-shovel",
+          "catalog_slug": "melee_weapon-diamond-shovel",
+          "title": "Diamond Shovel",
+          "subtitle": "Shockwave deals 20% of weapon damage and increases knockback by 200%."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Jump attacks and final hits create a shockwave that damages enemies and knocks them back.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Melee",
+      "peersLabel": "More attack enchantments",
+      "description": "Jump attacks and final hits create a shockwave that damages enemies and knocks them back."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+      "source_text": "The Shockwave book drops in the loot of Deep Dark dungeons.",
+      "sources": {
+        "$shared": "book.sources.d5f0a28a"
+      },
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.f0c0d24d"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/debb4c9fd5bd819c274e52052f4ef2692ec1165d118d1f75af01d90b8b3ab439.png",
+    "book.icon": "images/debb4c9fd5bd819c274e52052f4ef2692ec1165d118d1f75af01d90b8b3ab439.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:shockwave",
+    "source_url": "https://www.dungeons.tools/2/enchantments/shockwave",
+    "content_sha256": "ae1ee1b073a30294b1b4d96a85b1b5d32fd4bc1e144fd0099c9d1cd0fb784d1c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Enchantment"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:shockwave",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+        "content_sha256": "339b912965b1faa1cca4c96b49f665f3d754a883fd1abe78c831c083e6f98663",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "ba996fe67f3bf3c91823d03d3d3556ae0a0bfa2a940e918efe9c70ca6d01dc87",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shockwave",
+              "condition": "The Shockwave book drops in the loot of Deep Dark dungeons."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            },
+            {
+              "type": "area",
+              "name": "The Deep Dark",
+              "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+              "via": null,
+              "source_name": "Enchantment book pool (The Deep Dark)",
+              "source_type": "books",
+              "catalog_slug": "location-the-deep-dark"
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

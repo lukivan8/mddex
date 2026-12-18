@@ -1,0 +1,749 @@
+[
+  {
+    "kind": "consumables",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/consumables",
+    "title": "Consumables",
+    "text": "Consumables\nGearConsumables\n5 foods that restore health, and TNT that you throw. Foods drop from hostile mobs and chests, and the Picnic Basket artifact gives them too.\nFood\n5 foods\nEach food restores the share of your max health shown. Food drops from hostile mobs and from chests, and the Picnic Basket gives one food or TNT each time it is used.\nFood | Restores |\nPumpkin Pie | 50% of max health |\nApple | 40% of max health |\nCarrot | 30% of max health |\nMelon | 20% of max health |\nPotato | 10% of max health |\nTNT\nThrown with the ranged attack button. TNT has a 3 second fuse and hurts both you and your friends. It drops from hostile mobs, and the Picnic Basket can give it.",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Food",
+              "Restores"
+            ]
+          },
+          {
+            "cells": [
+              "Pumpkin Pie",
+              "50% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Apple",
+              "40% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Carrot",
+              "30% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Melon",
+              "20% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Potato",
+              "10% of max health"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Gear",
+        "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons"
+      },
+      {
+        "name": "Picnic Basket",
+        "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/picnic-basket",
+        "catalog_slug": "artifact-picnic-basket"
+      },
+      {
+        "name": "Artifacts",
+        "href": "https://wikily.gg/minecraft-dungeons-2/artifacts"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "multiplayer",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer",
+    "title": "Multiplayer",
+    "text": "Multiplayer\nAdventureMultiplayer\nParties of up to 4 heroes, online or on one device. A hero is created as an Online hero or an Offline hero, and the type cannot be changed later.\nParty size\n4\nEmotes\n8\nOnline and offline heroes\nOnline hero\nPlays solo, with friends online or with friends on one device. An Online hero cannot be played offline.\n\nOffline hero\nPlays offline or with friends on one device. An Offline hero cannot be played online.\n\nType is final\nThe hero type is chosen at creation and cannot be changed. Online games are hosted by a server, not by a player.\n\nWindows\nInternet is required to start the game on Windows platforms.\n\nParty\nParty size\nUp to 4 players.\n\nJoining\nParty code (\"Enter your friend's party code to join their session\"), matchmaking and invites.\n\nParty settings\nOpen for anyone, Open for friends or Invites only. The leader can promote another player to leader and remove players.\n\nCouch co-op\nA second controller joins by pressing its menu button. Keyboard and mouse are disabled while couch co-op is active.\n\nCross-network play\nWith cross-network play on, players on other platforms can be in the same session.\n\nInactive players\nWarned after 29 minutes without moving (\"Keep moving to stay in the game!\") and removed 60 seconds after the warning.\n\nDowned, revive and party wipe\nRevive\nA downed hero can be revived by a party member; a Self Revive is shown when one is available.\n\nSoul Imbalance\nWhile a party member is downed, mobs spawn (1, 2 or 3 per spawn: 30 / 50 / 20 %) and the others lose 2 health and 1 soul per second once they are soul sick. Reviving every party member ends it; defeating its mobs does not.\n\nParty wipe\nWhen every hero is downed, all respawn in Brave Haven; the world resets and defeated mobs respawn.\n\nFast travel vote\nWhen a player starts fast travel, the others see the vote and can opt out; those who stay in travel together.\n\nTeleport to a friend\nIn multiplayer a hero can teleport directly to a party member from the map or the menu.\n\nEmotes\nCome Here\n\nHello\n\nHelp\n\nLaugh\n\nLet's Go\n\nOkay\n\nThank You\n\nWait",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Online hero",
+        "text": "Plays solo, with friends online or with friends on one device. An Online hero cannot be played offline.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Offline hero",
+        "text": "Plays offline or with friends on one device. An Offline hero cannot be played online.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Type is final",
+        "text": "The hero type is chosen at creation and cannot be changed. Online games are hosted by a server, not by a player.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Windows",
+        "text": "Internet is required to start the game on Windows platforms.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Party size",
+        "text": "Up to 4 players.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Joining",
+        "text": "Party code (\"Enter your friend's party code to join their session\"), matchmaking and invites.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Party settings",
+        "text": "Open for anyone, Open for friends or Invites only. The leader can promote another player to leader and remove players.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Couch co-op",
+        "text": "A second controller joins by pressing its menu button. Keyboard and mouse are disabled while couch co-op is active.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Cross-network play",
+        "text": "With cross-network play on, players on other platforms can be in the same session.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Inactive players",
+        "text": "Warned after 29 minutes without moving (\"Keep moving to stay in the game!\") and removed 60 seconds after the warning.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Revive",
+        "text": "A downed hero can be revived by a party member; a Self Revive is shown when one is available.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Soul Imbalance",
+        "text": "While a party member is downed, mobs spawn (1, 2 or 3 per spawn: 30 / 50 / 20 %) and the others lose 2 health and 1 soul per second once they are soul sick. Reviving every party member ends it; defeating its mobs does not.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Party wipe",
+        "text": "When every hero is downed, all respawn in Brave Haven; the world resets and defeated mobs respawn.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Fast travel vote",
+        "text": "When a player starts fast travel, the others see the vote and can opt out; those who stay in travel together.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Teleport to a friend",
+        "text": "In multiplayer a hero can teleport directly to a party member from the map or the menu.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Come Here",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Hello",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Help",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Laugh",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Let's Go",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Okay",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Thank You",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Wait",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Adventure",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      },
+      {
+        "name": "Fast Travel",
+        "href": "https://wikily.gg/minecraft-dungeons-2/fast-travel"
+      },
+      {
+        "name": "Soul Storms",
+        "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "hero-level-and-stats",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats",
+    "title": "Hero Level and Stats",
+    "text": "Hero Level and Stats\nSystemsHero Level and Stats\nHero base stats and level gains up to level 100. In play, gear, effects, talismans and the threat level change them: the game describes a hero's power level as \"determined by the power level of your equipped items\", and threat levels change the damage heroes deal and take.\nCarry limits\nEmeralds\n9,999\nEcho Shards\n100\nSouls\n100\nBase values\nBase health\n100\nSoul capacity\n100\nRoll cooldown\n2.5 s\nHealth potion cooldown\n20 s\nCritical hit damage\nx1.5\nTNT carried\nup to 3\nThese are base values. Gear effects and talismans change them: Spiritual raises soul capacity, Acrobat shortens the roll cooldown and Potion Maker shortens the potion cooldown.\nLevels\nRule | Value |\nLevel cap | 100 |\nEnchantment Points | 1 per level, up to 99 |\nArtifact slots | 3: from the start, level 5 and level 10 |\nTalisman slots | 3, all open from the start |\nA hero gains XP by defeating mobs and completing quests. Each level up gives 1 Enchantment Point. The second artifact slot opens at level 5 and the third at level 10; all three talisman slots are open from the start. The Blacksmith upgrades items up to an Item Power based on the hero's level.",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Rule",
+              "Value"
+            ]
+          },
+          {
+            "cells": [
+              "Level cap",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "Enchantment Points",
+              "1 per level, up to 99"
+            ]
+          },
+          {
+            "cells": [
+              "Artifact slots",
+              "3: from the start, level 5 and level 10"
+            ]
+          },
+          {
+            "cells": [
+              "Talisman slots",
+              "3, all open from the start"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Inventory and salvage",
+        "href": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage"
+      },
+      {
+        "name": "Threat levels",
+        "href": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Gear effects",
+        "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "inventory-and-salvage",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage",
+    "title": "Inventory and Salvage",
+    "text": "Inventory and Salvage\nSystemsInventory and Salvage\nHow many items of each kind a hero can hold, and the rules for salvaging items into Emeralds.\nInventory space\nCategory | Items held |\nMelee weapons | 80 |\nRanged weapons | 80 |\nHelmets | 80 |\nChest armor | 80 |\nLeggings | 80 |\nBoots | 80 |\nArtifacts | 80 |\nTalismans | 80 |\nCapes | 80 |\nPets | 80 |\nEnchantment books | 200 |\nQuest items | 100 |\nEach category fills up on its own. When a category is full, the Town Merchant will not complete a purchase of that kind until some items are salvaged.\nSalvage\nSalvaging converts an unwanted item into Emeralds and frees its inventory space; the item is deleted. Multi-Salvage salvages several items at once, and Undo Salvage brings items back for an undo cost. Favourited items cannot be salvaged, and some item types cannot be salvaged at all. Enchantment Points used on an item are refunded when it is salvaged or disenchanted.\nQuest items\nQuest items have their own category of up to 100. Quest items handed out by the quests include:\nItem | Quest |\nWooden Planks | The Illagers from the Rift |\nHoneycomb: Honeycomb used to build new beehives. | The Illagers from the Rift |\nSoul Candle: A special candle that ominously glows blue. | The Creeper Candle Conspiracy |",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Category",
+              "Items held"
+            ]
+          },
+          {
+            "cells": [
+              "Melee weapons",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Ranged weapons",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Helmets",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Chest armor",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Leggings",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Boots",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Artifacts",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Talismans",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Capes",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Pets",
+              "80"
+            ]
+          },
+          {
+            "cells": [
+              "Enchantment books",
+              "200"
+            ]
+          },
+          {
+            "cells": [
+              "Quest items",
+              "100"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Item",
+              "Quest"
+            ]
+          },
+          {
+            "cells": [
+              "Wooden Planks",
+              "The Illagers from the Rift"
+            ]
+          },
+          {
+            "cells": [
+              "Honeycomb: Honeycomb used to build new beehives.",
+              "The Illagers from the Rift"
+            ]
+          },
+          {
+            "cells": [
+              "Soul Candle: A special candle that ominously glows blue.",
+              "The Creeper Candle Conspiracy"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+      },
+      {
+        "name": "The Creeper Candle Conspiracy",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      },
+      {
+        "name": "Rarities",
+        "href": "https://wikily.gg/minecraft-dungeons-2/rarities"
+      },
+      {
+        "name": "Hero level and stats",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "currencies",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/currencies",
+    "title": "Currencies",
+    "text": "Currencies\nSystemsCurrencies\nMinecraft Dungeons II has two currencies, Emeralds and Echo Shards. Carry limit: 9,999 Emeralds and 100 Echo Shards.\nEmeralds\nCarry limit 9,999\nEmeralds buy items from the Town Merchant and pay for equipment upgrades. A hero holds at most 9,999. Some Emerald drops are a single pickup worth 9 Emeralds.\nSource | Where |\nMobs | Hostile mobs (except Slimes, Redstone Cubes and Vexes), the Excavator and the Piggy Bank |\nChests | Chests and the reward chests of Soul Storms |\nPots | Some breakable pots |\nQuests | 42 quests, listed below |\nQuests that give Emeralds\n42 quests\nEcho Shards\nCarry limit 100\nEcho Shards level up the vendors in Brave Haven and are needed to enchant items. A hero holds at most 100.\nSource | Where |\nAreas | Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons |\nBosses | Copper Monstrosity, Monarch, Monarch Echo, Monstrous Opus, Mosstrosity, Redstone Monstrosity, Sculk Monstrosity, The Prime Enchanter, The Supreme Evoker and Twisted Warden |\nOther mobs | Dartback, Enderman, Evoker, Harmonizer, Warden and Witch, and Soul Corrupted mobs |\nChests | Chests in dungeons and rifts, and the reward chests of Soul Storms |\nPots | One breakable Echo Shard pot in the Overworld |",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Source",
+              "Where"
+            ]
+          },
+          {
+            "cells": [
+              "Mobs",
+              "Hostile mobs (except Slimes, Redstone Cubes and Vexes), the Excavator and the Piggy Bank"
+            ]
+          },
+          {
+            "cells": [
+              "Chests",
+              "Chests and the reward chests of Soul Storms"
+            ]
+          },
+          {
+            "cells": [
+              "Pots",
+              "Some breakable pots"
+            ]
+          },
+          {
+            "cells": [
+              "Quests",
+              "42 quests, listed below"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Source",
+              "Where"
+            ]
+          },
+          {
+            "cells": [
+              "Areas",
+              "Honeycomb Fields, Howling Woods, The Deep Dark, Frozen Highlands, Rainy Plains, Singer's Meadow, Humbler Huskland, Ravines, Lullaby Hills, The Sift and Deep Dark dungeons"
+            ]
+          },
+          {
+            "cells": [
+              "Bosses",
+              "Copper Monstrosity, Monarch, Monarch Echo, Monstrous Opus, Mosstrosity, Redstone Monstrosity, Sculk Monstrosity, The Prime Enchanter, The Supreme Evoker and Twisted Warden"
+            ]
+          },
+          {
+            "cells": [
+              "Other mobs",
+              "Dartback, Enderman, Evoker, Harmonizer, Warden and Witch, and Soul Corrupted mobs"
+            ]
+          },
+          {
+            "cells": [
+              "Chests",
+              "Chests in dungeons and rifts, and the reward chests of Soul Storms"
+            ]
+          },
+          {
+            "cells": [
+              "Pots",
+              "One breakable Echo Shard pot in the Overworld"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+      },
+      {
+        "name": "The Silence in Little Howl",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl"
+      },
+      {
+        "name": "Down into the Deep Dark",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark"
+      },
+      {
+        "name": "The Missing Note Blocks",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+      },
+      {
+        "name": "Hiking Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+      },
+      {
+        "name": "Returning the Note Blocks",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks"
+      },
+      {
+        "name": "Wading Rainy Plains",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains"
+      },
+      {
+        "name": "Escape from Squid Coast",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast"
+      },
+      {
+        "name": "Corruption in the Woods",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods"
+      },
+      {
+        "name": "Lost Harmonies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies"
+      },
+      {
+        "name": "Wrath of the Sculkers",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers"
+      },
+      {
+        "name": "The Final Souldown",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown"
+      },
+      {
+        "name": "The Prime Enchanter Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived"
+      },
+      {
+        "name": "The Witch Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived"
+      },
+      {
+        "name": "The Twisted Warden Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-twisted-warden-revived"
+      },
+      {
+        "name": "The Copper Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived"
+      },
+      {
+        "name": "The Lost Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant"
+      },
+      {
+        "name": "Training with the Enchantsmith",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith"
+      },
+      {
+        "name": "The Sculk Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived"
+      },
+      {
+        "name": "A Monstrosity in the Meadow",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow"
+      },
+      {
+        "name": "The Redstone Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived"
+      },
+      {
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore"
+      },
+      {
+        "name": "Part of the Pack",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/part-of-the-pack"
+      },
+      {
+        "name": "The Cleric’s Apprentice",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice"
+      },
+      {
+        "name": "Illager Intelligence",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence"
+      },
+      {
+        "name": "The Fight at the End of the Tunnel",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel"
+      },
+      {
+        "name": "Gone Fishing",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing"
+      },
+      {
+        "name": "Rage of the Sifters",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/rage-of-the-sifters"
+      },
+      {
+        "name": "Wobble Run",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wobble-run"
+      },
+      {
+        "name": "The Creeper Candle Conspiracy",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy"
+      },
+      {
+        "name": "Keeper of the Bees",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees"
+      },
+      {
+        "name": "Recycling Your Monstrosity",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/recycling-your-monstrosity"
+      },
+      {
+        "name": "Wildflower Warrior",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wildflower-warrior"
+      },
+      {
+        "name": "Illegal Illager Trials",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials"
+      },
+      {
+        "name": "Breaking Camps",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps"
+      },
+      {
+        "name": "A Dip in Ichor Springs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs"
+      },
+      {
+        "name": "A Friend till the End",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-friend-till-the-end"
+      },
+      {
+        "name": "Lonesome in Lullaby Hills",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/lonesome-in-lullaby-hills"
+      },
+      {
+        "name": "The Trembling Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-trembling-golem"
+      },
+      {
+        "name": "The Freezing Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem"
+      },
+      {
+        "name": "The Sneezing Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sneezing-golem"
+      },
+      {
+        "name": "The Rusting Golem",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-rusting-golem"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "name": "Rarities",
+        "href": "https://wikily.gg/minecraft-dungeons-2/rarities"
+      },
+      {
+        "name": "Inventory and salvage",
+        "href": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage"
+      },
+      {
+        "name": "Consumables",
+        "href": "https://wikily.gg/minecraft-dungeons-2/consumables"
+      }
+    ],
+    "source_reported": true
+  }
+]

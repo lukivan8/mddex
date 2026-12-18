@@ -1,0 +1,449 @@
+[
+  {
+    "id": "town-merchant-brave-haven",
+    "ordinal": 0,
+    "name": "Town Merchant (Brave Haven)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after The Lost Merchant.",
+    "x": 498.7,
+    "y": 3824.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-frozen-fortress",
+    "ordinal": 0,
+    "name": "Town Merchant (Frozen Fortress)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after Hiking Frozen Highlands.",
+    "x": 6909.4,
+    "y": 4121.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-little-howl-hamlet",
+    "ordinal": 0,
+    "name": "Town Merchant (Little Howl Hamlet)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here from the objective \"Return to the Overworld\" of The Silence in Little Howl on.",
+    "x": 3912.7,
+    "y": 3815.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-puddle-pond",
+    "ordinal": 0,
+    "name": "Town Merchant (Puddle Pond)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after Wading Rainy Plains.",
+    "x": 4448.8,
+    "y": 2573.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-woodcutter-s-outpost",
+    "ordinal": 0,
+    "name": "Town Merchant (Woodcutter's Outpost)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after The Missing Note Blocks.",
+    "x": 5135.4,
+    "y": 3893.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 0,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 2624,
+    "y": 3028.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 2,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3115.5,
+    "y": 2967,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 3,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3422.7,
+    "y": 3059.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 4,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3745.3,
+    "y": 2680.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 5,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Humbler Huskland.",
+    "x": 3366.4,
+    "y": 2465.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 6,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4733.4,
+    "y": 2378.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 7,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4303.4,
+    "y": 2173.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 8,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4339.2,
+    "y": 2019.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 9,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 5035.5,
+    "y": 1922.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 10,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 6003.2,
+    "y": 2173.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 11,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 4702.7,
+    "y": 2501.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 12,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Lullaby Hills.",
+    "x": 6018.6,
+    "y": 2880,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 13,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 243.2,
+    "y": 2844.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 14,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 775.7,
+    "y": 3033.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 15,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 448,
+    "y": 3453.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 16,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 1272.3,
+    "y": 2352.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 17,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 729.6,
+    "y": 1651.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 18,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 606.7,
+    "y": 1477.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 19,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 366.1,
+    "y": 2071,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 20,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 1600,
+    "y": 2890.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 21,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 1769,
+    "y": 2311.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "dungeon",
+    "ordinal": 22,
+    "name": "Dungeon",
+    "category": "dungeon",
+    "description": "Dungeon entrance in Singer's Meadow.",
+    "x": 529.9,
+    "y": 2014.6999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+    "map": "sift",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  }
+]

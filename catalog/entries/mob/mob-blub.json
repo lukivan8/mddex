@@ -1,0 +1,183 @@
+{
+  "slug": "mob-blub",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Blub",
+  "image": "images/d888e32de327883b96c62f9925eacb88f75a330b2d5842d743e4b2a4704c2df5.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/blub",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/blub\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "blub",
+    "name": "Blub",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 200,
+    "poise": 60,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 120,
+        "speed": 200,
+        "poise": 60,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Huskland",
+        "health": 120,
+        "speed": 200,
+        "poise": 60,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Sporefields",
+        "health": 120,
+        "speed": 200,
+        "poise": 60,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      },
+      {
+        "label": "Meadow",
+        "health": 120,
+        "speed": 200,
+        "poise": 60,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.3.render"
+        }
+      },
+      {
+        "label": "Ravines",
+        "health": 120,
+        "speed": 200,
+        "poise": 60,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.4.render"
+        }
+      },
+      {
+        "label": "Soul-engorged",
+        "health": 400,
+        "speed": 140,
+        "poise": null,
+        "souls": 4,
+        "damage": null,
+        "resist": [],
+        "render": null
+      }
+    ],
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Blub",
+        "text": "Found in Humbler Huskland, Lullaby Hills, Singer's Meadow and The Sift.",
+        "links": [
+          {
+            "name": "Humbler Huskland",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/d888e32de327883b96c62f9925eacb88f75a330b2d5842d743e4b2a4704c2df5.png",
+    "render": "images/d074f684b46b68d15e21b39ed7632124ea83bdc82c998e9aa66a91c76461caa6.png",
+    "forms.0.render": "images/d888e32de327883b96c62f9925eacb88f75a330b2d5842d743e4b2a4704c2df5.png",
+    "forms.1.render": "images/5cf0513ab12faadc50f8754d9132e38f0c2e895a87fd00a2fa4fd92d369131ce.png",
+    "forms.2.render": "images/9440f87932cdaf732154d1589160d53507ebac4f797773752c787ac7cdbe9ee1.png",
+    "forms.3.render": "images/4c6660aa210a35db5e6b3122b8e70a6299b8b041f8bdef19a4184cf44a99ddc2.png",
+    "forms.4.render": "images/7c916dcc96dc4692f05f913bdb91d7ba703ad15c90e16569c1c525a852cbf1f5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:blub",
+    "source_url": "https://www.dungeons.tools/2/enemies/blub",
+    "content_sha256": "bdf3f711999dc22e666827c0e86b170bbce9f277944da4761172df075c8a6d5e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "42a6d8e878b2cf757f345614313148c091dedd152d510f0584190cd35c6d9a01",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

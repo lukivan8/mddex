@@ -1,0 +1,217 @@
+{
+  "slug": "gear-effect-higher-rarity-loot-chance",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Raider",
+  "image": "images/7417617053f36fc9611bf103ecf3d2d4ede9201ff671063479e3035710be079a.png",
+  "source_url": "https://www.dungeons.tools/2/effects/raider",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/raider\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/raider\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/raider | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Grants a 1% chance of higher rarity loot drops.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "raider",
+    "name": "Raider",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Grants a 1% chance of higher rarity loot drops.",
+    "category": "utility",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Grants a 1% chance of higher rarity loot drops."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Grants a 2% chance of higher rarity loot drops."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Grants a 3% chance of higher rarity loot drops."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Grants a 5% chance of higher rarity loot drops."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Emerald Hammer",
+        "href": "https://www.dungeons.tools/2/weapons/emerald-hammer",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-emerald-hammer"
+      },
+      {
+        "name": "Oracle Sandals",
+        "href": "https://www.dungeons.tools/2/armor/oracle-sandals",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-oracle-sandals"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:raider",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/raider",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Raider is an utility gear effect (Tiers I, II, III).",
+      "name": "Raider",
+      "slug": "raider",
+      "links": [],
+      "tiers": [
+        {
+          "title": "Raider I",
+          "subtitle": "Grants a 1% chance of higher rarity loot drops."
+        },
+        {
+          "title": "Raider II",
+          "subtitle": "Grants a 2% chance of higher rarity loot drops."
+        },
+        {
+          "title": "Raider III",
+          "subtitle": "Grants a 3% chance of higher rarity loot drops."
+        }
+      ],
+      "where": "Can roll on every melee weapon and every ranged weapon.",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/emerald-hammer",
+          "catalog_slug": "melee_weapon-emerald-hammer",
+          "title": "Emerald Hammer",
+          "subtitle": "Grants a 5% chance of higher rarity loot drops."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/oracle-sandals",
+          "catalog_slug": "armor-oracle-sandals",
+          "title": "Oracle Sandals",
+          "subtitle": "Grants a 5% chance of higher rarity loot drops."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Grants a 1% chance of higher rarity loot drops.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Grants a 1% chance of higher rarity loot drops."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/7417617053f36fc9611bf103ecf3d2d4ede9201ff671063479e3035710be079a.png",
+    "carriers.0.icon": "images/1d06124e74a1721760db7d240a049157aa92e90f792b07c1db6248211f309d5c.png",
+    "carriers.1.icon": "images/c684a8fc8e62ebd9fb80fab5f6820b76d5c6ce1fda3c8db38cfbf1929202d712.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:raider",
+    "source_url": "https://www.dungeons.tools/2/effects/raider",
+    "content_sha256": "1b6b38358d4723ad446a82dc0b0d6e36e84c0145803dc9a89ce8b89242492c5e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Higher rarity loot chance"
+    ],
+    "prior_descriptions": [
+      "Grants a X% chance of higher rarity loot dropped."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:raider",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/raider",
+        "content_sha256": "5233ae7749e9621dbc2f81f163f8de7e0383c30d3afdb5f5425724a330e7d98b",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

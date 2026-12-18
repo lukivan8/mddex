@@ -1,0 +1,107 @@
+{
+  "slug": "mob-chicken",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Chicken",
+  "image": "images/140cb5298fb2d8c840a07ca1f4d43c41c337ca352414beed185e04581f1696b0.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/chicken",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/chicken\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "chicken",
+    "name": "Chicken",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 200,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Chicken",
+        "text": "Found in Brave Haven, Honeycomb Fields and Howling Woods.",
+        "links": [
+          {
+            "name": "Brave Haven",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven"
+          },
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          },
+          {
+            "name": "Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/140cb5298fb2d8c840a07ca1f4d43c41c337ca352414beed185e04581f1696b0.png",
+    "render": "images/3fb44946fb24c2f1502716a8aa338737875ffd0a00af76e56faa485eeb55b05f.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:chicken",
+    "source_url": "https://www.dungeons.tools/2/enemies/chicken",
+    "content_sha256": "a99f5cb249f5b945be3452a16ed1339f9f29fe8c338798ca0204fa369f22ffdb",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "0ee104473c1388144a7a1f5a3218e8ea1764cdcbfe495af8e677a921c94a0591",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

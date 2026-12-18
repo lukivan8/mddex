@@ -1,0 +1,44 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors during a Soul Storm."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors during a Soul Storm."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors during a Soul Storm."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "title": "Humbler Huskland",
+    "subtitle": "Outdoors during a Soul Storm. Humbler Huskland Dungeons from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "title": "Lullaby Hills",
+    "subtitle": "Outdoors during a Soul Storm. Lullaby Hills Dungeons from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Outdoors during a Soul Storm."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "title": "Singer's Meadow",
+    "subtitle": "Outdoors during a Soul Storm. Singer's Meadow Dungeons from threat level 3."
+  }
+]

@@ -1,0 +1,319 @@
+{
+  "slug": "mob-bloombud",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Bloombud",
+  "image": "images/19c017fd6c88048913fbf13623998210f1d8a5dbdc7a65eb7f5c7a421acd5fb6.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/bloombud",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/bloombud\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/bloombud\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/bloombud | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "bloombud",
+    "name": "Bloombud",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 12,
+    "speed": 250,
+    "poise": 15,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 12,
+        "speed": 250,
+        "poise": 15,
+        "souls": 4,
+        "damage": 6,
+        "resist": [
+          {
+            "type": "Poison",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Soul imbalance",
+        "health": 11,
+        "speed": 250,
+        "poise": 15,
+        "souls": 4,
+        "damage": 6,
+        "resist": [
+          {
+            "type": "Poison",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:bloombud",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/bloombud",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Poison damage. Appears in 7 areas.",
+      "name": "Bloombud",
+      "slug": "bloombud",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Poison",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.a7a553e3"
+      },
+      "quests": [],
+      "weakTo": [
+        "Poison"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Poison x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Poison damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/bloombud",
+      "regions": [
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.a7a553e3"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.mob"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/bloombud",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/19c017fd6c88048913fbf13623998210f1d8a5dbdc7a65eb7f5c7a421acd5fb6.png",
+    "render": "images/0aff88886d3d5697ebe5d556e889cccf81a81d70d768b0bd31e022d3d28fbc70.png",
+    "forms.0.render": "images/19c017fd6c88048913fbf13623998210f1d8a5dbdc7a65eb7f5c7a421acd5fb6.png",
+    "forms.1.render": "images/19c017fd6c88048913fbf13623998210f1d8a5dbdc7a65eb7f5c7a421acd5fb6.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.2.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:bloombud",
+    "source_url": "https://www.dungeons.tools/2/enemies/bloombud",
+    "content_sha256": "089c64ad5ce550cfba8fd5f6e2ecd23f2c0ea128503c31fe8856d71aa071398b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:bloombud",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/bloombud",
+        "content_sha256": "da7e2c442ed7d5e8b466c331c9db9ef2836ac134e36658c55d44eef1ed3dff72",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

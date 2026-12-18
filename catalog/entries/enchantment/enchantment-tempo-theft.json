@@ -1,0 +1,258 @@
+{
+  "slug": "enchantment-tempo-theft",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Tempo Theft",
+  "image": "images/a443cd8e6c1b0e587fbb63b4faef179ee6ae76eb3fe5e85db5137a07bbe8cd7e.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/tempo-theft",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/tempo-theft\nAutomated 2026-09-29T16:49:37.242Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/tempo-theft\nAutomated 2026-09-30T13:01:32.135Z; evidence: game_data=https://www.dungeons.tools/2/enchantments/tempo-theft\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+  "description": "Grants a 100% chance to increase movement speed when defeating enemies.",
+  "applicable_categories": [
+    "melee_weapon",
+    "ranged_weapon"
+  ],
+  "tier_effects": {
+    "1": "Grants a 30% chance to increase movement speed when defeating enemies.",
+    "2": "Grants a 40% chance to increase movement speed when defeating enemies.",
+    "3": "Grants a 50% chance to increase movement speed when defeating enemies."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "tempo-theft",
+    "name": "Tempo Theft",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Defeating an enemy has a chance to grant the Hurrying status, increasing movement speed for a short time.",
+    "summary": "Grants a 100% chance to increase movement speed when defeating enemies.",
+    "category": "utility",
+    "slots": [
+      "MeleeWeapon",
+      "RangedWeapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Grants a 30% chance to increase movement speed when defeating enemies.",
+        "cooldown": null
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Grants a 40% chance to increase movement speed when defeating enemies.",
+        "cooldown": null
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Grants a 50% chance to increase movement speed when defeating enemies.",
+        "cooldown": null
+      }
+    ],
+    "book": {
+      "name": "Tempo Theft",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": {
+        "$shared": "book.sources.d5f0a28a"
+      }
+    },
+    "data_quality": [
+      "Source chance percentages corrected from hundredths per owner report: Grants a 10000% chance to increase movement speed when defeating enemies. → Grants a 100% chance to increase movement speed when defeating enemies. | Grants a 3000% chance to increase movement speed when defeating enemies. → Grants a 30% chance to increase movement speed when defeating enemies. | Grants a 4000% chance to increase movement speed when defeating enemies. → Grants a 40% chance to increase movement speed when defeating enemies. | Grants a 5000% chance to increase movement speed when defeating enemies. → Grants a 50% chance to increase movement speed when defeating enemies."
+    ],
+    "wikily": {
+      "source_key": "enchantments:tempo-theft",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        }
+      ],
+      "kind": "Utility enchantment",
+      "lead": "Tempo Theft is an utility enchantment that goes on melee and ranged items.",
+      "name": "Tempo Theft",
+      "slug": "tempo-theft",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantsmith",
+          "title": "Enchantsmith"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        }
+      ],
+      "where": "The Tempo Theft book drops in the loot of Deep Dark dungeons.",
+      "goesOn": "Melee and Ranged",
+      "levels": [
+        {
+          "title": "Tempo Theft I",
+          "subtitle": "Grants a 30% chance to increase movement speed when defeating enemies."
+        },
+        {
+          "title": "Tempo Theft II",
+          "subtitle": "Grants a 40% chance to increase movement speed when defeating enemies."
+        },
+        {
+          "title": "Tempo Theft III",
+          "subtitle": "Grants a 50% chance to increase movement speed when defeating enemies."
+        }
+      ],
+      "bookNote": "The Tempo Theft enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [],
+      "category": "Utility",
+      "listLine": "Defeating an enemy has a chance to grant the Hurrying status, increasing movement speed for a short time.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Melee, Ranged",
+      "peersLabel": "More utility enchantments",
+      "description": "Defeating an enemy has a chance to grant the Hurrying status, increasing movement speed for a short time."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+      "source_text": "The Tempo Theft book drops in the loot of Deep Dark dungeons.",
+      "sources": {
+        "$shared": "book.sources.d5f0a28a"
+      },
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.f0c0d24d"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/a443cd8e6c1b0e587fbb63b4faef179ee6ae76eb3fe5e85db5137a07bbe8cd7e.png",
+    "book.icon": "images/a443cd8e6c1b0e587fbb63b4faef179ee6ae76eb3fe5e85db5137a07bbe8cd7e.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:tempo-theft",
+    "source_url": "https://www.dungeons.tools/2/enchantments/tempo-theft",
+    "content_sha256": "1fa1ded36fec9f825d9e7ff24cd23d38f2619b548d1eb7fbf7d62fc178679a73",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:tempo-theft",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+        "content_sha256": "de5d26c3bdc30d12eeaf626133b7590e00ef28d95e8ad009411c6fb0c682da6a",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "ba996fe67f3bf3c91823d03d3d3556ae0a0bfa2a940e918efe9c70ca6d01dc87",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+              "condition": "The Tempo Theft book drops in the loot of Deep Dark dungeons."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "area",
+              "name": "The Deep Dark",
+              "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+              "via": null,
+              "source_name": "Enchantment book pool (The Deep Dark)",
+              "source_type": "books",
+              "catalog_slug": "location-the-deep-dark"
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

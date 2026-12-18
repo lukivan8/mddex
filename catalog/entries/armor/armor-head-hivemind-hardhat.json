@@ -1,0 +1,1376 @@
+{
+  "slug": "armor-head-hivemind-hardhat",
+  "category": "armor",
+  "type": "head",
+  "variation": "Hivemind Hardhat",
+  "image": "images/1cd0fea7177f831b9ff10001a6d0fa944b60871765a88bbff3bc9da44ec08fd3.png",
+  "source_url": "https://www.dungeons.tools/2/armor/hivemind-hardhat",
+  "evidence_note": "Pre-release preview evidence; not final-build verification. Individual wiki infobox explicitly identifies the item and armor slot and gives in-game description or effects, dated sightings and a primary citation: https://www.youtube.com/watch?v=0bO_-B5kAJU. Broader index position and item-specific icon agree. No source independence claimed for secondary mirrors.\nAutomated 2026-09-28T06:16:54.937Z; evidence: identity,category,type,image=https://minecraft.wiki/w/Dungeons_II:Hivemind_Hardhat\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/hivemind-hardhat\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+  "description": "A hardhat imbued with magical beeswax to make positive statuses stick like honey.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "hivemind-hardhat",
+    "name": "Hivemind Hardhat",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A hardhat imbued with magical beeswax to make positive statuses stick like honey.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Support",
+    "weight": "heavy",
+    "element": null,
+    "slot": "helmet",
+    "set": "Hivemind",
+    "baseSet": "Beekeeper",
+    "family": null,
+    "effects": [
+      {
+        "name": "Ally",
+        "text": "Positive statuses you apply to yourself and allies last 70% longer.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/ally",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-positive-status-duration"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Beekeeper Veil",
+      "href": "https://www.dungeons.tools/2/armor/beekeeper-veil",
+      "catalog_slug": "armor-head-beekeeper-veil"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": "Beekeeper Veil",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "quest",
+        "name": "Keeper of the Bees",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+        "condition": "When Beekeeper Veil drops with the Unique rarity, it drops as Hivemind Hardhat. Reward for the first completion of Keeper of the Bees."
+      },
+      {
+        "type": "quest",
+        "name": "Keeper of the Bees",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+          "catalog_slug": "armor-head-hivemind-hardhat",
+          "title": "Hivemind Hardhat",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Beekeeper Veil",
+        "href": "https://www.dungeons.tools/2/armor/beekeeper-veil",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-head-beekeeper-veil"
+      },
+      {
+        "name": "Hivemind Hardhat",
+        "href": "https://www.dungeons.tools/2/armor/hivemind-hardhat",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-head-hivemind-hardhat"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:hivemind-hardhat",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique helmet",
+      "lead": "Hivemind Hardhat is the Unique version of Beekeeper Veil. Its fixed effect is Ally: Positive statuses you apply to yourself and allies last 70% longer.",
+      "name": "Hivemind Hardhat",
+      "slot": "Helmet",
+      "slug": "hivemind-hardhat",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "title": "Keeper of the Bees"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil"
+        }
+      ],
+      "where": "When Beekeeper Veil drops with the Unique rarity, it drops as Hivemind Hardhat. Reward for the first completion of Keeper of the Bees.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally",
+          "subtitle": "Positive statuses you apply to yourself and allies last 70% longer."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil"
+        }
+      ],
+      "baseName": "Beekeeper Veil",
+      "category": "Unique armor",
+      "listLine": "Ally: Positive statuses you apply to yourself and allies last 70% longer.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-thorax",
+          "catalog_slug": "armor-torso-hivemind-chestplate",
+          "title": "Hivemind Thorax",
+          "subtitle": "Unique chest, the Unique version of Beekeeper Suit"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-trousers",
+          "catalog_slug": "armor-legs-hivemind-leggings",
+          "title": "Hivemind Trousers",
+          "subtitle": "Unique leggings, the Unique version of Beekeeper Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-stingers",
+          "catalog_slug": "armor-feet-hivemind-boots",
+          "title": "Hivemind Stingers",
+          "subtitle": "Unique boots, the Unique version of Beekeeper Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Totem Radius, Potion Maker, Prospector, Ally, Tainted, Healer and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil",
+          "subtitle": "Base helmet"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Beekeeper Veil.",
+      "rarityTag": "Unique",
+      "rollLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+          "catalog_slug": "gear_effect-totem-radius",
+          "title": "Totem Radius"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+          "catalog_slug": "gear-effect-negative-status-duration",
+          "title": "Tainted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck"
+        }
+      ],
+      "effectLink": [
+        {
+          "title": "Ally"
+        }
+      ],
+      "effectName": "Ally",
+      "peersLabel": "More Unique helmet",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Beekeeper Veil",
+      "bannerChips": [
+        {
+          "title": "Ally"
+        }
+      ],
+      "description": "A hardhat imbued with magical beeswax to make positive statuses stick like honey.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+          "catalog_slug": "gear_effect-totem-radius",
+          "title": "Totem Radius",
+          "name": "Totem Radius"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker",
+          "name": "Potion Maker"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+          "catalog_slug": "gear-effect-negative-status-duration",
+          "title": "Tainted",
+          "name": "Tainted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer",
+          "name": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        }
+      ],
+      "rules": "Can roll Totem Radius, Potion Maker, Prospector, Ally, Tainted, Healer and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+      "source_text": "When Beekeeper Veil drops with the Unique rarity, it drops as Hivemind Hardhat. Reward for the first completion of Keeper of the Bees.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "via_base": "armor-head-beekeeper-veil",
+          "condition": "When Beekeeper Veil drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "quest",
+          "name": "Keeper of the Bees",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+          "condition": "When Beekeeper Veil drops with the Unique rarity, it drops as Hivemind Hardhat. Reward for the first completion of Keeper of the Bees."
+        },
+        {
+          "type": "quest",
+          "name": "Keeper of the Bees",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+            "catalog_slug": "armor-head-hivemind-hardhat",
+            "title": "Hivemind Hardhat",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:keeper-of-the-bees",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "name": "Keeper of the Bees",
+        "type": "Side Quest",
+        "giver": "Beekeeper",
+        "giver_note": null,
+        "area": "Honeycomb Fields",
+        "repeatable": false,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "title": "The Illagers from the Rift",
+            "subtitle": "Core Quest 2 of 15, given by the Cartographer, in Brave Haven",
+            "quest_key": "quests:the-illagers-from-the-rift"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "rewards": {
+          "first_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+              "catalog_slug": "armor-head-hivemind-hardhat",
+              "title": "Hivemind Hardhat",
+              "subtitle": ""
+            }
+          ],
+          "repeat_completion": [],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+              "catalog_slug": "armor-head-hivemind-hardhat",
+              "title": "Hivemind Hardhat",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:keeper-of-the-bees",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+              "catalog_slug": "armor-head-hivemind-hardhat",
+              "title": "Hivemind Hardhat",
+              "subtitle": ""
+            }
+          ],
+          "each": [],
+          "lead": "The patches of sculk that have spread from the illager rifts are poisoning the flowers nearby and risk making the poor bees sick.\n\nThe Beekeeper wants your help to build beehives and save the bees of Honeycomb Fields.",
+          "name": "Keeper of the Bees",
+          "slug": "keeper-of-the-bees",
+          "after": [],
+          "first": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+              "catalog_slug": "armor-head-hivemind-hardhat",
+              "title": "Hivemind Hardhat",
+              "subtitle": ""
+            }
+          ],
+          "giver": "Beekeeper",
+          "order": 130,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+              "title": "The Illagers from the Rift",
+              "subtitle": "Core Quest 2 of 15, given by the Cartographer, in Brave Haven"
+            }
+          ],
+          "bosses": [],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+                "label": "Keeper of the Bees",
+                "points": "2564,3730",
+                "category": "Side Quests",
+                "description": "Side Quest, given by the Beekeeper in Honeycomb Fields."
+              }
+            ]
+          },
+          "repeat": "No",
+          "unlocks": "",
+          "areaText": "Honeycomb Fields",
+          "completed": "Weird patches of sculk have spread from the illager rifts and poisoned the nearby flowers.\n\nThe Beekeeper was worried that the poor bees could get sick, but now that you have built new hives, the Beekeeper and their buzzing buddies can continue making tasty honey and spreading healthy pollen across the meadows of Honeycomb Fields.",
+          "giverNote": "",
+          "mapRegion": "overworld",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Find planks for the beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Collect planks for the beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Return to the Beekeeper",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Beekeeper",
+              "subtitle": ""
+            },
+            {
+              "title": "Find a spot to build beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the monsters",
+              "subtitle": "3 monsters"
+            },
+            {
+              "title": "Find a spot to build beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the monsters",
+              "subtitle": "4 monsters"
+            },
+            {
+              "title": "Assess the area",
+              "subtitle": ""
+            },
+            {
+              "title": "Find a spot to build beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the monsters",
+              "subtitle": "4 monsters"
+            },
+            {
+              "title": "Assess the area",
+              "subtitle": ""
+            },
+            {
+              "title": "Find a spot to build beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the mobs",
+              "subtitle": "6 mobs"
+            },
+            {
+              "title": "Assess the area",
+              "subtitle": ""
+            },
+            {
+              "title": "Build the beehives",
+              "subtitle": ""
+            },
+            {
+              "title": "Speak to the Beekeeper",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields",
+              "title": "Honeycomb Fields",
+              "subtitle": "Area of the Overworld"
+            }
+          ],
+          "nObjectives": "17",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "Weird patches of sculk have spread from the illager rifts and poisoned the nearby flowers.\n\nThe Beekeeper was worried that the poor bees could get sick, but now that you have built new hives, the Beekeeper and their buzzing buddies can continue making tasty honey and spreading healthy pollen across the meadows of Honeycomb Fields."
+        },
+        "objectives": [
+          {
+            "title": "Find planks for the beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Collect planks for the beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Return to the Beekeeper",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Beekeeper",
+            "subtitle": ""
+          },
+          {
+            "title": "Find a spot to build beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the monsters",
+            "subtitle": "3 monsters"
+          },
+          {
+            "title": "Find a spot to build beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the monsters",
+            "subtitle": "4 monsters"
+          },
+          {
+            "title": "Assess the area",
+            "subtitle": ""
+          },
+          {
+            "title": "Find a spot to build beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the monsters",
+            "subtitle": "4 monsters"
+          },
+          {
+            "title": "Assess the area",
+            "subtitle": ""
+          },
+          {
+            "title": "Find a spot to build beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the mobs",
+            "subtitle": "6 mobs"
+          },
+          {
+            "title": "Assess the area",
+            "subtitle": ""
+          },
+          {
+            "title": "Build the beehives",
+            "subtitle": ""
+          },
+          {
+            "title": "Speak to the Beekeeper",
+            "subtitle": ""
+          }
+        ],
+        "completion": "Weird patches of sculk have spread from the illager rifts and poisoned the nearby flowers.\n\nThe Beekeeper was worried that the poor bees could get sick, but now that you have built new hives, the Beekeeper and their buzzing buddies can continue making tasty honey and spreading healthy pollen across the meadows of Honeycomb Fields.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 130,
+        "bosses": [],
+        "map_region": "overworld",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+              "label": "Keeper of the Bees",
+              "points": "2564,3730",
+              "category": "Side Quests",
+              "description": "Side Quest, given by the Beekeeper in Honeycomb Fields."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "supplemental_evidence": {
+          "key": "keeper-of-the-bees",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "content_sha256": "b01aab6ed4b5f0b4197fb281c931ba1f5135801acaa141b158ca76e9a8c48bbf",
+          "name": "Keeper of the Bees",
+          "recommended_level": 2,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Honeycomb Fields",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          },
+          "prerequisites": [
+            {
+              "name": "The Illagers from the Rift",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Find planks for the beehives",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Return to the Beekeeper",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 3,
+              "text": "Speak to the Beekeeper",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 4,
+              "text": "Find a spot to build beehives",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 5,
+              "text": "Defeat the monsters",
+              "action": "defeat",
+              "count": 3,
+              "targets": [
+                {
+                  "name": "Creeper",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/creeper"
+                },
+                {
+                  "name": "Zombie",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/zombie"
+                }
+              ]
+            },
+            {
+              "order": 6,
+              "text": "Find a spot to build beehives",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 7,
+              "text": "Find a spot to build beehives",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 8,
+              "text": "Defeat the monsters",
+              "action": "defeat",
+              "count": 4,
+              "targets": [
+                {
+                  "name": "Zombie",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/zombie"
+                },
+                {
+                  "name": "Creeper",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/creeper"
+                }
+              ]
+            },
+            {
+              "order": 9,
+              "text": "Assess the area",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 10,
+              "text": "Find a spot to build beehives",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 11,
+              "text": "Defeat the monsters",
+              "action": "defeat",
+              "count": 4,
+              "targets": [
+                {
+                  "name": "Zombie",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/zombie"
+                },
+                {
+                  "name": "Creeper",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/creeper"
+                }
+              ]
+            },
+            {
+              "order": 12,
+              "text": "Assess the area",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 13,
+              "text": "Find a spot to build beehives",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 14,
+              "text": "Defeat the mobs",
+              "action": "defeat",
+              "count": 6,
+              "targets": [
+                {
+                  "name": "Zombie",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/zombie"
+                },
+                {
+                  "name": "Creeper",
+                  "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/creeper"
+                }
+              ]
+            },
+            {
+              "order": 15,
+              "text": "Assess the area",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 16,
+              "text": "Speak to the Beekeeper",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "Objective spots of Keeper of the Bees with a fixed position in the game data (1). Each opens on the interactive map.",
+            "links": [
+              {
+                "name": "Defeat the monsters",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3APLa1.S04.A.K01"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "33fba0edaeebff17cb50f1e760f372b06289e909a039425a20d11176e11adb1d",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/keeper-of-the-bees",
+            "content_sha256": "b01aab6ed4b5f0b4197fb281c931ba1f5135801acaa141b158ca76e9a8c48bbf",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:the-illagers-from-the-rift"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:keeper-of-the-bees",
+            "field": "objective_count",
+            "wikily": 17,
+            "metabot": 16,
+            "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": [
+      {
+        "id": "keeper-of-the-bees",
+        "ordinal": 0,
+        "name": "Keeper of the Bees",
+        "category": "side-quest",
+        "description": "Side Quest, given by the Beekeeper in Honeycomb Fields.",
+        "x": 2564.1,
+        "y": 4462.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-head-hivemind-hardhat",
+      "variant": "unique",
+      "base_catalog_slug": "armor-head-beekeeper-veil",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Beekeeper Veil",
+            "catalog_slug": "armor-head-beekeeper-veil"
+          },
+          "pool_share": {
+            "probability": 0.0119,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.000595,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0007973000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00119,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00119,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "Keeper of the Bees",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/keeper-of-the-bees",
+          "quest_key": "quests:keeper-of-the-bees",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/1cd0fea7177f831b9ff10001a6d0fa944b60871765a88bbff3bc9da44ec08fd3.png",
+    "effects.0.icon": "images/42a77d32c9fded6bcbcf017b51463951350e78f9d5c956c1c2d56154ec88b031.png",
+    "pair.0.icon": "images/75a31f814b5b817b0cd11b24dfd39cb8ef835f307c0bd0e110caadc3ab67e3c0.png",
+    "pair.1.icon": "images/1cd0fea7177f831b9ff10001a6d0fa944b60871765a88bbff3bc9da44ec08fd3.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:hivemind-hardhat",
+    "source_url": "https://www.dungeons.tools/2/armor/hivemind-hardhat",
+    "content_sha256": "c55d763594500fc7846df0eea1ec5b913c82af6840ee33df425e9f5fee514134",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Hivemind_Hardhat"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:hivemind-hardhat",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/hivemind-hardhat",
+        "content_sha256": "2b9d91aa81673e65d2faa94b79089140097cb9dfbb4d7c78f3bc48426404cb2c",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "207b4b13b69f2ac161ea9d1568a01a2c22366886bee18449a41593d8a27de9a3",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "9b16367bfaa0b884e23eb2a55b4b824ceaf47cb27f7eceda39fecd2580cf1195",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear-effect-positive-status-duration",
+            "name": "Ally"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      },
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": "Beekeeper Veil",
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+              "via_base": "armor-head-beekeeper-veil",
+              "condition": "When Beekeeper Veil drops with Unique rarity",
+              "inherited": true
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Beekeeper Veil",
+                "catalog_slug": "armor-head-beekeeper-veil"
+              },
+              "pool_share": {
+                "probability": 0.0125,
+                "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+                "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+                "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "unique",
+                  "probability": 0.0006250000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.05,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "unique",
+                  "probability": 0.0008375000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.067,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "unique",
+                  "probability": 0.0012500000000000002,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "unique",
+                  "probability": 0.0012500000000000002,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+            }
+          ]
+        }
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

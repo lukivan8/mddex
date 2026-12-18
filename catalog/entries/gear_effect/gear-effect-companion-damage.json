@@ -1,0 +1,288 @@
+{
+  "slug": "gear-effect-companion-damage",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Pack Leader",
+  "image": "images/5cbc3795369574a4577d1e8ae5bf507cb85efadeac5ff260dee8db926657cf2f.png",
+  "source_url": "https://www.dungeons.tools/2/effects/pack-leader",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/pack-leader\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/pack-leader\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/pack-leader | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Companions deal 20% more damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "pack-leader",
+    "name": "Pack Leader",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Companions deal 20% more damage.",
+    "category": "offensive",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Companions deal 20% more damage."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Companions deal 25% more damage."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Companions deal 30% more damage."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Companions deal 40% more damage."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Packleader Hide",
+        "href": "https://www.dungeons.tools/2/armor/packleader-hide",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-packleader-hide"
+      },
+      {
+        "name": "Fly Agaric Trousers",
+        "href": "https://www.dungeons.tools/2/armor/fly-agaric-trousers",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-legs-fly-agaric-trousers"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:pack-leader",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pack-leader",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Pack Leader is an attack gear effect (Tiers I, II, III).",
+      "name": "Pack Leader",
+      "slug": "pack-leader",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "catalog_slug": "melee_weapon-pike",
+          "title": "Pike"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+          "catalog_slug": "melee_weapon-axe",
+          "title": "Axe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/short-spear",
+          "catalog_slug": "melee_weapon-spear",
+          "title": "Short Spear"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/hunters-hatchet",
+          "catalog_slug": "melee_weapon-hunters-hatchet",
+          "title": "Hunter's Hatchet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/spectral-spear",
+          "catalog_slug": "melee_weapon-spectral-spear",
+          "title": "Spectral Spear"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/wolf-claws",
+          "catalog_slug": "melee_weapon-claws",
+          "title": "Wolf Claws"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/meat-cleaver",
+          "catalog_slug": "melee_weapon-cleaver",
+          "title": "Meat Cleaver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "catalog_slug": "melee_weapon-sickles",
+          "title": "Double Sickles"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/mace",
+          "catalog_slug": "melee_weapon-mace",
+          "title": "Mace"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+          "catalog_slug": "melee_weapon-sculk-claws",
+          "title": "Sculker Claws"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/cacaphonous-cleaver",
+          "catalog_slug": "melee_weapon-cacaphonous-cleaver",
+          "title": "Cacaphonous Cleaver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/carapace-mace",
+          "catalog_slug": "melee_weapon-carapace-mace",
+          "title": "Carapace Mace"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "catalog_slug": "ranged_weapon-scatter-crossbow",
+          "title": "Scatter Crossbow"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Pack Leader I",
+          "subtitle": "Companions deal 20% more damage."
+        },
+        {
+          "title": "Pack Leader II",
+          "subtitle": "Companions deal 25% more damage."
+        },
+        {
+          "title": "Pack Leader III",
+          "subtitle": "Companions deal 30% more damage."
+        }
+      ],
+      "where": "Can roll on 13 melee weapons (Pike, Axe, Short Spear, Wolf Claws, Meat Cleaver, Double Sickles and Mace, plus the Unique Hunter's Hatchet, Spectral Spear, Sculker Claws, Cacaphonous Cleaver, Sift Sickles and Carapace Mace) and 2 ranged weapons (Scatter Crossbow and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-hide",
+          "catalog_slug": "armor-packleader-hide",
+          "title": "Packleader Hide",
+          "subtitle": "Companions deal 40% more damage."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/fly-agaric-trousers",
+          "catalog_slug": "armor-legs-fly-agaric-trousers",
+          "title": "Fly Agaric Trousers",
+          "subtitle": "Companions deal 40% more damage."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Companions deal 20% more damage.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Companions deal 20% more damage."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/5cbc3795369574a4577d1e8ae5bf507cb85efadeac5ff260dee8db926657cf2f.png",
+    "carriers.0.icon": "images/8245d0d01795b668d137fd503f2778aff862d203b7b943351a130e58f4974d9e.png",
+    "carriers.1.icon": "images/78a067302b6dee36e4002cd2cad2fb4666dcf67d038e1672a0ec1c02402f19db.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:pack-leader",
+    "source_url": "https://www.dungeons.tools/2/effects/pack-leader",
+    "content_sha256": "cc0b24b0406be9a6ab2f9130ebce73468b7ed12eacc2fc87fa82e4f7211ab204",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Companion damage"
+    ],
+    "prior_descriptions": [
+      "Companions deal X% more damage."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:pack-leader",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pack-leader",
+        "content_sha256": "94ea06b01439c228eee7013dd888d1f03768513da2a757bb1ea02312f3540625",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

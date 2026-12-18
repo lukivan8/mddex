@@ -1,0 +1,159 @@
+{
+  "slug": "gear_effect-randomancer",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Randomancer",
+  "image": "images/e019dd935dbbac4f7a59d2a8fa7bade2ee617095a969f00adbc7dd870c3d60b8.png",
+  "source_url": "https://www.dungeons.tools/2/effects/randomancer",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/randomancer\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/randomancer\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/randomancer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Chance to grant random elemental melee buff when defeating an enemy.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "randomancer",
+    "name": "Randomancer",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Chance to grant random elemental melee buff when defeating an enemy.",
+    "category": "offensive",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Chance to grant random elemental melee buff when defeating an enemy."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Elemental Staff",
+        "href": "https://www.dungeons.tools/2/weapons/elemental-staff",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-elemental-staff"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:randomancer",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/randomancer",
+      "toc": [
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Randomancer is an attack gear effect (Unique only).",
+      "name": "Randomancer",
+      "slug": "randomancer",
+      "links": [],
+      "tiers": [],
+      "where": "",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/elemental-staff",
+          "catalog_slug": "melee_weapon-elemental-staff",
+          "title": "Elemental Staff",
+          "subtitle": "Chance to grant random elemental melee buff when defeating an enemy."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Chance to grant random elemental melee buff when defeating an enemy.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Unique only",
+      "peersLabel": "More attack effects",
+      "description": "Chance to grant random elemental melee buff when defeating an enemy."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/e019dd935dbbac4f7a59d2a8fa7bade2ee617095a969f00adbc7dd870c3d60b8.png",
+    "carriers.0.icon": "images/c58e4a00047934c316bf1256edb08b0804f658cba3b81289dd73f86af9549fd3.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:randomancer",
+    "source_url": "https://www.dungeons.tools/2/effects/randomancer",
+    "content_sha256": "ff5d47de5312178b566d87b6e39609b363cc30d9237c0b31f00a0ce4c02599af",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:randomancer",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/randomancer",
+        "content_sha256": "1433ba2be33c02a1d7a19a5dd4a3f605b259f8e0a9a9cf4af707ff27a1d8aeba",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

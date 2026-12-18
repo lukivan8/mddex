@@ -1,0 +1,455 @@
+{
+  "slug": "mob-monarch",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Monarch",
+  "image": "images/fd9843bfea215bec3a87d837fed6b5c85ed0ee3c4bd85f001a3dc19a94d89e67.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/monarch",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/monarch\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/monarch\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/monarch | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "monarch",
+    "name": "Monarch",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "Wrath of the Sculkers",
+        "questId": "CA09",
+        "step": 10420,
+        "place": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "regions": [],
+        "catalog_slug": "location-ravines"
+      },
+      {
+        "kind": "dungeon",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "regions": [],
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "minions": [
+      {
+        "name": "Stalker",
+        "href": "https://www.dungeons.tools/2/enemies/stalker",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-stalker"
+      },
+      {
+        "name": "Scavenger",
+        "href": "https://www.dungeons.tools/2/enemies/scavenger",
+        "icon": {
+          "artwork_key": "minions.1.icon"
+        },
+        "catalog_slug": "mob-scavenger"
+      },
+      {
+        "name": "Monarch Echo",
+        "href": "https://www.dungeons.tools/2/enemies/monarch-echo",
+        "icon": {
+          "artwork_key": "minions.2.icon"
+        },
+        "catalog_slug": "mob-monarch-echo"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 1400,
+    "speed": 450,
+    "poise": 600,
+    "souls": 30,
+    "attacks": [
+      {
+        "attack": "Flying attack sequence",
+        "damage": 9,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Charge",
+        "damage": 15,
+        "splash": null,
+        "element": null,
+        "cooldown": 4
+      },
+      {
+        "attack": "Melee attack",
+        "damage": 18,
+        "splash": null,
+        "element": null,
+        "cooldown": 3
+      }
+    ],
+    "resist": [
+      {
+        "type": "Soul",
+        "multiplier": 0.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:monarch",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+      "kind": "Boss",
+      "lead": "Takes only x0.5 Soul damage. Fought as a boss in Ravines and the Dungeons entered from Humbler Huskland, Lullaby Hills and Singer's Meadow.",
+      "name": "Monarch",
+      "slug": "monarch",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Soul",
+          "taken": "x0.5",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland",
+          "subtitle": "Inside Ravines. Humbler Huskland Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills",
+          "subtitle": "Lullaby Hills Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow",
+          "subtitle": "Singer's Meadow Dungeons."
+        }
+      ],
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+          "title": "Wrath of the Sculkers",
+          "subtitle": "Core Quest"
+        }
+      ],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Diving attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Charge",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/stalker",
+          "catalog_slug": "mob-stalker",
+          "title": "Stalker",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/scavenger",
+          "catalog_slug": "mob-scavenger",
+          "title": "Scavenger",
+          "subtitle": "Summoned by it in battle"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch-echo",
+          "catalog_slug": "mob-monarch-echo",
+          "title": "Monarch Echo",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+          "catalog_slug": "artifact-echo-ocarina",
+          "title": "Echo Ocarina",
+          "subtitle": "First-clear reward of Wrath of the Sculkers"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/shortbow",
+          "catalog_slug": "ranged_weapon-shortbow",
+          "title": "Shortbow",
+          "subtitle": "First-clear reward of Wrath of the Sculkers"
+        }
+      ],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "",
+      "bossWhere": "Ravines and the Dungeons entered from Humbler Huskland, Lullaby Hills and Singer's Meadow",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "title": "Humbler Huskland Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "title": "Lullaby Hills Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "title": "Singer's Meadow Dungeons"
+        }
+      ],
+      "regionText": "The Sift",
+      "resistText": "Soul x0.5",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.5",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+      "regions": [
+        "The Sift"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "title": "Humbler Huskland",
+          "subtitle": "Inside Ravines. Humbler Huskland Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills",
+          "subtitle": "Lullaby Hills Dungeons."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow",
+          "subtitle": "Singer's Meadow Dungeons."
+        }
+      ],
+      "conditions": "Ravines and the Dungeons entered from Humbler Huskland, Lullaby Hills and Singer's Meadow",
+      "instances": {
+        "$shared": "spawn_conditions.instances.23dbf453"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+          "catalog_slug": "artifact-echo-ocarina",
+          "title": "Echo Ocarina",
+          "subtitle": "First-clear reward of Wrath of the Sculkers"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/shortbow",
+          "catalog_slug": "ranged_weapon-shortbow",
+          "title": "Shortbow",
+          "subtitle": "First-clear reward of Wrath of the Sculkers"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.7c597462"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/856548f51720f60f69cf43b9df120721e9f242f807553a7f18dd3ed8874d98e1.png",
+    "minions.1.icon": "images/7044e9c482b2a12e243e719de5b0360bf7b8e7e33d27e7a4b0d400bf155210ab.png",
+    "minions.2.icon": "images/fd9843bfea215bec3a87d837fed6b5c85ed0ee3c4bd85f001a3dc19a94d89e67.png",
+    "icon": "images/fd9843bfea215bec3a87d837fed6b5c85ed0ee3c4bd85f001a3dc19a94d89e67.png",
+    "render": "images/39367bb70b87f01bd00d814674349fcda242971a0ecaf121f09fd4e459bd49a8.png",
+    "areas.0.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:monarch",
+    "source_url": "https://www.dungeons.tools/2/enemies/monarch",
+    "content_sha256": "9b131b6376442b73205f3336823bd4844846417a43506044ca74de6aa8fc4ec6",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:monarch",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monarch",
+        "content_sha256": "165bd619bb99a317d62a9130231502ca64e97f3c7bba166fa2bfc031c893384f",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

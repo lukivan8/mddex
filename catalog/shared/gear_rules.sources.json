@@ -1,0 +1,204 @@
+[
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/rarities",
+    "kind": "rarities",
+    "text": "EditHomeSystemsRaritiesSystemsRaritiesItems drop as Common, Rare, Special or Unique. Each rarity has its own colour and sets how many gear effects the item rolls; an item holds at most 4 effects.CommonNo effects.Rare1 rolled effect.Special2 rolled effects.Unique1 rolled effect plus the item's fixed Unique effect.Melee weapons, ranged weapons and armor only; artifacts go up to Special.Unique versionsEvery melee weapon, ranged weapon and armor piece has a named Unique version, 116 in all. When a base item drops with the Unique rarity, it drops as its Unique version, which carries one fixed effect. The Town Merchant never sells Unique items.Town MerchantThe Town Merchant sells Common items at first. Raising the merchant's level unlocks rare item purchases, then special item purchases.Soul Storms and the BlacksmithThe game says: \"In Soul Storms, items have a chance to drop with an extra effect!\" Rare, Special and Unique items can get that extra effect; Common items cannot. The Blacksmith re-rolls effects on Rare items from its first level, on Special items from level 2 and on Unique items from level 3.Gear effectsTown MerchantBlacksmithInventory and salvageArmor",
+    "tables": []
+  },
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "kind": "town-merchant",
+    "text": "EditHomeTownTown MerchantTownTown MerchantThe Town Merchant sells gear for Emeralds: Common items at level 1, Rare items from level 2 and Special items from level 3. Unique items are never sold. Levelling up costs Echo Shards, and the level is shared by all 5 Town Merchants.Levels3Level 210 Echo ShardsLevel 315 Echo ShardsLocations5LevelsServicesLocationsMapLevelsLevel 1Sells Common itemsLevel 2You'll unlock rare item purchases. Costs 10 Echo Shards.Level 3You'll unlock special item purchases. Costs 15 Echo Shards.ServicesStock3 items per rarity: armor, melee weapons, ranged weapons and artifactsRefresh NowRestocks at once for 3 Echo ShardsStock refreshEvery 30 minutesLocationsBrave HavenHere after The Lost MerchantLittle Howl Hamlet, Howling WoodsHere from the objective \"Return to the Overworld\" of The Silence in Little Howl onWoodcutter's Outpost, Howling WoodsHere after The Missing Note BlocksFrozen Fortress, Frozen HighlandsHere after Hiking Frozen HighlandsPuddle Pond, Rainy PlainsHere after Wading Rainy Plains",
+    "tables": [],
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith",
+    "kind": "blacksmith",
+    "text": "EditHomeTownBlacksmithTownBlacksmithThe Blacksmith upgrades gear up to an Item Power cap based on Hero Level for Emeralds and re-rolls the effects on gear for Echo Shards. The level, raised with Echo Shards, is shared by all 5 Blacksmiths.Levels3Level 220 Echo ShardsLevel 340 Echo ShardsLocations5LevelsServicesLocationsMapLevelsLevel 1Re-roll effects on Rare itemsLevel 2You can re-roll effects on special items. Costs 20 Echo Shards.Level 3You can re-roll effects on unique items. Costs 40 Echo Shards.ServicesUpgradeRaises an item's Item Power up to a cap based on Hero Level, for Emeralds. Any gear except talismans.Re-rollRe-rolls an effect for Echo Shards: Rare items from level 1, Special from level 2, Unique from level 3.Re-rolls are finalRe-rolling is permanent, it can't be undoneLocationsBrave HavenHere after The Missing Note BlocksLittle Howl Hamlet, Howling WoodsHere after The Missing Note BlocksWoodcutter's Outpost, Howling WoodsHere after The Missing Note BlocksFrozen Fortress, Frozen HighlandsHere after Hiking Frozen HighlandsPuddle Pond, Rainy PlainsHere after Wading Rainy Plains",
+    "tables": []
+  },
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantsmith",
+    "kind": "enchantsmith",
+    "text": "EditHomeTownEnchantsmithTownEnchantsmithThe Enchantsmith puts enchantments from your enchantment books on items for Echo Shards and Enchantment Points; you keep the book. From level 2 it upgrades enchantments to level II, from level 3 to level III. The level is shared by all 5 Enchantsmiths.Levels3Level 230 Echo ShardsLevel 360 Echo ShardsLocations5LevelsCostsLocationsMapLevelsLevel 1Enchant items with your enchantment booksLevel 2You'll unlock upgrading enchantments to level II. Costs 30 Echo Shards.Level 3You'll unlock upgrading enchantments to level III. Costs 60 Echo Shards.Enchanting costsCommon item1 Echo Shard and 1 Enchantment Point, +1 Enchantment Point per enchantment levelRare item1 Echo Shard and 1 Enchantment Point, +2 Enchantment Points per enchantment levelSpecial item1 Echo Shard and 2 Enchantment Points, +2 Enchantment Points per enchantment levelUnique item1 Echo Shard and 3 Enchantment Points, +2 Enchantment Points per enchantment levelMoreDisenchantThis enchantment will be removed. You will keep the enchantment book.One book, many itemsThe same enchantment book can be used on several items. Disenchanting refunds the Enchantment Points.LocationsBrave HavenHere after Training with the EnchantsmithLittle Howl Hamlet, Howling WoodsHere after Training with the EnchantsmithWoodcutter's Outpost, Howling WoodsHere after The Missing Note BlocksFrozen Fortress, Frozen HighlandsHere after Hiking Frozen HighlandsPuddle Pond, Rainy PlainsHere after Wading Rainy Plains",
+    "tables": []
+  },
+  {
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels",
+    "kind": "threat-levels",
+    "text": "EditHomeSystemsThreat LevelsSystemsThreat LevelsThe game has 20 threat levels. When threat rises, the game says \"Mobs are more challenging\" and \"Item drops are better\". Easy, Normal and Hard change the damage you take and deal.Level cap100Threat levels20DifficultyLevellingRarity weightsBannersDifficultyEasyFor players who prefer a casual play. Damage received: Low. Damage dealt: High.NormalA balanced challenge, recommended for most players. If in doubt, start here. Damage received: Default. Damage dealt: Default.HardFor players who like some challenge. Damage received: High. Damage dealt: Low.Difficulty will be changed for the entire party. Difficulty can't be changed during boss fights.Threat Selection in the system menu opens \"Select Threat Level\" with five presets: Very Low, Low, Standard, High and Very High.Levelling upEvery level up1 Enchantment Point, and a higher chance of rare and more powerful itemsLevel 5A second artifact slotLevel 10A third artifact slotRarity weights by threat levelThe relative weight of each item rarity at each threat level. From threat 13 on, Special and Unique share the top weight.1 to 56 to 1011 to 1516 to 20ThreatCommonRareSpecialUnique110.60020.90.70.1030.80.80.2040.70.90.30.150.610.40.2ThreatCommonRareSpecialUnique60.510.50.370.510.60.480.510.70.590.510.80.6100.510.90.7ThreatCommonRareSpecialUnique110.50.910.8120.50.810.9130.50.711140.50.611150.50.511ThreatCommonRareSpecialUnique160.50.511170.50.511180.50.511190.50.511200.50.511Area threat bannersVery Low Threat At Current PowerLow Threat At Current PowerStandard Threat At Current PowerHigh Threat At Current PowerVery High Threat At Current PowerRaritiesSoul StormsAreas",
+    "tables": [
+      [
+        "Threat",
+        "Common",
+        "Rare",
+        "Special",
+        "Unique"
+      ],
+      [
+        "1",
+        "1",
+        "0.6",
+        "0",
+        "0"
+      ],
+      [
+        "2",
+        "0.9",
+        "0.7",
+        "0.1",
+        "0"
+      ],
+      [
+        "3",
+        "0.8",
+        "0.8",
+        "0.2",
+        "0"
+      ],
+      [
+        "4",
+        "0.7",
+        "0.9",
+        "0.3",
+        "0.1"
+      ],
+      [
+        "5",
+        "0.6",
+        "1",
+        "0.4",
+        "0.2"
+      ],
+      [
+        "Threat",
+        "Common",
+        "Rare",
+        "Special",
+        "Unique"
+      ],
+      [
+        "6",
+        "0.5",
+        "1",
+        "0.5",
+        "0.3"
+      ],
+      [
+        "7",
+        "0.5",
+        "1",
+        "0.6",
+        "0.4"
+      ],
+      [
+        "8",
+        "0.5",
+        "1",
+        "0.7",
+        "0.5"
+      ],
+      [
+        "9",
+        "0.5",
+        "1",
+        "0.8",
+        "0.6"
+      ],
+      [
+        "10",
+        "0.5",
+        "1",
+        "0.9",
+        "0.7"
+      ],
+      [
+        "Threat",
+        "Common",
+        "Rare",
+        "Special",
+        "Unique"
+      ],
+      [
+        "11",
+        "0.5",
+        "0.9",
+        "1",
+        "0.8"
+      ],
+      [
+        "12",
+        "0.5",
+        "0.8",
+        "1",
+        "0.9"
+      ],
+      [
+        "13",
+        "0.5",
+        "0.7",
+        "1",
+        "1"
+      ],
+      [
+        "14",
+        "0.5",
+        "0.6",
+        "1",
+        "1"
+      ],
+      [
+        "15",
+        "0.5",
+        "0.5",
+        "1",
+        "1"
+      ],
+      [
+        "Threat",
+        "Common",
+        "Rare",
+        "Special",
+        "Unique"
+      ],
+      [
+        "16",
+        "0.5",
+        "0.5",
+        "1",
+        "1"
+      ],
+      [
+        "17",
+        "0.5",
+        "0.5",
+        "1",
+        "1"
+      ],
+      [
+        "18",
+        "0.5",
+        "0.5",
+        "1",
+        "1"
+      ],
+      [
+        "19",
+        "0.5",
+        "0.5",
+        "1",
+        "1"
+      ],
+      [
+        "20",
+        "0.5",
+        "0.5",
+        "1",
+        "1"
+      ]
+    ]
+  }
+]

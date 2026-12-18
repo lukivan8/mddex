@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Tempo Theft",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+    "catalog_slug": "enchantment-tempo-theft",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/tempo-theft",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Healing Smite",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/healing-smite",
+    "catalog_slug": "enchantment-healing-smite",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/healing-smite",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Shadowcloak",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/shadowcloak",
+    "catalog_slug": "enchantment-shadowcloak",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shadowcloak",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Swirling",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/swirling",
+    "catalog_slug": "enchantment-swirling",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/swirling",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Ender Mines",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-mines",
+    "catalog_slug": "enchantment-ender-mines",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ender-mines",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Thundering",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/thundering",
+    "catalog_slug": "enchantment-thundering",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/thundering",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Shielding Smite",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/shielding-smite",
+    "catalog_slug": "enchantment-shielding-smite",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/shielding-smite",
+    "slots": "Melee and Ranged"
+  },
+  {
+    "name": "Piercing",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/piercing",
+    "catalog_slug": "enchantment-piercing",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/piercing",
+    "slots": "Ranged"
+  },
+  {
+    "name": "Ricochet",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+    "catalog_slug": "enchantment-ricochet",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/ricochet",
+    "slots": "Ranged"
+  },
+  {
+    "name": "Chain Reaction",
+    "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/chain-reaction",
+    "catalog_slug": "enchantment-chain-reaction",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/chain-reaction",
+    "slots": "Ranged"
+  }
+]

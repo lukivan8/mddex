@@ -1,0 +1,712 @@
+{
+  "slug": "armor-packleader-fur-chaps",
+  "category": "armor",
+  "type": "legs",
+  "variation": "Packleader Fur Chaps",
+  "image": "images/5928f5952aedb69d13028f6a265024577b31ae2d1cd20b472949db107a20f122.png",
+  "source_url": "https://www.dungeons.tools/2/armor/packleader-fur-chaps",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/packleader-fur-chaps\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A pair of leggings of magically imprinted fur that guide your pack back to your side.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "packleader-fur-chaps",
+    "name": "Packleader Fur Chaps",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A pair of leggings of magically imprinted fur that guide your pack back to your side.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Summoner",
+    "weight": "light",
+    "element": null,
+    "slot": "leggings",
+    "set": "Packleader",
+    "baseSet": "Wolfpack",
+    "family": null,
+    "effects": [
+      {
+        "name": "Veterinarian",
+        "text": "Defeated companions come back 20% faster.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/veterinarian",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-companion-revival-speed"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Wolfpack Leggings",
+      "href": "https://www.dungeons.tools/2/armor/wolfpack-leggings",
+      "catalog_slug": "armor-wolfpack-leggings"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": "Wolfpack Leggings",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": "Wolfpack Leggings",
+        "catalog_slug": "location-ravines"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Wolfpack Leggings",
+        "href": "https://www.dungeons.tools/2/armor/wolfpack-leggings",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "leggings",
+        "hit": null,
+        "catalog_slug": "armor-wolfpack-leggings"
+      },
+      {
+        "name": "Packleader Fur Chaps",
+        "href": "https://www.dungeons.tools/2/armor/packleader-fur-chaps",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "leggings",
+        "hit": null,
+        "catalog_slug": "armor-packleader-fur-chaps"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:packleader-fur-chaps",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique leggings",
+      "lead": "Packleader Fur Chaps is the Unique version of Wolfpack Leggings. Its fixed effect is Veterinarian: Defeated companions come back 20% faster.",
+      "name": "Packleader Fur Chaps",
+      "slot": "Leggings",
+      "slug": "packleader-fur-chaps",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/wolfpack-leggings",
+          "catalog_slug": "armor-wolfpack-leggings",
+          "title": "Wolfpack Leggings"
+        }
+      ],
+      "where": "When Wolfpack Leggings drops with the Unique rarity, it drops as Packleader Fur Chaps.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/veterinarian",
+          "catalog_slug": "gear-effect-companion-revival-speed",
+          "title": "Veterinarian",
+          "subtitle": "Defeated companions come back 20% faster."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/wolfpack-leggings",
+          "catalog_slug": "armor-wolfpack-leggings",
+          "title": "Wolfpack Leggings"
+        }
+      ],
+      "baseName": "Wolfpack Leggings",
+      "category": "Unique armor",
+      "listLine": "Veterinarian: Defeated companions come back 20% faster.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-muzzle",
+          "catalog_slug": "armor-packleader-muzzle",
+          "title": "Packleader Muzzle",
+          "subtitle": "Unique helmet, the Unique version of Wolfpack Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-hide",
+          "catalog_slug": "armor-packleader-hide",
+          "title": "Packleader Hide",
+          "subtitle": "Unique chest, the Unique version of Wolfpack Jacket"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-paws",
+          "catalog_slug": "armor-packleader-paws",
+          "title": "Packleader Paws",
+          "subtitle": "Unique boots, the Unique version of Wolfpack Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Prospector, Ally, Healer, Luck, Shepherd and Veterinarian. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/wolfpack-leggings",
+          "catalog_slug": "armor-wolfpack-leggings",
+          "title": "Wolfpack Leggings",
+          "subtitle": "Base leggings"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Wolfpack Leggings.",
+      "rarityTag": "Unique",
+      "rollLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shepherd",
+          "catalog_slug": "gear-effect-companion-damage-reduction",
+          "title": "Shepherd"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/veterinarian",
+          "catalog_slug": "gear-effect-companion-revival-speed",
+          "title": "Veterinarian"
+        }
+      ],
+      "effectLink": [
+        {
+          "title": "Veterinarian"
+        }
+      ],
+      "effectName": "Veterinarian",
+      "peersLabel": "More Unique leggings",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Wolfpack Leggings",
+      "bannerChips": [
+        {
+          "title": "Veterinarian"
+        }
+      ],
+      "description": "A pair of leggings of magically imprinted fur that guide your pack back to your side.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally",
+          "name": "Ally"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer",
+          "name": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shepherd",
+          "catalog_slug": "gear-effect-companion-damage-reduction",
+          "title": "Shepherd",
+          "name": "Shepherd"
+        }
+      ],
+      "rules": "Can roll Prospector, Ally, Healer, Luck, Shepherd and Veterinarian. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps",
+      "source_text": "When Wolfpack Leggings drops with the Unique rarity, it drops as Packleader Fur Chaps.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/wolfpack-leggings",
+          "via_base": "armor-wolfpack-leggings",
+          "condition": "When Wolfpack Leggings drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/wolfpack-leggings",
+          "via_base": "armor-wolfpack-leggings",
+          "condition": "When Wolfpack Leggings drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines",
+          "via_base": "armor-wolfpack-leggings",
+          "inherited": true,
+          "condition": "Unique rarity variant of Wolfpack Leggings"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines",
+          "via_base": "armor-wolfpack-leggings",
+          "inherited": true,
+          "condition": "Unique rarity variant of Wolfpack Leggings"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines",
+          "via_base": "armor-wolfpack-leggings",
+          "inherited": true,
+          "condition": "Unique rarity variant of Wolfpack Leggings"
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.387d25d2"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-packleader-fur-chaps",
+      "variant": "unique",
+      "base_catalog_slug": "armor-wolfpack-leggings",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Wolfpack Leggings",
+            "catalog_slug": "armor-wolfpack-leggings"
+          },
+          "pool_share": {
+            "probability": 0.01,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00067,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Wolfpack Leggings",
+            "catalog_slug": "armor-wolfpack-leggings"
+          },
+          "pool_share": {
+            "probability": 0.0083,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.000415,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005561,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00083,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00083,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/5928f5952aedb69d13028f6a265024577b31ae2d1cd20b472949db107a20f122.png",
+    "effects.0.icon": "images/744db8c55762afb051466c9c6ac66c97af1697794fc7ae8652c2b88faef55e3e.png",
+    "pair.0.icon": "images/c94befb52b306a7888bbeb63ba9e2f00a26b40fe203ee097ae7c7af193b03869.png",
+    "pair.1.icon": "images/5928f5952aedb69d13028f6a265024577b31ae2d1cd20b472949db107a20f122.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:packleader-fur-chaps",
+    "source_url": "https://www.dungeons.tools/2/armor/packleader-fur-chaps",
+    "content_sha256": "4501209f8c683417ff0ebc9d7ceec127b57c97476b06fe21fad63d3473b0a551",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:packleader-fur-chaps",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/packleader-fur-chaps",
+        "content_sha256": "ae40df7872d7a9fab8d2a9c954d35a8c91b469a21bc2bb5682ea446cb0d01477",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "2c279338b9b38ed1fa3ccbd7b1ae04da55c8679cf6b9f31a73610acc3f437def",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "98d70a51bbe59d81413ef785cd3efd46468b4b3164fabbb8578e14922d9924e9",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear-effect-companion-revival-speed",
+            "name": "Veterinarian"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

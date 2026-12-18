@@ -1,0 +1,107 @@
+{
+  "slug": "mob-lootkin",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Lootkin",
+  "image": "images/ef3f2ce4f3e2f38a25027e787cb97b303f4ae4875367ffd20429dbc2903b0e21.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/lootkin",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/lootkin\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "lootkin",
+    "name": "Lootkin",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 200,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Lootkin",
+        "text": "Found in Humbler Huskland, Lullaby Hills and Singer's Meadow.",
+        "links": [
+          {
+            "name": "Humbler Huskland",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/ef3f2ce4f3e2f38a25027e787cb97b303f4ae4875367ffd20429dbc2903b0e21.png",
+    "render": "images/6dec9f8c2138baedb323b26523baca6736e494c2361c92aa28e96ecdec8b4ba3.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:lootkin",
+    "source_url": "https://www.dungeons.tools/2/enemies/lootkin",
+    "content_sha256": "8e61cfd21f3bbf4282c02ef7c31f5b7d5d0e5293c9f89ebc746610d584eb2500",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "d137bd069cf38c5119831b0d3043354774194fdcc38d69309070703cbbb7ab46",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

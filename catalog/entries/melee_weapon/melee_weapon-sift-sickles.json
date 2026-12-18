@@ -1,0 +1,1128 @@
+{
+  "slug": "melee_weapon-sift-sickles",
+  "category": "melee_weapon",
+  "type": "daggers",
+  "variation": "Sift Sickles",
+  "image": "images/c775d22a2ed13709e6f9db54eddc54cfda11e93b1c37dcb7c249e7a3d7ec39bd.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/sift-sickles",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/sift-sickles\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nCorroborated 2026-10-08: Combo hit counts 2/2/2 agree across dungeons.tools combo hits, MetaBot game-file combo data and the Hybrid/ruben_elia melee timing sheet (checked 2026-10-08). Damage values are per hit and unchanged.\nAutomated 2026-10-08T16:17:42.449Z; evidence: game_data.melee.combo.hit_count=https://www.dungeons.tools/2/weapons/sift-sickles | game_data.melee.combo.hit_count=https://metabot.gg/en/minecraft-dungeons-2/weapons/sift-sickles | game_data.melee.combo.hit_count=https://docs.google.com/spreadsheets/d/1vVVsN22O3hGB2Oyowow4C2H8TQPzEyHRlbp61lNtJH8/edit#gid=1060529892\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+  "description": "A pair of humbler husk sickles with the power to both harm and heal.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sift-sickles",
+    "name": "Sift Sickles",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A pair of humbler husk sickles with the power to both harm and heal.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Trickster",
+    "weight": "light",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Healer",
+        "text": "Increases healing given to yourself and allies by 50%.",
+        "tier": "III",
+        "href": "https://www.dungeons.tools/2/effects/healer",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-healing-given"
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 9,
+          "stagger": 13,
+          "splash": 0.3,
+          "range": 220,
+          "cone": 65,
+          "speed": 1.5,
+          "weight": "Light",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 2
+        },
+        {
+          "damage": 9,
+          "stagger": 13,
+          "splash": 0.3,
+          "range": 250,
+          "cone": 180,
+          "speed": 1.5,
+          "weight": "Light",
+          "knockback": 500,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 2
+        },
+        {
+          "damage": 13,
+          "stagger": 20,
+          "splash": 0.3,
+          "range": 300,
+          "cone": 45,
+          "speed": 1.3,
+          "weight": "Medium",
+          "knockback": 750,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Melee",
+          "hit_count": 2
+        }
+      ],
+      "jump": {
+        "damage": 24,
+        "stagger": 37,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Double Sickles",
+      "href": "https://www.dungeons.tools/2/weapons/double-sickles",
+      "catalog_slug": "melee_weapon-sickles"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "via": "Double Sickles",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": "Double Sickles",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": "Double Sickles",
+        "catalog_slug": "location-ravines"
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+        "condition": "When Double Sickles drops with the Unique rarity, it drops as Sift Sickles. Reward for the first completion of The Final Souldown Encore."
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Double Sickles",
+        "href": "https://www.dungeons.tools/2/weapons/double-sickles",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 13,
+        "catalog_slug": "melee_weapon-sickles"
+      },
+      {
+        "name": "Sift Sickles",
+        "href": "https://www.dungeons.tools/2/weapons/sift-sickles",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 13,
+        "catalog_slug": "melee_weapon-sift-sickles"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:sift-sickles",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique melee weapon",
+      "lead": "Sift Sickles is the Unique version of the Double Sickles. Its fixed effect is Healer: Increases healing given to yourself and allies by 50%.",
+      "name": "Sift Sickles",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles"
+        }
+      ],
+      "slug": "sift-sickles",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore"
+        }
+      ],
+      "where": "When Double Sickles drops with the Unique rarity, it drops as Sift Sickles. Reward for the first completion of The Final Souldown Encore.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer",
+          "subtitle": "Increases healing given to yourself and allies by 50%."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "catalog_slug": "melee_weapon-sickles",
+          "title": "Double Sickles",
+          "subtitle": "Base melee weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "catalog_slug": "melee_weapon-sickles",
+          "title": "Double Sickles"
+        }
+      ],
+      "listLine": "Healer: Increases healing given to yourself and allies by 50%.",
+      "rarities": "Unique",
+      "rollText": "Can roll Sharpness, Finesse, Critical Hit, Critical Edge, Strength, Knockback, Persistence, Looter, Raider, Reaper, Pack Leader and Bounty Hunter. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Melee",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.dcd04cee"
+      },
+      "baseWeapon": "Double Sickles",
+      "effectLink": [
+        {
+          "title": "Healer"
+        }
+      ],
+      "effectName": "Healer",
+      "peersLabel": "More Unique melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Double Sickles",
+      "attackFacts": [],
+      "attackLinks": [],
+      "attacksText": "",
+      "bannerChips": [
+        {
+          "title": "Healer"
+        }
+      ],
+      "description": "A pair of humbler husk sickles with the power to both harm and heal.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "title": "The Supreme Evoker",
+          "subtitle": "Boss of this quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "title": "Monstrous Opus",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Side Quest, repeatable",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore",
+          "subtitle": "The runes on the stone seem to be some kind of incantation that could revive the Supreme Evoker.\n\nIf you read the incantation aloud, the Supreme Evoker will be revived. Would you like to fight the Supreme Evoker and their Monstrous Opus again?"
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "catalog_slug": "melee_weapon-sickles",
+          "title": "Double Sickles",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "catalog_slug": "melee_weapon-sift-sickles",
+          "title": "Sift Sickles",
+          "subtitle": "Unique only, fixed effect Healer"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+      "effects": {
+        "$shared": "rollable_effects.effects.4b9c10d6"
+      },
+      "rules": "Can roll Sharpness, Finesse, Critical Hit, Critical Edge, Strength, Knockback, Persistence, Looter, Raider, Reaper, Pack Leader and Bounty Hunter. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+      "source_text": "When Double Sickles drops with the Unique rarity, it drops as Sift Sickles. Reward for the first completion of The Final Souldown Encore.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "via_base": "melee_weapon-sickles",
+          "condition": "When Double Sickles drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "via_base": "melee_weapon-sickles",
+          "condition": "When Double Sickles drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+          "via_base": "melee_weapon-sickles",
+          "condition": "When Double Sickles drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines",
+          "via_base": "melee_weapon-sickles",
+          "inherited": true,
+          "condition": "Unique rarity variant of Double Sickles"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines",
+          "via_base": "melee_weapon-sickles",
+          "inherited": true,
+          "condition": "Unique rarity variant of Double Sickles"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines",
+          "via_base": "melee_weapon-sickles",
+          "inherited": true,
+          "condition": "Unique rarity variant of Double Sickles"
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+          "condition": "When Double Sickles drops with the Unique rarity, it drops as Sift Sickles. Reward for the first completion of The Final Souldown Encore."
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+            "catalog_slug": "melee_weapon-sift-sickles",
+            "title": "Sift Sickles",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Monstrous Opus",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "condition": "First-clear reward of The Final Souldown Encore",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "The Supreme Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "condition": "First-clear reward of The Final Souldown Encore",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.7f8c095d"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.387d25d2"
+    },
+    "data_quality": [
+      "Combo hit counts 2/2/2 agree across dungeons.tools combo hits, MetaBot game-file combo data and the Hybrid/ruben_elia melee timing sheet (checked 2026-10-08). Damage values are per hit and unchanged."
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-sift-sickles",
+      "variant": "unique",
+      "base_catalog_slug": "melee_weapon-sickles",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Double Sickles",
+            "catalog_slug": "melee_weapon-sickles"
+          },
+          "pool_share": {
+            "probability": 0.0476,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00238,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0031892000000000005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00476,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00476,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Double Sickles",
+            "catalog_slug": "melee_weapon-sickles"
+          },
+          "pool_share": {
+            "probability": 0.04,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00268,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "recommended_level": 26,
+          "farmable": true,
+          "base_item": {
+            "name": "Double Sickles",
+            "catalog_slug": "melee_weapon-sickles"
+          },
+          "pool_share": {
+            "probability": 0.0357,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017850000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023919,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Final Souldown Encore",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "quest_key": "quests:the-final-souldown-encore",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/c775d22a2ed13709e6f9db54eddc54cfda11e93b1c37dcb7c249e7a3d7ec39bd.png",
+    "effects.0.icon": "images/889a488ea973d0a96d5ff167c5791de35318b1a6dc19740576b0e45cc084f53b.png",
+    "pair.0.icon": "images/73afeda37a80a4554e8cbb327b5b19fde4bf40c225a8081418cdc986a23bcd75.png",
+    "pair.1.icon": "images/c775d22a2ed13709e6f9db54eddc54cfda11e93b1c37dcb7c249e7a3d7ec39bd.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:sift-sickles",
+    "source_url": "https://www.dungeons.tools/2/weapons/sift-sickles",
+    "content_sha256": "619db89da51163eb4e42daa35ad7cfd399d5b9870a814590f27857baa074e541",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:sift-sickles",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sift-sickles",
+        "content_sha256": "997370b15d1b7023d5bd24a92289d5a9be69fbcb514aaea237db1bf34a0fe731",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "2c279338b9b38ed1fa3ccbd7b1ae04da55c8679cf6b9f31a73610acc3f437def",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "d9ace045eed4740ae089248632c89fdfb237056d9952b92b42d59990b7de146f",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Monstrous Opus",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "catalog_slug": "mob-monstrous-opus",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "condition": "First-clear reward of The Final Souldown Encore",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "The Supreme Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "catalog_slug": "mob-the-supreme-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "condition": "First-clear reward of The Final Souldown Encore",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": "Double Sickles",
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/double-sickles",
+              "via_base": "melee_weapon-sickles",
+              "condition": "When Double Sickles drops with Unique rarity",
+              "inherited": true
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Double Sickles",
+                "catalog_slug": "melee_weapon-sickles"
+              },
+              "pool_share": {
+                "probability": 0.05,
+                "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+                "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+                "armor_piece_allocation": null
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "unique",
+                  "probability": 0.0025000000000000005,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.05,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "unique",
+                  "probability": 0.0033500000000000005,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.067,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "unique",
+                  "probability": 0.005000000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "unique",
+                  "probability": 0.005000000000000001,
+                  "approximate": true,
+                  "easy_probability": 0,
+                  "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 0.1,
+                  "formula": "pool_share × unique_given_base",
+                  "precision": "Calculated from source-rounded pool share and rarity percentages.",
+                  "conditions": {
+                    "difficulty": [
+                      "normal",
+                      "hard"
+                    ],
+                    "threat_level": null,
+                    "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+            }
+          ]
+        }
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

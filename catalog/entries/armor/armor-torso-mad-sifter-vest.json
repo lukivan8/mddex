@@ -1,0 +1,708 @@
+{
+  "slug": "armor-torso-mad-sifter-vest",
+  "category": "armor",
+  "type": "torso",
+  "variation": "Mad Sifter Vest",
+  "image": "images/f94100c6681b5d3ac657e8be0c5f1ac4634156cadf57d5c3afa5e21781ff3d92.png",
+  "source_url": "https://www.dungeons.tools/2/armor/mad-sifter-vest",
+  "evidence_note": "Pre-release preview evidence; not final-build verification. Individual wiki infobox explicitly identifies the item and armor slot and gives in-game description or effects, dated sightings and a primary citation: https://www.minecraft.net/en-us/store/minecraft-dungeons-ii-deluxe-edition. Broader index position and item-specific icon agree. No source independence claimed for secondary mirrors.\nAutomated 2026-09-28T06:16:54.937Z; evidence: identity,category,type,image=https://minecraft.wiki/w/Dungeons_II:Mad_Sifter_Vest\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/mad-sifter-vest\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "An enchanted vest fashioned like an enraged Sifter that grants enraged power to all artifacts.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "mad-sifter-vest",
+    "name": "Mad Sifter Vest",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "An enchanted vest fashioned like an enraged Sifter that grants enraged power to all artifacts.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": null,
+    "slot": "chest",
+    "set": "Mad Sifter",
+    "baseSet": "Sifter",
+    "family": null,
+    "effects": [
+      {
+        "name": "Sorcerer",
+        "text": "Artifact attacks deal 25% more damage.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/sorcerer",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-artifact-damage"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Sifter Robe",
+      "href": "https://www.dungeons.tools/2/armor/sifter-robe",
+      "catalog_slug": "armor-torso-sifter-chestplate"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "via": "Sifter Robe",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Sifter Robe",
+        "catalog_slug": "location-humbler-huskland"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Sifter Robe",
+        "href": "https://www.dungeons.tools/2/armor/sifter-robe",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-torso-sifter-chestplate"
+      },
+      {
+        "name": "Mad Sifter Vest",
+        "href": "https://www.dungeons.tools/2/armor/mad-sifter-vest",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-torso-mad-sifter-vest"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:mad-sifter-vest",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique chest",
+      "lead": "Mad Sifter Vest is the Unique version of Sifter Robe. Its fixed effect is Sorcerer: Artifact attacks deal 25% more damage.",
+      "name": "Mad Sifter Vest",
+      "slot": "Chest",
+      "slug": "mad-sifter-vest",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "catalog_slug": "armor-torso-sifter-chestplate",
+          "title": "Sifter Robe"
+        }
+      ],
+      "where": "When Sifter Robe drops with the Unique rarity, it drops as Mad Sifter Vest.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sorcerer",
+          "catalog_slug": "gear-effect-artifact-damage",
+          "title": "Sorcerer",
+          "subtitle": "Artifact attacks deal 25% more damage."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "catalog_slug": "armor-torso-sifter-chestplate",
+          "title": "Sifter Robe"
+        }
+      ],
+      "baseName": "Sifter Robe",
+      "category": "Unique armor",
+      "listLine": "Sorcerer: Artifact attacks deal 25% more damage.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-mask",
+          "catalog_slug": "armor-mad-sifter-mask",
+          "title": "Mad Sifter Mask",
+          "subtitle": "Unique helmet, the Unique version of Sifter Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-slacks",
+          "catalog_slug": "armor-mad-sifter-slacks",
+          "title": "Mad Sifter Slacks",
+          "subtitle": "Unique leggings, the Unique version of Sifter Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-paws",
+          "catalog_slug": "armor-feet-mad-sifter-paws",
+          "title": "Mad Sifter Paws",
+          "subtitle": "Unique boots, the Unique version of Sifter Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Totem Radius, Elemental Protection, Potion Maker, Prospector, Cryomancer, Spiritual, Ally, Tainted, Healer and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "catalog_slug": "armor-torso-sifter-chestplate",
+          "title": "Sifter Robe",
+          "subtitle": "Base chest"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Sifter Robe.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.1f7df8e7"
+      },
+      "effectLink": [
+        {
+          "title": "Sorcerer"
+        }
+      ],
+      "effectName": "Sorcerer",
+      "peersLabel": "More Unique chest",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Sifter Robe",
+      "bannerChips": [
+        {
+          "title": "Sorcerer"
+        }
+      ],
+      "description": "An enchanted vest fashioned like an enraged Sifter that grants enraged power to all artifacts.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cooldown",
+          "catalog_slug": "gear-effect-artifact-cooldown-reduction",
+          "title": "Cooldown",
+          "name": "Cooldown"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+          "catalog_slug": "gear-effect-fire-damage",
+          "title": "Pyromancer",
+          "name": "Pyromancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage",
+          "title": "Electromancer",
+          "name": "Electromancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/soulmancer",
+          "catalog_slug": "gear-effect-soul-damage",
+          "title": "Soulmancer",
+          "name": "Soulmancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/venomancer",
+          "catalog_slug": "gear-effect-poison-damage",
+          "title": "Venomancer",
+          "name": "Venomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/totem-radius",
+          "catalog_slug": "gear_effect-totem-radius",
+          "title": "Totem Radius",
+          "name": "Totem Radius"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection",
+          "title": "Elemental Protection",
+          "name": "Elemental Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+          "catalog_slug": "gear-effect-potion-cooldown-reduction",
+          "title": "Potion Maker",
+          "name": "Potion Maker"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cryomancer",
+          "catalog_slug": "gear-effect-frost-damage",
+          "title": "Cryomancer",
+          "name": "Cryomancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/spiritual",
+          "catalog_slug": "gear-effect-soul-capacity",
+          "title": "Spiritual",
+          "name": "Spiritual"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+          "catalog_slug": "gear-effect-positive-status-duration",
+          "title": "Ally",
+          "name": "Ally"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/tainted",
+          "catalog_slug": "gear-effect-negative-status-duration",
+          "title": "Tainted",
+          "name": "Tainted"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+          "catalog_slug": "gear-effect-healing-given",
+          "title": "Healer",
+          "name": "Healer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        }
+      ],
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Totem Radius, Elemental Protection, Potion Maker, Prospector, Cryomancer, Spiritual, Ally, Tainted, Healer and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.832248b6"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest",
+      "source_text": "When Sifter Robe drops with the Unique rarity, it drops as Mad Sifter Vest.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "catalog_slug": "location-singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "via_base": "armor-torso-sifter-chestplate",
+          "condition": "When Sifter Robe drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "via_base": "armor-torso-sifter-chestplate",
+          "condition": "When Sifter Robe drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-torso-mad-sifter-vest",
+      "variant": "unique",
+      "base_catalog_slug": "armor-torso-sifter-chestplate",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "recommended_level": 33,
+          "farmable": true,
+          "base_item": {
+            "name": "Sifter Robe",
+            "catalog_slug": "armor-torso-sifter-chestplate"
+          },
+          "pool_share": {
+            "probability": 0.0104,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00052,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0006968,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00104,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Sifter Robe",
+            "catalog_slug": "armor-torso-sifter-chestplate"
+          },
+          "pool_share": {
+            "probability": 0.0064,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00032,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00042880000000000007,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/f94100c6681b5d3ac657e8be0c5f1ac4634156cadf57d5c3afa5e21781ff3d92.png",
+    "effects.0.icon": "images/fb826b0949e733a295cdeb62e0d117d82c0661d35c43ebfbf0f07a2d5ba5af4c.png",
+    "pair.0.icon": "images/218679eb332d2c1fbb12732f7427ecc7e69e07cdbaf99ad3aab4e7d949c56998.png",
+    "pair.1.icon": "images/f94100c6681b5d3ac657e8be0c5f1ac4634156cadf57d5c3afa5e21781ff3d92.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:mad-sifter-vest",
+    "source_url": "https://www.dungeons.tools/2/armor/mad-sifter-vest",
+    "content_sha256": "83e8c4efb2028f5da3f1139a752df2727619772e04c1604ec6e7923f02bb4232",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Mad_Sifter_Vest"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:mad-sifter-vest",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/mad-sifter-vest",
+        "content_sha256": "2834e933e24370b545cd4dce9428b0a40d780dad38e772233f2f190d77893c3a",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "cd118d68773a7198efe9bc1717378db8b82289f4e1a859d7551acce37e819ad0",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear-effect-artifact-damage",
+            "name": "Sorcerer"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

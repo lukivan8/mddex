@@ -1,0 +1,110 @@
+{
+  "slug": "mob-wobble",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Wobble",
+  "image": "images/0edc71a6dee7f3e403f395f84bc3e6c8435216f095c5f16bb060a31ff129d0e9.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/wobble",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/wobble\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "wobble",
+    "name": "Wobble",
+    "kind": "mob",
+    "mobKind": "companion",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 50,
+    "speed": 400,
+    "poise": null,
+    "souls": null,
+    "attacks": [
+      {
+        "attack": "Area slam",
+        "damage": 3,
+        "splash": 1,
+        "element": null,
+        "cooldown": 0.75
+      }
+    ],
+    "resist": [
+      {
+        "type": "TNT",
+        "multiplier": 0.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Wobble",
+        "text": "Summoned by the Wobblestone talisman.",
+        "links": [
+          {
+            "name": "Wobblestone",
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wobblestone",
+            "catalog_slug": "talisman-wobblestone"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/companions",
+        "kind": "companions"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/0edc71a6dee7f3e403f395f84bc3e6c8435216f095c5f16bb060a31ff129d0e9.png",
+    "render": "images/4b73a9167953440159417184ad615829fe32c27485edf0115e0f1e319cdfac27.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:wobble",
+    "source_url": "https://www.dungeons.tools/2/enemies/wobble",
+    "content_sha256": "3b07fc964c92d95fdeefec8606dc6f571da09f4b74f613f4a32176ec3c2edd62",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bca80cd7862b4825e1499962d78f820c5be8cedadd38d2cb3ccb4c528203fd83",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

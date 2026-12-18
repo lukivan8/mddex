@@ -1,0 +1,216 @@
+{
+  "slug": "gear_effect-finesse",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Finesse",
+  "image": "images/635a8f4efb642c2f8d7920c0c98dd9d9881982e987a9f54919df36a4a019397e.png",
+  "source_url": "https://www.dungeons.tools/2/effects/finesse",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/finesse\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/finesse\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/finesse | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases attack damage by 15% when jumping or rolling.",
+  "applicable_categories": [
+    "melee_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "finesse",
+    "name": "Finesse",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases attack damage by 15% when jumping or rolling.",
+    "category": "offensive",
+    "gear": [
+      "melee"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases attack damage by 15% when jumping or rolling."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases attack damage by 25% when jumping or rolling."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases attack damage by 35% when jumping or rolling."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases attack damage by 35% when jumping or rolling."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Carapace Mace",
+        "href": "https://www.dungeons.tools/2/weapons/carapace-mace",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-carapace-mace"
+      },
+      {
+        "name": "Dreamruler Slippers",
+        "href": "https://www.dungeons.tools/2/armor/dreamruler-slippers",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-dreamruler-slippers"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:finesse",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/finesse",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Finesse is an attack gear effect (Tiers I, II, III).",
+      "name": "Finesse",
+      "slug": "finesse",
+      "links": {
+        "$shared": "wikily.links.4291683a"
+      },
+      "tiers": [
+        {
+          "title": "Finesse I",
+          "subtitle": "Increases attack damage by 15% when jumping or rolling."
+        },
+        {
+          "title": "Finesse II",
+          "subtitle": "Increases attack damage by 25% when jumping or rolling."
+        },
+        {
+          "title": "Finesse III",
+          "subtitle": "Increases attack damage by 35% when jumping or rolling."
+        }
+      ],
+      "where": "Can roll on 23 melee weapons (Sword, Gauntlets, Rapier, Claymore, Greatsword, Wolf Claws, Double Sickles, Cookiecutter, Riftslasher, Sabre and Greataxe, plus the Unique The Burning Blade, Prime Enchanter's Gauntlets, Venomous Fangs, The Thousand Cuts, Slaymore, The Darkshard, Sculker Claws, Sift Sickles, Pride of the Plains, Sculker's Bane, Rascal's Razor and Awesomeaxe).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/carapace-mace",
+          "catalog_slug": "melee_weapon-carapace-mace",
+          "title": "Carapace Mace",
+          "subtitle": "Increases attack damage by 35% when jumping or rolling."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+          "catalog_slug": "armor-dreamruler-slippers",
+          "title": "Dreamruler Slippers",
+          "subtitle": "Increases attack damage by 35% when jumping or rolling."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Increases attack damage by 15% when jumping or rolling.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Increases attack damage by 15% when jumping or rolling."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/635a8f4efb642c2f8d7920c0c98dd9d9881982e987a9f54919df36a4a019397e.png",
+    "carriers.0.icon": "images/11247bcccf421a15a4190dc6988d3d28787066ffdeb8d28c44c6dde8ebcc0308.png",
+    "carriers.1.icon": "images/ee251b40e1516a1d4cd5baf5da99ba96015e709e06279718a15a2f0dd0ccd0a7.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:finesse",
+    "source_url": "https://www.dungeons.tools/2/effects/finesse",
+    "content_sha256": "635bd9b61f9a23dd6dc7a616d6c099a19cb7a01377752677a2da0c56f7bd26d7",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:finesse",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/finesse",
+        "content_sha256": "ada361aa9abe899e285e8b4533deb1c9b0bf39f7ddbfdfca45ad7a8b91743ca3",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

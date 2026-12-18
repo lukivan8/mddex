@@ -1,0 +1,710 @@
+{
+  "slug": "artifact-pouch-of-ice",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Pouch of Frost",
+  "image": "images/b1ce78ec86787958526917ad700f8e8757869a8d684a32564e4e50682974030e.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/pouch-of-frost",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nWiki completeness baseline; page revision 3793207; checked 2026-09-28T06:25:46.967Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. Same entity as previous catalog alias Pouch of Ice; compared artwork, wiki description and category; stable ID preserved.\nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Pouch_of_Frost\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/pouch-of-frost\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "Throw it on the ground to spread a blistering blizzard around yourself. One of the coolest artifacts there is!",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "pouch-of-frost",
+    "name": "Pouch of Frost",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Throw it on the ground to spread a blistering blizzard around yourself. One of the coolest artifacts there is!",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": "frost",
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 5,
+      "soul_cost": 40,
+      "category": "offensive",
+      "input": "OneShot"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": null,
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": null,
+        "catalog_slug": "location-lullaby-hills"
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:pouch-of-frost",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost",
+      "toc": [
+        {
+          "title": "Applies"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Pouch of Frost is an artifact. Its cooldown is 5 s. Using it costs 40 souls.",
+      "name": "Pouch of Frost",
+      "slug": "pouch-of-frost",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "title": "Lullaby Hills"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ],
+      "where": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant.",
+      "summons": [],
+      "costText": "40 souls",
+      "foodNote": "",
+      "listLine": "5 s cooldown, 40 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+          "catalog_slug": "status-frozen",
+          "title": "Frozen",
+          "subtitle": "Attack speed and movement speed are reduced."
+        }
+      ],
+      "areasText": "Honeycomb Fields, Lullaby Hills, Brave Haven, The Sift",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6ec81bc2"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "Frozen",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+          "catalog_slug": "status-frozen",
+          "title": "Applies Frozen"
+        }
+      ],
+      "description": "Throw it on the ground to spread a blistering blizzard around yourself. One of the coolest artifacts there is!",
+      "rarityCount": "3 rarities",
+      "cooldownText": "5 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost",
+      "effects": {
+        "$shared": "rollable_effects.effects.fa2843f7"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost",
+      "source_text": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost"
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost"
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost"
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost",
+          "condition": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant.",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": {
+      "$shared": "map_context.d39d91fa"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-pouch-of-ice",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-pouch-of-ice",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Pouch of Frost",
+            "catalog_slug": "artifact-pouch-of-ice"
+          },
+          "pool_share": {
+            "probability": 0.048,
+            "source_percent": "4.8%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/pouch-of-frost",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Pouch of Frost",
+            "catalog_slug": "artifact-pouch-of-ice"
+          },
+          "pool_share": {
+            "probability": 0.042,
+            "source_percent": "4.2%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.042,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/pouch-of-frost",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/b1ce78ec86787958526917ad700f8e8757869a8d684a32564e4e50682974030e.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:pouch-of-frost",
+    "source_url": "https://www.dungeons.tools/2/artifacts/pouch-of-frost",
+    "content_sha256": "d7b408230c13db7057a7079c8556fc384795ebeea68e5b63eaa9305560c46d5c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Pouch_of_Frost"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:pouch-of-frost",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost",
+        "content_sha256": "6586c8eba93e586430049a3f9e4ab9c6bd27c066974bf18b2ba68c5e84eaf097",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "eafc09e5136ae03045bfd02e29b20a02f0e836858a4cf8dec41a0b0142cc8c9c",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/pouch-of-frost",
+        "content_sha256": "0fec2a82cc01c51f1e1e30d44d4f758c35d04ed24656e42008ef96104664cab2",
+        "source_page_sha256": "a392b88d9b35098ecfa1f4f43998e5c3c1c194f030ab8eaa11544509623fc992",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost",
+              "condition": "Found in the loot of Honeycomb Fields, Lullaby Hills, Brave Haven and The Sift. Sold by the Town Merchant.",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": null,
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-frost"
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Pouch of Frost",
+                "catalog_slug": "artifact-pouch-of-ice"
+              },
+              "pool_share": {
+                "probability": 0.05,
+                "source_percent": "5%",
+                "denominator": "One item selected from this area item pool, across all artifact rarities.",
+                "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+                "armor_piece_allocation": null
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/pouch-of-frost",
+              "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

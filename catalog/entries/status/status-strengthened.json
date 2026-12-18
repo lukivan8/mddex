@@ -1,0 +1,109 @@
+{
+  "slug": "status-strengthened",
+  "category": "status",
+  "type": "status",
+  "variation": "Strengthened",
+  "image": "images/a4bd6a01b30f975fe116c3d85de4216383ed1f1d971fbb3504decdeee2df36b7.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/strengthened",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/strengthened\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/strengthened | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "All attacks deal increased multiplicative damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "strengthened",
+    "name": "Strengthened",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "All attacks deal increased multiplicative damage.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:strengthened",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/strengthened",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/battle-banner",
+          "catalog_slug": "artifact-banner",
+          "title": "Battle Banner",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Strengthened",
+      "slug": "strengthened",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "All attacks deal increased multiplicative damage.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/a4bd6a01b30f975fe116c3d85de4216383ed1f1d971fbb3504decdeee2df36b7.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:strengthened",
+    "source_url": "https://www.dungeons.tools/2/enchantments/strengthened",
+    "content_sha256": "4a0b02f61db7c4a977e77da61f59bb94e32dae1cfb109b4e8c44ad790f7282db",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:strengthened",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/strengthened",
+        "content_sha256": "d769caa46ba2d51e7a8a4348e18cb90712bcff94f142610d94cc432ebdf6f6d0",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

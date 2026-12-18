@@ -1,0 +1,122 @@
+{
+  "slug": "status-chained",
+  "category": "status",
+  "type": "status",
+  "variation": "Chained",
+  "image": "images/7d2e6dc7acfaeb9b8da13e17e9e9dff4e5a0c9a3ece231409a525182f77e28f8.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/chained",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/chained\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/chained | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Movement is completely disabled and can spread to multiple targets within range.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "chained",
+    "name": "Chained",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Movement is completely disabled and can spread to multiple targets within range.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:chained",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-shackler",
+          "catalog_slug": "ranged_weapon-the-shackler",
+          "title": "The Shackler",
+          "subtitle": "Ranged weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shackler",
+          "catalog_slug": "gear-effect-chained-on-hit",
+          "title": "Shackler",
+          "subtitle": "Gear effect"
+        }
+      ],
+      "mobs": [],
+      "name": "Chained",
+      "slug": "chained",
+      "immune": {
+        "$shared": "wikily.immune"
+      },
+      "effects": [
+        {
+          "label": "Movement speed",
+          "value": "x0"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Movement is completely disabled and can spread to multiple targets within range.",
+      "appliedByText": "2 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/7d2e6dc7acfaeb9b8da13e17e9e9dff4e5a0c9a3ece231409a525182f77e28f8.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:chained",
+    "source_url": "https://www.dungeons.tools/2/enchantments/chained",
+    "content_sha256": "aa830d6dac8243568f26a570883268552494329cc0b7520bd82d93c86fc4a01a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:chained",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+        "content_sha256": "0410d3c535899e7d370773ddb5224cbe3f8361cd5f1bcd1dedf93db982415cca",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

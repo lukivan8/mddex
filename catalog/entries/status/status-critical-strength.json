@@ -1,0 +1,109 @@
+{
+  "slug": "status-critical-strength",
+  "category": "status",
+  "type": "status",
+  "variation": "Critical Strength",
+  "image": "images/9ff306501b030ae8f117a6e6871fb679339e7fdcd2b4fdde22a6970f8437fae8.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/critical-strength",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/critical-strength\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/critical-strength | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Critical hit damage is increased.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "critical-strength",
+    "name": "Critical Strength",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Critical hit damage is increased.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:critical-strength",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/critical-strength",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+          "catalog_slug": "artifact-warrior-drums",
+          "title": "Warrior Drums",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Critical Strength",
+      "slug": "critical-strength",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Critical hit damage is increased.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/9ff306501b030ae8f117a6e6871fb679339e7fdcd2b4fdde22a6970f8437fae8.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:critical-strength",
+    "source_url": "https://www.dungeons.tools/2/enchantments/critical-strength",
+    "content_sha256": "5aa99a2ce9d65fb9ee12873aea6ad88bc0f1bb5865d89bdf03981a6c21e91e28",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:critical-strength",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/critical-strength",
+        "content_sha256": "2b55b5ec630c5df34853923543daeb055cd9a684ecd99c7db24ef88bf62c1d08",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

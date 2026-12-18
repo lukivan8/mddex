@@ -1,0 +1,822 @@
+{
+  "slug": "armor-disciple-wraps",
+  "category": "armor",
+  "type": "feet",
+  "variation": "Disciple Wraps",
+  "image": "images/f6f72ce3ffdb10130428be10c49e17a385f906efee1f8405d7664f83a99ec592.png",
+  "source_url": "https://www.dungeons.tools/2/armor/disciple-wraps",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nCorrected armor slot from explicit wiki slot/index and the boots picker screenshot documented by dungeonsdb; accepted image shows the same pair of boots. Stable ID preserved.\nAutomated 2026-09-28T06:16:54.937Z; evidence: type,identity=https://minecraft.wiki/w/Dungeons_II:Disciple_Wraps | type=https://www.dungeonsdb.com/armor\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/disciple-wraps\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+  "description": "A true warrior wears soundproof foot wraps to spare the ground from trembling.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "disciple-wraps",
+    "name": "Disciple Wraps",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A true warrior wears soundproof foot wraps to spare the ground from trembling.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special",
+      "unique"
+    ],
+    "archetype": "Fighter",
+    "weight": "light",
+    "element": null,
+    "slot": "boots",
+    "set": "Disciple",
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": {
+      "name": "Sage Wraps",
+      "href": "https://www.dungeons.tools/2/armor/sage-wraps",
+      "catalog_slug": "armor-sage-wraps"
+    },
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": null,
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": null,
+        "catalog_slug": "location-the-deep-dark"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Disciple Wraps",
+        "href": "https://www.dungeons.tools/2/armor/disciple-wraps",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-disciple-wraps"
+      },
+      {
+        "name": "Sage Wraps",
+        "href": "https://www.dungeons.tools/2/armor/sage-wraps",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "boots",
+        "hit": null,
+        "catalog_slug": "armor-sage-wraps"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:disciple-wraps",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+      "toc": [
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Boots",
+      "lead": "Disciple Wraps is boots armor that drops as Common, Rare, Special or Unique. Its Unique version is Sage Wraps.",
+      "name": "Disciple Wraps",
+      "slot": "Boots",
+      "slug": "disciple-wraps",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "title": "The Deep Dark"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons",
+          "title": "Deep Dark dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ],
+      "where": "Found in the loot of Howling Woods, The Deep Dark and Deep Dark dungeons. Sold by the Town Merchant.",
+      "effects": [],
+      "baseLink": [],
+      "baseName": "",
+      "category": "Armor",
+      "listLine": "Found in the loot of Howling Woods, The Deep Dark and Deep Dark dungeons. Sold by the Town Merchant.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-mask",
+          "catalog_slug": "armor-head-disciple-mask",
+          "title": "Disciple mask",
+          "subtitle": "Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-robe",
+          "catalog_slug": "armor-disciple-robe",
+          "title": "Disciple Robe",
+          "subtitle": "Chest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-leggings",
+          "catalog_slug": "armor-disciple-leggings",
+          "title": "Disciple Leggings",
+          "subtitle": "Leggings"
+        }
+      ],
+      "rarities": "Common, Rare, Special and Unique",
+      "rollText": "Can roll Protection, Swiftness, Evasion, Projectile Protection, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth and Luck. The Rare rarity rolls 1 effect, Special 2.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sage-wraps",
+          "catalog_slug": "armor-sage-wraps",
+          "title": "Sage Wraps",
+          "subtitle": "Unique version, fixed effect Swiftness"
+        }
+      ],
+      "areasText": "Howling Woods, The Deep Dark, Deep Dark dungeons",
+      "kindShort": "Armor",
+      "matchNote": "These pieces drop in the same areas as Disciple Wraps.",
+      "rarityTag": "Common to Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.9ec57c0b"
+      },
+      "effectLink": [],
+      "effectName": "",
+      "peersLabel": "More boots",
+      "questMates": [],
+      "uniqueLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sage-wraps",
+          "catalog_slug": "armor-sage-wraps",
+          "title": "Sage Wraps"
+        }
+      ],
+      "uniqueName": "Sage Wraps",
+      "versionTag": "",
+      "bannerChips": [],
+      "description": "A true warrior wears soundproof foot wraps to spare the ground from trembling.",
+      "rarityCount": "3 rarities"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+      "effects": {
+        "$shared": "rollable_effects.effects.15d35f93"
+      },
+      "rules": "Can roll Protection, Swiftness, Evasion, Projectile Protection, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth and Luck. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+      "source_text": "Found in the loot of Howling Woods, The Deep Dark and Deep Dark dungeons. Sold by the Town Merchant.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps"
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps"
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+          "condition": "Found in the loot of Howling Woods, The Deep Dark and Deep Dark dungeons. Sold by the Town Merchant.",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.a1fb80bb"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-disciple-wraps",
+      "variant": "base_non_unique",
+      "base_catalog_slug": "armor-disciple-wraps",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Disciple Wraps",
+            "catalog_slug": "armor-disciple-wraps"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.008454999999999999,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.0083037,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.00801,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.00801,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00445,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0029636999999999997,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.002225,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0029636999999999997,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.00445,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.00445,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.0017800000000000001,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0023763,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.0035600000000000002,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.0035600000000000002,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Disciple Wraps",
+            "catalog_slug": "armor-disciple-wraps"
+          },
+          "pool_share": {
+            "probability": 0.0083,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any_non_unique",
+              "probability": 0.007885,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.95,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.007743900000000001,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.933,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any_non_unique",
+              "probability": 0.00747,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any_non_unique",
+              "probability": 0.00747,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.9,
+              "formula": "pool_share × (1 − unique_given_base)",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": [
+            {
+              "rarity": "common",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00415,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0027638999999999997,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0,
+                  "rarity_given_base": 0,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "rare",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.002075,
+                  "rarity_given_base": 0.25,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0027638999999999997,
+                  "rarity_given_base": 0.33299999999999996,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.00415,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.00415,
+                  "rarity_given_base": 0.5,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            },
+            {
+              "rarity": "special",
+              "by_drop_source": {
+                "regular_enemy": {
+                  "probability": 0.00166,
+                  "rarity_given_base": 0.2,
+                  "denominator": "One item drop, not a kill."
+                },
+                "wooden_chest": {
+                  "probability": 0.0022161000000000004,
+                  "rarity_given_base": 0.267,
+                  "denominator": "One item drop, not a kill."
+                },
+                "fancy_chest": {
+                  "probability": 0.00332,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                },
+                "miniboss": {
+                  "probability": 0.00332,
+                  "rarity_given_base": 0.4,
+                  "denominator": "One item drop, not a kill."
+                }
+              }
+            }
+          ],
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/f6f72ce3ffdb10130428be10c49e17a385f906efee1f8405d7664f83a99ec592.png",
+    "pair.0.icon": "images/f6f72ce3ffdb10130428be10c49e17a385f906efee1f8405d7664f83a99ec592.png",
+    "pair.1.icon": "images/2fd7c263defe86fa086da55420fb6e0eee380765fd2880664eed401b98c75e27.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:disciple-wraps",
+    "source_url": "https://www.dungeons.tools/2/armor/disciple-wraps",
+    "content_sha256": "cb0bdb8c48661159b1d8efc53210f71f5783bd9e8114d6391c138feb94772e1b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Disciple_Wraps"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:disciple-wraps",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+        "content_sha256": "327b414465e68a8a45b58ac8c47551a72930b59101ba4e93770a7146b377b3f0",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "cc625e0ec4afe7e54113bb16b4ef771d7bd05ef03ad38e3022280e4050b5aabd",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "e9d7c325d40656fd7d4aa6d57af501949c567a3c0d2280dfc8184f13e31e1c43",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+              "condition": "Found in the loot of Howling Woods, The Deep Dark and Deep Dark dungeons. Sold by the Town Merchant.",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

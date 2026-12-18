@@ -1,0 +1,230 @@
+{
+  "slug": "gear_effect-point-blank",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Point Blank",
+  "image": "images/bccac0ad86b6853883b145b116a40d2d483761f7c80f82c44894f7ac3dac450b.png",
+  "source_url": "https://www.dungeons.tools/2/effects/point-blank",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/point-blank\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/point-blank\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/point-blank | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Ranged attacks deal 25% more damage at close range.",
+  "applicable_categories": [
+    "ranged_weapon"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "point-blank",
+    "name": "Point Blank",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Ranged attacks deal 25% more damage at close range.",
+    "category": "offensive",
+    "gear": [
+      "ranged"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Ranged attacks deal 25% more damage at close range."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Ranged attacks deal 50% more damage at close range."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Ranged attacks deal 75% more damage at close range."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Ranged attacks deal 100% more damage at close range."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "The Close Ranger",
+        "href": "https://www.dungeons.tools/2/weapons/the-close-ranger",
+        "kind": "ranged",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "ranged_weapon-the-close-ranger"
+      },
+      {
+        "name": "Scoundrel Blazer",
+        "href": "https://www.dungeons.tools/2/armor/scoundrel-blazer",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-scoundrel-blazer"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:point-blank",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/point-blank",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Point Blank is an attack gear effect (Tiers I, II, III).",
+      "name": "Point Blank",
+      "slug": "point-blank",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/heavy-crossbow",
+          "catalog_slug": "ranged_weapon-heavy-crossbow",
+          "title": "Heavy Crossbow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-close-ranger",
+          "catalog_slug": "ranged_weapon-the-close-ranger",
+          "title": "The Close Ranger"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/humbler-heartstring",
+          "catalog_slug": "ranged_weapon-humbler-heartstring",
+          "title": "Humbler Heartstring"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Point Blank I",
+          "subtitle": "Ranged attacks deal 25% more damage at close range."
+        },
+        {
+          "title": "Point Blank II",
+          "subtitle": "Ranged attacks deal 50% more damage at close range."
+        },
+        {
+          "title": "Point Blank III",
+          "subtitle": "Ranged attacks deal 75% more damage at close range."
+        }
+      ],
+      "where": "Can roll on 3 ranged weapons (Heavy Crossbow, plus the Unique The Close Ranger and Humbler Heartstring).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/the-close-ranger",
+          "catalog_slug": "ranged_weapon-the-close-ranger",
+          "title": "The Close Ranger",
+          "subtitle": "Ranged attacks deal 100% more damage at close range."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-blazer",
+          "catalog_slug": "armor-scoundrel-blazer",
+          "title": "Scoundrel Blazer",
+          "subtitle": "Ranged attacks deal 100% more damage at close range."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Ranged attacks deal 25% more damage at close range.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Ranged attacks deal 25% more damage at close range."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/bccac0ad86b6853883b145b116a40d2d483761f7c80f82c44894f7ac3dac450b.png",
+    "carriers.0.icon": "images/6d466ef7bf3005191024065eb39d5f84a1c464208da2a07bc4215bbb3f7ddcc2.png",
+    "carriers.1.icon": "images/52f9a31399f913a08348f93ef92fce1bd2daf163137c210b5706058552731d5c.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:point-blank",
+    "source_url": "https://www.dungeons.tools/2/effects/point-blank",
+    "content_sha256": "6fad8bd33897cc1b01c49275c2579938fdac47529ca8e6f9ae6dc3a41e1dc5a1",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:point-blank",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/point-blank",
+        "content_sha256": "db96a050f559f52c3d70656fa8d0bcd2d85699bfb9024d1c0c35deabd0170f8b",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

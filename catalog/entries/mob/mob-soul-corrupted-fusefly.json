@@ -1,0 +1,283 @@
+{
+  "slug": "mob-soul-corrupted-fusefly",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Fusefly",
+  "image": "images/ed25ef6e3e02ac816064f343e7462857ebc7b9e96f84860d999ba53936022fef.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-fusefly",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-fusefly\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-fusefly",
+    "name": "Soul Corrupted Fusefly",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [
+      {
+        "name": "Fusefly",
+        "href": "https://www.dungeons.tools/2/enemies/fusefly",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-fusefly"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 200,
+    "speed": 450,
+    "poise": 200,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 15,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Melee",
+        "multiplier": 1.2
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Fusefly",
+      "href": "https://www.dungeons.tools/2/enemies/fusefly",
+      "catalog_slug": "mob-fusefly"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "wikily": {
+      "source_key": "mobs:soul-corrupted-fusefly",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+      "kind": "Soul Corrupted",
+      "lead": "The Soul Corrupted form of the Fusefly. Takes x1.2 Melee damage. Appears in 1 area.",
+      "name": "Soul Corrupted Fusefly",
+      "slug": "soul-corrupted-fusefly",
+      "drops": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Soul Corrupted",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Melee",
+          "taken": "x1.2",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow",
+          "subtitle": "Outdoors."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Melee"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/fusefly",
+          "catalog_slug": "mob-fusefly",
+          "title": "Fusefly",
+          "subtitle": "Base form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "It can spawn with a soul enchantment. It cannot spawn with Sniper.",
+      "statuses": [],
+      "weakText": "Melee x1.2",
+      "placeLinks": [],
+      "regionText": "The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.2",
+          "subtitle": "Melee damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+      "regions": [
+        "The Sift"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+          "catalog_slug": "location-singers-meadow",
+          "title": "Singer's Meadow",
+          "subtitle": "Outdoors."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+      "guaranteed": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "soul_enchantment_rules": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+      "text": "It can spawn with a soul enchantment. It cannot spawn with Sniper.",
+      "definitions_source": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+      "definitions": {
+        "$shared": "soul_enchantment_rules.definitions"
+      },
+      "excluded": [
+        "Sniper"
+      ],
+      "form_specific_exclusions": [],
+      "eligibility_basis": "Exclusions explicitly named in the mob source note; no probability inferred."
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/ed25ef6e3e02ac816064f343e7462857ebc7b9e96f84860d999ba53936022fef.png",
+    "icon": "images/ed25ef6e3e02ac816064f343e7462857ebc7b9e96f84860d999ba53936022fef.png",
+    "render": "images/6db9cf590402de10d95f5f0ca318df4fb8ac124e4a2d1eee516c5f3c8126df95.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-fusefly",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-fusefly",
+    "content_sha256": "f02a1d7579e975480358bd324ed933c2bccf109c2faa6ee0a6fdda3a253621cd",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:soul-corrupted-fusefly",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+        "content_sha256": "41c6cbbe36be514538864e38e60c634383a4acf8c5dd36344bd1dac914b46ee4",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "slug": "mob-baby-zombie",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Baby Zombie",
+  "image": "images/644450ea2f4bdf35d04f14287aa6c80ed5db34c6370783595807d878a0f56530.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/baby-zombie",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/baby-zombie\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "baby-zombie",
+    "name": "Baby Zombie",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 8,
+    "speed": 850,
+    "poise": 50,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 8,
+        "speed": 850,
+        "poise": 50,
+        "souls": 4,
+        "damage": 5,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Soul imbalance",
+        "health": 11,
+        "speed": 850,
+        "poise": 50,
+        "souls": 4,
+        "damage": 5,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Squid Coast",
+        "href": "https://www.dungeons.tools/2/locations/squid-coast",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-squid-coast"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:baby-zombie",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Explosion damage. Appears in 5 areas.",
+      "name": "Baby Zombie",
+      "slug": "baby-zombie",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.mob"
+      },
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Camp",
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+          "catalog_slug": "mob-soul-corrupted-baby-zombie",
+          "title": "Soul Corrupted Baby Zombie",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Explosion x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "title": "Escape from Squid Coast"
+        }
+      ],
+      "regionText": "Camp and Overworld",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Camp"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie",
+      "regions": [
+        "Camp",
+        "Overworld"
+      ],
+      "places": {
+        "$shared": "wikily.places.mob"
+      },
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.1fd52a0a"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/644450ea2f4bdf35d04f14287aa6c80ed5db34c6370783595807d878a0f56530.png",
+    "render": "images/21ca64541023bee1f1edd3c60990b40ce5853b1d01672e23a236eb0feafb17b2.png",
+    "forms.0.render": "images/644450ea2f4bdf35d04f14287aa6c80ed5db34c6370783595807d878a0f56530.png",
+    "forms.1.render": "images/644450ea2f4bdf35d04f14287aa6c80ed5db34c6370783595807d878a0f56530.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.5.icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:baby-zombie",
+    "source_url": "https://www.dungeons.tools/2/enemies/baby-zombie",
+    "content_sha256": "cb00e1535c20c113a0344b30d754c1b4520be93a91d6abf084d6909457800d7c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:baby-zombie",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/baby-zombie",
+        "content_sha256": "5b9564574eb794d3b52be22ea1e30fbc809aff210fc06c11a81068e0c72e474c",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

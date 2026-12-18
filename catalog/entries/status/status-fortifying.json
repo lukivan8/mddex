@@ -1,0 +1,114 @@
+{
+  "slug": "status-fortifying",
+  "category": "status",
+  "type": "status",
+  "variation": "Fortifying",
+  "image": "images/4d34de82f0c521d713bbc1087324cc2042a31d0d5fa8376bd03ddb4da2f95fbf.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/fortifying",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/fortifying\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/fortifying | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "All damage taken is reduced.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "fortifying",
+    "name": "Fortifying",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "All damage taken is reduced.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:fortifying",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/fortifying",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+          "catalog_slug": "artifact-turtle-master-s-mandolin",
+          "title": "Turtle Master's Mandolin",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Fortifying",
+      "slug": "fortifying",
+      "immune": [],
+      "effects": [
+        {
+          "label": "Damage taken",
+          "value": "x0.3"
+        }
+      ],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "All damage taken is reduced.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/4d34de82f0c521d713bbc1087324cc2042a31d0d5fa8376bd03ddb4da2f95fbf.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:fortifying",
+    "source_url": "https://www.dungeons.tools/2/enchantments/fortifying",
+    "content_sha256": "cb60e74a0a87ff4ac68a324f2b878d4de0a8abac5ca0603977f803682c454551",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:fortifying",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/fortifying",
+        "content_sha256": "b2f1c1dec6c5107bb46b0eba80204b0f64d554aadf7b30feb870c291c8dff460",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

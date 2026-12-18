@@ -1,0 +1,984 @@
+{
+  "slug": "talisman-thrifty-pendant",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Thrifty Pendant",
+  "image": "images/210ba640ac383e6c53876188299a61c8fca11f3978ea6c7334495d07af891a4c.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/thrifty-pendant",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/thrifty-pendant\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-04T07:57:09.987Z; evidence: identity=https://www.dungeons.tools/2/artifacts/thrifty-pendant | identity=https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant\nAutomated 2026-10-05T14:58:15.964Z; evidence: identity=https://www.dungeons.tools/2/artifacts/thrifty-pendant | identity=https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "thrifty-pendant",
+    "name": "Thrifty Pendant",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": "Slinger of Bling",
+            "text": "Grants up to a 25% damage bonus based on emeralds held, effective to a maximum of 7,000 emeralds.",
+            "href": "https://www.dungeons.tools/2/effects/slinger-of-bling",
+            "catalog_slug": "gear_effect-slinger-of-bling"
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": "Slinger of Bling",
+            "text": "Grants up to a 40% damage bonus based on emeralds held, effective to a maximum of 8,000 emeralds.",
+            "href": "https://www.dungeons.tools/2/effects/slinger-of-bling",
+            "catalog_slug": "gear_effect-slinger-of-bling"
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": "Slinger of Bling",
+            "text": "Grants up to a 50% damage bonus based on emeralds held, effective to a maximum of 9,000 emeralds.",
+            "href": "https://www.dungeons.tools/2/effects/slinger-of-bling",
+            "catalog_slug": "gear_effect-slinger-of-bling"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "href": null,
+        "via": null,
+        "name": "Near the White Tower, climb the water route and follow the small path to the chest in the white-stone area.",
+        "source_type": "chest"
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:thrifty-pendant",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+      "how": "Chest",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        }
+      ],
+      "kind": "Secret Talisman",
+      "lead": "Thrifty Pendant is a secret talisman that levels up to III.",
+      "name": "Thrifty Pendant",
+      "slug": "thrifty-pendant",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+          "title": "Interactive Map"
+        }
+      ],
+      "where": "Found in its own chest in Rainy Plains, marked on the Interactive Map. Part of the Secret Talismans collection.",
+      "levels": [
+        {
+          "chip": "Slinger of Bling",
+          "title": "Level I",
+          "subtitle": "18,480 XP to level II"
+        },
+        {
+          "chip": "Slinger of Bling",
+          "title": "Level II",
+          "subtitle": "73,920 XP to level III"
+        },
+        {
+          "chip": "Slinger of Bling",
+          "title": "Level III",
+          "subtitle": "Max Level"
+        }
+      ],
+      "listLine": "Slinger of Bling",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "Slinger of Bling",
+      "peersLabel": "More secret talismans",
+      "bannerChips": [],
+      "description": "",
+      "effectLinks": [],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+      "source_text": "Found in its own chest in Rainy Plains, marked on the Interactive Map. Part of the Secret Talismans collection.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+          "condition": "Found in its own chest in Rainy Plains, marked on the Interactive Map. Part of the Secret Talismans collection."
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "map_context": [
+      {
+        "id": "chest",
+        "ordinal": 79,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4997.1,
+        "y": 2119.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 80,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5378.6,
+        "y": 878.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 81,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5283.8,
+        "y": 2199.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 82,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5583.9,
+        "y": 192,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 83,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4224,
+        "y": 2316.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 84,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4218.9,
+        "y": 2332.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 85,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5071.6,
+        "y": 1339.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 86,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4633.6,
+        "y": 1065,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 87,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4421.1,
+        "y": 2132.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 88,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4398.1,
+        "y": 2160.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 89,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4472.3,
+        "y": 1047,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 90,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4544,
+        "y": 888.3000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 91,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4544,
+        "y": 901.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 92,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5604.4,
+        "y": 192,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 93,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5598.7,
+        "y": 885.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 94,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5583.9,
+        "y": 867.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 95,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4524,
+        "y": 545.3000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 96,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4503.6,
+        "y": 545.3000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 97,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4513.8,
+        "y": 545.3000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 98,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4495.4,
+        "y": 190,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 99,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5603.8,
+        "y": 1968.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 100,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4433,
+        "y": 1920,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 101,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4759,
+        "y": 2537,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 102,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4544,
+        "y": 2718.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 103,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5122.6,
+        "y": 1927.6999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 104,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4472.3,
+        "y": 2286.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 105,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4748.8,
+        "y": 1799.6999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 106,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4766.7,
+        "y": 337.89999999999964,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 107,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5260.8,
+        "y": 473.60000000000036,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 108,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4887,
+        "y": 980.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 109,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4851.2,
+        "y": 2234.8999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 110,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4323.8,
+        "y": 2670.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 111,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 5602.8,
+        "y": 1877.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 112,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4962.8,
+        "y": 2255.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "chest",
+        "ordinal": 113,
+        "name": "Chest",
+        "category": "chest",
+        "description": "Chest in Rainy Plains.",
+        "x": 4554.2,
+        "y": 2575.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "the-supreme-evoker-s-tower",
+        "ordinal": 0,
+        "name": "The Supreme Evoker's Tower",
+        "category": "evoker-tower",
+        "description": "Entrance in Rainy Plains.",
+        "x": 4991.7,
+        "y": 1513.3000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "illager-tower",
+        "ordinal": 0,
+        "name": "Illager Tower",
+        "category": "illager-tower",
+        "description": "Entrance in Rainy Plains.",
+        "x": 5529.6,
+        "y": 2063.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "illager-tower",
+        "ordinal": 2,
+        "name": "Illager Tower",
+        "category": "illager-tower",
+        "description": "Entrance in Rainy Plains.",
+        "x": 4362.2,
+        "y": 1208.3000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "illager-tower",
+        "ordinal": 3,
+        "name": "Illager Tower",
+        "category": "illager-tower",
+        "description": "Entrance in Rainy Plains.",
+        "x": 5242.9,
+        "y": 537.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "talisman-chest-thrifty-pendant",
+        "ordinal": 0,
+        "name": "Talisman chest: Thrifty Pendant",
+        "category": "talisman-chest",
+        "description": "Holds the Thrifty Pendant talisman in Rainy Plains.",
+        "x": 4329,
+        "y": 2071,
+        "href": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+        "catalog_slug": "talisman-thrifty-pendant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/210ba640ac383e6c53876188299a61c8fca11f3978ea6c7334495d07af891a4c.png",
+    "levels.0.icon": "images/210ba640ac383e6c53876188299a61c8fca11f3978ea6c7334495d07af891a4c.png",
+    "levels.1.icon": "images/e79a2aad4c5207d5324f873d178b8edeb691f9eab66feb51580f27e1f046163a.png",
+    "levels.2.icon": "images/f77638be0eeceaea306dff7180176667b812b4b07e5d9555474a3a6ea5c0030a.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:thrifty-pendant",
+    "source_url": "https://www.dungeons.tools/2/artifacts/thrifty-pendant",
+    "content_sha256": "6f928ae322e1039369d55cf2d51e313c2bcc284f9cd714d6e3e6c2fe9f272c52",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:thrifty-pendant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/thrifty-pendant",
+        "content_sha256": "4a1365613f40616734c7f2391578ca87abdc0f6cc8f80f964fa96aca2c45d81c",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "b2ed73346bc2ed529591632f65662782181da6bf517784e10961000d478408c8",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "talisman_location": {
+        "author": "owner",
+        "acceptedAt": "2026-10-04T07:52:30.448Z",
+        "origin": "Owner-approved directions from pasted video transcript",
+        "field": "game_data.sources",
+        "sources": [
+          {
+            "type": "chest",
+            "href": null,
+            "via": null,
+            "name": "Near the White Tower, climb the water route and follow the small path to the chest in the white-stone area."
+          }
+        ],
+        "original_sources": [
+          {
+            "type": "chest",
+            "name": "Talisman chest",
+            "href": null,
+            "via": null
+          }
+        ],
+        "transcript_artifact": "talisman-locations-transcript.txt",
+        "source_caveats": [
+          "Transcript follows a guide by Pitch; original video URL was not supplied.",
+          "Visual pointing and uncertain alternate boss-drop claims were not used."
+        ]
+      },
+      "talisman_effects": {
+        "author": "owner",
+        "acceptedAt": "2026-10-05T14:56:09.358Z",
+        "origin": "Owner-supplied level effect table in chat",
+        "fields": [
+          "game_data.levels.effects.text"
+        ],
+        "effect_texts": {
+          "1": "Grants up to a 25% damage bonus based on emeralds held, effective to a maximum of 7,000 emeralds.",
+          "2": "Grants up to a 40% damage bonus based on emeralds held, effective to a maximum of 8,000 emeralds.",
+          "3": "Grants up to a 50% damage bonus based on emeralds held, effective to a maximum of 9,000 emeralds."
+        }
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "status-critical-precision",
+  "category": "status",
+  "type": "status",
+  "variation": "Critical Precision",
+  "image": "images/86fa2c4ab7c16c459e34afa4f27bffc7e6d495d06467fcee100ec65f19cafd35.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/critical-precision",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/critical-precision\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/critical-precision | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Attacks are guaranteed critical hits.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "critical-precision",
+    "name": "Critical Precision",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Attacks are guaranteed critical hits.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:critical-precision",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/critical-precision",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+          "catalog_slug": "artifact-fighter-s-flute",
+          "title": "Fighter's Flute",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Critical Precision",
+      "slug": "critical-precision",
+      "immune": [],
+      "effects": [
+        {
+          "label": "Critical hit chance",
+          "value": "100%"
+        }
+      ],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Attacks are guaranteed critical hits.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/86fa2c4ab7c16c459e34afa4f27bffc7e6d495d06467fcee100ec65f19cafd35.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:critical-precision",
+    "source_url": "https://www.dungeons.tools/2/enchantments/critical-precision",
+    "content_sha256": "4284752035f936d20cb9c54b5b34581266d889aa3b1f2273ddfcfd9f3410da86",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:critical-precision",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/critical-precision",
+        "content_sha256": "4bf7a041a23fe86b48d8ab90665d7db093114837d72ba1ed0a87d5137d822a3f",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

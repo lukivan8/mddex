@@ -1,0 +1,115 @@
+{
+  "slug": "mob-soul-corrupted-hurler",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Hurler",
+  "image": "images/a3cc864abc997547d21a1ed66e22dbd3be398b5c89931daef4b451176955a946.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-hurler",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-hurler\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-hurler",
+    "name": "Soul Corrupted Hurler",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 275,
+    "speed": 850,
+    "poise": 275,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 15,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.2
+      },
+      {
+        "type": "Melee",
+        "multiplier": 0.8
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Hurler",
+      "href": "https://www.dungeons.tools/2/enemies/hurler",
+      "catalog_slug": "mob-hurler"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/a3cc864abc997547d21a1ed66e22dbd3be398b5c89931daef4b451176955a946.png",
+    "render": "images/63babb677d31099d325cbc7ab0f12c3e9342b13ff0eaaf58b2ef19ee70b9bb7d.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-hurler",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-hurler",
+    "content_sha256": "907010306efb3f1bdd99796a411c57d7f5cc7b24d6f28019c2dfbc95bf974c3e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

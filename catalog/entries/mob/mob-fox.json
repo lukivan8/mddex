@@ -1,0 +1,102 @@
+{
+  "slug": "mob-fox",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Fox",
+  "image": "images/984e5f414935fc2d1a1be8ce03d3835d9f923c3a1776959a4cc6cc877cb13c26.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/fox",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/fox\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "fox",
+    "name": "Fox",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 500,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Fox",
+        "text": "Found in Frozen Highlands and Howling Woods.",
+        "links": [
+          {
+            "name": "Frozen Highlands",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          {
+            "name": "Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/984e5f414935fc2d1a1be8ce03d3835d9f923c3a1776959a4cc6cc877cb13c26.png",
+    "render": "images/0c70a767eae5e26411198a20c06a58628f0c61beec53d0f46e46e7fdbc5547e6.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:fox",
+    "source_url": "https://www.dungeons.tools/2/enemies/fox",
+    "content_sha256": "488561f7d563d360835bc3e07281b0773fbfc92af9c2cf201873cc4064c510c5",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "075caf3c15f7c0dd0c57dd92bf4aeff238c1fa0e950931d06f11a035c0059b3a",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

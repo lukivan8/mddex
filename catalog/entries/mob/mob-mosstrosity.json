@@ -1,0 +1,406 @@
+{
+  "slug": "mob-mosstrosity",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Mosstrosity",
+  "image": "images/c98b410dc1aa5cddde9df49651bce2f8a1101b437317484520585271a14b946c.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/mosstrosity",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/mosstrosity\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "mosstrosity",
+    "name": "Mosstrosity",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "dungeon",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": "Lush Caves",
+        "href": null,
+        "regions": []
+      }
+    ],
+    "minions": [
+      {
+        "name": "Moss Cube",
+        "href": "https://www.dungeons.tools/2/enemies/moss-cube",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-moss-cube"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 2400,
+    "speed": 300,
+    "poise": 1200,
+    "souls": 200,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 30,
+        "splash": null,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 20,
+        "splash": null,
+        "element": null,
+        "cooldown": 5
+      },
+      {
+        "attack": "Charge",
+        "damage": 25,
+        "splash": null,
+        "element": null,
+        "cooldown": 18
+      },
+      {
+        "attack": "Area slam",
+        "damage": 35,
+        "splash": 5,
+        "element": null,
+        "cooldown": null
+      },
+      {
+        "attack": "Ranged attack from socket",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 10
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 0.65
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [
+      {
+        "name": "Wonderful Wheat",
+        "href": "https://www.dungeons.tools/2/artifacts/wonderful-wheat",
+        "icon": {
+          "artwork_key": "drops.0.icon"
+        },
+        "catalog_slug": "talisman-wonderful-wheat"
+      }
+    ],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:mosstrosity",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+      "kind": "Boss",
+      "lead": "Takes x1.5 Lightning damage. Takes only x0.65 Poison damage. Fought as a boss in Lush Caves.",
+      "name": "Mosstrosity",
+      "slug": "mosstrosity",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+          "catalog_slug": "talisman-wonderful-wheat",
+          "title": "Wonderful Wheat",
+          "subtitle": "Talisman"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Lightning",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Poison",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+          "catalog_slug": "status-poisoned",
+          "title": "Poisoned",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lush-caves",
+          "title": "Lush Caves",
+          "subtitle": "Reached from Howling Woods."
+        }
+      ],
+      "quests": [],
+      "weakTo": [
+        "Lightning"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Charge",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee",
+            "Slowed"
+          ],
+          "title": "Area attack",
+          "subtitle": "Melee damage, applies Slowed."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee damage."
+        },
+        {
+          "chips": [
+            "Melee",
+            "Ranged",
+            "Poison"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Melee, Ranged and Poison damage."
+        }
+      ],
+      "regions": [
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/moss-cube",
+          "catalog_slug": "mob-moss-cube",
+          "title": "Moss Cube",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/slowed",
+          "catalog_slug": "status-slowed",
+          "title": "Slowed",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Lightning x1.5",
+      "bossWhere": "Lush Caves",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "title": "Howling Woods"
+        }
+      ],
+      "regionText": "Overworld",
+      "resistText": "Poison x0.65",
+      "appliesText": "Slowed",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Lightning damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Poison damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+      "regions": [
+        "Overworld"
+      ],
+      "places": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/lush-caves",
+          "title": "Lush Caves",
+          "subtitle": "Reached from Howling Woods."
+        }
+      ],
+      "conditions": "Lush Caves",
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/wonderful-wheat",
+          "catalog_slug": "talisman-wonderful-wheat",
+          "title": "Wonderful Wheat",
+          "subtitle": "Talisman"
+        }
+      ],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/687ea4a9d8299c26717fd4fd9463edf025457a5dfbf6165e42f2a6ed71b0cf66.png",
+    "icon": "images/c98b410dc1aa5cddde9df49651bce2f8a1101b437317484520585271a14b946c.png",
+    "render": "images/fafdfdd39aa9cf507147170458652f65194d0de469421799034b6a591eb2439d.png",
+    "drops.0.icon": "images/cbb8a6049381dc1cb27c0ab1b42f245e9648fe816a41d914f9a6fc60cb6ad543.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:mosstrosity",
+    "source_url": "https://www.dungeons.tools/2/enemies/mosstrosity",
+    "content_sha256": "3f1049cbd4d5e866c45be53ca2a15fd07985a91978aaed853e22f55de34b22d5",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:mosstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/mosstrosity",
+        "content_sha256": "2b38c880588e39f75671d69ef339f4f024d77ac61428693bfe9dc5f5686696f4",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

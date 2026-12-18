@@ -1,0 +1,319 @@
+{
+  "slug": "gear_effect-quiver",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Quiver",
+  "image": "images/2b614ae961aa44e42c1acbb3b41cba470790b82e7c74245bbd0043df295398c4.png",
+  "source_url": "https://www.dungeons.tools/2/effects/quiver",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/quiver\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-17T15:49:52.996Z; evidence: description,game_data,provenance=https://media.discordapp.net/attachments/1559632064419201057/1560949675782311936/image.png",
+  "description": "Carry 20% more ammo.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "quiver",
+    "name": "Quiver",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Carry 20% more ammo.",
+    "category": "utility",
+    "gear": [],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Carry 20% more ammo."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Carry 40% more ammo."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Carry 60% more ammo."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Carry 45% more ammo."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Carry 10% more ammo."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Carry 15% more ammo."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Carry 20% more ammo."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Sharpshooter Spurs",
+        "href": "https://www.dungeons.tools/2/armor/sharpshooter-spurs",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-sharpshooter-spurs"
+      },
+      {
+        "name": "Twig of Dark Oak",
+        "href": "https://www.dungeons.tools/2/artifacts/twig-of-dark-oak",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "talisman-twig-of-dark-oak"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:quiver",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Quiver is an utility gear effect (Tiers I, II, III).",
+      "name": "Quiver",
+      "slug": "quiver",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+          "catalog_slug": "artifact-firework-arrow",
+          "title": "Firework Arrow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/flaming-quiver",
+          "catalog_slug": "artifact-flaming-quiver",
+          "title": "Flaming Quiver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/venomous-quiver",
+          "catalog_slug": "artifact-venomous-quiver",
+          "title": "Venomous Quiver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/freezing-quiver",
+          "catalog_slug": "artifact-freezing-quiver",
+          "title": "Freezing Quiver"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/conductive-quiver",
+          "catalog_slug": "artifact-thundering-quiver",
+          "title": "Conductive Quiver"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Quiver I",
+          "subtitle": "Carry 10% more ammo."
+        },
+        {
+          "title": "Quiver II",
+          "subtitle": "Carry 15% more ammo."
+        },
+        {
+          "title": "Quiver III",
+          "subtitle": "Carry 20% more ammo."
+        }
+      ],
+      "where": "Can roll on 5 artifacts (Firework Arrow, Flaming Quiver, Venomous Quiver, Freezing Quiver and Conductive Quiver).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sharpshooter-spurs",
+          "catalog_slug": "armor-sharpshooter-spurs",
+          "title": "Sharpshooter Spurs",
+          "subtitle": "Carry 45% more ammo."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Carry 10% more ammo.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/twig-of-dark-oak",
+          "catalog_slug": "talisman-twig-of-dark-oak",
+          "title": "Twig of Dark Oak",
+          "subtitle": ""
+        }
+      ],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Carry 10% more ammo."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "data_quality": [
+      "Equipment Quiver I/II/III corrected to 20/40/60% per owner-supplied gameplay screenshot and Mitsue report dated 2026-10-17. Unique and talisman tiers are separate; raw source claims retained in research snapshots."
+    ]
+  },
+  "artwork": {
+    "icon": "images/2b614ae961aa44e42c1acbb3b41cba470790b82e7c74245bbd0043df295398c4.png",
+    "carriers.0.icon": "images/22c73935ce2b0306eb1675a2956af605413bea01bf3c2c65ca9ae0dd12c2029f.png",
+    "carriers.1.icon": "images/95abd8121acf49c14b296ed0a379d213bb6ab70dc1830bf8c2a5d3d7eaff0379.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:quiver",
+    "source_url": "https://www.dungeons.tools/2/effects/quiver",
+    "content_sha256": "08199851383ac1fd47efc731869dd47a2a5b8d4f5409df3901800482db9f5644",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:quiver",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+        "content_sha256": "307609e501e6b7080ae769e1879fd1db5d17cb2ae9a010e6a49c32b3e656f20c",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "quiver_equipment_tiers": {
+        "date": "2026-10-17",
+        "origin": "Owner-supplied Discord report and gameplay screenshot",
+        "report_author": "Mitsue",
+        "equipment_tiers": {
+          "I": 20,
+          "II": 40,
+          "III": 60
+        },
+        "original_tiers": [
+          {
+            "tier": "I",
+            "talisman": false,
+            "text": "Carry 10% more ammo."
+          },
+          {
+            "tier": "II",
+            "talisman": false,
+            "text": "Carry 15% more ammo."
+          },
+          {
+            "tier": "III",
+            "talisman": false,
+            "text": "Carry 20% more ammo."
+          },
+          {
+            "tier": "unique",
+            "talisman": false,
+            "text": "Carry 45% more ammo."
+          },
+          {
+            "tier": "I",
+            "talisman": true,
+            "text": "Carry 10% more ammo."
+          },
+          {
+            "tier": "II",
+            "talisman": true,
+            "text": "Carry 15% more ammo."
+          },
+          {
+            "tier": "III",
+            "talisman": true,
+            "text": "Carry 20% more ammo."
+          }
+        ],
+        "evidence": [
+          {
+            "file": "evidence-1.png",
+            "sha256": "4f2ae65d19dba2757e96814d3bb669bbd22e03b29314ad682efcf8ff2351121f"
+          },
+          {
+            "file": "evidence-2.png",
+            "sha256": "901f74bfaeb9a560a54615c43300ae51113e824b5d8a1c0b123d4d06c95b1b51"
+          }
+        ],
+        "scope": "Equipment I/II/III only; screenshot directly shows 60% additional ammunition. I/II values 20/40% are reported in the supplied conversation. Unique and talisman values are outside this correction.",
+        "source_disagreement": "dungeons.tools and retained Wikily data list 10/15/20%; these raw source claims are retained and do not corroborate the owner correction.",
+        "fresh_research": "Fresh search still returns 10/15/20 equipment values and 20/40/60 talisman values on other catalogs. Owner-supplied screenshot shows 60 on a Special Conductive Quiver artifact. Preserve owner correction for displayed equipment tiers with this field-specific source disagreement; do not infer Unique or talisman values."
+      }
+    }
+  }
+}

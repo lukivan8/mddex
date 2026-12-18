@@ -1,0 +1,637 @@
+{
+  "slug": "armor-torso-hoarfrost-chestplate",
+  "category": "armor",
+  "type": "torso",
+  "variation": "Rimefrost Armor",
+  "image": "images/f2fdac6c856193f91bd06fdb93ca026d339da58b4108546513c33625a1fdb86e.png",
+  "source_url": "https://www.dungeons.tools/2/armor/rimefrost-armor",
+  "evidence_note": "Wiki completeness baseline; page revision 3769389; checked 2026-09-28T06:25:37.681Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Hoarfrost_Chestplate\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/rimefrost-armor\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor",
+  "description": "Frost-forged armor for the loyal ally who never gives friends the cold shoulder.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "rimefrost-armor",
+    "name": "Rimefrost Armor",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Frost-forged armor for the loyal ally who never gives friends the cold shoulder.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": "frost",
+    "slot": "chest",
+    "set": "Rimefrost",
+    "baseSet": "Steel Wool",
+    "family": null,
+    "effects": [
+      {
+        "name": "Elemental Protection",
+        "text": "Reduces damage taken from elemental attacks by 25%.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/elemental-protection",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear_effect-elemental-protection"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Steel Wool Sweater",
+      "href": "https://www.dungeons.tools/2/armor/steel-wool-sweater",
+      "catalog_slug": "armor-torso-steel-wool-chestplate"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "via": "Steel Wool Sweater",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Steel Wool Sweater",
+        "catalog_slug": "location-humbler-huskland"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Steel Wool Sweater",
+        "href": "https://www.dungeons.tools/2/armor/steel-wool-sweater",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-torso-steel-wool-chestplate"
+      },
+      {
+        "name": "Rimefrost Armor",
+        "href": "https://www.dungeons.tools/2/armor/rimefrost-armor",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "chest",
+        "hit": null,
+        "catalog_slug": "armor-torso-hoarfrost-chestplate"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:rimefrost-armor",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique chest",
+      "lead": "Rimefrost Armor is the Unique version of Steel Wool Sweater. Its fixed effect is Elemental Protection: Reduces damage taken from elemental attacks by 25%.",
+      "name": "Rimefrost Armor",
+      "slot": "Chest",
+      "slug": "rimefrost-armor",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater"
+        }
+      ],
+      "where": "When Steel Wool Sweater drops with the Unique rarity, it drops as Rimefrost Armor.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/elemental-protection",
+          "catalog_slug": "gear_effect-elemental-protection",
+          "title": "Elemental Protection",
+          "subtitle": "Reduces damage taken from elemental attacks by 25%."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater"
+        }
+      ],
+      "baseName": "Steel Wool Sweater",
+      "category": "Unique armor",
+      "listLine": "Elemental Protection: Reduces damage taken from elemental attacks by 25%.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-icecap",
+          "catalog_slug": "armor-rimefrost-icecap",
+          "title": "Rimefrost Icecap",
+          "subtitle": "Unique helmet, the Unique version of Steel Wool Cap"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-longjohns",
+          "catalog_slug": "armor-legs-hoarfrost-leggings",
+          "title": "Rimefrost Longjohns",
+          "subtitle": "Unique leggings, the Unique version of Steel Wool Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-plodders",
+          "catalog_slug": "armor-feet-hoarfrost-boots",
+          "title": "Rimefrost Plodders",
+          "subtitle": "Unique boots, the Unique version of Steel Wool Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater",
+          "subtitle": "Base chest"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Steel Wool Sweater.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6f5e5ff2"
+      },
+      "effectLink": [
+        {
+          "title": "Elemental Protection"
+        }
+      ],
+      "effectName": "Elemental Protection",
+      "peersLabel": "More Unique chest",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Steel Wool Sweater",
+      "bannerChips": [
+        {
+          "title": "Elemental Protection"
+        }
+      ],
+      "description": "Frost-forged armor for the loyal ally who never gives friends the cold shoulder.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor",
+      "effects": {
+        "$shared": "rollable_effects.effects.712e2a57"
+      },
+      "rules": "Can roll Protection, Cooldown, Recovery, Regeneration, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Elemental Protection, Potion Maker, Prospector, Prickly, Cryomancer, Spiritual, Resilience and Luck. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.832248b6"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor",
+      "source_text": "When Steel Wool Sweater drops with the Unique rarity, it drops as Rimefrost Armor.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "via_base": "armor-torso-steel-wool-chestplate",
+          "condition": "When Steel Wool Sweater drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "via_base": "armor-torso-steel-wool-chestplate",
+          "condition": "When Steel Wool Sweater drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-torso-hoarfrost-chestplate",
+      "variant": "unique",
+      "base_catalog_slug": "armor-torso-steel-wool-chestplate",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "recommended_level": 26,
+          "farmable": true,
+          "base_item": {
+            "name": "Steel Wool Sweater",
+            "catalog_slug": "armor-torso-steel-wool-chestplate"
+          },
+          "pool_share": {
+            "probability": 0.0089,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00044500000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005963,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008900000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Steel Wool Sweater",
+            "catalog_slug": "armor-torso-steel-wool-chestplate"
+          },
+          "pool_share": {
+            "probability": 0.0064,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00032,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00042880000000000007,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/f2fdac6c856193f91bd06fdb93ca026d339da58b4108546513c33625a1fdb86e.png",
+    "effects.0.icon": "images/9a284db0f07e36bd012b4ee6efa326eb29500cecb26e44d00bd0735a686ea831.png",
+    "pair.0.icon": "images/4edff508153e8d110d53dbbea974626384d65ccbfec42e0bdd2ccc2520480ac4.png",
+    "pair.1.icon": "images/f2fdac6c856193f91bd06fdb93ca026d339da58b4108546513c33625a1fdb86e.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:rimefrost-armor",
+    "source_url": "https://www.dungeons.tools/2/armor/rimefrost-armor",
+    "content_sha256": "6a7a26333b8051bade06835c42d8709446a67bae3eb67053ba73b747e285a9f6",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Hoarfrost Chestplate"
+    ],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Hoarfrost_Chestplate"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:rimefrost-armor",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/rimefrost-armor",
+        "content_sha256": "9d02c24ccae49762f5c6eb55b4ab1c55e8137f0e3bf468827160b8858e52ccdb",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "d16ab9d3c51afd391f653d53376649bbe1eccd40ba98373d76d9cd6856d9af7f",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear_effect-elemental-protection",
+            "name": "Elemental Protection"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      },
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

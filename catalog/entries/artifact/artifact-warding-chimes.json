@@ -1,0 +1,673 @@
+{
+  "slug": "artifact-warding-chimes",
+  "category": "artifact",
+  "type": "artifact",
+  "variation": "Warding Chimes",
+  "image": "images/a4e9d109badf40e5afcb609a46321ee73417558cafb05f6e32b2366c6becd2dc.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/warding-chimes",
+  "evidence_note": "Wiki completeness baseline; page revision 3792969; checked 2026-09-28T06:25:47.293Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Warding_Chimes\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/warding-chimes\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes\nAutomated 2026-10-09T15:14:26.259Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes\nAutomated 2026-10-09T15:42:00.256Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/artifacts | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "description": "Chimes crafted from humbler husk. Their music turns your skin as thick as carapace.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "warding-chimes",
+    "name": "Warding Chimes",
+    "kind": "artifact",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Chimes crafted from humbler husk. Their music turns your skin as thick as carapace.",
+    "unique": false,
+    "rarities": [
+      "common",
+      "rare",
+      "special"
+    ],
+    "archetype": "Tank",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": {
+      "cooldown": 15,
+      "soul_cost": 40,
+      "category": null,
+      "input": "OneShot"
+    },
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "via": null,
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "type": "area",
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "via": null,
+        "catalog_slug": "location-honeycomb-fields"
+      }
+    ],
+    "wikily": {
+      "source_key": "artifacts:warding-chimes",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+      "toc": [
+        {
+          "title": "Applies"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Artifact",
+      "lead": "Warding Chimes is an artifact. Its cooldown is 15 s. Using it costs 40 souls.",
+      "name": "Warding Chimes",
+      "slug": "warding-chimes",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "title": "Town Merchant",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ],
+      "where": "Found in the loot of Honeycomb Fields, Frozen Highlands and Brave Haven. Sold by the Town Merchant.",
+      "summons": [],
+      "costText": "40 souls",
+      "foodNote": "",
+      "listLine": "15 s cooldown, 40 souls",
+      "rollText": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/invulnerable",
+          "catalog_slug": "status-invulnerable",
+          "title": "Invulnerable",
+          "subtitle": "No damage is being taken."
+        }
+      ],
+      "areasText": "Honeycomb Fields, Frozen Highlands, Brave Haven",
+      "foodLinks": [],
+      "kindShort": "Artifact",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.6ec81bc2"
+      },
+      "peersLabel": "More artifacts",
+      "statusText": "Invulnerable",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/invulnerable",
+          "catalog_slug": "status-invulnerable",
+          "title": "Applies Invulnerable"
+        }
+      ],
+      "description": "Chimes crafted from humbler husk. Their music turns your skin as thick as carapace.",
+      "rarityCount": "3 rarities",
+      "cooldownText": "15 s"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+      "effects": {
+        "$shared": "rollable_effects.effects.fa2843f7"
+      },
+      "rules": "Can roll Cooldown, Pyromancer, Sorcerer, Electromancer, Soulmancer, Venomancer, Cryomancer and Spiritual. The Rare rarity rolls 1 effect, Special 2.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+      "source_text": "Found in the loot of Honeycomb Fields, Frozen Highlands and Brave Haven. Sold by the Town Merchant.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes"
+        },
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "merchant",
+          "name": "Town Merchant",
+          "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+          "condition": "Found in the loot of Honeycomb Fields, Frozen Highlands and Brave Haven. Sold by the Town Merchant.",
+          "icon": {
+            "artwork_key": "references.town-merchant.icon"
+          }
+        }
+      ]
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.artifact"
+    },
+    "map_context": {
+      "$shared": "map_context.af0b8f9b"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "artifact-warding-chimes",
+      "variant": "artifact",
+      "base_catalog_slug": "artifact-warding-chimes",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "recommended_level": 2,
+          "farmable": true,
+          "base_item": {
+            "name": "Warding Chimes",
+            "catalog_slug": "artifact-warding-chimes"
+          },
+          "pool_share": {
+            "probability": 0.048,
+            "source_percent": "4.8%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.048,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/warding-chimes",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        },
+        {
+          "type": "area",
+          "name": "Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "recommended_level": 26,
+          "farmable": true,
+          "base_item": {
+            "name": "Warding Chimes",
+            "catalog_slug": "artifact-warding-chimes"
+          },
+          "pool_share": {
+            "probability": 0.036000000000000004,
+            "source_percent": "3.6%",
+            "denominator": "One item selected from this area item pool, across all artifact rarities.",
+            "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "any",
+              "probability": 0.036000000000000004,
+              "approximate": true,
+              "easy_probability": null,
+              "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 1,
+              "formula": "pool_share (all artifact rarities; no Unique conversion)",
+              "precision": "Source-rounded area item-pool share.",
+              "conditions": {
+                "difficulty": null,
+                "threat_level": null,
+                "threat_adjustment": "Not established for artifact pool shares.",
+                "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/warding-chimes",
+          "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Exact underlying item-pool weights and totals are not published.",
+        "Per-kill/per-container probabilities, roll counts and source-specific pool modifiers are unknown.",
+        "Artifact-specific rarity distributions and Easy/threat adjustments are unknown; generic Unique rates are not applied.",
+        "Named quest rewards remain in acquisition/quest_context; area pool shares do not establish quest reward odds."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot weights; upstream independence unknown."
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/a4e9d109badf40e5afcb609a46321ee73417558cafb05f6e32b2366c6becd2dc.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "artifact:warding-chimes",
+    "source_url": "https://www.dungeons.tools/2/artifacts/warding-chimes",
+    "content_sha256": "fab4d5fb681a8aedd1409dcab71384ae7efccd4349c00e117e8debc69331e57c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Warding_Chimes"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "artifacts:warding-chimes",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+        "content_sha256": "bc043347b95e5c8e3971f6560ed2ceb71d0ee023597d4dc491632b0c9cbfd4bb",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "summons",
+          "costText",
+          "foodNote",
+          "listLine",
+          "rollText",
+          "statuses",
+          "areasText",
+          "foodLinks",
+          "kindShort",
+          "rollLinks",
+          "peersLabel",
+          "statusText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "cooldownText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "64649728aefe4957ee85aeec51275b5046b1b5fb59be1cefc2bce3ca867bc073",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/warding-chimes",
+        "content_sha256": "5fe5dd34468467e9d3da3f3c6f4fb2d68eb41cb95e6854463320430585db7b1d",
+        "source_page_sha256": "8e2a4fcd95be4208101ef096e5eba82cd35a67d6ce6c2a0d3372c4e55c08edbe",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "merchant",
+              "name": "Town Merchant",
+              "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+              "condition": "Found in the loot of Honeycomb Fields, Frozen Highlands and Brave Haven. Sold by the Town Merchant.",
+              "icon": {
+                "artwork_key": "references.town-merchant.icon"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "type": "merchant",
+              "name": "Village merchant",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "non_farmable_hubs": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Brave Haven is not farmable and must be absent from all drop tables, item drop sources, probability profiles and location loot pools. Named quest rewards and service/location reference context remain separate.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://www.dungeons.tools/2/locations/brave-haven",
+              "via": null,
+              "catalog_slug": "location-brave-haven"
+            }
+          ],
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes"
+            }
+          ],
+          "drop_chances.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "recommended_level": 1,
+              "farmable": false,
+              "base_item": {
+                "name": "Warding Chimes",
+                "catalog_slug": "artifact-warding-chimes"
+              },
+              "pool_share": {
+                "probability": 0.05,
+                "source_percent": "5%",
+                "denominator": "One item selected from this area item pool, across all artifact rarities.",
+                "precision": "Published rounded percentage; exact underlying weights and total are not exposed.",
+                "armor_piece_allocation": null
+              },
+              "outcomes": [
+                {
+                  "drop_source": "regular_enemy",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "wooden_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "fancy_chest",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                },
+                {
+                  "drop_source": "miniboss",
+                  "rarity": "any",
+                  "probability": 0.05,
+                  "approximate": true,
+                  "easy_probability": null,
+                  "denominator": "One item selected from this area pool, conditional on this source using the area pool; not one kill or chest opening.",
+                  "per_kill": null,
+                  "per_container": null,
+                  "rarity_given_base": 1,
+                  "formula": "pool_share (all artifact rarities; no Unique conversion)",
+                  "precision": "Source-rounded area item-pool share.",
+                  "conditions": {
+                    "difficulty": null,
+                    "threat_level": null,
+                    "threat_adjustment": "Not established for artifact pool shares.",
+                    "source_pool": "Source-specific pool modifiers and additional reward rolls are unknown."
+                  }
+                }
+              ],
+              "rarity_breakdown": null,
+              "source_url": "https://metabot.gg/en/minecraft-dungeons-2/artifacts/warding-chimes",
+              "caveat": "The source publishes an area item-pool share. Outcomes project the same pool selection across drop sources only when they use that pool. Artifacts have no Unique variant; generic Unique gear rates are not subtracted or redistributed."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "status-invulnerable",
+  "category": "status",
+  "type": "status",
+  "variation": "Invulnerable",
+  "image": "images/989dcdd127d694782c0757c7e80fe23ec2ee3cd3ba4853a318ec3a326c1cc48e.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/invulnerable",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/invulnerable\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/invulnerable | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "No damage is being taken.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "invulnerable",
+    "name": "Invulnerable",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "No damage is being taken.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:invulnerable",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/invulnerable",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warding-chimes",
+          "catalog_slug": "artifact-warding-chimes",
+          "title": "Warding Chimes",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Invulnerable",
+      "slug": "invulnerable",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "No damage is being taken.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/989dcdd127d694782c0757c7e80fe23ec2ee3cd3ba4853a318ec3a326c1cc48e.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:invulnerable",
+    "source_url": "https://www.dungeons.tools/2/enchantments/invulnerable",
+    "content_sha256": "f918da5d594baefe93f751a08a409b352bd7cc943ad01fc860ba7a7ec9c3f238",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:invulnerable",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/invulnerable",
+        "content_sha256": "059f37e254fd588c98519dc9323311241d0bc4c55442128241b0f7c215ca918e",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

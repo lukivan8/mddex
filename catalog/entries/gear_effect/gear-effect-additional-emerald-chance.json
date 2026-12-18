@@ -1,0 +1,251 @@
+{
+  "slug": "gear-effect-additional-emerald-chance",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Prospector",
+  "image": "images/bbb1a32c470a50975eec6211dcdda443bdfcbe467b86a12039dd71d80efede79.png",
+  "source_url": "https://www.dungeons.tools/2/effects/prospector",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/prospector\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Grants a 5% chance to receive additional emeralds.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "prospector",
+    "name": "Prospector",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Grants a 5% chance to receive additional emeralds.",
+    "category": "utility",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Grants a 5% chance to receive additional emeralds."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Grants a 10% chance to receive additional emeralds."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Grants a 15% chance to receive additional emeralds."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Grants a 20% chance to receive additional emeralds."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Grants a 10% chance to receive additional emeralds."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Grants a 20% chance to receive additional emeralds."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Grants a 25% chance to receive additional emeralds."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "The Prospector's Pick",
+        "href": "https://www.dungeons.tools/2/weapons/the-prospectors-pick",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-diamond-pickaxe"
+      },
+      {
+        "name": "Emerald of Good Fortune",
+        "href": "https://www.dungeons.tools/2/artifacts/emerald-of-good-fortune",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "talisman-emerald-of-good-fortune"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:prospector",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Prospector is an utility gear effect (Tiers I, II, III).",
+      "name": "Prospector",
+      "slug": "prospector",
+      "links": [],
+      "tiers": [
+        {
+          "title": "Prospector I",
+          "subtitle": "Grants a 5% chance to receive additional emeralds."
+        },
+        {
+          "title": "Prospector II",
+          "subtitle": "Grants a 10% chance to receive additional emeralds."
+        },
+        {
+          "title": "Prospector III",
+          "subtitle": "Grants a 15% chance to receive additional emeralds."
+        }
+      ],
+      "where": "Can roll on every armor piece.",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-prospectors-pick",
+          "catalog_slug": "melee_weapon-diamond-pickaxe",
+          "title": "The Prospector's Pick",
+          "subtitle": "Grants a 20% chance to receive additional emeralds."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Grants a 5% chance to receive additional emeralds.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/emerald-of-good-fortune",
+          "catalog_slug": "talisman-emerald-of-good-fortune",
+          "title": "Emerald of Good Fortune level I",
+          "subtitle": "Grants a 10% chance to receive additional emeralds."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/emerald-of-good-fortune",
+          "catalog_slug": "talisman-emerald-of-good-fortune",
+          "title": "Emerald of Good Fortune level II",
+          "subtitle": "Grants a 20% chance to receive additional emeralds."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/emerald-of-good-fortune",
+          "catalog_slug": "talisman-emerald-of-good-fortune",
+          "title": "Emerald of Good Fortune level III",
+          "subtitle": "Grants a 25% chance to receive additional emeralds."
+        }
+      ],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Grants a 5% chance to receive additional emeralds."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/bbb1a32c470a50975eec6211dcdda443bdfcbe467b86a12039dd71d80efede79.png",
+    "carriers.0.icon": "images/86e8614ea33345f489037198e686c44c44c1d9d5842e56f39971f4d0558553d1.png",
+    "carriers.1.icon": "images/01351b782b89811de626ab074109e998a91d1e0fdf0273dd79a3b8f84c35aec9.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:prospector",
+    "source_url": "https://www.dungeons.tools/2/effects/prospector",
+    "content_sha256": "d5f19d7e7b37974d9dc42340e0ca478a0232a901d074d0dcb483804ff1b208fe",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Additional emerald chance"
+    ],
+    "prior_descriptions": [
+      "Grants a X% chance to receive additional emeralds."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:prospector",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+        "content_sha256": "4bbf72f71e36e87ab8a130696d6f296daa09a91cf17d71c6dc965b297d7ab73e",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

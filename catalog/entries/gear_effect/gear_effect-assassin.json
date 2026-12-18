@@ -1,0 +1,200 @@
+{
+  "slug": "gear_effect-assassin",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Assassin",
+  "image": "images/8d362cfc0efaad33f69c6fefb31071e6067178a62ac81bdd8c0812a08f4c1098.png",
+  "source_url": "https://www.dungeons.tools/2/effects/assassin",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/assassin\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Grants a 10% chance to stay in Shadowcloaking when attacking.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "assassin",
+    "name": "Assassin",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Grants a 10% chance to stay in Shadowcloaking when attacking.",
+    "category": "utility",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Grants a 10% chance to stay in Shadowcloaking when attacking."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Grants a 15% chance to stay in Shadowcloaking when attacking."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Grants a 20% chance to stay in Shadowcloaking when attacking."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Grants a 25% chance to stay in Shadowcloaking when attacking."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Scoundrel Cowl",
+        "href": "https://www.dungeons.tools/2/armor/scoundrel-cowl",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-scoundrel-cowl"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:assassin",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Assassin is an utility gear effect (Tiers I, II, III).",
+      "name": "Assassin",
+      "slug": "assassin",
+      "links": {
+        "$shared": "wikily.links.gear_effect"
+      },
+      "tiers": [
+        {
+          "title": "Assassin I",
+          "subtitle": "Grants a 10% chance to stay in Shadowcloaking when attacking."
+        },
+        {
+          "title": "Assassin II",
+          "subtitle": "Grants a 15% chance to stay in Shadowcloaking when attacking."
+        },
+        {
+          "title": "Assassin III",
+          "subtitle": "Grants a 20% chance to stay in Shadowcloaking when attacking."
+        }
+      ],
+      "where": "Can roll on 40 armor pieces (Scamp Sneakers, Scamp Hood, Scamp Jacket, Scamp Leggings, Sculk Digger Boots, Sculk Digger Robe, Sculk Digger Hood, Sculk Digger Leggings, Phantom Helmet, Phantom Chestplate, Phantom Pants, Phantom Boots, Disciple mask, Disciple Robe, Disciple Leggings, Disciple Wraps, Sculker Mask, Sculker Robe, Sculker Slacks and Sculker Boots and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/scoundrel-cowl",
+          "catalog_slug": "armor-scoundrel-cowl",
+          "title": "Scoundrel Cowl",
+          "subtitle": "Grants a 25% chance to stay in Shadowcloaking when attacking."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Grants a 10% chance to stay in Shadowcloaking when attacking.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Grants a 10% chance to stay in Shadowcloaking when attacking."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/8d362cfc0efaad33f69c6fefb31071e6067178a62ac81bdd8c0812a08f4c1098.png",
+    "carriers.0.icon": "images/c03dc06b3fe113b53e0ecdfa0ad2992c38c4666168c50c1ac226f72104e54542.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:assassin",
+    "source_url": "https://www.dungeons.tools/2/effects/assassin",
+    "content_sha256": "bd5712f9faf30b8919e34f5ede2963d2ee0d96627cf076635234569cab6e6937",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:assassin",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin",
+        "content_sha256": "71f086ee810a4a3fc6d4a9f8f6b273185fa37af09cb8ce18eaae5df56a48257f",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

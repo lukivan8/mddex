@@ -1,0 +1,36 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors. Inside Frozen Fortress, Ice Cave, Ice Caves and Shipwreck. Frozen Highlands Dungeons."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors. Inside a Dungeon. Honeycomb Fields Dungeons."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors. Inside Spider Caves. Howling Woods Dungeons."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Inside Orange Tower. Rainy Plains Dungeons."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/squid-coast",
+    "catalog_slug": "location-squid-coast",
+    "title": "Squid Coast",
+    "subtitle": "Outdoors in the quest Escape from Squid Coast."
+  },
+  {
+    "title": "Soul Imbalance",
+    "subtitle": "In multiplayer, while a party member is downed, it also appears in Frozen Highlands, Honeycomb Fields, Howling Woods, Humbler Huskland, Lullaby Hills, Rainy Plains, Singer's Meadow, Squid Coast and The Deep Dark."
+  }
+]

@@ -1,0 +1,2937 @@
+{
+  "slug": "melee_weapon-stormcaller",
+  "category": "melee_weapon",
+  "type": "spears",
+  "variation": "Stormcaller",
+  "image": "images/83bdaa92ba41c7c71d751afa8e06034a16b368a8fb290a0ce8e465b9e1d13a5a.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/stormcaller",
+  "evidence_note": "Wiki completeness baseline; page revision 3769356; checked 2026-09-28T06:25:22.527Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Stormcaller\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/stormcaller\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+  "description": "A magic lightning rod attached to a copper pike that can strike your enemies in more ways than one.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "stormcaller",
+    "name": "Stormcaller",
+    "kind": "melee",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A magic lightning rod attached to a copper pike that can strike your enemies in more ways than one.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [
+      {
+        "name": "Electromancer",
+        "text": "Lightning attacks deal 25% more damage.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/electromancer",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-lightning-damage"
+      }
+    ],
+    "melee": {
+      "combo": [
+        {
+          "damage": 15,
+          "stagger": 28,
+          "splash": 0.3,
+          "range": 495,
+          "cone": 8,
+          "speed": 1.1,
+          "weight": "Medium",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Lightning"
+        },
+        {
+          "damage": 17,
+          "stagger": 28,
+          "splash": 0.3,
+          "range": 495,
+          "cone": 8,
+          "speed": 1.1,
+          "weight": "Medium",
+          "knockback": 650,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Lightning"
+        },
+        {
+          "damage": 22,
+          "stagger": 50,
+          "splash": 0.3,
+          "range": 525,
+          "cone": 8,
+          "speed": 1.3,
+          "weight": "Heavy",
+          "knockback": 800,
+          "cooldown": null,
+          "repeat": null,
+          "kind": "TargetAndSplash",
+          "damage_type": "Lightning"
+        }
+      ],
+      "jump": {
+        "damage": 24,
+        "stagger": 37,
+        "splash": 0.3,
+        "range": 250,
+        "weight": "Heavy"
+      },
+      "combo_reset": 1.15
+    },
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Pike",
+      "href": "https://www.dungeons.tools/2/weapons/pike",
+      "catalog_slug": "melee_weapon-pike"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "via": "Pike",
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Pike",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": "Pike",
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "type": "quest",
+        "name": "The Copper Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+        "condition": "When Pike drops with the Unique rarity, it drops as Stormcaller. Reward for the first completion of The Copper Monstrosity Revived."
+      },
+      {
+        "type": "quest",
+        "name": "The Copper Monstrosity Revived",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Pike",
+        "href": "https://www.dungeons.tools/2/weapons/pike",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "melee",
+        "slot": null,
+        "hit": 22,
+        "catalog_slug": "melee_weapon-pike"
+      },
+      {
+        "name": "Stormcaller",
+        "href": "https://www.dungeons.tools/2/weapons/stormcaller",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "melee",
+        "slot": null,
+        "hit": 22,
+        "catalog_slug": "melee_weapon-stormcaller"
+      }
+    ],
+    "wikily": {
+      "source_key": "melee-weapons:stormcaller",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Attacks"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique melee weapon",
+      "lead": "Stormcaller is the Unique version of the Pike. Its fixed effect is Electromancer: Lightning attacks deal 25% more damage.",
+      "name": "Stormcaller",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller"
+        }
+      ],
+      "slug": "stormcaller",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "title": "The Copper Monstrosity Revived"
+        }
+      ],
+      "where": "When Pike drops with the Unique rarity, it drops as Stormcaller. Reward for the first completion of The Copper Monstrosity Revived.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+          "catalog_slug": "gear-effect-lightning-damage",
+          "title": "Electromancer",
+          "subtitle": "Lightning attacks deal 25% more damage."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "catalog_slug": "melee_weapon-pike",
+          "title": "Pike",
+          "subtitle": "Base melee weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "catalog_slug": "melee_weapon-pike",
+          "title": "Pike"
+        }
+      ],
+      "listLine": "Electromancer: Lightning attacks deal 25% more damage.",
+      "rarities": "Unique",
+      "rollText": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider and Reaper. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Melee",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.7f3037da"
+      },
+      "baseWeapon": "Pike",
+      "effectLink": [
+        {
+          "title": "Electromancer"
+        }
+      ],
+      "effectName": "Electromancer",
+      "peersLabel": "More Unique melee weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Pike",
+      "attackFacts": [
+        {
+          "label": "Melee and jump-attack hits",
+          "value": "Apply Zapped."
+        }
+      ],
+      "attackLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Zapped"
+        }
+      ],
+      "attacksText": "Melee and jump-attack hits: Apply Zapped.",
+      "bannerChips": [
+        {
+          "title": "Electromancer"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Applies Zapped"
+        }
+      ],
+      "description": "A magic lightning rod attached to a copper pike that can strike your enemies in more ways than one.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "catalog_slug": "mob-copper-monstrosity",
+          "title": "Copper Monstrosity",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Side Quest, repeatable",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "title": "The Copper Monstrosity Revived",
+          "subtitle": "The runes on the stone seem to be some kind of incantation that could revive the Copper Monstrosity.\n\nIf you read the incantation aloud, the Copper Monstrosity will be revived. Would you like to fight the Copper Monstrosity again?"
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "catalog_slug": "melee_weapon-pike",
+          "title": "Pike",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller",
+          "subtitle": "Unique only, fixed effect Electromancer"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+      "effects": {
+        "$shared": "rollable_effects.effects.6777c31a"
+      },
+      "rules": "Can roll Sharpness, Critical Hit, Critical Edge, Knockback, Persistence, Looter, Raider and Reaper. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.melee_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+      "source_text": "When Pike drops with the Unique rarity, it drops as Stormcaller. Reward for the first completion of The Copper Monstrosity Revived.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "catalog_slug": "location-the-deep-dark",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "via_base": "melee_weapon-pike",
+          "condition": "When Pike drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "via_base": "melee_weapon-pike",
+          "condition": "When Pike drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "via_base": "melee_weapon-pike",
+          "condition": "When Pike drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "via_base": "melee_weapon-pike",
+          "condition": "When Pike drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Deep Dark dungeons",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pike",
+          "via_base": "melee_weapon-pike",
+          "condition": "When Pike drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Frozen Highlands Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "dungeon",
+          "name": "Howling Woods Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "dungeon",
+          "name": "Honeycomb Fields Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "dungeon",
+          "name": "Rainy Plains Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "Dungeon",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift",
+          "via_base": "melee_weapon-pike",
+          "inherited": true,
+          "condition": "Unique rarity variant of Pike"
+        },
+        {
+          "type": "quest",
+          "name": "The Copper Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "condition": "When Pike drops with the Unique rarity, it drops as Stormcaller. Reward for the first completion of The Copper Monstrosity Revived."
+        },
+        {
+          "type": "quest",
+          "name": "The Copper Monstrosity Revived",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+            "catalog_slug": "melee_weapon-stormcaller",
+            "title": "Stormcaller",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Copper Monstrosity",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "catalog_slug": "mob-copper-monstrosity",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+          "condition": "First-clear reward of The Copper Monstrosity Revived",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:the-copper-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "name": "The Copper Monstrosity Revived",
+        "type": "Side Quest",
+        "giver": "Boss Totem",
+        "giver_note": null,
+        "area": null,
+        "repeatable": true,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "title": "Wading Rainy Plains",
+            "subtitle": "Core Quest 9 of 15, in Brave Haven",
+            "quest_key": "quests:wading-rainy-plains"
+          }
+        ],
+        "locations": [],
+        "rewards": {
+          "first_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+              "catalog_slug": "melee_weapon-stormcaller",
+              "title": "Stormcaller",
+              "subtitle": ""
+            }
+          ],
+          "repeat_completion": [],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+              "catalog_slug": "melee_weapon-stormcaller",
+              "title": "Stormcaller",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:the-copper-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+              "catalog_slug": "melee_weapon-stormcaller",
+              "title": "Stormcaller",
+              "subtitle": ""
+            }
+          ],
+          "each": [],
+          "lead": "The runes on the stone seem to be some kind of incantation that could revive the Copper Monstrosity.\n\nIf you read the incantation aloud, the Copper Monstrosity will be revived. Would you like to fight the Copper Monstrosity again?",
+          "name": "The Copper Monstrosity Revived",
+          "slug": "the-copper-monstrosity-revived",
+          "after": [],
+          "first": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+              "catalog_slug": "melee_weapon-stormcaller",
+              "title": "Stormcaller",
+              "subtitle": ""
+            }
+          ],
+          "giver": "Boss Totem",
+          "order": 115,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+              "title": "Wading Rainy Plains",
+              "subtitle": "Core Quest 9 of 15, in Brave Haven"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+              "catalog_slug": "mob-copper-monstrosity",
+              "title": "Copper Monstrosity",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+                "label": "The Copper Monstrosity Revived",
+                "points": "2972,6177",
+                "category": "Side Quests",
+                "description": "Side Quest, given by the Boss Totem."
+              }
+            ]
+          },
+          "repeat": "Yes",
+          "unlocks": "",
+          "areaText": "",
+          "completed": "You fought the copper monstrosity again! Nice.",
+          "giverNote": "",
+          "mapRegion": "overworld",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Enter the arena",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Copper Monstrosity",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [],
+          "nObjectives": "2",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "You fought the copper monstrosity again! Nice."
+        },
+        "objectives": [
+          {
+            "title": "Enter the arena",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Copper Monstrosity",
+            "subtitle": ""
+          }
+        ],
+        "completion": "You fought the copper monstrosity again! Nice.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 115,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+            "catalog_slug": "mob-copper-monstrosity",
+            "title": "Copper Monstrosity",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": "overworld",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+              "label": "The Copper Monstrosity Revived",
+              "points": "2972,6177",
+              "category": "Side Quests",
+              "description": "Side Quest, given by the Boss Totem."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 21,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains"
+        },
+        "supplemental_evidence": {
+          "key": "the-copper-monstrosity-revived",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "content_sha256": "3cfe300e1d7a9e9cdb096ef3cd8e77029382c2d8ddb32f74b3a2eda77a0b8b6c",
+          "name": "The Copper Monstrosity Revived",
+          "recommended_level": 21,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Rainy Plains",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          },
+          "prerequisites": [
+            {
+              "name": "Wading Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/wading-rainy-plains"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Enter the arena",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the Copper Monstrosity",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Rainy Plains.",
+            "links": [
+              {
+                "name": "Show Rainy Plains on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=area:rainy-plains"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "dbb91dfaf8744c762222c5cda1e019d052d234226c09fd53185aae59784a2949",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+            "content_sha256": "3cfe300e1d7a9e9cdb096ef3cd8e77029382c2d8ddb32f74b3a2eda77a0b8b6c",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:wading-rainy-plains"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:wading-rainy-plains"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:the-copper-monstrosity-revived",
+            "field": "location_role",
+            "wikily": [],
+            "metabot": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": [
+      {
+        "id": "dungeon",
+        "ordinal": 0,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5839.4,
+        "y": 3929.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 2,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6433.3,
+        "y": 3950.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 3,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5890.6,
+        "y": 5286.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 4,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5752.3,
+        "y": 4994.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 5,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 7042.6,
+        "y": 5230.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 6,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 5690.9,
+        "y": 3612.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 7,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 7544.3,
+        "y": 4149.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 8,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6218.2,
+        "y": 3361.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 9,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6535.7,
+        "y": 3811.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 10,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6638.1,
+        "y": 4574.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 11,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Frozen Highlands.",
+        "x": 6848,
+        "y": 3520,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 12,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 1077.8,
+        "y": 3878.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 13,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 2081.3,
+        "y": 4595.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 14,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 1410.6,
+        "y": 4195.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 15,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 3120.6,
+        "y": 4876.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 16,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 1794.6,
+        "y": 4605.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 17,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 2823.7,
+        "y": 4272.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 18,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Honeycomb Fields.",
+        "x": 2291.2,
+        "y": 4175.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 19,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3561,
+        "y": 3504.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 20,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3591.7,
+        "y": 3939.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 21,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3366.4,
+        "y": 4247,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 22,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3929.6,
+        "y": 4006.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 23,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4160,
+        "y": 3381.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 24,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 3294.7,
+        "y": 4753.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 25,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4037.1,
+        "y": 4467.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 26,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4001.3,
+        "y": 4390.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 27,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4585,
+        "y": 3443.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 28,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4226.6,
+        "y": 4344.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 29,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4953.6,
+        "y": 4078.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 30,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Howling Woods.",
+        "x": 4457,
+        "y": 4528.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 31,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5798.4,
+        "y": 1958.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 32,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5265.9,
+        "y": 2403.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 33,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5532.2,
+        "y": 1180.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 34,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5532.2,
+        "y": 576,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 35,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4876.8,
+        "y": 371.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 36,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4677.1,
+        "y": 2506.2,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 37,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4482.6,
+        "y": 1948.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 38,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 4738.6,
+        "y": 1354.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "dungeon",
+        "ordinal": 39,
+        "name": "Dungeon",
+        "category": "dungeon",
+        "description": "Dungeon entrance in Rainy Plains.",
+        "x": 5455.4,
+        "y": 161.30000000000018,
+        "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 0,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5964.8,
+        "y": 4346.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 2,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6292.5,
+        "y": 4577.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 3,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6005.8,
+        "y": 4848.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 4,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5893.1,
+        "y": 4986.9,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 5,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6558.7,
+        "y": 5079,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 6,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7091.2,
+        "y": 5196.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 7,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7388.2,
+        "y": 5048.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 8,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7514.3,
+        "y": 4496.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 9,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7746.6,
+        "y": 4009,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 10,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 6666.2,
+        "y": 4009,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 11,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5719,
+        "y": 3517.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 12,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7270.4,
+        "y": 4480,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 13,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7383,
+        "y": 3758.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 14,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 5990.4,
+        "y": 3625,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 15,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7285.8,
+        "y": 3445.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 16,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands.",
+        "x": 7260.2,
+        "y": 2857,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 17,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1489.9,
+        "y": 3829.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 18,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1602.6,
+        "y": 4137,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 19,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2142.7,
+        "y": 4262.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 20,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2534.4,
+        "y": 4638.7,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 21,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2334.7,
+        "y": 4244.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 22,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1786.9,
+        "y": 4080.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 23,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 2795.5,
+        "y": 4357.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 24,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Honeycomb Fields.",
+        "x": 1745.9,
+        "y": 4341.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 25,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3118.1,
+        "y": 3904.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 26,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3537.9,
+        "y": 4239.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 27,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 3491.8,
+        "y": 4741.1,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 28,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4285.4,
+        "y": 4003.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 29,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4055,
+        "y": 4265,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 30,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4997.1,
+        "y": 3604.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 31,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4433.9,
+        "y": 4285.4,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 32,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 5370.9,
+        "y": 3430.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 33,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4377.6,
+        "y": 4848.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 34,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Howling Woods.",
+        "x": 4623.4,
+        "y": 4705.3,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 35,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4879.4,
+        "y": 2626.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 36,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4869.1,
+        "y": 691.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 37,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5345.3,
+        "y": 412.1999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 38,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5417,
+        "y": 942.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 39,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5455.4,
+        "y": 2345,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 40,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 5173.9,
+        "y": 1239.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 41,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4195.8,
+        "y": 1751,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 42,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4766.7,
+        "y": 1743.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 43,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4976.6,
+        "y": 1996.8000000000002,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift",
+        "ordinal": 44,
+        "name": "Rift",
+        "category": "rift",
+        "description": "Rift entrance in Rainy Plains.",
+        "x": 4741.1,
+        "y": 1008.6000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "rift-howling-woods",
+        "ordinal": 0,
+        "name": "Rift (Howling Woods)",
+        "category": "rift",
+        "description": "Rift entrance in Frozen Highlands, one of the Howling Woods rifts.",
+        "x": 5575.7,
+        "y": 3875.8,
+        "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "the-copper-monstrosity-revived",
+        "ordinal": 0,
+        "name": "The Copper Monstrosity Revived",
+        "category": "side-quest",
+        "description": "Side Quest, given by the Boss Totem.",
+        "x": 2972.2,
+        "y": 2014.6999999999998,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "melee_weapon-stormcaller",
+      "variant": "unique",
+      "base_catalog_slug": "melee_weapon-pike",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Pike",
+            "catalog_slug": "melee_weapon-pike"
+          },
+          "pool_share": {
+            "probability": 0.2821,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.014105000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.018900700000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.028210000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.028210000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Pike",
+            "catalog_slug": "melee_weapon-pike"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002085,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0027939,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "The Deep Dark",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+          "catalog_slug": "location-the-deep-dark",
+          "recommended_level": 14,
+          "farmable": true,
+          "base_item": {
+            "name": "Pike",
+            "catalog_slug": "melee_weapon-pike"
+          },
+          "pool_share": {
+            "probability": 0.0357,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017850000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023919,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0035700000000000003,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Copper Monstrosity Revived",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "quest_key": "quests:the-copper-monstrosity-revived",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/83bdaa92ba41c7c71d751afa8e06034a16b368a8fb290a0ce8e465b9e1d13a5a.png",
+    "effects.0.icon": "images/9d350fd3bb1a1c38aacec0bd1280e1efd5bccd85bbae28d23e5e05b25f0a0573.png",
+    "pair.0.icon": "images/dd32411b96e210fa304334a29d77c53fba0477410695e6b77288f7615dd8a81c.png",
+    "pair.1.icon": "images/83bdaa92ba41c7c71d751afa8e06034a16b368a8fb290a0ce8e465b9e1d13a5a.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "melee:stormcaller",
+    "source_url": "https://www.dungeons.tools/2/weapons/stormcaller",
+    "content_sha256": "303776ec183d24f933d543d31459b0452add0602f2f044d63f6c6e8205cf36ea",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Stormcaller"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "melee-weapons:stormcaller",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+        "content_sha256": "fea03bceab5854e032888db1128e82b6d2e71caf1188ca4a1ab198df8b2143ca",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "0e68e3d4e84eb7a6c36d67eb1944f2e6704b6c01ca61a56807e7fa2359ee7624",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "6bd3e879f8c0336e7fd3378e37d30552f1f7dbce1352f5b94bdb2a90c0441cf9",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Copper Monstrosity",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+              "catalog_slug": "mob-copper-monstrosity",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+              "condition": "First-clear reward of The Copper Monstrosity Revived",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

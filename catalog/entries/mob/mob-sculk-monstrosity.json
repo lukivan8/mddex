@@ -1,0 +1,2957 @@
+{
+  "slug": "mob-sculk-monstrosity",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Sculk Monstrosity",
+  "image": "images/4facb6a560101b484cf619ebe7ce9e6120539f4119789864986bc7f0c830f5cb.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/sculk-monstrosity",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/sculk-monstrosity\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sculk-monstrosity",
+    "name": "Sculk Monstrosity",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "A Monstrosity in the Meadow",
+        "questId": "CA08_B",
+        "step": 5408,
+        "place": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "regions": [],
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "kind": "side",
+        "quest": "Illager Intelligence",
+        "questId": "DEa1_S12_A",
+        "step": 6108,
+        "place": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "regions": [],
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "kind": "dungeon",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": null,
+        "href": null,
+        "regions": []
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Sculk Monstrosity Revived",
+        "questId": "CA09_BR",
+        "step": 2462,
+        "place": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "regions": [],
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "kind": "soul-storm",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": null,
+        "href": null,
+        "regions": [
+          {
+            "name": "Howling Woods",
+            "href": "https://www.dungeons.tools/2/locations/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          },
+          {
+            "name": "Humbler Huskland",
+            "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Frozen Highlands",
+            "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ]
+      }
+    ],
+    "minions": [
+      {
+        "name": "Sculk Cube",
+        "href": "https://www.dungeons.tools/2/enemies/sculk-cube",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-sculk-cube"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 2000,
+    "speed": 300,
+    "poise": 1200,
+    "souls": 200,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 35,
+        "splash": null,
+        "element": "soul",
+        "cooldown": null
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 20,
+        "splash": null,
+        "element": null,
+        "cooldown": 5
+      },
+      {
+        "attack": "Charge",
+        "damage": 25,
+        "splash": null,
+        "element": null,
+        "cooldown": 6
+      },
+      {
+        "attack": "Ranged attack from socket",
+        "damage": 20,
+        "splash": null,
+        "element": null,
+        "cooldown": 10
+      }
+    ],
+    "resist": [
+      {
+        "type": "Fire",
+        "multiplier": 1.5
+      },
+      {
+        "type": "Soul",
+        "multiplier": 0.65
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 2000,
+        "speed": 300,
+        "poise": 1200,
+        "souls": 200,
+        "damage": 35,
+        "resist": [
+          {
+            "type": "Fire",
+            "multiplier": 1.5
+          },
+          {
+            "type": "Soul",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Soul Storm",
+        "health": 700,
+        "speed": 300,
+        "poise": 700,
+        "souls": 200,
+        "damage": 35,
+        "resist": [
+          {
+            "type": "Fire",
+            "multiplier": 1.5
+          },
+          {
+            "type": "Soul",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.6.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:sculk-monstrosity",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+      "kind": "Boss",
+      "lead": "Takes x1.5 Fire damage. Takes only x0.65 Soul damage. Fought as a boss in Frozen Highlands, Singer's Meadow and the Rifts entered from Frozen Highlands, Honeycomb Fields, Howling Woods and Rainy Plains.",
+      "name": "Sculk Monstrosity",
+      "slug": "sculk-monstrosity",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Fire",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Soul",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+          "catalog_slug": "status-soulsick",
+          "title": "Soulsick",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.56bf2f11"
+      },
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "title": "The Sculk Monstrosity Revived",
+          "subtitle": "Side Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "title": "Illager Intelligence",
+          "subtitle": "Side Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+          "title": "A Monstrosity in the Meadow",
+          "subtitle": "Core Quest"
+        }
+      ],
+      "weakTo": [
+        "Fire"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Charge",
+          "subtitle": "Melee damage. Not every form has it."
+        },
+        {
+          "chips": [
+            "Soul",
+            "Soulsick"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Soul damage, applies Soulsick."
+        },
+        {
+          "chips": [
+            "Melee",
+            "Ranged"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Melee and Ranged damage."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee damage. Not every form has it."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-cube",
+          "catalog_slug": "mob-sculk-cube",
+          "title": "Sculk Cube",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+          "catalog_slug": "melee_weapon-sculk-claws",
+          "title": "Sculker Claws",
+          "subtitle": "First-clear reward of A Monstrosity in the Meadow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+          "catalog_slug": "melee_weapon-sculker-s-bane",
+          "title": "Sculker's Bane",
+          "subtitle": "First-clear reward of The Sculk Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+          "catalog_slug": "ranged_weapon-phantom-wing",
+          "title": "Phantom Wing",
+          "subtitle": "First-clear reward of The Sculk Monstrosity Revived"
+        }
+      ],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+          "catalog_slug": "status-soulsick",
+          "title": "Soulsick",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Fire x1.5",
+      "bossWhere": "Frozen Highlands, Singer's Meadow and the Rifts entered from Frozen Highlands, Honeycomb Fields, Howling Woods and Rainy Plains",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "title": "Frozen Highlands Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "title": "Honeycomb Fields Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "title": "Howling Woods Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "title": "Rainy Plains Rifts"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "title": "Illager Intelligence"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "title": "The Sculk Monstrosity Revived"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Soul x0.65",
+      "appliesText": "Soulsick",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Fire damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Soul damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.56bf2f11"
+      },
+      "conditions": "Frozen Highlands, Singer's Meadow and the Rifts entered from Frozen Highlands, Honeycomb Fields, Howling Woods and Rainy Plains",
+      "instances": {
+        "$shared": "spawn_conditions.instances.886516ba"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+          "catalog_slug": "melee_weapon-sculk-claws",
+          "title": "Sculker Claws",
+          "subtitle": "First-clear reward of A Monstrosity in the Meadow"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+          "catalog_slug": "melee_weapon-sculker-s-bane",
+          "title": "Sculker's Bane",
+          "subtitle": "First-clear reward of The Sculk Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+          "catalog_slug": "ranged_weapon-phantom-wing",
+          "title": "Phantom Wing",
+          "subtitle": "First-clear reward of The Sculk Monstrosity Revived"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [
+      {
+        "source_key": "quests:the-sculk-monstrosity-revived",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "name": "The Sculk Monstrosity Revived",
+        "type": "Side Quest",
+        "giver": "Boss Totem",
+        "giver_note": null,
+        "area": "Singer's Meadow",
+        "repeatable": true,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+            "title": "A Monstrosity in the Meadow",
+            "subtitle": "Core Quest 13 of 15, in Singer's Meadow",
+            "quest_key": "quests:a-monstrosity-in-the-meadow"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow",
+            "title": "Singer's Meadow",
+            "subtitle": "Area of The Sift"
+          }
+        ],
+        "rewards": {
+          "first_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ],
+          "repeat_completion": [],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:the-sculk-monstrosity-revived",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ],
+          "each": [],
+          "lead": "The runes on the stone seem to be some kind of incantation that could revive the Sculk Monstrosity.\n\nIf you read the incantation aloud, the Sculk Monstrosity will be revived. Would you like to fight the Sculk Monstrosity again?",
+          "name": "The Sculk Monstrosity Revived",
+          "slug": "the-sculk-monstrosity-revived",
+          "after": [],
+          "first": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/phantom-wing",
+              "catalog_slug": "ranged_weapon-phantom-wing",
+              "title": "Phantom Wing",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculkers-bane",
+              "catalog_slug": "melee_weapon-sculker-s-bane",
+              "title": "Sculker's Bane",
+              "subtitle": ""
+            },
+            {
+              "title": "1 drop from a list of 6",
+              "subtitle": "Soul Harvester, Warrior Drums, Humbling Horn, Echo Ocarina, Turtle Master's Mandolin and Fighter's Flute"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/soul-harvester",
+              "catalog_slug": "artifact-harvester",
+              "title": "Soul Harvester",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/warrior-drums",
+              "catalog_slug": "artifact-warrior-drums",
+              "title": "Warrior Drums",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/humbling-horn",
+              "catalog_slug": "artifact-wind-horn",
+              "title": "Humbling Horn",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+              "catalog_slug": "artifact-echo-ocarina",
+              "title": "Echo Ocarina",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/turtle-masters-mandolin",
+              "catalog_slug": "artifact-turtle-master-s-mandolin",
+              "title": "Turtle Master's Mandolin",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/fighters-flute",
+              "catalog_slug": "artifact-fighter-s-flute",
+              "title": "Fighter's Flute",
+              "subtitle": ""
+            }
+          ],
+          "giver": "Boss Totem",
+          "order": 118,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+              "title": "A Monstrosity in the Meadow",
+              "subtitle": "Core Quest 13 of 15, in Singer's Meadow"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+              "catalog_slug": "mob-sculk-monstrosity",
+              "title": "Sculk Monstrosity",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+                "label": "The Sculk Monstrosity Revived",
+                "points": "1820,5522",
+                "category": "Side Quests",
+                "description": "Side Quest, given by the Boss Totem in Singer's Meadow."
+              }
+            ]
+          },
+          "repeat": "Yes",
+          "unlocks": "",
+          "areaText": "Singer's Meadow",
+          "completed": "You fought the sculk monstrosity again! Nice.",
+          "giverNote": "",
+          "mapRegion": "sift",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Enter the arena",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Sculk Monstrosity",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+              "catalog_slug": "location-singers-meadow",
+              "title": "Singer's Meadow",
+              "subtitle": "Area of The Sift"
+            }
+          ],
+          "nObjectives": "2",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "You fought the sculk monstrosity again! Nice."
+        },
+        "objectives": [
+          {
+            "title": "Enter the arena",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Sculk Monstrosity",
+            "subtitle": ""
+          }
+        ],
+        "completion": "You fought the sculk monstrosity again! Nice.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 118,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+            "catalog_slug": "mob-sculk-monstrosity",
+            "title": "Sculk Monstrosity",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": "sift",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+              "label": "The Sculk Monstrosity Revived",
+              "points": "1820,5522",
+              "category": "Side Quests",
+              "description": "Side Quest, given by the Boss Totem in Singer's Meadow."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 33,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow"
+        },
+        "supplemental_evidence": {
+          "key": "the-sculk-monstrosity-revived",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+          "content_sha256": "e3b58756139a010e588e2a082029fbf76d8d709e6da53c46148e13e8a8a6186e",
+          "name": "The Sculk Monstrosity Revived",
+          "recommended_level": 33,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Singer's Meadow",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          "prerequisites": [
+            {
+              "name": "A Monstrosity in the Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Enter the arena",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the Sculk Monstrosity",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Singer's Meadow.",
+            "links": [
+              {
+                "name": "Show Singer's Meadow on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map/sift?m=area:singers-meadow"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "fa712046fd02eb44f5bd50d6c7e3d7997c1ff15ae0565d452d042528e1dc0897",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+            "content_sha256": "e3b58756139a010e588e2a082029fbf76d8d709e6da53c46148e13e8a8a6186e",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:a-monstrosity-in-the-meadow"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          },
+          {
+            "source_key": "quests:returning-the-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+            "name": "Returning the Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Frozen Highlands",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+                "catalog_slug": "location-frozen-highlands",
+                "title": "Frozen Highlands",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "The Deep Dark",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark"
+            },
+            "recommended_level": 14,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:hiking-frozen-highlands"
+            ],
+            "follow_up_keys": [
+              "quests:lost-harmonies"
+            ]
+          },
+          {
+            "source_key": "quests:lost-harmonies",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+            "name": "Lost Harmonies",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:returning-the-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:a-monstrosity-in-the-meadow",
+              "quests:rage-of-the-sifters",
+              "quests:wobble-run"
+            ]
+          },
+          {
+            "source_key": "quests:a-monstrosity-in-the-meadow",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+            "name": "A Monstrosity in the Meadow",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:lost-harmonies"
+            ],
+            "follow_up_keys": [
+              "quests:the-sculk-monstrosity-revived",
+              "quests:wrath-of-the-sculkers"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:a-monstrosity-in-the-meadow"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": []
+      },
+      {
+        "source_key": "quests:illager-intelligence",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+        "name": "Illager Intelligence",
+        "type": "Side Quest",
+        "giver": null,
+        "giver_note": null,
+        "area": "Frozen Highlands",
+        "repeatable": false,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "title": "Hiking Frozen Highlands",
+            "subtitle": "Core Quest 10 of 15, in Rainy Plains",
+            "quest_key": "quests:hiking-frozen-highlands"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands",
+            "title": "Frozen Highlands",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "rewards": {
+          "first_completion": [],
+          "repeat_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+              "catalog_slug": "enchantment-soul-blast",
+              "title": "Soul Blast",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+              "catalog_slug": "talisman-sculk-badge",
+              "title": "Sculk Badge",
+              "subtitle": ""
+            }
+          ],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+              "catalog_slug": "enchantment-soul-blast",
+              "title": "Soul Blast",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+              "catalog_slug": "talisman-sculk-badge",
+              "title": "Sculk Badge",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:illager-intelligence",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+              "catalog_slug": "enchantment-soul-blast",
+              "title": "Soul Blast",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+              "catalog_slug": "talisman-sculk-badge",
+              "title": "Sculk Badge",
+              "subtitle": ""
+            }
+          ],
+          "each": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/soul-blast",
+              "catalog_slug": "enchantment-soul-blast",
+              "title": "Soul Blast",
+              "subtitle": ""
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sculk-badge",
+              "catalog_slug": "talisman-sculk-badge",
+              "title": "Sculk Badge",
+              "subtitle": ""
+            }
+          ],
+          "lead": "The Librarian was looking for some lavatory reading in the library towers, which are still occupied by illagers. There, they overheard the illagers discussing something they were looking for in the old ruins, where they say the Arch-Illager once used to conduct experiments.\n\nIf you search the ruins and find out what the illagers are looking for, the Librarian thinks that a disaster can be averted.",
+          "name": "Illager Intelligence",
+          "slug": "illager-intelligence",
+          "after": [],
+          "first": [],
+          "giver": "",
+          "order": 124,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+              "title": "Hiking Frozen Highlands",
+              "subtitle": "Core Quest 10 of 15, in Rainy Plains"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+              "catalog_slug": "mob-sculk-monstrosity",
+              "title": "Sculk Monstrosity",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": "",
+          "repeat": "No",
+          "unlocks": "",
+          "areaText": "Frozen Highlands",
+          "completed": "The Librarian overheard some illagers discussing a project they were working on in the old ruins where the Arch-Illager once used to conduct experiments. After translating some old runes in the library towers, you (rather foolishly) read the runes out loud and awoke a Sculk Monstrosity that must have been slumbering underground for a very long time.\n\nAt least now the villagers of Frozen Highlands won't have to worry that the illagers will wake the monstrosity when you're not here to stop it.",
+          "giverNote": "",
+          "mapRegion": "",
+          "typeLabel": "Side Quest",
+          "objectives": [
+            {
+              "title": "Head to Archie's Ruins",
+              "subtitle": ""
+            },
+            {
+              "title": "Read the runes",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the illager ambush",
+              "subtitle": ""
+            },
+            {
+              "title": "Investigate the dropped paper",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the Enchanter's Library",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the Evoker's Library",
+              "subtitle": ""
+            },
+            {
+              "title": "Search the Illusioner's Library",
+              "subtitle": ""
+            },
+            {
+              "title": "Return to Archie's Ruins",
+              "subtitle": ""
+            },
+            {
+              "title": "Read the runes",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Sculk Monstrosity",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+              "catalog_slug": "location-frozen-highlands",
+              "title": "Frozen Highlands",
+              "subtitle": "Area of the Overworld"
+            }
+          ],
+          "nObjectives": "10",
+          "rewardsNone": "",
+          "ambushReference": "yes",
+          "completedOrNone": "The Librarian overheard some illagers discussing a project they were working on in the old ruins where the Arch-Illager once used to conduct experiments. After translating some old runes in the library towers, you (rather foolishly) read the runes out loud and awoke a Sculk Monstrosity that must have been slumbering underground for a very long time.\n\nAt least now the villagers of Frozen Highlands won't have to worry that the illagers will wake the monstrosity when you're not here to stop it."
+        },
+        "objectives": [
+          {
+            "title": "Head to Archie's Ruins",
+            "subtitle": ""
+          },
+          {
+            "title": "Read the runes",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the illager ambush",
+            "subtitle": ""
+          },
+          {
+            "title": "Investigate the dropped paper",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the Enchanter's Library",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the Evoker's Library",
+            "subtitle": ""
+          },
+          {
+            "title": "Search the Illusioner's Library",
+            "subtitle": ""
+          },
+          {
+            "title": "Return to Archie's Ruins",
+            "subtitle": ""
+          },
+          {
+            "title": "Read the runes",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Sculk Monstrosity",
+            "subtitle": ""
+          }
+        ],
+        "completion": "The Librarian overheard some illagers discussing a project they were working on in the old ruins where the Arch-Illager once used to conduct experiments. After translating some old runes in the library towers, you (rather foolishly) read the runes out loud and awoke a Sculk Monstrosity that must have been slumbering underground for a very long time.\n\nAt least now the villagers of Frozen Highlands won't have to worry that the illagers will wake the monstrosity when you're not here to stop it.",
+        "unlocks": null,
+        "follow_up_quests": [],
+        "order": 124,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+            "catalog_slug": "mob-sculk-monstrosity",
+            "title": "Sculk Monstrosity",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": null,
+        "map_points": null,
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands"
+        },
+        "supplemental_evidence": {
+          "key": "illager-intelligence",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/illager-intelligence",
+          "content_sha256": "25038388a6ce1ac5b3aa59368bb3e8fb4c19c92eb4f2036432bc62562560d381",
+          "name": "Illager Intelligence",
+          "recommended_level": 26,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Frozen Highlands",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          "prerequisites": [
+            {
+              "name": "Hiking Frozen Highlands",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Head to Archie's Ruins",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Defeat the illager ambush",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 3,
+              "text": "Investigate the dropped paper",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 4,
+              "text": "Return to Archie's Ruins",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 5,
+              "text": "Defeat the Sculk Monstrosity",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Frozen Highlands.",
+            "links": [
+              {
+                "name": "Show Frozen Highlands on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=area:frozen-highlands"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "9485c272a5668556b1f60e8c2a82cffb3b268baa07635abd0619b6cd7e28d770",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/illager-intelligence",
+            "content_sha256": "25038388a6ce1ac5b3aa59368bb3e8fb4c19c92eb4f2036432bc62562560d381",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:hiking-frozen-highlands"
+        ],
+        "follow_up_keys": [],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:hiking-frozen-highlands"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:illager-intelligence",
+            "field": "objective_count",
+            "wikily": 10,
+            "metabot": 5,
+            "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+          }
+        ]
+      },
+      {
+        "source_key": "quests:a-monstrosity-in-the-meadow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+        "name": "A Monstrosity in the Meadow",
+        "type": "Core Quest",
+        "giver": null,
+        "giver_note": null,
+        "area": "Singer's Meadow",
+        "repeatable": false,
+        "prerequisites": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+            "title": "Lost Harmonies",
+            "subtitle": "Core Quest 12 of 15, in Singer's Meadow",
+            "quest_key": "quests:lost-harmonies"
+          }
+        ],
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow",
+            "title": "Singer's Meadow",
+            "subtitle": "Area of The Sift"
+          }
+        ],
+        "rewards": {
+          "first_completion": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+              "catalog_slug": "melee_weapon-sculk-claws",
+              "title": "Sculker Claws",
+              "subtitle": ""
+            }
+          ],
+          "repeat_completion": [],
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+              "catalog_slug": "melee_weapon-sculk-claws",
+              "title": "Sculker Claws",
+              "subtitle": ""
+            }
+          ]
+        },
+        "native": {
+          "source_key": "quests:a-monstrosity-in-the-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+          "all": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+              "catalog_slug": "melee_weapon-sculk-claws",
+              "title": "Sculker Claws",
+              "subtitle": ""
+            }
+          ],
+          "each": [],
+          "lead": "The Singer is grateful that you stopped the illagers from taking control of this portal, but the roots of the illager invasion lead much deeper into the Sift. They must be in control of another portal somewhere beyond Singer's Meadow.\n\nTravel through the musical gates to the other side of Singer's Meadow and make your way to Humbler Huskland. But beware, there is something monstrous guarding the path ahead.",
+          "name": "A Monstrosity in the Meadow",
+          "slug": "a-monstrosity-in-the-meadow",
+          "after": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+              "title": "Wrath of the Sculkers",
+              "subtitle": "Core Quest 14 of 15, in Humbler Huskland"
+            },
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+              "title": "The Sculk Monstrosity Revived",
+              "subtitle": "Side Quest, given by the Boss Totem, in Singer's Meadow"
+            }
+          ],
+          "first": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/sculker-claws",
+              "catalog_slug": "melee_weapon-sculk-claws",
+              "title": "Sculker Claws",
+              "subtitle": ""
+            }
+          ],
+          "giver": "",
+          "order": 13,
+          "before": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+              "title": "Lost Harmonies",
+              "subtitle": "Core Quest 12 of 15, in Singer's Meadow"
+            }
+          ],
+          "bosses": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+              "catalog_slug": "mob-sculk-monstrosity",
+              "title": "Sculk Monstrosity",
+              "subtitle": "Boss"
+            }
+          ],
+          "points": {
+            "frame": [
+              8192,
+              8192
+            ],
+            "groups": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+                "label": "A Monstrosity in the Meadow",
+                "points": "487,5754",
+                "category": "Core Quests",
+                "description": "Core Quest in Singer's Meadow."
+              }
+            ]
+          },
+          "repeat": "No",
+          "unlocks": "New Quests and New Area.",
+          "areaText": "Singer's Meadow",
+          "completed": "After finding out that the Illager High Council must be in control of another portal somewhere beyond Singer's Meadow, you defeated the sculk monstrosity that guarded the pass and crossed the border to Humbler Huskland.\n\nOne step closer to discovering the root of the illager invasion.",
+          "giverNote": "",
+          "mapRegion": "sift",
+          "typeLabel": "Core Quest",
+          "objectives": [
+            {
+              "title": "Reach the musical gate",
+              "subtitle": ""
+            },
+            {
+              "title": "Pass the musical gate",
+              "subtitle": ""
+            },
+            {
+              "title": "Find the pass to Humbler Huskland",
+              "subtitle": ""
+            },
+            {
+              "title": "Investigate the gate",
+              "subtitle": ""
+            },
+            {
+              "title": "Take down the illager banners",
+              "subtitle": ""
+            },
+            {
+              "title": "Return to the illager gate",
+              "subtitle": ""
+            },
+            {
+              "title": "Pass the illager gate",
+              "subtitle": ""
+            },
+            {
+              "title": "Defeat the Sculk Monstrosity",
+              "subtitle": ""
+            }
+          ],
+          "whereCards": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+              "catalog_slug": "location-singers-meadow",
+              "title": "Singer's Meadow",
+              "subtitle": "Area of The Sift"
+            }
+          ],
+          "nObjectives": "8",
+          "rewardsNone": "",
+          "ambushReference": "",
+          "completedOrNone": "After finding out that the Illager High Council must be in control of another portal somewhere beyond Singer's Meadow, you defeated the sculk monstrosity that guarded the pass and crossed the border to Humbler Huskland.\n\nOne step closer to discovering the root of the illager invasion."
+        },
+        "objectives": [
+          {
+            "title": "Reach the musical gate",
+            "subtitle": ""
+          },
+          {
+            "title": "Pass the musical gate",
+            "subtitle": ""
+          },
+          {
+            "title": "Find the pass to Humbler Huskland",
+            "subtitle": ""
+          },
+          {
+            "title": "Investigate the gate",
+            "subtitle": ""
+          },
+          {
+            "title": "Take down the illager banners",
+            "subtitle": ""
+          },
+          {
+            "title": "Return to the illager gate",
+            "subtitle": ""
+          },
+          {
+            "title": "Pass the illager gate",
+            "subtitle": ""
+          },
+          {
+            "title": "Defeat the Sculk Monstrosity",
+            "subtitle": ""
+          }
+        ],
+        "completion": "After finding out that the Illager High Council must be in control of another portal somewhere beyond Singer's Meadow, you defeated the sculk monstrosity that guarded the pass and crossed the border to Humbler Huskland.\n\nOne step closer to discovering the root of the illager invasion.",
+        "unlocks": "New Quests and New Area.",
+        "follow_up_quests": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+            "title": "Wrath of the Sculkers",
+            "subtitle": "Core Quest 14 of 15, in Humbler Huskland",
+            "quest_key": "quests:wrath-of-the-sculkers"
+          },
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+            "title": "The Sculk Monstrosity Revived",
+            "subtitle": "Side Quest, given by the Boss Totem, in Singer's Meadow",
+            "quest_key": "quests:the-sculk-monstrosity-revived"
+          }
+        ],
+        "order": 13,
+        "bosses": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+            "catalog_slug": "mob-sculk-monstrosity",
+            "title": "Sculk Monstrosity",
+            "subtitle": "Boss"
+          }
+        ],
+        "map_region": "sift",
+        "map_points": {
+          "frame": [
+            8192,
+            8192
+          ],
+          "groups": [
+            {
+              "href": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+              "label": "A Monstrosity in the Meadow",
+              "points": "487,5754",
+              "category": "Core Quests",
+              "description": "Core Quest in Singer's Meadow."
+            }
+          ]
+        },
+        "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+        "recommended_level": 33,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "start_location": {
+          "name": "Singer's Meadow",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+          "catalog_slug": "location-singers-meadow"
+        },
+        "supplemental_evidence": {
+          "key": "a-monstrosity-in-the-meadow",
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+          "content_sha256": "5945d60a22c0352d19e6c992fad9a56b5499de5266e3e81b0ab46c28aacc4b72",
+          "name": "A Monstrosity in the Meadow",
+          "recommended_level": 33,
+          "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+          "start_location": {
+            "name": "Singer's Meadow",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          "prerequisites": [
+            {
+              "name": "Lost Harmonies",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/lost-harmonies"
+            }
+          ],
+          "objectives": [
+            {
+              "order": 1,
+              "text": "Reach the musical gate",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 2,
+              "text": "Find the pass to Humbler Huskland",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 3,
+              "text": "Investigate the gate",
+              "action": "interact",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 4,
+              "text": "Return to the illager gate",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 5,
+              "text": "Pass the illager gate",
+              "action": "go_to",
+              "count": null,
+              "targets": []
+            },
+            {
+              "order": 6,
+              "text": "Defeat the Sculk Monstrosity",
+              "action": "arena",
+              "count": null,
+              "targets": []
+            }
+          ],
+          "map": {
+            "text": "No objective of this quest has a fixed spot in the game data; it takes place in Singer's Meadow.",
+            "links": [
+              {
+                "name": "Show Singer's Meadow on the map",
+                "href": "https://metabot.gg/en/minecraft-dungeons-2/map/sift?m=area:singers-meadow"
+              }
+            ]
+          },
+          "source_claim": {
+            "game": "Minecraft Dungeons II",
+            "build": "1.1.1.0",
+            "extraction": "Source claims game-file extraction; upstream independence not established."
+          }
+        },
+        "provenance": {
+          "provider": "wikily.gg",
+          "content_sha256": "7c39b1a91c87485cd79d29bf29b10d31d797371da9120cc5e0008b613dbc174f",
+          "fields": [
+            "prerequisites",
+            "follow_up_quests",
+            "giver",
+            "locations",
+            "objectives",
+            "unlocks",
+            "rewards",
+            "map_points"
+          ],
+          "supplemental": {
+            "provider": "metabot.gg",
+            "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+            "content_sha256": "5945d60a22c0352d19e6c992fad9a56b5499de5266e3e81b0ab46c28aacc4b72",
+            "fields": [
+              "recommended_level",
+              "start_location",
+              "objectives",
+              "map"
+            ],
+            "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+          }
+        },
+        "prerequisite_keys": [
+          "quests:lost-harmonies"
+        ],
+        "follow_up_keys": [
+          "quests:the-sculk-monstrosity-revived",
+          "quests:wrath-of-the-sculkers"
+        ],
+        "prerequisite_quests": [
+          {
+            "source_key": "quests:escape-from-squid-coast",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+            "name": "Escape from Squid Coast",
+            "type": "Core Quest",
+            "giver": "Active from the start",
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Squid Coast",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+              "catalog_slug": "location-squid-coast"
+            },
+            "recommended_level": null,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [],
+            "follow_up_keys": [
+              "quests:the-illagers-from-the-rift"
+            ]
+          },
+          {
+            "source_key": "quests:the-illagers-from-the-rift",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+            "name": "The Illagers from the Rift",
+            "type": "Core Quest",
+            "giver": "Cartographer",
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:escape-from-squid-coast"
+            ],
+            "follow_up_keys": [
+              "quests:keeper-of-the-bees",
+              "quests:the-creeper-candle-conspiracy",
+              "quests:the-lost-merchant"
+            ]
+          },
+          {
+            "source_key": "quests:the-lost-merchant",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "name": "The Lost Merchant",
+            "type": "Core Quest",
+            "giver": "Farmer",
+            "area": "Honeycomb Fields",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+                "catalog_slug": "location-honeycomb-fields",
+                "title": "Honeycomb Fields",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Honeycomb Fields",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+              "catalog_slug": "location-honeycomb-fields"
+            },
+            "recommended_level": 2,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-illagers-from-the-rift"
+            ],
+            "follow_up_keys": [
+              "quests:the-silence-in-little-howl"
+            ]
+          },
+          {
+            "source_key": "quests:the-silence-in-little-howl",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+            "name": "The Silence in Little Howl",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-lost-merchant"
+            ],
+            "follow_up_keys": [
+              "quests:training-with-the-enchantsmith"
+            ]
+          },
+          {
+            "source_key": "quests:training-with-the-enchantsmith",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+            "name": "Training with the Enchantsmith",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-silence-in-little-howl"
+            ],
+            "follow_up_keys": [
+              "quests:corruption-in-the-woods",
+              "quests:part-of-the-pack"
+            ]
+          },
+          {
+            "source_key": "quests:corruption-in-the-woods",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+            "name": "Corruption in the Woods",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:training-with-the-enchantsmith"
+            ],
+            "follow_up_keys": [
+              "quests:down-into-the-deep-dark",
+              "quests:the-clerics-apprentice",
+              "quests:the-witch-revived"
+            ]
+          },
+          {
+            "source_key": "quests:down-into-the-deep-dark",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+            "name": "Down into the Deep Dark",
+            "type": "Core Quest",
+            "giver": "Forager",
+            "area": "Howling Woods",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+                "catalog_slug": "location-howling-woods",
+                "title": "Howling Woods",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:corruption-in-the-woods"
+            ],
+            "follow_up_keys": [
+              "quests:the-missing-note-blocks",
+              "quests:the-twisted-warden-revived"
+            ]
+          },
+          {
+            "source_key": "quests:the-missing-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+            "name": "The Missing Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": null,
+            "locations": [],
+            "start_location": {
+              "name": "Howling Woods",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+              "catalog_slug": "location-howling-woods"
+            },
+            "recommended_level": 6,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:down-into-the-deep-dark"
+            ],
+            "follow_up_keys": [
+              "quests:the-sneezing-golem",
+              "quests:the-trembling-golem",
+              "quests:wading-rainy-plains"
+            ]
+          },
+          {
+            "source_key": "quests:wading-rainy-plains",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+            "name": "Wading Rainy Plains",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Brave Haven",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+                "catalog_slug": "location-brave-haven",
+                "title": "Brave Haven",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Rainy Plains",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+              "catalog_slug": "location-rainy-plains"
+            },
+            "recommended_level": 21,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:the-missing-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:hiking-frozen-highlands",
+              "quests:illegal-illager-trials",
+              "quests:recycling-your-monstrosity",
+              "quests:the-copper-monstrosity-revived",
+              "quests:the-rusting-golem",
+              "quests:wildflower-warrior"
+            ]
+          },
+          {
+            "source_key": "quests:hiking-frozen-highlands",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+            "name": "Hiking Frozen Highlands",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Rainy Plains",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+                "catalog_slug": "location-rainy-plains",
+                "title": "Rainy Plains",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "Frozen Fortress",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+              "catalog_slug": null
+            },
+            "recommended_level": 26,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:wading-rainy-plains"
+            ],
+            "follow_up_keys": [
+              "quests:gone-fishing",
+              "quests:illager-intelligence",
+              "quests:returning-the-note-blocks",
+              "quests:the-fight-at-the-end-of-the-tunnel",
+              "quests:the-freezing-golem",
+              "quests:the-prime-enchanter-revived"
+            ]
+          },
+          {
+            "source_key": "quests:returning-the-note-blocks",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+            "name": "Returning the Note Blocks",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Frozen Highlands",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+                "catalog_slug": "location-frozen-highlands",
+                "title": "Frozen Highlands",
+                "subtitle": "Area of the Overworld"
+              }
+            ],
+            "start_location": {
+              "name": "The Deep Dark",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+              "catalog_slug": "location-the-deep-dark"
+            },
+            "recommended_level": 14,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:hiking-frozen-highlands"
+            ],
+            "follow_up_keys": [
+              "quests:lost-harmonies"
+            ]
+          },
+          {
+            "source_key": "quests:lost-harmonies",
+            "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+            "name": "Lost Harmonies",
+            "type": "Core Quest",
+            "giver": null,
+            "area": "Singer's Meadow",
+            "locations": [
+              {
+                "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+                "catalog_slug": "location-singers-meadow",
+                "title": "Singer's Meadow",
+                "subtitle": "Area of The Sift"
+              }
+            ],
+            "start_location": {
+              "name": "Singer's Meadow",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/singers-meadow",
+              "catalog_slug": "location-singers-meadow"
+            },
+            "recommended_level": 33,
+            "minimum_level": null,
+            "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+            "prerequisite_keys": [
+              "quests:returning-the-note-blocks"
+            ],
+            "follow_up_keys": [
+              "quests:a-monstrosity-in-the-meadow",
+              "quests:rage-of-the-sifters",
+              "quests:wobble-run"
+            ]
+          }
+        ],
+        "unlock_conditions": {
+          "quest_completion": [
+            "quests:lost-harmonies"
+          ],
+          "combination": "single_or_none",
+          "additional_conditions": null,
+          "minimum_level": null,
+          "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+        },
+        "source_conflicts": [
+          {
+            "quest_key": "quests:a-monstrosity-in-the-meadow",
+            "field": "objective_count",
+            "wikily": 8,
+            "metabot": 6,
+            "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+          }
+        ]
+      }
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "map_context": [
+      {
+        "id": "sculk-monstrosity",
+        "ordinal": 0,
+        "name": "Sculk Monstrosity",
+        "category": "boss",
+        "description": "Boss arena in Frozen Highlands, fought in Illager Intelligence.",
+        "x": 6333.4,
+        "y": 4948.5,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+        "catalog_slug": "mob-sculk-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "sculk-monstrosity",
+        "ordinal": 0,
+        "name": "Sculk Monstrosity",
+        "category": "boss",
+        "description": "Boss arena, fought in The Sculk Monstrosity Revived.",
+        "x": 1966.1,
+        "y": 2685.3999999999996,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+        "catalog_slug": "mob-sculk-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      },
+      {
+        "id": "sculk-monstrosity",
+        "ordinal": 2,
+        "name": "Sculk Monstrosity",
+        "category": "boss",
+        "description": "Boss arena, fought in A Monstrosity in the Meadow.",
+        "x": 1966.1,
+        "y": 2693.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+        "catalog_slug": "mob-sculk-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map/sift",
+        "map": "sift",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ]
+  },
+  "artwork": {
+    "minions.0.icon": "images/52480aff1abc6438bff299306bfc4327bc64bfd1dbec255865311ae1ead6920b.png",
+    "icon": "images/4facb6a560101b484cf619ebe7ce9e6120539f4119789864986bc7f0c830f5cb.png",
+    "render": "images/4a50a0f959ddc122ac1db49822c613e1b21a5adc9ec4ce3a95e78d25ddb6d89a.png",
+    "forms.0.render": "images/4facb6a560101b484cf619ebe7ce9e6120539f4119789864986bc7f0c830f5cb.png",
+    "forms.1.render": "images/4facb6a560101b484cf619ebe7ce9e6120539f4119789864986bc7f0c830f5cb.png",
+    "areas.0.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.1.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.2.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.3.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.4.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.5.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.6.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:sculk-monstrosity",
+    "source_url": "https://www.dungeons.tools/2/enemies/sculk-monstrosity",
+    "content_sha256": "fc4ebf87c3f31ebdcd7325062463fc7c9e693c77e4eaa459cc03a45be39ef1fe",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:sculk-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/sculk-monstrosity",
+        "content_sha256": "565ba8b4f9f3b97992ca990af80baab73953c9e356fb41c757c2c0e3407e4569",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "e2c316984f11bdf7a0d2318104cd48e6a117c2f612578734aa6d5fd18ac1dc7c",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

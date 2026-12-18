@@ -1,0 +1,108 @@
+{
+  "slug": "cape-special-cape",
+  "category": "cape",
+  "type": "cape",
+  "variation": "Special Cape",
+  "image": "images/73355ba75de9a46db73c9d3491c032edf88710214ad55fb88225dde3be39a29d.png",
+  "source_url": "https://www.dungeons.tools/2/cosmetics/special-cape",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/cosmetics/special-cape\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/capes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/skins\nAutomated 2026-09-30T20:25:08.360Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/capes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/skins\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A garment given to only the most special of heroes; now it's yours!",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "special-cape",
+    "name": "Special Cape",
+    "kind": "cape",
+    "lane": "cosmetics",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A garment given to only the most special of heroes; now it's yours!",
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [],
+    "reference_context": {
+      "$shared": "reference_context.d5f8207d"
+    },
+    "wikily_cards": [
+      {
+        "name": "Special Cape",
+        "text": "Special Cape\nA garment given to only the most special of heroes; now it's yours!",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes",
+        "kind": "capes"
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/73355ba75de9a46db73c9d3491c032edf88710214ad55fb88225dde3be39a29d.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "cape:special-cape",
+    "source_url": "https://www.dungeons.tools/2/cosmetics/special-cape",
+    "content_sha256": "b7d3502dd6b3cbcecb9d53782f49fd00bef06ddd6d0adf1f161d1135635f7115",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "dff480aae1b396db9e2fa7737cfae16fc23195f57ebac3513ec72f826d3cc13f",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

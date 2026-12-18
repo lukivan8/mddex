@@ -1,0 +1,998 @@
+{
+  "slug": "ranged_weapon-harp-crossbow",
+  "category": "ranged_weapon",
+  "type": "crossbows",
+  "variation": "Harp Crossbow",
+  "image": "images/c65b9a5b63f46b0b84310a5f2911d88934b576ed2f5d7297792e772da77835cd.png",
+  "source_url": "https://www.dungeons.tools/2/weapons/harp-crossbow",
+  "evidence_note": "Wiki completeness baseline; page revision 3797694; checked 2026-09-28T06:25:33.114Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Harp_Crossbow\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/weapons/harp-crossbow\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow\nAutomated 2026-10-09T15:54:13.416Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+  "description": "Half musical instrument, fully deadly weapon. The Harp Crossbow always hits the right note.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "harp-crossbow",
+    "name": "Harp Crossbow",
+    "kind": "ranged",
+    "lane": "weapons",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Half musical instrument, fully deadly weapon. The Harp Crossbow always hits the right note.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Summoner",
+    "weight": "light",
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": "crossbow",
+    "effects": [
+      {
+        "name": "Ranger",
+        "text": "Grants a 60% chance to fire additional projectiles.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/ranger",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear-effect-additional-projectile-chance"
+      }
+    ],
+    "melee": null,
+    "ranged": {
+      "range": 750,
+      "ammo": 12,
+      "reload": 1.5,
+      "fire_rate": 0.4,
+      "charge_time": null,
+      "charge_required": false,
+      "charge_damage": 1,
+      "volleys": 1,
+      "projectiles": [
+        {
+          "count": 3,
+          "damage": 12,
+          "stagger": 12.6,
+          "spread": 25,
+          "speed": 3000,
+          "pierce": false
+        }
+      ],
+      "damage_factor": 1
+    },
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Scatter Crossbow",
+      "href": "https://www.dungeons.tools/2/weapons/scatter-crossbow",
+      "catalog_slug": "ranged_weapon-scatter-crossbow"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": "Scatter Crossbow",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": "Scatter Crossbow",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "type": "area",
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "via": "Scatter Crossbow",
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+        "condition": "When Scatter Crossbow drops with the Unique rarity, it drops as Harp Crossbow. Reward for the first completion of The Final Souldown Encore."
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Scatter Crossbow",
+        "href": "https://www.dungeons.tools/2/weapons/scatter-crossbow",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "ranged",
+        "slot": null,
+        "hit": 36,
+        "catalog_slug": "ranged_weapon-scatter-crossbow"
+      },
+      {
+        "name": "Harp Crossbow",
+        "href": "https://www.dungeons.tools/2/weapons/harp-crossbow",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "ranged",
+        "slot": null,
+        "hit": 36,
+        "catalog_slug": "ranged_weapon-harp-crossbow"
+      }
+    ],
+    "wikily": {
+      "source_key": "ranged-weapons:harp-crossbow",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Attacks"
+        },
+        {
+          "title": "Effects it can roll"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Versions"
+        }
+      ],
+      "kind": "Unique ranged weapon",
+      "lead": "Harp Crossbow is the Unique version of the Scatter Crossbow. Its fixed effect is Ranger: Grants a 60% chance to fire additional projectiles.",
+      "name": "Harp Crossbow",
+      "self": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow"
+        }
+      ],
+      "slug": "harp-crossbow",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore"
+        }
+      ],
+      "where": "When Scatter Crossbow drops with the Unique rarity, it drops as Harp Crossbow. Reward for the first completion of The Final Souldown Encore.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ranger",
+          "catalog_slug": "gear-effect-additional-projectile-chance",
+          "title": "Ranger",
+          "subtitle": "Grants a 60% chance to fire additional projectiles."
+        }
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "catalog_slug": "ranged_weapon-scatter-crossbow",
+          "title": "Scatter Crossbow",
+          "subtitle": "Base ranged weapon"
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "catalog_slug": "ranged_weapon-scatter-crossbow",
+          "title": "Scatter Crossbow"
+        }
+      ],
+      "listLine": "Ranger: Grants a 60% chance to fire additional projectiles.",
+      "rarities": "Unique",
+      "rollText": "Can roll Impact, Critical Hit, Critical Edge, Knockback, Persistence, Bully, Looter, Raider, Reaper, Shackler and Pack Leader. As a Unique it rolls 1 effect besides its fixed one.",
+      "areasText": "",
+      "familyTag": "Ranged",
+      "kindShort": "Unique",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.89a1f02c"
+      },
+      "baseWeapon": "Scatter Crossbow",
+      "effectLink": [
+        {
+          "title": "Ranger"
+        }
+      ],
+      "effectName": "Ranger",
+      "peersLabel": "More Unique ranged weapons",
+      "sourceLink": [],
+      "uniqueLink": [],
+      "versionTag": "Unique version of Scatter Crossbow",
+      "attackFacts": [
+        {
+          "label": "Base ammo capacity",
+          "value": "12 (before effects)"
+        },
+        {
+          "label": "Standard attack",
+          "value": "3 projectiles in one volley (before effects)."
+        }
+      ],
+      "attackLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+          "catalog_slug": "gear_effect-quiver",
+          "title": "Quiver ammo capacity effect"
+        }
+      ],
+      "attacksText": "Base ammo capacity: 12 (before effects). Standard attack: 3 projectiles in one volley (before effects).",
+      "bannerChips": [
+        {
+          "title": "Ranger"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/quiver",
+          "catalog_slug": "gear_effect-quiver",
+          "title": "Applies Quiver ammo capacity effect"
+        }
+      ],
+      "description": "Half musical instrument, fully deadly weapon. The Harp Crossbow always hits the right note.",
+      "rarityCount": "Unique only",
+      "extraEffects": "1 rolled",
+      "sourceBosses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "title": "The Supreme Evoker",
+          "subtitle": "Boss of this quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "title": "Monstrous Opus",
+          "subtitle": "Boss of this quest"
+        }
+      ],
+      "sourceQuests": [
+        {
+          "chip": "Side Quest, repeatable",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore",
+          "subtitle": "The runes on the stone seem to be some kind of incantation that could revive the Supreme Evoker.\n\nIf you read the incantation aloud, the Supreme Evoker will be revived. Would you like to fight the Supreme Evoker and their Monstrous Opus again?"
+        }
+      ],
+      "versionsFlow": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "catalog_slug": "ranged_weapon-scatter-crossbow",
+          "title": "Scatter Crossbow",
+          "subtitle": "Common, Rare, Special and Unique"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "catalog_slug": "ranged_weapon-harp-crossbow",
+          "title": "Harp Crossbow",
+          "subtitle": "Unique only, fixed effect Ranger"
+        }
+      ],
+      "uniqueVersion": ""
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+      "effects": {
+        "$shared": "rollable_effects.effects.3256a71a"
+      },
+      "rules": "Can roll Impact, Critical Hit, Critical Edge, Knockback, Persistence, Bully, Looter, Raider, Reaper, Shackler and Pack Leader. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": "1 rolled",
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.ranged_weapon"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+      "source_text": "When Scatter Crossbow drops with the Unique rarity, it drops as Harp Crossbow. Reward for the first completion of The Final Souldown Encore.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "condition": "When Scatter Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "condition": "When Scatter Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "catalog_slug": "location-lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "condition": "When Scatter Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "The Sift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/scatter-crossbow",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "condition": "When Scatter Crossbow drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Scatter Crossbow"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Scatter Crossbow"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Scatter Crossbow"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift",
+          "via_base": "ranged_weapon-scatter-crossbow",
+          "inherited": true,
+          "condition": "Unique rarity variant of Scatter Crossbow"
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+          "condition": "When Scatter Crossbow drops with the Unique rarity, it drops as Harp Crossbow. Reward for the first completion of The Final Souldown Encore."
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+            "catalog_slug": "ranged_weapon-harp-crossbow",
+            "title": "Harp Crossbow",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim.",
+      "other_sources": [
+        {
+          "type": "boss_quest_reward",
+          "name": "Monstrous Opus",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "condition": "First-clear reward of The Final Souldown Encore",
+          "probability": null
+        },
+        {
+          "type": "boss_quest_reward",
+          "name": "The Supreme Evoker",
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "catalog_slug": "mob-the-supreme-evoker",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+          "condition": "First-clear reward of The Final Souldown Encore",
+          "probability": null
+        }
+      ]
+    },
+    "quest_context": {
+      "$shared": "quest_context.7f8c095d"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.1e4e7859"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "ranged_weapon-harp-crossbow",
+      "variant": "unique",
+      "base_catalog_slug": "ranged_weapon-scatter-crossbow",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Lullaby Hills",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+          "catalog_slug": "location-lullaby-hills",
+          "recommended_level": 42,
+          "farmable": true,
+          "base_item": {
+            "name": "Scatter Crossbow",
+            "catalog_slug": "ranged_weapon-scatter-crossbow"
+          },
+          "pool_share": {
+            "probability": 0.0417,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.002085,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0027939,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00417,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Scatter Crossbow",
+            "catalog_slug": "ranged_weapon-scatter-crossbow"
+          },
+          "pool_share": {
+            "probability": 0.0345,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0017250000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0023115,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0034500000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Scatter Crossbow",
+            "catalog_slug": "ranged_weapon-scatter-crossbow"
+          },
+          "pool_share": {
+            "probability": 0.0333,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": null
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0016650000000000002,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0022311,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0033300000000000005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0033300000000000005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Final Souldown Encore",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "quest_key": "quests:the-final-souldown-encore",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/c65b9a5b63f46b0b84310a5f2911d88934b576ed2f5d7297792e772da77835cd.png",
+    "effects.0.icon": "images/90a0abd75d9a28664db844c7b684e237907b15116ae1b63f60c29b36a9d0d0da.png",
+    "pair.0.icon": "images/bc972d5369adc1714c53519906869b6d65980696b4b35357f89d614a630612ad.png",
+    "pair.1.icon": "images/c65b9a5b63f46b0b84310a5f2911d88934b576ed2f5d7297792e772da77835cd.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "ranged:harp-crossbow",
+    "source_url": "https://www.dungeons.tools/2/weapons/harp-crossbow",
+    "content_sha256": "f4d0f1aa93c04678e7bd8a1fa3e3f1f2145946da4d239b7e35ab2ff8d37ce27a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Harp_Crossbow"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "ranged-weapons:harp-crossbow",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/harp-crossbow",
+        "content_sha256": "91022f48b33289b0ec3a33fbdb27402e6cfede7390f2ebe839658fe95c6da3e8",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "self",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "related",
+          "baseLink",
+          "listLine",
+          "rarities",
+          "rollText",
+          "areasText",
+          "familyTag",
+          "kindShort",
+          "rarityTag",
+          "rollLinks",
+          "baseWeapon",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "sourceLink",
+          "uniqueLink",
+          "versionTag",
+          "attackFacts",
+          "attackLinks",
+          "attacksText",
+          "bannerChips",
+          "description",
+          "rarityCount",
+          "extraEffects",
+          "sourceBosses",
+          "sourceQuests",
+          "versionsFlow",
+          "uniqueVersion"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "33a73044939bd825844dc56edcfe3b36a1cad17019158e56529d94f820a5e862",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "f875592b2d13cf47c4128a3f4f5baa5e7d98f3b16792bca24f58d946666b5b89",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "boss_quest_reward",
+              "name": "Monstrous Opus",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "catalog_slug": "mob-monstrous-opus",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+              "condition": "First-clear reward of The Final Souldown Encore",
+              "probability": null
+            },
+            {
+              "type": "boss_quest_reward",
+              "name": "The Supreme Evoker",
+              "href": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "catalog_slug": "mob-the-supreme-evoker",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/the-supreme-evoker",
+              "condition": "First-clear reward of The Final Souldown Encore",
+              "probability": null
+            }
+          ],
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      },
+      "unnamed_quest_rewards": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat with screenshot",
+        "rule": "Omit generic Quest reward tags when no specific quest is identified. Keep named quest acquisition evidence and reward conditions.",
+        "excluded_source_entries": {
+          "wikily.sourceLink": [
+            {
+              "title": "Quest reward"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

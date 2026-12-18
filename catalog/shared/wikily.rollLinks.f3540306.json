@@ -1,0 +1,62 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cooldown",
+    "catalog_slug": "gear-effect-artifact-cooldown-reduction",
+    "title": "Cooldown"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/pyromancer",
+    "catalog_slug": "gear-effect-fire-damage",
+    "title": "Pyromancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sorcerer",
+    "catalog_slug": "gear-effect-artifact-damage",
+    "title": "Sorcerer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/electromancer",
+    "catalog_slug": "gear-effect-lightning-damage",
+    "title": "Electromancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/soulmancer",
+    "catalog_slug": "gear-effect-soul-damage",
+    "title": "Soulmancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/venomancer",
+    "catalog_slug": "gear-effect-poison-damage",
+    "title": "Venomancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/cryomancer",
+    "catalog_slug": "gear-effect-frost-damage",
+    "title": "Cryomancer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/spiritual",
+    "catalog_slug": "gear-effect-soul-capacity",
+    "title": "Spiritual"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/ally",
+    "catalog_slug": "gear-effect-positive-status-duration",
+    "title": "Ally"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/healer",
+    "catalog_slug": "gear-effect-healing-given",
+    "title": "Healer"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/shepherd",
+    "catalog_slug": "gear-effect-companion-damage-reduction",
+    "title": "Shepherd"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/veterinarian",
+    "catalog_slug": "gear-effect-companion-revival-speed",
+    "title": "Veterinarian"
+  }
+]

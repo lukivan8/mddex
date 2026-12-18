@@ -1,0 +1,340 @@
+{
+  "slug": "mob-spider",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Spider",
+  "image": "images/4aba9483a0236a649965cbe2408aa9e0b1a48936fbb24de6c2f95b2d4240fe83.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/spider",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/spider\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/spider\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/spider | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "spider",
+    "name": "Spider",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 15,
+    "speed": 600,
+    "poise": 40,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 10,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.3
+      }
+    ],
+    "resist": [],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 15,
+        "speed": 600,
+        "poise": 40,
+        "souls": 4,
+        "damage": 10,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Soul imbalance",
+        "health": 9,
+        "speed": 600,
+        "poise": 40,
+        "souls": 4,
+        "damage": 10,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Squid Coast",
+        "href": "https://www.dungeons.tools/2/locations/squid-coast",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-squid-coast"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:spider",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider",
+      "kind": "Mob",
+      "lead": "Appears in 5 areas.",
+      "name": "Spider",
+      "slug": "spider",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.81f077c3"
+      },
+      "quests": [],
+      "weakTo": [],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        },
+        {
+          "chips": [
+            "Webbed"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Applies Webbed."
+        }
+      ],
+      "regions": [
+        "Camp",
+        "Overworld"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-spider",
+          "catalog_slug": "mob-soul-corrupted-spider",
+          "title": "Soul Corrupted Spider",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "title": "Frozen Highlands Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "title": "Honeycomb Fields Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "title": "Howling Woods Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "title": "Rainy Plains Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+          "title": "Escape from Squid Coast"
+        }
+      ],
+      "regionText": "Camp and Overworld",
+      "resistText": "",
+      "appliesText": "Webbed",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Camp"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        }
+      ],
+      "damagePlates": []
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider",
+      "regions": [
+        "Camp",
+        "Overworld"
+      ],
+      "places": {
+        "$shared": "wikily.places.81f077c3"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.295ec600"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.1fd52a0a"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/4aba9483a0236a649965cbe2408aa9e0b1a48936fbb24de6c2f95b2d4240fe83.png",
+    "render": "images/17ae31da272227ceeda05c7635f5d99bddcd75535f98abf82e506dd00f9aa9c4.png",
+    "forms.0.render": "images/4aba9483a0236a649965cbe2408aa9e0b1a48936fbb24de6c2f95b2d4240fe83.png",
+    "forms.1.render": "images/4aba9483a0236a649965cbe2408aa9e0b1a48936fbb24de6c2f95b2d4240fe83.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.5.icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:spider",
+    "source_url": "https://www.dungeons.tools/2/enemies/spider",
+    "content_sha256": "3cd8a32689f0bd05117228eddbe5c082139e0bf0ee62b6c641f0f98d27b96791",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:spider",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/spider",
+        "content_sha256": "54ed0e2d42fe6f23dcb38ff5d12472b46fe5033897e710b75b16c53c745f948d",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

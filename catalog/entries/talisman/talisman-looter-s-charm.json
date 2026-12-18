@@ -1,0 +1,332 @@
+{
+  "slug": "talisman-looter-s-charm",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Looter's Charm",
+  "image": "images/7d9d12bed64d7efc1fb25fa33c1c7cc01b205e0b206b6d4a3327e6fdfd72e5c2.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/looters-charm",
+  "evidence_note": "Community preview-footage candidate; verify in launch game.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/looters-charm\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "looters-charm",
+    "name": "Looter's Charm",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": null,
+            "text": "Grants a 1% increased chance for defeated enemies to drop loot.",
+            "href": null
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": null,
+            "text": "Grants a 2% increased chance for defeated enemies to drop loot.",
+            "href": null
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": null,
+            "text": "Grants a 4% increased chance for defeated enemies to drop loot.",
+            "href": null
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "Gone Fishing",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+        "condition": "Reward for completing Gone Fishing."
+      },
+      {
+        "type": "quest",
+        "name": "Gone Fishing",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+        "trigger": "repeat_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+          "catalog_slug": "talisman-looter-s-charm",
+          "title": "Looter's Charm",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:looters-charm",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+      "how": "Quest reward",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        }
+      ],
+      "kind": "Talisman",
+      "lead": "Looter's Charm is a talisman that levels up to III.",
+      "name": "Looter's Charm",
+      "slug": "looters-charm",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+          "title": "Gone Fishing"
+        }
+      ],
+      "where": "Reward for completing Gone Fishing.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Grants a 1% increased chance for defeated enemies to drop loot. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Grants a 2% increased chance for defeated enemies to drop loot. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Grants a 4% increased chance for defeated enemies to drop loot. Max Level"
+        }
+      ],
+      "listLine": "Quest reward",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "",
+      "peersLabel": "More talismans",
+      "bannerChips": [],
+      "description": "",
+      "effectLinks": [],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+      "source_text": "Reward for completing Gone Fishing.",
+      "sources": [
+        {
+          "type": "quest",
+          "name": "Gone Fishing",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+          "condition": "Reward for completing Gone Fishing."
+        },
+        {
+          "type": "quest",
+          "name": "Gone Fishing",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+            "catalog_slug": "talisman-looter-s-charm",
+            "title": "Looter's Charm",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.b21741b9"
+    },
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "map_context": [
+      {
+        "id": "gone-fishing",
+        "ordinal": 0,
+        "name": "Gone Fishing",
+        "category": "side-quest",
+        "description": "Side Quest, given by the Fisher in Frozen Highlands.",
+        "x": 6928.4,
+        "y": 4208.6,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/7d9d12bed64d7efc1fb25fa33c1c7cc01b205e0b206b6d4a3327e6fdfd72e5c2.png",
+    "levels.0.icon": "images/7d9d12bed64d7efc1fb25fa33c1c7cc01b205e0b206b6d4a3327e6fdfd72e5c2.png",
+    "levels.1.icon": "images/9f6f50299d0b5d13d2c636dfe9fc7ac62dd19400901c6affb96747b4e4a7dd85.png",
+    "levels.2.icon": "images/a50b5beba1215d9d389e1a6026adb7f66c59536acdd666c700caabb7ceebc580.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:looters-charm",
+    "source_url": "https://www.dungeons.tools/2/artifacts/looters-charm",
+    "content_sha256": "c3b28775fc517541efb3c40b1c20987cb0379985b0d1bbc38a6c52c0af1b94a2",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:looters-charm",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/looters-charm",
+        "content_sha256": "1dcad5597a180d002284643c0ca5afc828cd4296783d573a689e074f539acf2a",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "547033b3d6e1de198b9b557cfc142892df0da87fcea40988c539ea98c3d40cf7",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

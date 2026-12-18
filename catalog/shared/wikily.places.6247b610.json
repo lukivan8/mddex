@@ -1,0 +1,50 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors. Inside Frozen Fortress, Ice Cave, Ice Caves, Library Towers, Fishing Hut (in the quest Hiking Frozen Highlands, from threat level 2) and Shipwreck (in the quests Gone Fishing and Hiking Frozen Highlands (from threat level 2)). Frozen Highlands Dungeons from threat level 2. Frozen Highlands Rifts from threat level 2."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors. Inside a Dungeon. Honeycomb Fields Dungeons. Honeycomb Fields Rifts. Also in the quest The Creeper Candle Conspiracy. From threat level 2."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors from threat level 2. Inside Spider Caves (in the quest The Missing Note Blocks) and Wishing Well (in the quest Training with the Enchantsmith). Howling Woods Dungeons from threat level 2. Howling Woods Rifts from threat level 2."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "title": "Humbler Huskland",
+    "subtitle": "Outdoors. From threat level 2."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "title": "Lullaby Hills",
+    "subtitle": "Outdoors. Inside Illager Stronghold."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Outdoors. Inside The Supreme Evoker's Tower, Red Tower (in the quest Illegal Illager Trials, from threat level 2) and White Tower (from threat level 2). Rainy Plains Dungeons from threat level 2. Rainy Plains Rifts from threat level 2."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "title": "Singer's Meadow",
+    "subtitle": "Outdoors."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/the-deep-dark",
+    "catalog_slug": "location-the-deep-dark",
+    "title": "The Deep Dark",
+    "subtitle": "Reached from Brave Haven, Howling Woods, Lullaby Hills and Singer's Meadow. From threat level 2."
+  }
+]

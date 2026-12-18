@@ -1,0 +1,44 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors. Inside Fishing Hut (in the quest Hiking Frozen Highlands, from threat level 3), Frozen Fortress (from threat level 3), Ice Cave (from threat level 3), Library Towers (from threat level 3) and Shipwreck (in the quest Hiking Frozen Highlands, from threat level 3). Frozen Highlands Dungeons from threat level 3. Frozen Highlands Rifts from threat level 3. Elsewhere in the area from threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors. Inside a Dungeon. Honeycomb Fields Dungeons. Honeycomb Fields Rifts. Also in the quest The Creeper Candle Conspiracy. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors. Howling Woods Dungeons. Howling Woods Rifts. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "title": "Humbler Huskland",
+    "subtitle": "Outdoors. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "title": "Lullaby Hills",
+    "subtitle": "Outdoors. Inside Illager Stronghold (from threat level 3)."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Outdoors. Inside The Supreme Evoker's Tower, White Tower and Red Tower (in the quest Illegal Illager Trials). Rainy Plains Dungeons. Rainy Plains Rifts. From threat level 3."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "title": "Singer's Meadow",
+    "subtitle": "Outdoors. From threat level 3."
+  }
+]

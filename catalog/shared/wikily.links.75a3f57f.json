@@ -1,0 +1,52 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/shortbow",
+    "catalog_slug": "ranged_weapon-shortbow",
+    "title": "Shortbow"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/longbow",
+    "catalog_slug": "ranged_weapon-longbow",
+    "title": "Longbow"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/powerbow",
+    "catalog_slug": "ranged_weapon-powerbow",
+    "title": "Powerbow"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/rapid-crossbow",
+    "catalog_slug": "ranged_weapon-rapid-crossbow",
+    "title": "Rapid Crossbow"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/greatbow",
+    "catalog_slug": "ranged_weapon-greatbow",
+    "title": "Greatbow"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/firework-arrow",
+    "catalog_slug": "artifact-firework-arrow",
+    "title": "Firework Arrow"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/flaming-quiver",
+    "catalog_slug": "artifact-flaming-quiver",
+    "title": "Flaming Quiver"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/venomous-quiver",
+    "catalog_slug": "artifact-venomous-quiver",
+    "title": "Venomous Quiver"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/freezing-quiver",
+    "catalog_slug": "artifact-freezing-quiver",
+    "title": "Freezing Quiver"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/conductive-quiver",
+    "catalog_slug": "artifact-thundering-quiver",
+    "title": "Conductive Quiver"
+  }
+]

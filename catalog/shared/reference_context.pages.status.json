@@ -1,0 +1,275 @@
+[
+  {
+    "kind": "status-effects",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects",
+    "title": "Status Effects",
+    "text": "Status Effects\nMobsStatus Effects\n29 status effects: 18 positive and 11 negative. Each page has the game's description, the mobs and gear that apply it, and the mobs immune to it.\n18\nPositive\n11\nNegative\nOther status effects\nStampeding\nPositive\nMovement speed is slightly increased and running into mobs knocks them back and deals damage.\nSealed\nNegative\nArtifact usage is completely blocked.",
+    "tables": [],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs"
+      },
+      {
+        "name": "ArtificingPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/artificing",
+        "catalog_slug": "status-artificing"
+      },
+      {
+        "name": "Blaze BanglePositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/blaze-bangle",
+        "catalog_slug": "status-blaze-bangle"
+      },
+      {
+        "name": "Blight BanglePositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/blight-bangle",
+        "catalog_slug": "status-blight-bangle"
+      },
+      {
+        "name": "Blizzard BanglePositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/blizzard-bangle",
+        "catalog_slug": "status-blizzard-bangle"
+      },
+      {
+        "name": "BurnedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+        "catalog_slug": "status-burned"
+      },
+      {
+        "name": "ChainedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+        "catalog_slug": "status-chained"
+      },
+      {
+        "name": "Critical PrecisionPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/critical-precision",
+        "catalog_slug": "status-critical-precision"
+      },
+      {
+        "name": "Critical StrengthPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/critical-strength",
+        "catalog_slug": "status-critical-strength"
+      },
+      {
+        "name": "Deathcap MushroomPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/deathcap-mushroom",
+        "catalog_slug": "status-deathcap-mushroom"
+      },
+      {
+        "name": "DeflectionPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/deflection",
+        "catalog_slug": "status-deflection"
+      },
+      {
+        "name": "Electric BanglePositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/electric-bangle",
+        "catalog_slug": "status-electric-bangle"
+      },
+      {
+        "name": "FlurryingPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/flurrying",
+        "catalog_slug": "status-flurrying"
+      },
+      {
+        "name": "FortifyingPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/fortifying",
+        "catalog_slug": "status-fortifying"
+      },
+      {
+        "name": "FrozenNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/frozen",
+        "catalog_slug": "status-frozen"
+      },
+      {
+        "name": "GrindstonePositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/grindstone",
+        "catalog_slug": "status-grindstone"
+      },
+      {
+        "name": "HoneyedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/honeyed",
+        "catalog_slug": "status-honeyed"
+      },
+      {
+        "name": "HurryingPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/hurrying",
+        "catalog_slug": "status-hurrying"
+      },
+      {
+        "name": "InvulnerablePositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/invulnerable",
+        "catalog_slug": "status-invulnerable"
+      },
+      {
+        "name": "PoisonedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/poisoned",
+        "catalog_slug": "status-poisoned"
+      },
+      {
+        "name": "PowershakerPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/powershaker",
+        "catalog_slug": "status-powershaker"
+      },
+      {
+        "name": "RegeneratingPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/regenerating",
+        "catalog_slug": "status-regenerating"
+      },
+      {
+        "name": "ShadowcloakingPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/shadowcloaking",
+        "catalog_slug": "status-shadowcloaking"
+      },
+      {
+        "name": "SlowedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/slowed",
+        "catalog_slug": "status-slowed"
+      },
+      {
+        "name": "SoulsickNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/soulsick",
+        "catalog_slug": "status-soulsick"
+      },
+      {
+        "name": "StrengthenedPositive",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/strengthened",
+        "catalog_slug": "status-strengthened"
+      },
+      {
+        "name": "VinedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+        "catalog_slug": "status-vined"
+      },
+      {
+        "name": "WeakenedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/weakened",
+        "catalog_slug": "status-weakened"
+      },
+      {
+        "name": "WebbedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+        "catalog_slug": "status-webbed"
+      },
+      {
+        "name": "ZappedNegative",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+        "catalog_slug": "status-zapped"
+      },
+      {
+        "name": "Open page",
+        "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/artificing",
+        "catalog_slug": "status-artificing"
+      },
+      {
+        "name": "Bosses",
+        "href": "https://wikily.gg/minecraft-dungeons-2/bosses"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "consumables",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/consumables",
+    "title": "Consumables",
+    "text": "Consumables\nGearConsumables\n5 foods that restore health, and TNT that you throw. Foods drop from hostile mobs and chests, and the Picnic Basket artifact gives them too.\nFood\n5 foods\nEach food restores the share of your max health shown. Food drops from hostile mobs and from chests, and the Picnic Basket gives one food or TNT each time it is used.\nFood | Restores |\nPumpkin Pie | 50% of max health |\nApple | 40% of max health |\nCarrot | 30% of max health |\nMelon | 20% of max health |\nPotato | 10% of max health |\nTNT\nThrown with the ranged attack button. TNT has a 3 second fuse and hurts both you and your friends. It drops from hostile mobs, and the Picnic Basket can give it.",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Food",
+              "Restores"
+            ]
+          },
+          {
+            "cells": [
+              "Pumpkin Pie",
+              "50% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Apple",
+              "40% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Carrot",
+              "30% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Melon",
+              "20% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Potato",
+              "10% of max health"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Gear",
+        "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons"
+      },
+      {
+        "name": "Picnic Basket",
+        "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/picnic-basket",
+        "catalog_slug": "artifact-picnic-basket"
+      },
+      {
+        "name": "Artifacts",
+        "href": "https://wikily.gg/minecraft-dungeons-2/artifacts"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "soul-enchantments",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+    "title": "Soul Enchantments",
+    "text": "Soul Enchantments\nMobsSoul Enchantments\nSoul Corrupted mobs can spawn with one of 12 soul enchantments, each from a threat level on. Values are for level I; each mob page says which ones it cannot get.\nBurning\nAny threat level. Not on 3 of 32 mobs\nIts melee and ranged attacks also release a Fire blast in front of it that sets the target burning. Deals x1.5 Fire damage. Takes x0.5 Fire damage. Takes x2 Frost damage.\nFreezing\nAny threat level. Not on 4 of 32 mobs\nIts melee and ranged attacks also release a Frost blast in front of it that applies Frozen. Deals x1.5 Frost damage. Takes x0.5 Frost damage. Takes x2 Fire damage.\nZapping\nAny threat level. Not on 3 of 32 mobs\nIts melee and ranged attacks also release a Lightning blast in front of it that applies Zapped. Deals x1.5 Lightning damage. Takes x0.5 Lightning damage. Takes x2 Poison damage.\nToxic\nAny threat level. Not on 3 of 32 mobs\nIts melee and ranged attacks also release a Poison blast in front of it that poisons the target. Deals x1.5 Poison damage. Takes x0.5 Poison damage. Takes x2 Lightning damage.\nSlasher\nFrom threat level 3. Not on 9 of 32 mobs\nIts melee attacks also hit everything around it with Melee damage, with a small stagger and knockback. Deals x1.25 Melee damage. Takes x0.5 Melee damage. Takes x2 Ranged damage.\nSniper\nFrom threat level 3. Not on 25 of 32 mobs\nDeals x1.25 Ranged damage. Takes x0.5 Ranged damage. 33% chance to deflect projectiles. Takes x2 Melee damage.\nSwiftness\nFrom threat level 3. Not on Soul Corrupted Witch\nWhen it is hit, it gains Hurrying. Movement speed x1.2. Melee attack speed x1.1. Ranged attack speed x1.1. Poise x0.75.\nPersistence\nFrom threat level 3. Not on Soul Corrupted Witch\nMax health x1.2. Poise x1.5. Takes x0.5 knockback. Takes x2 TNT damage.\nOrb Caster\nFrom threat level 5. Not on Soul Corrupted Witch\nCharges for 3 s, then fires a soul orb that explodes. Takes x1.5 Elemental damage.\nLife Leech\nFrom threat level 5. Not on Soul Corrupted Witch\nLeeches one player within range every 1 s.\nSoul Wave\nFrom threat level 5\nSends out a soul wave every 2 s while alive; it can be jumped over or rolled through. Negative status effects on it last x2 as long.\nBubble Shield\nFrom threat level 5. Not on Soul Corrupted Witch\nSurrounds itself with a bubble shield. Takes x2 Soul damage.",
+    "tables": [],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs"
+      },
+      {
+        "name": "Soul Corrupted mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs"
+      },
+      {
+        "name": "Threat levels",
+        "href": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      }
+    ],
+    "source_reported": true
+  }
+]

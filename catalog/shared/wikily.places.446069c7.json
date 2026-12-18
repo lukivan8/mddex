@@ -1,0 +1,44 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+    "catalog_slug": "location-frozen-highlands",
+    "title": "Frozen Highlands",
+    "subtitle": "Outdoors during a Soul Storm. Inside Fishing Hut (in the quest Hiking Frozen Highlands) and Shipwreck (in the quests Gone Fishing and Hiking Frozen Highlands). Frozen Highlands Rifts. Also in the quest Illager Intelligence."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+    "catalog_slug": "location-honeycomb-fields",
+    "title": "Honeycomb Fields",
+    "subtitle": "Outdoors during a Soul Storm or in the quest The Creeper Candle Conspiracy. Honeycomb Fields Rifts. Also in the quest The Creeper Candle Conspiracy."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+    "catalog_slug": "location-howling-woods",
+    "title": "Howling Woods",
+    "subtitle": "Outdoors during a Soul Storm or in the quest The Missing Note Blocks. Howling Woods Rifts."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+    "catalog_slug": "location-humbler-huskland",
+    "title": "Humbler Huskland",
+    "subtitle": "Outdoors during a Soul Storm or in the quest Wrath of the Sculkers."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+    "catalog_slug": "location-lullaby-hills",
+    "title": "Lullaby Hills",
+    "subtitle": "Outdoors."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+    "catalog_slug": "location-rainy-plains",
+    "title": "Rainy Plains",
+    "subtitle": "Outdoors during a Soul Storm or in the quest Illegal Illager Trials. Inside White Tower, Red Tower (in the quest Illegal Illager Trials) and The Supreme Evoker's Tower (in the quest Wading Rainy Plains). Rainy Plains Rifts."
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+    "catalog_slug": "location-singers-meadow",
+    "title": "Singer's Meadow",
+    "subtitle": "Outdoors."
+  }
+]

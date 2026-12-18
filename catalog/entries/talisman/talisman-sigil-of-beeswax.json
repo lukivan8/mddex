@@ -1,0 +1,351 @@
+{
+  "slug": "talisman-sigil-of-beeswax",
+  "category": "talisman",
+  "type": "talisman",
+  "variation": "Sigil of Beeswax",
+  "image": "images/83850638a42a5a085248f93a87c4c3f6485d4abceb9ad41a3a6bfa4ac0af5494.png",
+  "source_url": "https://www.dungeons.tools/2/artifacts/sigil-of-beeswax",
+  "evidence_note": "Community preview-footage candidate; verify in launch game. Beebom spells the name Sigil of Beewax.\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/artifacts/sigil-of-beeswax\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/secret-talismans | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "sigil-of-beeswax",
+    "name": "Sigil of Beeswax",
+    "kind": "talisman",
+    "lane": "artifacts",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": null,
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": [
+      {
+        "level": "1",
+        "xp": 18480,
+        "icon": {
+          "artwork_key": "levels.0.icon"
+        },
+        "effects": [
+          {
+            "name": "Constitution",
+            "text": "Increases the player's maximum health by 20%.",
+            "href": "https://www.dungeons.tools/2/effects/constitution",
+            "catalog_slug": "gear-effect-maximum-health"
+          }
+        ]
+      },
+      {
+        "level": "2",
+        "xp": 73920,
+        "icon": {
+          "artwork_key": "levels.1.icon"
+        },
+        "effects": [
+          {
+            "name": "Constitution",
+            "text": "Increases the player's maximum health by 25%.",
+            "href": "https://www.dungeons.tools/2/effects/constitution",
+            "catalog_slug": "gear-effect-maximum-health"
+          }
+        ]
+      },
+      {
+        "level": "3",
+        "xp": null,
+        "icon": {
+          "artwork_key": "levels.2.icon"
+        },
+        "effects": [
+          {
+            "name": "Constitution",
+            "text": "Increases the player's maximum health by 35%.",
+            "href": "https://www.dungeons.tools/2/effects/constitution",
+            "catalog_slug": "gear-effect-maximum-health"
+          }
+        ]
+      }
+    ],
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "quest",
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+        "condition": "Reward for completing The Illagers from the Rift."
+      },
+      {
+        "type": "quest",
+        "name": "The Illagers from the Rift",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "trigger": "repeat_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "catalog_slug": "talisman-sigil-of-beeswax",
+          "title": "Sigil of Beeswax",
+          "subtitle": ""
+        },
+        "selection_context": [],
+        "probability": null
+      }
+    ],
+    "wikily": {
+      "source_key": "talismans:sigil-of-beeswax",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+      "how": "Quest reward",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Gear effect"
+        }
+      ],
+      "kind": "Talisman",
+      "lead": "Sigil of Beeswax is a talisman that levels up to III.",
+      "name": "Sigil of Beeswax",
+      "slug": "sigil-of-beeswax",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "title": "The Illagers from the Rift"
+        }
+      ],
+      "where": "Reward for completing The Illagers from the Rift.",
+      "levels": [
+        {
+          "chip": "",
+          "title": "Level I",
+          "subtitle": "Increases the player's maximum health by 20%. 18,480 XP to level II"
+        },
+        {
+          "chip": "",
+          "title": "Level II",
+          "subtitle": "Increases the player's maximum health by 25%. 73,920 XP to level III"
+        },
+        {
+          "chip": "",
+          "title": "Level III",
+          "subtitle": "Increases the player's maximum health by 35%. Max Level"
+        }
+      ],
+      "listLine": "Constitution",
+      "maxLevel": "III",
+      "companion": [],
+      "kindShort": "Talisman",
+      "effectText": "Constitution",
+      "peersLabel": "More talismans",
+      "bannerChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/constitution",
+          "catalog_slug": "gear-effect-maximum-health",
+          "title": "Constitution"
+        }
+      ],
+      "description": "",
+      "effectLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/constitution",
+          "catalog_slug": "gear-effect-maximum-health",
+          "title": "Constitution",
+          "subtitle": ""
+        }
+      ],
+      "companionRows": []
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+      "source_text": "Reward for completing The Illagers from the Rift.",
+      "sources": [
+        {
+          "type": "quest",
+          "name": "The Illagers from the Rift",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+          "condition": "Reward for completing The Illagers from the Rift."
+        },
+        {
+          "type": "quest",
+          "name": "The Illagers from the Rift",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "trigger": "repeat_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+            "catalog_slug": "talisman-sigil-of-beeswax",
+            "title": "Sigil of Beeswax",
+            "subtitle": ""
+          },
+          "selection_context": [],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.b03fb02b"
+    },
+    "reference_context": {
+      "$shared": "reference_context.talisman"
+    },
+    "map_context": [
+      {
+        "id": "the-illagers-from-the-rift",
+        "ordinal": 0,
+        "name": "The Illagers from the Rift",
+        "category": "main-quest",
+        "description": "Core Quest, given by the Cartographer in Brave Haven.",
+        "x": 239.7,
+        "y": 3805.1000000000004,
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+        "map": "overworld",
+        "coordinate_frame": {
+          "width": 8192,
+          "height": 8192
+        }
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/83850638a42a5a085248f93a87c4c3f6485d4abceb9ad41a3a6bfa4ac0af5494.png",
+    "levels.0.icon": "images/83850638a42a5a085248f93a87c4c3f6485d4abceb9ad41a3a6bfa4ac0af5494.png",
+    "levels.1.icon": "images/15992cf01d1b2e99e4a183a68ef0cdb0763a29131ab30a831ab33a23b3e25168.png",
+    "levels.2.icon": "images/949b4f3693e3ff882a60b831afcee7ddcaaa19aae1fceea5a8cbf48281db303a.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "talisman:sigil-of-beeswax",
+    "source_url": "https://www.dungeons.tools/2/artifacts/sigil-of-beeswax",
+    "content_sha256": "0c262354a129e8f3539fb43bbc21e27ad6de69375b538a2606f4ac17eb88a84e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "talismans:sigil-of-beeswax",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/talismans/sigil-of-beeswax",
+        "content_sha256": "087eb6ecee7a7def8568b8731eccb651810b2f257e6f4911626115ff7e4cfa8f",
+        "fields": [
+          "how",
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "levels",
+          "listLine",
+          "maxLevel",
+          "companion",
+          "kindShort",
+          "effectText",
+          "peersLabel",
+          "bannerChips",
+          "description",
+          "effectLinks",
+          "companionRows"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "e693846702d9ef9869472b5a5d77681d097dc40d37e027db1edfee147b93a194",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

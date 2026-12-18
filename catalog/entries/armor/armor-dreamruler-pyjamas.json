@@ -1,0 +1,682 @@
+{
+  "slug": "armor-dreamruler-pyjamas",
+  "category": "armor",
+  "type": "legs",
+  "variation": "Dreamruler Pyjamas",
+  "image": "images/aa484cac1b2b597d9a0d515d3c6ebf947a9686c4683bcb86869bc70750c6d3d6.png",
+  "source_url": "https://www.dungeons.tools/2/armor/dreamruler-pyjamas",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/dreamruler-pyjamas\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-05T07:08:54.538Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "A pair of pyjama pants as light as shadows, helping you sneak through your enemy’s nightmares.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "dreamruler-pyjamas",
+    "name": "Dreamruler Pyjamas",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A pair of pyjama pants as light as shadows, helping you sneak through your enemy’s nightmares.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Trickster",
+    "weight": null,
+    "element": null,
+    "slot": "leggings",
+    "set": "Dreamruler",
+    "baseSet": "Phantom",
+    "family": null,
+    "effects": [
+      {
+        "name": "Prowler",
+        "text": "Increases movement speed by 40% while Shadowcloaking.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/prowler",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear_effect-prowler"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Phantom Pants",
+      "href": "https://www.dungeons.tools/2/armor/phantom-pants",
+      "catalog_slug": "armor-phantom-leggings"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "via": "Phantom Pants",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "type": "area",
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "via": "Phantom Pants",
+        "catalog_slug": "location-humbler-huskland"
+      }
+    ],
+    "pair": [
+      {
+        "name": "Phantom Pants",
+        "href": "https://www.dungeons.tools/2/armor/phantom-pants",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "leggings",
+        "hit": null,
+        "catalog_slug": "armor-phantom-leggings"
+      },
+      {
+        "name": "Dreamruler Pyjamas",
+        "href": "https://www.dungeons.tools/2/armor/dreamruler-pyjamas",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "leggings",
+        "hit": null,
+        "catalog_slug": "armor-dreamruler-pyjamas"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:dreamruler-pyjamas",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique leggings",
+      "lead": "Dreamruler Pyjamas is the Unique version of Phantom Pants. Its fixed effect is Prowler: Increases movement speed by 40% while Shadowcloaking.",
+      "name": "Dreamruler Pyjamas",
+      "slot": "Leggings",
+      "slug": "dreamruler-pyjamas",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants"
+        }
+      ],
+      "where": "When Phantom Pants drops with the Unique rarity, it drops as Dreamruler Pyjamas.",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prowler",
+          "catalog_slug": "gear_effect-prowler",
+          "title": "Prowler",
+          "subtitle": "Increases movement speed by 40% while Shadowcloaking."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants"
+        }
+      ],
+      "baseName": "Phantom Pants",
+      "category": "Unique armor",
+      "listLine": "Prowler: Increases movement speed by 40% while Shadowcloaking.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-crown",
+          "catalog_slug": "armor-dreamruler-crown",
+          "title": "Dreamruler Crown",
+          "subtitle": "Unique helmet, the Unique version of Phantom Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-cover",
+          "catalog_slug": "armor-dreamruler-cover",
+          "title": "Dreamruler Cover",
+          "subtitle": "Unique chest, the Unique version of Phantom Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-slippers",
+          "catalog_slug": "armor-dreamruler-slippers",
+          "title": "Dreamruler Slippers",
+          "subtitle": "Unique boots, the Unique version of Phantom Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Speed, Evasion, Projectile Protection, Fletcher, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth, Luck and Bowyer. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "catalog_slug": "armor-phantom-leggings",
+          "title": "Phantom Pants",
+          "subtitle": "Base leggings"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Phantom Pants.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.7d3b671c"
+      },
+      "effectLink": [
+        {
+          "title": "Prowler"
+        }
+      ],
+      "effectName": "Prowler",
+      "peersLabel": "More Unique leggings",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Phantom Pants",
+      "bannerChips": [
+        {
+          "title": "Prowler"
+        }
+      ],
+      "description": "A pair of pyjama pants as light as shadows, helping you sneak through your enemy’s nightmares.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/speed",
+          "catalog_slug": "gear_effect-speed",
+          "title": "Speed",
+          "name": "Speed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/evasion",
+          "catalog_slug": "gear-effect-melee-evasion-chance",
+          "title": "Evasion",
+          "name": "Evasion"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/projectile-protection",
+          "catalog_slug": "gear-effect-ranged-damage-reduction",
+          "title": "Projectile Protection",
+          "name": "Projectile Protection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/fletcher",
+          "catalog_slug": "gear-effect-ranged-ammo-cooldown-reduction",
+          "title": "Fletcher",
+          "name": "Fletcher"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/deflection",
+          "catalog_slug": "gear-effect-projectile-deflection-chance",
+          "title": "Deflection",
+          "name": "Deflection"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/assassin",
+          "catalog_slug": "gear_effect-assassin",
+          "title": "Assassin",
+          "name": "Assassin"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/prospector",
+          "catalog_slug": "gear-effect-additional-emerald-chance",
+          "title": "Prospector",
+          "name": "Prospector"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/acrobat",
+          "catalog_slug": "gear_effect-acrobat",
+          "title": "Acrobat",
+          "name": "Acrobat"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/stealth",
+          "catalog_slug": "gear-effect-shadowcloaking-duration",
+          "title": "Stealth",
+          "name": "Stealth"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/luck",
+          "catalog_slug": "gear_effect-luck",
+          "title": "Luck",
+          "name": "Luck"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/bowyer",
+          "catalog_slug": "gear_effect-bowyer",
+          "title": "Bowyer",
+          "name": "Bowyer"
+        }
+      ],
+      "rules": "Can roll Speed, Evasion, Projectile Protection, Fletcher, Deflection, Prowler, Assassin, Prospector, Acrobat, Stealth, Luck and Bowyer. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions",
+      "owner_caveat": "Owner correction: effects matching this Unique item’s innate effects are excluded from its random effect pool. Raw source lists and rule text are retained as evidence."
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas",
+      "source_text": "When Phantom Pants drops with the Unique rarity, it drops as Dreamruler Pyjamas.",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "catalog_slug": "location-howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "via_base": "armor-phantom-leggings",
+          "condition": "When Phantom Pants drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/phantom-pants",
+          "via_base": "armor-phantom-leggings",
+          "condition": "When Phantom Pants drops with Unique rarity",
+          "inherited": true
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-dreamruler-pyjamas",
+      "variant": "unique",
+      "base_catalog_slug": "armor-phantom-leggings",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods",
+          "recommended_level": 6,
+          "farmable": true,
+          "base_item": {
+            "name": "Phantom Pants",
+            "catalog_slug": "armor-phantom-leggings"
+          },
+          "pool_share": {
+            "probability": 0.0083,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.000415,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005561,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00083,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00083,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Humbler Huskland",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/humbler-huskland",
+          "catalog_slug": "location-humbler-huskland",
+          "recommended_level": 36,
+          "farmable": true,
+          "base_item": {
+            "name": "Phantom Pants",
+            "catalog_slug": "armor-phantom-leggings"
+          },
+          "pool_share": {
+            "probability": 0.0064,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00032,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00042880000000000007,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.00064,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/aa484cac1b2b597d9a0d515d3c6ebf947a9686c4683bcb86869bc70750c6d3d6.png",
+    "effects.0.icon": "images/6c6602372d033945c73aa5b3604d1e751a93cddcabd3191d8d22e6759b11ae45.png",
+    "pair.0.icon": "images/ef10963053e07e8b640416a4bdcc616444df7dc163c3ccb15fb6f6bce2168676.png",
+    "pair.1.icon": "images/aa484cac1b2b597d9a0d515d3c6ebf947a9686c4683bcb86869bc70750c6d3d6.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:dreamruler-pyjamas",
+    "source_url": "https://www.dungeons.tools/2/armor/dreamruler-pyjamas",
+    "content_sha256": "892935b58c44beb43fe6f80f31bf21abe833db49409490fcdd4804583d875020",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:dreamruler-pyjamas",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/dreamruler-pyjamas",
+        "content_sha256": "bdb144e82af5c9bc7542f6532c52e40c91c5772b3d8119ed654e3db8563cc7c1",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a5c738be86b086d9a64e1df2d161adcc41c66fb8df1568672be4d7fb560f3f7c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "efd413c6c28e59db1256c52088ccc93287b14a17fd403af767bf2c56f31b419a",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "owner_corrections": {
+      "unique_effect_pool": {
+        "accepted_at": "2026-10-05",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Exclude effects matching a Unique item’s innate effects from its applicable random effect pool.",
+        "excluded_effects": [
+          {
+            "catalog_slug": "gear_effect-prowler",
+            "name": "Prowler"
+          }
+        ],
+        "source_disagreement": "Source-listed random effect pool includes innate effects; source evidence is preserved separately."
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "mob-piggy-bank",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Piggy Bank",
+  "image": "images/14adaa2434c3f00f8ecaa97fd6f6980086a368b0d5bc0760900cef61d0660a21.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/piggy-bank",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/piggy-bank\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/piggy-bank\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/piggy-bank | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "piggy-bank",
+    "name": "Piggy Bank",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 80,
+    "speed": 300,
+    "poise": 9999,
+    "souls": 4,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:piggy-bank",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/piggy-bank",
+      "kind": "Mob",
+      "lead": "Appears at random in 8 areas.",
+      "name": "Piggy Bank",
+      "slug": "piggy-bank",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [],
+      "extras": "",
+      "immune": [],
+      "places": [
+        {
+          "title": "Random spawn",
+          "subtitle": "Appears at random in Frozen Highlands, Honeycomb Fields, Howling Woods, Humbler Huskland, Lullaby Hills, Rainy Plains, Singer's Meadow and The Deep Dark."
+        }
+      ],
+      "quests": [],
+      "weakTo": [],
+      "attacks": [],
+      "regions": [],
+      "related": [],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "",
+      "placeLinks": [],
+      "regionText": "",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [],
+      "damagePlates": []
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/piggy-bank",
+      "regions": [],
+      "places": [
+        {
+          "title": "Random spawn",
+          "subtitle": "Appears at random in Frozen Highlands, Honeycomb Fields, Howling Woods, Humbler Huskland, Lullaby Hills, Rainy Plains, Singer's Meadow and The Deep Dark."
+        }
+      ],
+      "conditions": null,
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/piggy-bank",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/14adaa2434c3f00f8ecaa97fd6f6980086a368b0d5bc0760900cef61d0660a21.png",
+    "render": "images/d73a278cd04283e245e6bd5518bd307800d843e57718c5827671827be15e7d1b.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:piggy-bank",
+    "source_url": "https://www.dungeons.tools/2/enemies/piggy-bank",
+    "content_sha256": "c1aca5fe97f26f88785a09a3c9af3665c0f92197e8daf41e3e39f9ed92b14890",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:piggy-bank",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/piggy-bank",
+        "content_sha256": "c714332265d8b83e72a3dd18eff17424be782ad380acd93a16ba25b00dc63783",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

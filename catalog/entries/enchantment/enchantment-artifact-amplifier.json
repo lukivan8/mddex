@@ -1,0 +1,318 @@
+{
+  "slug": "enchantment-artifact-amplifier",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Artifact Amplifier",
+  "image": "images/157aa97c3d5d7f20e0ed8c16d7ade1b01eead1f6b475bbac0c4e600e499d51db.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/artifact-amplifier",
+  "evidence_note": "Reported by Beebom; absent from dungeons.tools pre-release index. Verify in launch game.\nPre-release preview evidence; not verified against the final release build.\nSpreadsheet SHA-256 24187ecc1cb58198b4197594e70faf2d812b918e53857b5312ed6e961a7c4739; Sheet1!A3:D3. Compared with individual wiki tables; cited upstream footage: https://x.com/harristic_/status/2095620261189943763. Source independence not assumed.\nAutomated 2026-09-28T06:09:04.100Z; evidence: identity,description,applicable_categories,tier_effects=https://minecraft.wiki/w/Dungeons_II:Artifact_Amplifier\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/artifact-amplifier\nAutomated 2026-09-30T13:01:32.135Z; evidence: game_data=https://www.dungeons.tools/2/enchantments/artifact-amplifier\nAutomated 2026-09-30T13:06:12.982Z; evidence: game_data=https://www.dungeons.tools/2/enchantments/artifact-amplifier\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier",
+  "description": "Using an artifact grants the Artificing status, decreasing artifact cooldown while increasing artifact damage and soul gathering.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "tier_effects": {
+    "1": "Artifact usage improves artifact cooldown and damage for 6 seconds.",
+    "2": "Artifact usage improves artifact cooldown and damage for 7.5 seconds.",
+    "3": "Artifact usage improves artifact cooldown and damage for 9 seconds."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "artifact-amplifier",
+    "name": "Artifact Amplifier",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Using an artifact grants the Artificing status, decreasing artifact cooldown while increasing artifact damage and soul gathering.",
+    "summary": null,
+    "category": "utility",
+    "slots": [
+      "Boots",
+      "Chest",
+      "Helmet",
+      "Leggings"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Artifact usage improves artifact cooldown and damage for 6 seconds.",
+        "cooldown": null
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Artifact usage improves artifact cooldown and damage for 7.5 seconds.",
+        "cooldown": null
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Artifact usage improves artifact cooldown and damage for 9 seconds.",
+        "cooldown": null
+      }
+    ],
+    "book": {
+      "name": "Artifact Amplifier",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": [
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines"
+        }
+      ]
+    },
+    "data_quality": [
+      "Ravines book pool identifies dungeons in the Sift per latest owner correction; displayed as Ravines (Sift), linked to the canonical Ravines location."
+    ],
+    "wikily": {
+      "source_key": "enchantments:artifact-amplifier",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        }
+      ],
+      "kind": "Utility enchantment",
+      "lead": "Artifact Amplifier is an utility enchantment that goes on armor items.",
+      "name": "Artifact Amplifier",
+      "slug": "artifact-amplifier",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+          "catalog_slug": "location-ravines",
+          "title": "Ravines"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantsmith",
+          "title": "Enchantsmith"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        }
+      ],
+      "where": "The Artifact Amplifier book drops in the loot of Ravines.",
+      "goesOn": "Armor",
+      "levels": [
+        {
+          "title": "Artifact Amplifier I",
+          "subtitle": "Artifact usage improves artifact cooldown and damage for 6 seconds."
+        },
+        {
+          "title": "Artifact Amplifier II",
+          "subtitle": "Artifact usage improves artifact cooldown and damage for 7.5 seconds."
+        },
+        {
+          "title": "Artifact Amplifier III",
+          "subtitle": "Artifact usage improves artifact cooldown and damage for 9 seconds."
+        }
+      ],
+      "bookNote": "The Artifact Amplifier enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [],
+      "category": "Utility",
+      "listLine": "Using an artifact grants the Artificing status, decreasing artifact cooldown while increasing artifact damage and soul gathering.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Armor",
+      "peersLabel": "More utility enchantments",
+      "description": "Using an artifact grants the Artificing status, decreasing artifact cooldown while increasing artifact damage and soul gathering."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier",
+      "source_text": "The Artifact Amplifier book drops in the loot of Ravines.",
+      "sources": [
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.66f484a2"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/157aa97c3d5d7f20e0ed8c16d7ade1b01eead1f6b475bbac0c4e600e499d51db.png",
+    "book.icon": "images/157aa97c3d5d7f20e0ed8c16d7ade1b01eead1f6b475bbac0c4e600e499d51db.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:artifact-amplifier",
+    "source_url": "https://www.dungeons.tools/2/enchantments/artifact-amplifier",
+    "content_sha256": "ec793b71ebc79f2d4dd5ed70b9c58b646ae3d3ff04c2f1d863a18ef3f515abd1",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [
+      "Using an artifact grants 'Artificing' status Decreasing CD, buffing Artifact Damage and Soul Gathering"
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Artifact_Amplifier"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:artifact-amplifier",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier",
+        "content_sha256": "bda45798f7f7408c42279743f7348e9bcd600a6c44d575718b03daca66bef4e0",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "b2eb796ca928183e31461549cd02084e314693a6d8218578829af4e9bdacad21",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Ravines",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/ravines",
+              "catalog_slug": "location-ravines",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier",
+              "condition": "The Artifact Amplifier book drops in the loot of Ravines."
+            },
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/artifact-amplifier",
+              "condition": "The Artifact Amplifier book drops in the loot of Ravines."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "area",
+              "name": "Ravines (Sift)",
+              "via": null,
+              "source_name": "Enchantment book pool (Ravines)",
+              "source_type": "books",
+              "href": "https://www.dungeons.tools/2/locations/ravines",
+              "catalog_slug": "location-ravines"
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

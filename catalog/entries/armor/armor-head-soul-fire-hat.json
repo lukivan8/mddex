@@ -1,0 +1,742 @@
+{
+  "slug": "armor-head-soul-fire-hat",
+  "category": "armor",
+  "type": "head",
+  "variation": "Soul Corruptor Mask",
+  "image": "images/20e597ccff5ea99c0ef04830e1a36a187a501289597311fba7aac1be1e564a61.png",
+  "source_url": "https://www.dungeons.tools/2/armor/soul-corruptor-mask",
+  "evidence_note": "Wiki completeness baseline; page revision 3769379; checked 2026-09-28T06:25:35.411Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type=https://minecraft.wiki/w/Dungeons_II:Soul_Fire_Hat\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/armor/soul-corruptor-mask\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests\nAutomated 2026-10-08T19:20:50.871Z; evidence: game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/gear | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+  "description": "A Soul Corrupted mask that charges your arrows the longer you pull.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corruptor-mask",
+    "name": "Soul Corruptor Mask",
+    "kind": "armor",
+    "lane": "armor",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "A Soul Corrupted mask that charges your arrows the longer you pull.",
+    "unique": true,
+    "rarities": [
+      "unique"
+    ],
+    "archetype": "Mage",
+    "weight": "heavy",
+    "element": null,
+    "slot": "helmet",
+    "set": "Soul Corruptor",
+    "baseSet": "Realmreacher",
+    "family": null,
+    "effects": [
+      {
+        "name": "Sharpshooter",
+        "text": "Charged ranged attacks deal 60% more damage.",
+        "tier": "unique",
+        "href": "https://www.dungeons.tools/2/effects/sharpshooter",
+        "icon": {
+          "artwork_key": "effects.0.icon"
+        },
+        "catalog_slug": "gear_effect-sharpshooter"
+      }
+    ],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": {
+      "name": "Realmreacher Hat",
+      "href": "https://www.dungeons.tools/2/armor/realmreacher-hat",
+      "catalog_slug": "armor-head-realmreacher-hat"
+    },
+    "uniqueVariant": null,
+    "sources": [
+      {
+        "type": "area",
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "via": "Realmreacher Hat",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "type": "area",
+        "name": "Ravines",
+        "href": "https://www.dungeons.tools/2/locations/ravines",
+        "via": "Realmreacher Hat",
+        "catalog_slug": "location-ravines"
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+        "condition": "When Realmreacher Hat drops with the Unique rarity, it drops as Soul Corruptor Mask. Reward for the first completion of The Final Souldown Encore (one of 4 possible rewards)."
+      },
+      {
+        "type": "quest",
+        "name": "The Final Souldown Encore",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "trigger": "first_completion",
+        "reward": {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+          "catalog_slug": "armor-head-soul-fire-hat",
+          "title": "Soul Corruptor Mask",
+          "subtitle": ""
+        },
+        "selection_context": [
+          {
+            "title": "1 drop from a list of 4",
+            "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+          }
+        ],
+        "probability": null
+      }
+    ],
+    "pair": [
+      {
+        "name": "Realmreacher Hat",
+        "href": "https://www.dungeons.tools/2/armor/realmreacher-hat",
+        "icon": {
+          "artwork_key": "pair.0.icon"
+        },
+        "unique": false,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-head-realmreacher-hat"
+      },
+      {
+        "name": "Soul Corruptor Mask",
+        "href": "https://www.dungeons.tools/2/armor/soul-corruptor-mask",
+        "icon": {
+          "artwork_key": "pair.1.icon"
+        },
+        "unique": true,
+        "kind": "armor",
+        "slot": "helmet",
+        "hit": null,
+        "catalog_slug": "armor-head-soul-fire-hat"
+      }
+    ],
+    "wikily": {
+      "source_key": "armor:soul-corruptor-mask",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+      "toc": [
+        {
+          "title": "Fixed effect"
+        },
+        {
+          "title": "Where to find"
+        },
+        {
+          "title": "Matching pieces"
+        },
+        {
+          "title": "Versions"
+        },
+        {
+          "title": "Effects it can roll"
+        }
+      ],
+      "kind": "Unique helmet",
+      "lead": "Soul Corruptor Mask is the Unique version of Realmreacher Hat. Its fixed effect is Sharpshooter: Charged ranged attacks deal 60% more damage.",
+      "name": "Soul Corruptor Mask",
+      "slot": "Helmet",
+      "slug": "soul-corruptor-mask",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "title": "The Final Souldown Encore"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/realmreacher-hat",
+          "catalog_slug": "armor-head-realmreacher-hat",
+          "title": "Realmreacher Hat"
+        }
+      ],
+      "where": "When Realmreacher Hat drops with the Unique rarity, it drops as Soul Corruptor Mask. Reward for the first completion of The Final Souldown Encore (one of 4 possible rewards).",
+      "effects": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects/sharpshooter",
+          "catalog_slug": "gear_effect-sharpshooter",
+          "title": "Sharpshooter",
+          "subtitle": "Charged ranged attacks deal 60% more damage."
+        }
+      ],
+      "baseLink": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/realmreacher-hat",
+          "catalog_slug": "armor-head-realmreacher-hat",
+          "title": "Realmreacher Hat"
+        }
+      ],
+      "baseName": "Realmreacher Hat",
+      "category": "Unique armor",
+      "listLine": "Sharpshooter: Charged ranged attacks deal 60% more damage.",
+      "matching": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-duster",
+          "catalog_slug": "armor-torso-soul-fire-robe",
+          "title": "Soul Corruptor Duster",
+          "subtitle": "Unique chest, the Unique version of Realmreacher Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sash",
+          "catalog_slug": "armor-soul-corruptor-sash",
+          "title": "Soul Corruptor Sash",
+          "subtitle": "Unique leggings, the Unique version of Realmreacher Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-sandals",
+          "catalog_slug": "armor-feet-soul-fire-boots",
+          "title": "Soul Corruptor Sandals",
+          "subtitle": "Unique boots, the Unique version of Realmreacher Boots"
+        }
+      ],
+      "rarities": "Unique",
+      "rollText": "Can roll Speed, Cooldown, Evasion, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Fletcher, Elemental Protection, Prospector, Cryomancer, Spiritual, Luck and Bowyer. As a Unique it rolls 1 effect besides its fixed one.",
+      "versions": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/realmreacher-hat",
+          "catalog_slug": "armor-head-realmreacher-hat",
+          "title": "Realmreacher Hat",
+          "subtitle": "Base helmet"
+        }
+      ],
+      "areasText": "",
+      "kindShort": "Unique",
+      "matchNote": "The Unique versions of the pieces that drop in the same areas as Realmreacher Hat.",
+      "rarityTag": "Unique",
+      "rollLinks": {
+        "$shared": "wikily.rollLinks.8c22e8f9"
+      },
+      "effectLink": [
+        {
+          "title": "Sharpshooter"
+        }
+      ],
+      "effectName": "Sharpshooter",
+      "peersLabel": "More Unique helmet",
+      "questMates": [],
+      "uniqueLink": [],
+      "uniqueName": "",
+      "versionTag": "Unique version of Realmreacher Hat",
+      "bannerChips": [
+        {
+          "title": "Sharpshooter"
+        }
+      ],
+      "description": "A Soul Corrupted mask that charges your arrows the longer you pull.",
+      "rarityCount": "Unique only"
+    },
+    "rollable_effects": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+      "effects": {
+        "$shared": "rollable_effects.effects.e6a27875"
+      },
+      "rules": "Can roll Speed, Cooldown, Evasion, Pyromancer, Projectile Protection, Sorcerer, Electromancer, Soulmancer, Venomancer, Fletcher, Elemental Protection, Prospector, Cryomancer, Spiritual, Luck and Bowyer. As a Unique it rolls 1 effect besides its fixed one.",
+      "effect_count_text": null,
+      "completeness": "source-listed per item; absent entries are not independently verified exclusions"
+    },
+    "enchantment_options": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+      "basis": "Wikily enchantment equipment/slot compatibility; not an item-specific random roll pool",
+      "enchantments": {
+        "$shared": "enchantment_options.enchantments.armor"
+      },
+      "max_applied": null
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+      "source_text": "When Realmreacher Hat drops with the Unique rarity, it drops as Soul Corruptor Mask. Reward for the first completion of The Final Souldown Encore (one of 4 possible rewards).",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "catalog_slug": "location-rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/realmreacher-hat",
+          "via_base": "armor-head-realmreacher-hat",
+          "condition": "When Realmreacher Hat drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "area",
+          "name": "Ravines",
+          "catalog_slug": "location-ravines",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/realmreacher-hat",
+          "via_base": "armor-head-realmreacher-hat",
+          "condition": "When Realmreacher Hat drops with Unique rarity",
+          "inherited": true
+        },
+        {
+          "type": "dungeon",
+          "name": "Singer's Meadow Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/singers-meadow",
+          "entrance_area": "Singer's Meadow",
+          "destination": "Ravines",
+          "via_base": "armor-head-realmreacher-hat",
+          "inherited": true,
+          "condition": "Unique rarity variant of Realmreacher Hat"
+        },
+        {
+          "type": "dungeon",
+          "name": "Humbler Huskland Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/humbler-huskland",
+          "entrance_area": "Humbler Huskland",
+          "destination": "Ravines",
+          "via_base": "armor-head-realmreacher-hat",
+          "inherited": true,
+          "condition": "Unique rarity variant of Realmreacher Hat"
+        },
+        {
+          "type": "dungeon",
+          "name": "Lullaby Hills Dungeons",
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/dungeons/lullaby-hills",
+          "entrance_area": "Lullaby Hills",
+          "destination": "Ravines",
+          "via_base": "armor-head-realmreacher-hat",
+          "inherited": true,
+          "condition": "Unique rarity variant of Realmreacher Hat"
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+          "condition": "When Realmreacher Hat drops with the Unique rarity, it drops as Soul Corruptor Mask. Reward for the first completion of The Final Souldown Encore (one of 4 possible rewards)."
+        },
+        {
+          "type": "quest",
+          "name": "The Final Souldown Encore",
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "trigger": "first_completion",
+          "reward": {
+            "href": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+            "catalog_slug": "armor-head-soul-fire-hat",
+            "title": "Soul Corruptor Mask",
+            "subtitle": ""
+          },
+          "selection_context": [
+            {
+              "title": "1 drop from a list of 4",
+              "subtitle": "Soul Corruptor Sandals, Soul Corruptor Duster, Soul Corruptor Mask and Soul Corruptor Sash"
+            }
+          ],
+          "probability": null
+        }
+      ],
+      "caveat": "Source-listed acquisition evidence; no exhaustive or equal-probability claim. Boss quest rewards are separate from guaranteed mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.7f8c095d"
+    },
+    "reference_context": {
+      "$shared": "reference_context.4e1dc01d"
+    },
+    "map_context": {
+      "$shared": "map_context.387d25d2"
+    },
+    "drop_chances": {
+      "schema_version": 1,
+      "provider": "metabot.gg",
+      "item_catalog_slug": "armor-head-soul-fire-hat",
+      "variant": "unique",
+      "base_catalog_slug": "armor-head-realmreacher-hat",
+      "sources": [
+        {
+          "type": "area",
+          "name": "Ravines",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/ravines",
+          "catalog_slug": "location-ravines",
+          "recommended_level": null,
+          "farmable": true,
+          "base_item": {
+            "name": "Realmreacher Hat",
+            "catalog_slug": "armor-head-realmreacher-hat"
+          },
+          "pool_share": {
+            "probability": 0.01,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.0005,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.00067,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        },
+        {
+          "type": "area",
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "recommended_level": 21,
+          "farmable": true,
+          "base_item": {
+            "name": "Realmreacher Hat",
+            "catalog_slug": "armor-head-realmreacher-hat"
+          },
+          "pool_share": {
+            "probability": 0.0086,
+            "denominator": "One item selected from the area loot pool, including base-family Unique conversions.",
+            "precision": "Source share rounded to four decimal places; underlying weights and total weight are not exposed.",
+            "armor_piece_allocation": "Source splits each armor set weight equally over four pieces."
+          },
+          "outcomes": [
+            {
+              "drop_source": "regular_enemy",
+              "rarity": "unique",
+              "probability": 0.00043000000000000004,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.05,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "wooden_chest",
+              "rarity": "unique",
+              "probability": 0.0005762,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.067,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "fancy_chest",
+              "rarity": "unique",
+              "probability": 0.0008600000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            },
+            {
+              "drop_source": "miniboss",
+              "rarity": "unique",
+              "probability": 0.0008600000000000001,
+              "approximate": true,
+              "easy_probability": 0,
+              "denominator": "One gear/item drop from this source, not one kill or one chest opening.",
+              "per_kill": null,
+              "per_container": null,
+              "rarity_given_base": 0.1,
+              "formula": "pool_share × unique_given_base",
+              "precision": "Calculated from source-rounded pool share and rarity percentages.",
+              "conditions": {
+                "difficulty": [
+                  "normal",
+                  "hard"
+                ],
+                "threat_level": null,
+                "threat_adjustment": "Not included in source baseline; see attributed Wikily threat weights."
+              }
+            }
+          ],
+          "rarity_breakdown": null,
+          "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator"
+        }
+      ],
+      "quest_references": [
+        {
+          "name": "The Final Souldown Encore",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-final-souldown-encore",
+          "quest_key": "quests:the-final-souldown-encore",
+          "probability": null,
+          "caveat": "Source lists a quest reward reference; selection groups and first/repeat completion must be checked in quest_context."
+        }
+      ],
+      "rarity_rules": {
+        "$shared": "drop_chances.rarity_rules"
+      },
+      "source_conflicts": [],
+      "unknowns": [
+        "Underlying exact pool weights/total are not provided.",
+        "Probability an ordinary kill produces a gear drop is unknown.",
+        "Number/distribution of gear rolls per chest is unknown.",
+        "No unconditional or per-threat adjusted chance is asserted."
+      ],
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file loot extraction; upstream independence unknown."
+      }
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/20e597ccff5ea99c0ef04830e1a36a187a501289597311fba7aac1be1e564a61.png",
+    "effects.0.icon": "images/876a6d471515de2cc8bb7c05cf67e89af0e5a12976a2ac0083ead52e7bbd5671.png",
+    "pair.0.icon": "images/d6038e5082d9692ce90e1666abb14c77546f06f9df70069e371dbde87e5e5269.png",
+    "pair.1.icon": "images/20e597ccff5ea99c0ef04830e1a36a187a501289597311fba7aac1be1e564a61.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "armor:soul-corruptor-mask",
+    "source_url": "https://www.dungeons.tools/2/armor/soul-corruptor-mask",
+    "content_sha256": "a38cf3cce0d469dfe02f209e8c060d548e35a7b0a366e9104888aae694f36d1c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Soul Fire Hat"
+    ],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Soul_Fire_Hat"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "armor:soul-corruptor-mask",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/armor/soul-corruptor-mask",
+        "content_sha256": "a23746e9cbf15355061face296bf882e60095824a40908dab0d742ea775be64e",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slot",
+          "slug",
+          "links",
+          "where",
+          "effects",
+          "baseLink",
+          "baseName",
+          "category",
+          "listLine",
+          "matching",
+          "rarities",
+          "rollText",
+          "versions",
+          "areasText",
+          "kindShort",
+          "matchNote",
+          "rarityTag",
+          "rollLinks",
+          "effectLink",
+          "effectName",
+          "peersLabel",
+          "questMates",
+          "uniqueLink",
+          "uniqueName",
+          "versionTag",
+          "bannerChips",
+          "description",
+          "rarityCount"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "2c279338b9b38ed1fa3ccbd7b1ae04da55c8679cf6b9f31a73610acc3f437def",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      },
+      "drop_chances": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/uniques/drop-calculator",
+        "content_sha256": "d18654b59c24043a96472e87f0a3d47b6aead282d4605169fc0705804adc9527",
+        "fields": [
+          "drop_chances"
+        ],
+        "source_build": "1.1.1.0",
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "sources": [
+            {
+              "type": "quest",
+              "name": "Quest reward",
+              "href": null,
+              "via": null
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

@@ -1,0 +1,852 @@
+[
+  {
+    "source_key": "quests:the-fight-at-the-end-of-the-tunnel",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+    "name": "The Fight at the End of the Tunnel",
+    "type": "Side Quest",
+    "giver": "Miner",
+    "giver_note": null,
+    "area": "Frozen Highlands",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "title": "Hiking Frozen Highlands",
+        "subtitle": "Core Quest 10 of 15, in Rainy Plains",
+        "quest_key": "quests:hiking-frozen-highlands"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+        "catalog_slug": "location-frozen-highlands",
+        "title": "Frozen Highlands",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pickaxe",
+          "catalog_slug": "melee_weapon-pickaxe",
+          "title": "Pickaxe",
+          "subtitle": "Special"
+        },
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Steel Wool Boots, Steel Wool Sweater, Steel Wool Cap and Steel Wool Leggings, Special"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-boots",
+          "catalog_slug": "armor-feet-steel-wool-boots",
+          "title": "Steel Wool Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-cap",
+          "catalog_slug": "armor-head-steel-wool-hat",
+          "title": "Steel Wool Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-leggings",
+          "catalog_slug": "armor-legs-steel-wool-leggings",
+          "title": "Steel Wool Leggings",
+          "subtitle": ""
+        }
+      ],
+      "repeat_completion": [],
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pickaxe",
+          "catalog_slug": "melee_weapon-pickaxe",
+          "title": "Pickaxe",
+          "subtitle": "Special"
+        },
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Steel Wool Boots, Steel Wool Sweater, Steel Wool Cap and Steel Wool Leggings, Special"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-boots",
+          "catalog_slug": "armor-feet-steel-wool-boots",
+          "title": "Steel Wool Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-cap",
+          "catalog_slug": "armor-head-steel-wool-hat",
+          "title": "Steel Wool Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-leggings",
+          "catalog_slug": "armor-legs-steel-wool-leggings",
+          "title": "Steel Wool Leggings",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:the-fight-at-the-end-of-the-tunnel",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pickaxe",
+          "catalog_slug": "melee_weapon-pickaxe",
+          "title": "Pickaxe",
+          "subtitle": "Special"
+        },
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Steel Wool Boots, Steel Wool Sweater, Steel Wool Cap and Steel Wool Leggings, Special"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-boots",
+          "catalog_slug": "armor-feet-steel-wool-boots",
+          "title": "Steel Wool Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-cap",
+          "catalog_slug": "armor-head-steel-wool-hat",
+          "title": "Steel Wool Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-leggings",
+          "catalog_slug": "armor-legs-steel-wool-leggings",
+          "title": "Steel Wool Leggings",
+          "subtitle": ""
+        }
+      ],
+      "each": [],
+      "lead": "The Miner escaped after being held captive and forced to dig a tunnel.\n\nCan you chase away the illagers coming after them and find out why they are digging tunnels?",
+      "name": "The Fight at the End of the Tunnel",
+      "slug": "the-fight-at-the-end-of-the-tunnel",
+      "after": [],
+      "first": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/pickaxe",
+          "catalog_slug": "melee_weapon-pickaxe",
+          "title": "Pickaxe",
+          "subtitle": "Special"
+        },
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Steel Wool Boots, Steel Wool Sweater, Steel Wool Cap and Steel Wool Leggings, Special"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-boots",
+          "catalog_slug": "armor-feet-steel-wool-boots",
+          "title": "Steel Wool Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-cap",
+          "catalog_slug": "armor-head-steel-wool-hat",
+          "title": "Steel Wool Cap",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-leggings",
+          "catalog_slug": "armor-legs-steel-wool-leggings",
+          "title": "Steel Wool Leggings",
+          "subtitle": ""
+        }
+      ],
+      "giver": "Miner",
+      "order": 125,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+          "title": "Hiking Frozen Highlands",
+          "subtitle": "Core Quest 10 of 15, in Rainy Plains"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+            "label": "The Fight at the End of the Tunnel",
+            "points": "6656,3957",
+            "category": "Side Quests",
+            "description": "Side Quest, given by the Miner in Frozen Highlands."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "",
+      "areaText": "Frozen Highlands",
+      "completed": "The illagers were forcing captured miners to dig a tunnel into the fortress so they could ambush the villagers taking refuge there.\n\nBut after rescuing the captives and intercepting the illager troops before they could attack, you restored peace in the fortress.",
+      "giverNote": "",
+      "mapRegion": "overworld",
+      "typeLabel": "Side Quest",
+      "objectives": [
+        {
+          "title": "Defeat the illagers",
+          "subtitle": "10 illagers"
+        },
+        {
+          "title": "Speak to the Miner",
+          "subtitle": ""
+        },
+        {
+          "title": "Climb the mountainside",
+          "subtitle": ""
+        },
+        {
+          "title": "Rescue the villagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to the fortress",
+          "subtitle": ""
+        },
+        {
+          "title": "Enter the fortress",
+          "subtitle": ""
+        },
+        {
+          "title": "Check on the rescued miners",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the door to the passageway",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the secret passageway",
+          "subtitle": ""
+        },
+        {
+          "title": "Navigate the secret passageway",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the illager troops",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illager troops",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to the miners",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Miner",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+          "catalog_slug": "location-frozen-highlands",
+          "title": "Frozen Highlands",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "nObjectives": "14",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "The illagers were forcing captured miners to dig a tunnel into the fortress so they could ambush the villagers taking refuge there.\n\nBut after rescuing the captives and intercepting the illager troops before they could attack, you restored peace in the fortress."
+    },
+    "objectives": [
+      {
+        "title": "Defeat the illagers",
+        "subtitle": "10 illagers"
+      },
+      {
+        "title": "Speak to the Miner",
+        "subtitle": ""
+      },
+      {
+        "title": "Climb the mountainside",
+        "subtitle": ""
+      },
+      {
+        "title": "Rescue the villagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to the fortress",
+        "subtitle": ""
+      },
+      {
+        "title": "Enter the fortress",
+        "subtitle": ""
+      },
+      {
+        "title": "Check on the rescued miners",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the door to the passageway",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the secret passageway",
+        "subtitle": ""
+      },
+      {
+        "title": "Navigate the secret passageway",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the illager troops",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illager troops",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to the miners",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Miner",
+        "subtitle": ""
+      }
+    ],
+    "completion": "The illagers were forcing captured miners to dig a tunnel into the fortress so they could ambush the villagers taking refuge there.\n\nBut after rescuing the captives and intercepting the illager troops before they could attack, you restored peace in the fortress.",
+    "unlocks": null,
+    "follow_up_quests": [],
+    "order": 125,
+    "bosses": [],
+    "map_region": "overworld",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+          "label": "The Fight at the End of the Tunnel",
+          "points": "6656,3957",
+          "category": "Side Quests",
+          "description": "Side Quest, given by the Miner in Frozen Highlands."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 26,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Frozen Highlands",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+      "catalog_slug": "location-frozen-highlands"
+    },
+    "supplemental_evidence": {
+      "key": "the-fight-at-the-end-of-the-tunnel",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+      "content_sha256": "85fe10179334bbfcff9c01c95d515c5aae936b18c486b8995022f22fc404fe7d",
+      "name": "The Fight at the End of the Tunnel",
+      "recommended_level": 26,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Frozen Highlands",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-highlands",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      "prerequisites": [
+        {
+          "name": "Hiking Frozen Highlands",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Defeat the illagers",
+          "action": "defeat",
+          "count": 10,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Speak to the Miner",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Climb the mountainside",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Return to the fortress",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Enter the fortress",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Check on the rescued miners",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Find the door to the passageway",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 8,
+          "text": "Find the secret passageway",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Navigate the secret passageway",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 10,
+          "text": "Find the illager troops",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 11,
+          "text": "Defeat the illager troops",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 12,
+          "text": "Return to the miners",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 13,
+          "text": "Speak to the Miner",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "Objective spots of The Fight at the End of the Tunnel with a fixed position in the game data (1). Each opens on the interactive map.",
+        "links": [
+          {
+            "name": "Find the secret passageway",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=quest%3ADEa1.S13.A.E06"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "cc7568744bfe129709627a99024cd1c5cbf8f8606856a533cbe02db87ed8034b",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+        "content_sha256": "85fe10179334bbfcff9c01c95d515c5aae936b18c486b8995022f22fc404fe7d",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:hiking-frozen-highlands"
+    ],
+    "follow_up_keys": [],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      },
+      {
+        "source_key": "quests:the-lost-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "name": "The Lost Merchant",
+        "type": "Core Quest",
+        "giver": "Farmer",
+        "area": "Honeycomb Fields",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [
+          "quests:the-silence-in-little-howl"
+        ]
+      },
+      {
+        "source_key": "quests:the-silence-in-little-howl",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "name": "The Silence in Little Howl",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-lost-merchant"
+        ],
+        "follow_up_keys": [
+          "quests:training-with-the-enchantsmith"
+        ]
+      },
+      {
+        "source_key": "quests:training-with-the-enchantsmith",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "name": "Training with the Enchantsmith",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-silence-in-little-howl"
+        ],
+        "follow_up_keys": [
+          "quests:corruption-in-the-woods",
+          "quests:part-of-the-pack"
+        ]
+      },
+      {
+        "source_key": "quests:corruption-in-the-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "name": "Corruption in the Woods",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:training-with-the-enchantsmith"
+        ],
+        "follow_up_keys": [
+          "quests:down-into-the-deep-dark",
+          "quests:the-clerics-apprentice",
+          "quests:the-witch-revived"
+        ]
+      },
+      {
+        "source_key": "quests:down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "name": "Down into the Deep Dark",
+        "type": "Core Quest",
+        "giver": "Forager",
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:corruption-in-the-woods"
+        ],
+        "follow_up_keys": [
+          "quests:the-missing-note-blocks",
+          "quests:the-twisted-warden-revived"
+        ]
+      },
+      {
+        "source_key": "quests:the-missing-note-blocks",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "name": "The Missing Note Blocks",
+        "type": "Core Quest",
+        "giver": null,
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:down-into-the-deep-dark"
+        ],
+        "follow_up_keys": [
+          "quests:the-sneezing-golem",
+          "quests:the-trembling-golem",
+          "quests:wading-rainy-plains"
+        ]
+      },
+      {
+        "source_key": "quests:wading-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "name": "Wading Rainy Plains",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains"
+        },
+        "recommended_level": 21,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-missing-note-blocks"
+        ],
+        "follow_up_keys": [
+          "quests:hiking-frozen-highlands",
+          "quests:illegal-illager-trials",
+          "quests:recycling-your-monstrosity",
+          "quests:the-copper-monstrosity-revived",
+          "quests:the-rusting-golem",
+          "quests:wildflower-warrior"
+        ]
+      },
+      {
+        "source_key": "quests:hiking-frozen-highlands",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "name": "Hiking Frozen Highlands",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Rainy Plains",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains",
+            "title": "Rainy Plains",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Frozen Fortress",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+          "catalog_slug": null
+        },
+        "recommended_level": 26,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:wading-rainy-plains"
+        ],
+        "follow_up_keys": [
+          "quests:gone-fishing",
+          "quests:illager-intelligence",
+          "quests:returning-the-note-blocks",
+          "quests:the-fight-at-the-end-of-the-tunnel",
+          "quests:the-freezing-golem",
+          "quests:the-prime-enchanter-revived"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:hiking-frozen-highlands"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:the-fight-at-the-end-of-the-tunnel",
+        "field": "objective_count",
+        "wikily": 14,
+        "metabot": 13,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      }
+    ]
+  }
+]

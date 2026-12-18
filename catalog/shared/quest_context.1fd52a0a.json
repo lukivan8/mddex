@@ -1,0 +1,499 @@
+[
+  {
+    "source_key": "quests:escape-from-squid-coast",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+    "name": "Escape from Squid Coast",
+    "type": "Core Quest",
+    "giver": "Active from the start",
+    "giver_note": "This quest is active from the start of the game.",
+    "area": null,
+    "repeatable": false,
+    "prerequisites": [],
+    "locations": [],
+    "rewards": {
+      "first_completion": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Mystic Robe, Mystic Circlet, Mystic Boots and Mystic Leggings, Common"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-robe",
+          "catalog_slug": "armor-mystic-robe",
+          "title": "Mystic Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "catalog_slug": "armor-mystic-circlet",
+          "title": "Mystic Circlet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-boots",
+          "catalog_slug": "armor-mystic-boots",
+          "title": "Mystic Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-leggings",
+          "catalog_slug": "armor-mystic-leggings",
+          "title": "Mystic Leggings",
+          "subtitle": ""
+        }
+      ],
+      "repeat_completion": [],
+      "all": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Mystic Robe, Mystic Circlet, Mystic Boots and Mystic Leggings, Common"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-robe",
+          "catalog_slug": "armor-mystic-robe",
+          "title": "Mystic Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "catalog_slug": "armor-mystic-circlet",
+          "title": "Mystic Circlet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-boots",
+          "catalog_slug": "armor-mystic-boots",
+          "title": "Mystic Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-leggings",
+          "catalog_slug": "armor-mystic-leggings",
+          "title": "Mystic Leggings",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:escape-from-squid-coast",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+      "all": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Mystic Robe, Mystic Circlet, Mystic Boots and Mystic Leggings, Common"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-robe",
+          "catalog_slug": "armor-mystic-robe",
+          "title": "Mystic Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "catalog_slug": "armor-mystic-circlet",
+          "title": "Mystic Circlet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-boots",
+          "catalog_slug": "armor-mystic-boots",
+          "title": "Mystic Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-leggings",
+          "catalog_slug": "armor-mystic-leggings",
+          "title": "Mystic Leggings",
+          "subtitle": ""
+        }
+      ],
+      "each": [],
+      "lead": "The Illager High Council attacked your camp! They opened strange rifts in thin air and ambushed the villagers.\n\nSculk has spread from the rifts, corrupting the blocks of the land and attracting swarms of monsters. Now the village is evacuating. Can you help get everyone to safety?",
+      "name": "Escape from Squid Coast",
+      "slug": "escape-from-squid-coast",
+      "after": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "title": "The Illagers from the Rift",
+          "subtitle": "Core Quest 2 of 15, given by the Cartographer, in Brave Haven"
+        }
+      ],
+      "first": [
+        {
+          "title": "1 drop from a list of 4",
+          "subtitle": "Mystic Robe, Mystic Circlet, Mystic Boots and Mystic Leggings, Common"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-robe",
+          "catalog_slug": "armor-mystic-robe",
+          "title": "Mystic Robe",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-circlet",
+          "catalog_slug": "armor-mystic-circlet",
+          "title": "Mystic Circlet",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-boots",
+          "catalog_slug": "armor-mystic-boots",
+          "title": "Mystic Boots",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mystic-leggings",
+          "catalog_slug": "armor-mystic-leggings",
+          "title": "Mystic Leggings",
+          "subtitle": ""
+        }
+      ],
+      "giver": "Active from the start",
+      "order": 1,
+      "before": [],
+      "bosses": [],
+      "points": "",
+      "repeat": "No",
+      "unlocks": "New Quests and New Area.",
+      "areaText": "",
+      "completed": "The Illager High Council attacked your camp. They opened strange rifts in thin air and ambushed the villagers.\n\nSculk spread from the rifts, corrupting the very blocks of Squid Coast. You had no other choice but to leave your home. Luckily, the villagers of Brave Haven welcomed you with open arms... figuratively speaking.",
+      "giverNote": "This quest is active from the start of the game.",
+      "mapRegion": "",
+      "typeLabel": "Core Quest",
+      "objectives": [
+        {
+          "title": "Get back to camp",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the monsters",
+          "subtitle": "5 monsters"
+        },
+        {
+          "title": "Open the gate",
+          "subtitle": ""
+        },
+        {
+          "title": "Investigate camp",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": "3 illagers"
+        },
+        {
+          "title": "Speak to the Villager",
+          "subtitle": ""
+        },
+        {
+          "title": "Rescue the villagers",
+          "subtitle": "4 villagers"
+        },
+        {
+          "title": "Meet the villagers at the gate",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Villager",
+          "subtitle": ""
+        },
+        {
+          "title": "Open the gate",
+          "subtitle": ""
+        },
+        {
+          "title": "Clear the way to the docks",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the ambush",
+          "subtitle": ""
+        },
+        {
+          "title": "Clear the way to the docks",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Villager",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [],
+      "nObjectives": "14",
+      "rewardsNone": "",
+      "ambushReference": "yes",
+      "completedOrNone": "The Illager High Council attacked your camp. They opened strange rifts in thin air and ambushed the villagers.\n\nSculk spread from the rifts, corrupting the very blocks of Squid Coast. You had no other choice but to leave your home. Luckily, the villagers of Brave Haven welcomed you with open arms... figuratively speaking."
+    },
+    "objectives": [
+      {
+        "title": "Get back to camp",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the monsters",
+        "subtitle": "5 monsters"
+      },
+      {
+        "title": "Open the gate",
+        "subtitle": ""
+      },
+      {
+        "title": "Investigate camp",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": "3 illagers"
+      },
+      {
+        "title": "Speak to the Villager",
+        "subtitle": ""
+      },
+      {
+        "title": "Rescue the villagers",
+        "subtitle": "4 villagers"
+      },
+      {
+        "title": "Meet the villagers at the gate",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Villager",
+        "subtitle": ""
+      },
+      {
+        "title": "Open the gate",
+        "subtitle": ""
+      },
+      {
+        "title": "Clear the way to the docks",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the ambush",
+        "subtitle": ""
+      },
+      {
+        "title": "Clear the way to the docks",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Villager",
+        "subtitle": ""
+      }
+    ],
+    "completion": "The Illager High Council attacked your camp. They opened strange rifts in thin air and ambushed the villagers.\n\nSculk spread from the rifts, corrupting the very blocks of Squid Coast. You had no other choice but to leave your home. Luckily, the villagers of Brave Haven welcomed you with open arms... figuratively speaking.",
+    "unlocks": "New Quests and New Area.",
+    "follow_up_quests": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "title": "The Illagers from the Rift",
+        "subtitle": "Core Quest 2 of 15, given by the Cartographer, in Brave Haven",
+        "quest_key": "quests:the-illagers-from-the-rift"
+      }
+    ],
+    "order": 1,
+    "bosses": [],
+    "map_region": null,
+    "map_points": null,
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": null,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Squid Coast",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+      "catalog_slug": "location-squid-coast"
+    },
+    "supplemental_evidence": {
+      "key": "escape-from-squid-coast",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/escape-from-squid-coast",
+      "content_sha256": "3f064ab63754a0b9965ad9e0e15013f39820ae1615a3defeed7df9aef941eb44",
+      "name": "Escape from Squid Coast",
+      "recommended_level": null,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Squid Coast",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+        "catalog_slug": "location-squid-coast"
+      },
+      "prerequisites": [],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Get back to camp",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Defeat the monsters",
+          "action": "defeat",
+          "count": 5,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Open the gate",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Investigate camp",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Defeat the illagers",
+          "action": "defeat",
+          "count": 3,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Speak to the Villager",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Meet the villagers at the gate",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 8,
+          "text": "Speak to the Villager",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Open the gate",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 10,
+          "text": "Clear the way to the docks",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 11,
+          "text": "Defeat the ambush",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 12,
+          "text": "Clear the way to the docks",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 13,
+          "text": "Speak to the Villager",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 14,
+          "text": "Speak to the Villager",
+          "action": "cutscene",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "Objective spots of Escape from Squid Coast with a fixed position in the game data (4). Each opens on the interactive map.",
+        "links": [
+          {
+            "name": "Defeat the illagers",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map/camp?m=quest%3ACA00.K02"
+          },
+          {
+            "name": "Defeat the monsters",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map/camp?m=quest%3ACA00.K01"
+          },
+          {
+            "name": "Investigate camp",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map/camp?m=quest%3ACA00.E03"
+          },
+          {
+            "name": "Get back to camp",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map/camp?m=quest%3ACA00.E01"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "0786c82e238d096a23f209d935d09db6b870c927589aaeaf43f77262b6d314a8",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "content_sha256": "3f064ab63754a0b9965ad9e0e15013f39820ae1615a3defeed7df9aef941eb44",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [],
+    "follow_up_keys": [
+      "quests:the-illagers-from-the-rift"
+    ],
+    "prerequisite_quests": [],
+    "unlock_conditions": {
+      "quest_completion": [],
+      "combination": "single_or_none",
+      "additional_conditions": "This quest is active from the start of the game.",
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:escape-from-squid-coast",
+        "field": "location_role",
+        "wikily": [],
+        "metabot": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+      }
+    ]
+  }
+]

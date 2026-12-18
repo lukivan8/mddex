@@ -1,0 +1,402 @@
+{
+  "slug": "mob-zombie",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Zombie",
+  "image": "images/447445181f33c8cb0b1a0b265f7f93a25bc275ff40fb602233bc4a1cb65b6e88.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/zombie",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/zombie\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/zombie\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/zombie | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "zombie",
+    "name": "Zombie",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 8,
+    "speed": 300,
+    "poise": 28,
+    "souls": 4,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 6,
+        "splash": null,
+        "element": null,
+        "cooldown": 0.5
+      }
+    ],
+    "resist": [
+      {
+        "type": "Blast",
+        "multiplier": 1.5
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 8,
+        "speed": 300,
+        "poise": 28,
+        "souls": 4,
+        "damage": 6,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Soul imbalance",
+        "health": 12,
+        "speed": 300,
+        "poise": 28,
+        "souls": 4,
+        "damage": 6,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Variant I",
+        "health": 36,
+        "speed": 300,
+        "poise": 70,
+        "souls": 4,
+        "damage": 8,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      },
+      {
+        "label": "Variant II",
+        "health": 52,
+        "speed": 300,
+        "poise": 80,
+        "souls": 4,
+        "damage": 10,
+        "resist": [
+          {
+            "type": "Blast",
+            "multiplier": 1.5
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.3.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Deep Dark",
+        "href": "https://www.dungeons.tools/2/locations/the-deep-dark",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-the-deep-dark"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Squid Coast",
+        "href": "https://www.dungeons.tools/2/locations/squid-coast",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-squid-coast"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:zombie",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/zombie",
+      "kind": "Mob",
+      "lead": "Takes x1.5 Explosion damage. Appears in 8 areas.",
+      "name": "Zombie",
+      "slug": "zombie",
+      "drops": [],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Explosion",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [],
+      "places": {
+        "$shared": "wikily.places.de7332a5"
+      },
+      "quests": [],
+      "weakTo": [
+        "Explosion"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage."
+        }
+      ],
+      "regions": [
+        "Camp",
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/mucked",
+          "catalog_slug": "mob-mucked",
+          "title": "Mucked",
+          "subtitle": "Variant"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/frozen",
+          "catalog_slug": "mob-frozen",
+          "title": "Frozen",
+          "subtitle": "Variant"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/husk",
+          "catalog_slug": "mob-husk",
+          "title": "Husk",
+          "subtitle": "Variant"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-zombie",
+          "catalog_slug": "mob-soul-corrupted-zombie",
+          "title": "Soul Corrupted Zombie",
+          "subtitle": "Soul Corrupted form"
+        }
+      ],
+      "rewards": [],
+      "groupTag": "",
+      "soulNote": "",
+      "statuses": [],
+      "weakText": "Explosion x1.5",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/frozen-highlands",
+          "title": "Frozen Highlands Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/honeycomb-fields",
+          "title": "Honeycomb Fields Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/howling-woods",
+          "title": "Howling Woods Dungeons"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/dungeons/rainy-plains",
+          "title": "Rainy Plains Dungeons"
+        }
+      ],
+      "regionText": "Camp, Overworld and The Sift",
+      "resistText": "",
+      "appliesText": "",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Camp"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Explosion damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/zombie",
+      "regions": [
+        "Camp",
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.de7332a5"
+      },
+      "conditions": null,
+      "instances": {
+        "$shared": "spawn_conditions.instances.295ec600"
+      }
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/zombie",
+      "guaranteed": [],
+      "quest_rewards": [],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/447445181f33c8cb0b1a0b265f7f93a25bc275ff40fb602233bc4a1cb65b6e88.png",
+    "render": "images/36d3cecdbdd38a5597da1a505e2941ca2a3cd0ed6423bc6c8a63a332711ea461.png",
+    "forms.0.render": "images/447445181f33c8cb0b1a0b265f7f93a25bc275ff40fb602233bc4a1cb65b6e88.png",
+    "forms.1.render": "images/447445181f33c8cb0b1a0b265f7f93a25bc275ff40fb602233bc4a1cb65b6e88.png",
+    "forms.2.render": "images/b7fe3a204120690ce612590ae2516698be4b5e8dce055ac8f7c4568644e93791.png",
+    "forms.3.render": "images/cd954b1b6ad8438170fcfb63e47f568d1609e475b364bdb351c7f8118d8d93f1.png",
+    "areas.0.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.1.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.2.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png",
+    "areas.3.icon": "images/974b3c3263c396410e7e231f08c405dbb108f9ba7c708752757e6a8398c36d16.png",
+    "areas.4.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.5.icon": "images/5bf516518e3c092fc1dbadc5ce9272700e1f5b42b7de16da311417c431ab52ec.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:zombie",
+    "source_url": "https://www.dungeons.tools/2/enemies/zombie",
+    "content_sha256": "23e7ddca19ee93202ac03e2f9fb2eef7c01f39649558084f72d4061003a39bff",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:zombie",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/zombie",
+        "content_sha256": "e00d293893deca5df29d873e870d24c3667ebcf209187a5429a309a1545efd44",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

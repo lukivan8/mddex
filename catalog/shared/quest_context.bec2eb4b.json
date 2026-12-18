@@ -1,0 +1,696 @@
+[
+  {
+    "source_key": "quests:illegal-illager-trials",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+    "name": "Illegal Illager Trials",
+    "type": "Side Quest",
+    "giver": null,
+    "giver_note": null,
+    "area": "Rainy Plains",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "title": "Wading Rainy Plains",
+        "subtitle": "Core Quest 9 of 15, in Brave Haven",
+        "quest_key": "quests:wading-rainy-plains"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "title": "Rainy Plains",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/corrupted-seeds",
+          "catalog_slug": "artifact-corrupted-seeds",
+          "title": "Corrupted Seeds",
+          "subtitle": "Special"
+        }
+      ],
+      "repeat_completion": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+          "catalog_slug": "talisman-armadillo-amulet",
+          "title": "Armadillo Amulet",
+          "subtitle": ""
+        }
+      ],
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/corrupted-seeds",
+          "catalog_slug": "artifact-corrupted-seeds",
+          "title": "Corrupted Seeds",
+          "subtitle": "Special"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+          "catalog_slug": "talisman-armadillo-amulet",
+          "title": "Armadillo Amulet",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:illegal-illager-trials",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+      "all": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/corrupted-seeds",
+          "catalog_slug": "artifact-corrupted-seeds",
+          "title": "Corrupted Seeds",
+          "subtitle": "Special"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+          "catalog_slug": "talisman-armadillo-amulet",
+          "title": "Armadillo Amulet",
+          "subtitle": ""
+        }
+      ],
+      "each": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/armadillo-amulet",
+          "catalog_slug": "talisman-armadillo-amulet",
+          "title": "Armadillo Amulet",
+          "subtitle": ""
+        }
+      ],
+      "lead": "The villagers of Puddle Pond have heard rumors that a group of illagers have continued the Supreme Evoker’s soul corrupting experiments. Except now, with no more monsters or villagers to use as test subjects, they have started experimenting on themselves!\n\nYou must investigate the Red Tower and stop these mad illagers, or they might take back control over Rainy Plains.",
+      "name": "Illegal Illager Trials",
+      "slug": "illegal-illager-trials",
+      "after": [],
+      "first": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/corrupted-seeds",
+          "catalog_slug": "artifact-corrupted-seeds",
+          "title": "Corrupted Seeds",
+          "subtitle": "Special"
+        }
+      ],
+      "giver": "",
+      "order": 133,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+          "title": "Wading Rainy Plains",
+          "subtitle": "Core Quest 9 of 15, in Brave Haven"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+            "label": "Illegal Illager Trials",
+            "points": "4449,5590",
+            "category": "Side Quests",
+            "description": "Side Quest in Rainy Plains."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "",
+      "areaText": "Rainy Plains",
+      "completed": "A group of illagers moved back into the Red Tower to continue the Supreme Evoker's soul corrupting experiments, now experimenting on themselves!\n\nYou saved the villager they had captured and hunted down the troops before they were able to take back the other towers of Rainy Plains. Let's hope this puts an end to the experiments in Rainy Plains.",
+      "giverNote": "",
+      "mapRegion": "overworld",
+      "typeLabel": "Side Quest",
+      "objectives": [
+        {
+          "title": "Head to the Red Tower",
+          "subtitle": ""
+        },
+        {
+          "title": "Investigate the tower",
+          "subtitle": ""
+        },
+        {
+          "title": "Free the captured Villager",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Track the soul corrupted illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the soul corrupted illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Track the soul corrupted illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Defeat the soul corrupted illagers",
+          "subtitle": ""
+        },
+        {
+          "title": "Return to Puddle Pond",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+          "catalog_slug": "location-rainy-plains",
+          "title": "Rainy Plains",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "nObjectives": "9",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "A group of illagers moved back into the Red Tower to continue the Supreme Evoker's soul corrupting experiments, now experimenting on themselves!\n\nYou saved the villager they had captured and hunted down the troops before they were able to take back the other towers of Rainy Plains. Let's hope this puts an end to the experiments in Rainy Plains."
+    },
+    "objectives": [
+      {
+        "title": "Head to the Red Tower",
+        "subtitle": ""
+      },
+      {
+        "title": "Investigate the tower",
+        "subtitle": ""
+      },
+      {
+        "title": "Free the captured Villager",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Track the soul corrupted illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the soul corrupted illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Track the soul corrupted illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Defeat the soul corrupted illagers",
+        "subtitle": ""
+      },
+      {
+        "title": "Return to Puddle Pond",
+        "subtitle": ""
+      }
+    ],
+    "completion": "A group of illagers moved back into the Red Tower to continue the Supreme Evoker's soul corrupting experiments, now experimenting on themselves!\n\nYou saved the villager they had captured and hunted down the troops before they were able to take back the other towers of Rainy Plains. Let's hope this puts an end to the experiments in Rainy Plains.",
+    "unlocks": null,
+    "follow_up_quests": [],
+    "order": 133,
+    "bosses": [],
+    "map_region": "overworld",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+          "label": "Illegal Illager Trials",
+          "points": "4449,5590",
+          "category": "Side Quests",
+          "description": "Side Quest in Rainy Plains."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 21,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Rainy Plains",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+      "catalog_slug": "location-rainy-plains"
+    },
+    "supplemental_evidence": {
+      "key": "illegal-illager-trials",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/illegal-illager-trials",
+      "content_sha256": "4935422eff4750a08ad2448a0c1beba1201ba887ff9bb1a5b8b4aae8ba5ab314",
+      "name": "Illegal Illager Trials",
+      "recommended_level": 21,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Rainy Plains",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+        "catalog_slug": "location-rainy-plains"
+      },
+      "prerequisites": [
+        {
+          "name": "Wading Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/wading-rainy-plains"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Head to the Red Tower",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Investigate the tower",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Free the captured Villager",
+          "action": "other",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Free the captured Villager",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Defeat the illagers",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Track the soul corrupted illagers",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Defeat the soul corrupted illagers",
+          "action": "defeat",
+          "count": 7,
+          "targets": [
+            {
+              "name": "Soul Corrupted Vindicator",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/vindicator#soul-corrupted"
+            },
+            {
+              "name": "Vindicator",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/vindicator"
+            },
+            {
+              "name": "Pillager",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/pillager"
+            }
+          ]
+        },
+        {
+          "order": 8,
+          "text": "Track the soul corrupted illagers",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Defeat the soul corrupted illagers",
+          "action": "defeat",
+          "count": 9,
+          "targets": [
+            {
+              "name": "Soul Corrupted Geomancer",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/geomancer#soul-corrupted"
+            },
+            {
+              "name": "Pillager",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/pillager"
+            },
+            {
+              "name": "Vindicator",
+              "href": "https://metabot.gg/en/minecraft-dungeons-2/mobs/vindicator"
+            }
+          ]
+        },
+        {
+          "order": 10,
+          "text": "Return to Puddle Pond",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "No objective of this quest has a fixed spot in the game data; it takes place in Rainy Plains.",
+        "links": [
+          {
+            "name": "Show Rainy Plains on the map",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=area:rainy-plains"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "46d407cc72ba3a5a9b81c22cff9900feae24cf829900e38c129184c724794945",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/illegal-illager-trials",
+        "content_sha256": "4935422eff4750a08ad2448a0c1beba1201ba887ff9bb1a5b8b4aae8ba5ab314",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:wading-rainy-plains"
+    ],
+    "follow_up_keys": [],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      },
+      {
+        "source_key": "quests:the-lost-merchant",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "name": "The Lost Merchant",
+        "type": "Core Quest",
+        "giver": "Farmer",
+        "area": "Honeycomb Fields",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields",
+            "title": "Honeycomb Fields",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-illagers-from-the-rift"
+        ],
+        "follow_up_keys": [
+          "quests:the-silence-in-little-howl"
+        ]
+      },
+      {
+        "source_key": "quests:the-silence-in-little-howl",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "name": "The Silence in Little Howl",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-lost-merchant"
+        ],
+        "follow_up_keys": [
+          "quests:training-with-the-enchantsmith"
+        ]
+      },
+      {
+        "source_key": "quests:training-with-the-enchantsmith",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "name": "Training with the Enchantsmith",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-silence-in-little-howl"
+        ],
+        "follow_up_keys": [
+          "quests:corruption-in-the-woods",
+          "quests:part-of-the-pack"
+        ]
+      },
+      {
+        "source_key": "quests:corruption-in-the-woods",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "name": "Corruption in the Woods",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:training-with-the-enchantsmith"
+        ],
+        "follow_up_keys": [
+          "quests:down-into-the-deep-dark",
+          "quests:the-clerics-apprentice",
+          "quests:the-witch-revived"
+        ]
+      },
+      {
+        "source_key": "quests:down-into-the-deep-dark",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "name": "Down into the Deep Dark",
+        "type": "Core Quest",
+        "giver": "Forager",
+        "area": "Howling Woods",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods",
+            "title": "Howling Woods",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:corruption-in-the-woods"
+        ],
+        "follow_up_keys": [
+          "quests:the-missing-note-blocks",
+          "quests:the-twisted-warden-revived"
+        ]
+      },
+      {
+        "source_key": "quests:the-missing-note-blocks",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "name": "The Missing Note Blocks",
+        "type": "Core Quest",
+        "giver": null,
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Howling Woods",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+          "catalog_slug": "location-howling-woods"
+        },
+        "recommended_level": 6,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:down-into-the-deep-dark"
+        ],
+        "follow_up_keys": [
+          "quests:the-sneezing-golem",
+          "quests:the-trembling-golem",
+          "quests:wading-rainy-plains"
+        ]
+      },
+      {
+        "source_key": "quests:wading-rainy-plains",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "name": "Wading Rainy Plains",
+        "type": "Core Quest",
+        "giver": null,
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Rainy Plains",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+          "catalog_slug": "location-rainy-plains"
+        },
+        "recommended_level": 21,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:the-missing-note-blocks"
+        ],
+        "follow_up_keys": [
+          "quests:hiking-frozen-highlands",
+          "quests:illegal-illager-trials",
+          "quests:recycling-your-monstrosity",
+          "quests:the-copper-monstrosity-revived",
+          "quests:the-rusting-golem",
+          "quests:wildflower-warrior"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:wading-rainy-plains"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:illegal-illager-trials",
+        "field": "objective_count",
+        "wikily": 9,
+        "metabot": 10,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      }
+    ]
+  }
+]

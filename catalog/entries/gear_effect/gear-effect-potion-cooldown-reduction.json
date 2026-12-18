@@ -1,0 +1,412 @@
+{
+  "slug": "gear-effect-potion-cooldown-reduction",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Potion Maker",
+  "image": "images/53f41a2fccc93a0f26fee4957902d81a0852aca48693c1634e05d7c47b06921d.png",
+  "source_url": "https://www.dungeons.tools/2/effects/potion-maker",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/potion-maker\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Reduces potion cooldown time by 5%.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "potion-maker",
+    "name": "Potion Maker",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Reduces potion cooldown time by 5%.",
+    "category": "utility",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Reduces potion cooldown time by 5%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Reduces potion cooldown time by 10%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Reduces potion cooldown time by 20%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Reduces potion cooldown time by 25%."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Reduces potion cooldown time by 10%."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Reduces potion cooldown time by 15%."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Reduces potion cooldown time by 25%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Glowstone Flask",
+        "href": "https://www.dungeons.tools/2/artifacts/glowstone-flask",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "talisman-glowstone-flask"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:potion-maker",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Potion Maker is an utility gear effect (Tiers I, II, III).",
+      "name": "Potion Maker",
+      "slug": "potion-maker",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-boots",
+          "catalog_slug": "armor-bounty-hunter-boots",
+          "title": "Bounty Hunter Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-helmet",
+          "catalog_slug": "armor-bounty-hunter-helmet",
+          "title": "Bounty Hunter Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-shinguards",
+          "catalog_slug": "armor-bounty-hunter-shinguards",
+          "title": "Bounty Hunter Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/bounty-hunter-chestplate",
+          "catalog_slug": "armor-bounty-hunter-chestplate",
+          "title": "Bounty Hunter Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-sweater",
+          "catalog_slug": "armor-torso-steel-wool-chestplate",
+          "title": "Steel Wool Sweater"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-leggings",
+          "catalog_slug": "armor-legs-steel-wool-leggings",
+          "title": "Steel Wool Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-boots",
+          "catalog_slug": "armor-feet-steel-wool-boots",
+          "title": "Steel Wool Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/steel-wool-cap",
+          "catalog_slug": "armor-head-steel-wool-hat",
+          "title": "Steel Wool Cap"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-boots",
+          "catalog_slug": "armor-feet-sculk-digger-boots",
+          "title": "Sculk Digger Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-robe",
+          "catalog_slug": "armor-sculk-digger-robe",
+          "title": "Sculk Digger Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-hood",
+          "catalog_slug": "armor-sculk-digger-hood",
+          "title": "Sculk Digger Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sculk-digger-leggings",
+          "catalog_slug": "armor-sculk-digger-leggings",
+          "title": "Sculk Digger Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-helmet",
+          "catalog_slug": "armor-protector-helmet",
+          "title": "Protector Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-chestplate",
+          "catalog_slug": "armor-protector-chestplate",
+          "title": "Protector Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-shinguards",
+          "catalog_slug": "armor-legs-protector-shinguards",
+          "title": "Protector Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/protector-boots",
+          "catalog_slug": "armor-protector-boots",
+          "title": "Protector Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-mask",
+          "catalog_slug": "armor-wood-hood",
+          "title": "Treehugger Mask"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-chestplate",
+          "catalog_slug": "armor-wood-chestplate",
+          "title": "Treehugger Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-leggings",
+          "catalog_slug": "armor-wood-leggings",
+          "title": "Treehugger Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/treehugger-clogs",
+          "catalog_slug": "armor-wood-boots",
+          "title": "Treehugger Clogs"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-cap",
+          "catalog_slug": "armor-mushroom-cap",
+          "title": "Mushroom Cap"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-robe",
+          "catalog_slug": "armor-mushroom-robe",
+          "title": "Mushroom Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-leggings",
+          "catalog_slug": "armor-mushroom-leggings",
+          "title": "Mushroom Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/mushroom-boots",
+          "catalog_slug": "armor-mushroom-boots",
+          "title": "Mushroom Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-hood",
+          "catalog_slug": "armor-head-sifter-hat",
+          "title": "Sifter Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-robe",
+          "catalog_slug": "armor-torso-sifter-chestplate",
+          "title": "Sifter Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-leggings",
+          "catalog_slug": "armor-legs-sifter-leggings",
+          "title": "Sifter Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sifter-boots",
+          "catalog_slug": "armor-feet-sifter-boots",
+          "title": "Sifter Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-helmet",
+          "catalog_slug": "armor-head-redstone-helmet",
+          "title": "Redstone Helmet"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-chestplate",
+          "catalog_slug": "armor-redstone-chestplate",
+          "title": "Redstone Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-shinguards",
+          "catalog_slug": "armor-redstone-shinguards",
+          "title": "Redstone Shinguards"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/redstone-boots",
+          "catalog_slug": "armor-feet-redstone-boots",
+          "title": "Redstone Boots"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Potion Maker I",
+          "subtitle": "Reduces potion cooldown time by 5%."
+        },
+        {
+          "title": "Potion Maker II",
+          "subtitle": "Reduces potion cooldown time by 10%."
+        },
+        {
+          "title": "Potion Maker III",
+          "subtitle": "Reduces potion cooldown time by 20%."
+        }
+      ],
+      "where": "Can roll on 72 armor pieces (Bounty Hunter Boots, Bounty Hunter Helmet, Bounty Hunter Shinguards, Bounty Hunter Chestplate, Steel Wool Sweater, Steel Wool Leggings, Steel Wool Boots, Steel Wool Cap, Sculk Digger Boots, Sculk Digger Robe, Sculk Digger Hood, Sculk Digger Leggings, Protector Helmet, Protector Chestplate, Protector Shinguards, Protector Boots, Treehugger Mask, Treehugger Chestplate, Treehugger Leggings, Treehugger Clogs, Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings, Beekeeper Boots, Mushroom Cap, Mushroom Robe, Mushroom Leggings, Mushroom Boots, Sifter Hood, Sifter Robe, Sifter Leggings, Sifter Boots, Redstone Helmet, Redstone Chestplate, Redstone Shinguards and Redstone Boots and their Unique versions).",
+      "uniques": [],
+      "category": "Utility",
+      "listLine": "Reduces potion cooldown time by 5%.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+          "catalog_slug": "talisman-glowstone-flask",
+          "title": "Glowstone Flask level I",
+          "subtitle": "Reduces potion cooldown time by 10%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+          "catalog_slug": "talisman-glowstone-flask",
+          "title": "Glowstone Flask level II",
+          "subtitle": "Reduces potion cooldown time by 15%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/glowstone-flask",
+          "catalog_slug": "talisman-glowstone-flask",
+          "title": "Glowstone Flask level III",
+          "subtitle": "Reduces potion cooldown time by 25%."
+        }
+      ],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Reduces potion cooldown time by 5%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/53f41a2fccc93a0f26fee4957902d81a0852aca48693c1634e05d7c47b06921d.png",
+    "carriers.0.icon": "images/3f89505e04e6539027fb7ce97e6432d20a4224d86ab7a0a5cdec3a4a1738d4dc.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:potion-maker",
+    "source_url": "https://www.dungeons.tools/2/effects/potion-maker",
+    "content_sha256": "92adcabb7f9129f362fa508cbf22f18bb77d973357d823c37b7fae2800de5b22",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Potion cooldown reduction"
+    ],
+    "prior_descriptions": [
+      "Reduces potion cooldown time by X%."
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:potion-maker",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/potion-maker",
+        "content_sha256": "f7366b5b478fae883b8dcdd8289ef073c076bddeb605803bb5df274aa943ab9f",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/corrupted-seeds",
+    "catalog_slug": "artifact-corrupted-seeds",
+    "title": "Corrupted Seeds",
+    "subtitle": "First-clear reward of Illegal Illager Trials"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/creeper-candle",
+    "catalog_slug": "artifact-creeper-candle",
+    "title": "Creeper Candle",
+    "subtitle": "First-clear reward of The Creeper Candle Conspiracy"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/echo-ocarina",
+    "catalog_slug": "artifact-echo-ocarina",
+    "title": "Echo Ocarina",
+    "subtitle": "First-clear reward of Wrath of the Sculkers"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/honey-dipper",
+    "catalog_slug": "artifact-honey-dipper",
+    "title": "Honey Dipper",
+    "subtitle": "First-clear reward of The Illagers from the Rift"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/axe",
+    "catalog_slug": "melee_weapon-axe",
+    "title": "Axe",
+    "subtitle": "First-clear reward of The Silence in Little Howl"
+  },
+  {
+    "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/shortbow",
+    "catalog_slug": "ranged_weapon-shortbow",
+    "title": "Shortbow",
+    "subtitle": "First-clear reward of Wrath of the Sculkers"
+  }
+]

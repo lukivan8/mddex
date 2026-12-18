@@ -1,0 +1,122 @@
+{
+  "slug": "mob-soul-corrupted-flame-construct",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Soul Corrupted Flame Construct",
+  "image": "images/1771db045ef1d0d4e25806657326a90db48dc7b4a86265a523e5b09808a698f2.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-flame-construct",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/soul-corrupted-flame-construct\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "soul-corrupted-flame-construct",
+    "name": "Soul Corrupted Flame Construct",
+    "kind": "mob",
+    "mobKind": "soul-corrupted",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 266,
+    "speed": 350,
+    "poise": 266,
+    "souls": 50,
+    "attacks": [
+      {
+        "attack": "Area slam",
+        "damage": 30,
+        "splash": 15,
+        "element": null,
+        "cooldown": 5
+      },
+      {
+        "attack": "Continuous melee attack",
+        "damage": 5,
+        "splash": null,
+        "element": null,
+        "cooldown": 4
+      }
+    ],
+    "resist": [
+      {
+        "type": "Fire",
+        "multiplier": 0.5
+      },
+      {
+        "type": "Frost",
+        "multiplier": 2
+      }
+    ],
+    "forms": null,
+    "baseMob": {
+      "name": "Flame Construct",
+      "href": "https://www.dungeons.tools/2/enemies/flame-construct",
+      "catalog_slug": "mob-flame-construct"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": [
+      "toxic",
+      "freezing",
+      "zapping",
+      "burning",
+      "slasher",
+      "sniper",
+      "swiftness",
+      "persistence",
+      "orb-caster",
+      "life-leech",
+      "soul-wave",
+      "bubble-shield"
+    ],
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/1771db045ef1d0d4e25806657326a90db48dc7b4a86265a523e5b09808a698f2.png",
+    "render": "images/859a64b1d79e4823cb4465086cdd29a46b4373a250dae8e483377b9b22325905.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:soul-corrupted-flame-construct",
+    "source_url": "https://www.dungeons.tools/2/enemies/soul-corrupted-flame-construct",
+    "content_sha256": "9937ed38f609cb35b122fd46cb99e87dae94a8416a28ad3820e7a8406a6607c2",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

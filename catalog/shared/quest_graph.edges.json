@@ -1,0 +1,617 @@
+[
+  {
+    "from": "quests:a-friend-till-the-end",
+    "to": "quests:lonesome-in-lullaby-hills",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-friend-till-the-end",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lonesome-in-lullaby-hills",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:a-monstrosity-in-the-meadow",
+    "to": "quests:the-sculk-monstrosity-revived",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sculk-monstrosity-revived",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:a-monstrosity-in-the-meadow",
+    "to": "quests:wrath-of-the-sculkers",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:corruption-in-the-woods",
+    "to": "quests:down-into-the-deep-dark",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:corruption-in-the-woods",
+    "to": "quests:the-clerics-apprentice",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:corruption-in-the-woods",
+    "to": "quests:the-witch-revived",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-witch-revived",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:down-into-the-deep-dark",
+    "to": "quests:the-missing-note-blocks",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:down-into-the-deep-dark",
+    "to": "quests:the-twisted-warden-revived",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/down-into-the-deep-dark",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-twisted-warden-revived",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:escape-from-squid-coast",
+    "to": "quests:the-illagers-from-the-rift",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:hiking-frozen-highlands",
+    "to": "quests:gone-fishing",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/gone-fishing",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:hiking-frozen-highlands",
+    "to": "quests:illager-intelligence",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illager-intelligence",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:hiking-frozen-highlands",
+    "to": "quests:returning-the-note-blocks",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:hiking-frozen-highlands",
+    "to": "quests:the-fight-at-the-end-of-the-tunnel",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-fight-at-the-end-of-the-tunnel",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:hiking-frozen-highlands",
+    "to": "quests:the-freezing-golem",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-freezing-golem",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:hiking-frozen-highlands",
+    "to": "quests:the-prime-enchanter-revived",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-prime-enchanter-revived",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:lost-harmonies",
+    "to": "quests:a-monstrosity-in-the-meadow",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-monstrosity-in-the-meadow",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:lost-harmonies",
+    "to": "quests:rage-of-the-sifters",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/rage-of-the-sifters",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:lost-harmonies",
+    "to": "quests:wobble-run",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wobble-run",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:returning-the-note-blocks",
+    "to": "quests:lost-harmonies",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/returning-the-note-blocks",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/lost-harmonies",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-final-souldown",
+    "to": "quests:a-friend-till-the-end",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-friend-till-the-end",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-final-souldown",
+    "to": "quests:the-final-souldown-encore",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown-encore",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-final-souldown",
+    "to": "quests:the-redstone-monstrosity-revived",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-redstone-monstrosity-revived",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-illagers-from-the-rift",
+    "to": "quests:keeper-of-the-bees",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/keeper-of-the-bees",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-illagers-from-the-rift",
+    "to": "quests:the-creeper-candle-conspiracy",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-creeper-candle-conspiracy",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-illagers-from-the-rift",
+    "to": "quests:the-lost-merchant",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-lost-merchant",
+    "to": "quests:the-silence-in-little-howl",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-missing-note-blocks",
+    "to": "quests:the-sneezing-golem",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-sneezing-golem",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-missing-note-blocks",
+    "to": "quests:the-trembling-golem",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-trembling-golem",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-missing-note-blocks",
+    "to": "quests:wading-rainy-plains",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:the-silence-in-little-howl",
+    "to": "quests:training-with-the-enchantsmith",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:training-with-the-enchantsmith",
+    "to": "quests:corruption-in-the-woods",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/corruption-in-the-woods",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:training-with-the-enchantsmith",
+    "to": "quests:part-of-the-pack",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/training-with-the-enchantsmith",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/part-of-the-pack",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wading-rainy-plains",
+    "to": "quests:hiking-frozen-highlands",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands",
+        "field": "before"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "after"
+      }
+    ]
+  },
+  {
+    "from": "quests:wading-rainy-plains",
+    "to": "quests:illegal-illager-trials",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/illegal-illager-trials",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wading-rainy-plains",
+    "to": "quests:recycling-your-monstrosity",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/recycling-your-monstrosity",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wading-rainy-plains",
+    "to": "quests:the-copper-monstrosity-revived",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wading-rainy-plains",
+    "to": "quests:the-rusting-golem",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-rusting-golem",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wading-rainy-plains",
+    "to": "quests:wildflower-warrior",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wildflower-warrior",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wrath-of-the-sculkers",
+    "to": "quests:a-dip-in-ichor-springs",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/a-dip-in-ichor-springs",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wrath-of-the-sculkers",
+    "to": "quests:breaking-camps",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps",
+        "field": "before"
+      }
+    ]
+  },
+  {
+    "from": "quests:wrath-of-the-sculkers",
+    "to": "quests:the-final-souldown",
+    "relation": "quest_completion_unlock",
+    "evidence": [
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/wrath-of-the-sculkers",
+        "field": "after"
+      },
+      {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown",
+        "field": "before"
+      }
+    ]
+  }
+]

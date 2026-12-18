@@ -1,0 +1,109 @@
+{
+  "slug": "status-blizzard-bangle",
+  "category": "status",
+  "type": "status",
+  "variation": "Blizzard Bangle",
+  "image": "images/cb808c986dbf3d9e525cc5089dc62dd62456eaf22d99a8b7fe72b8cdf2e88561.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/blizzard-bangle",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/blizzard-bangle\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/blizzard-bangle | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Melee attacks deal additional Frost damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "blizzard-bangle",
+    "name": "Blizzard Bangle",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Melee attacks deal additional Frost damage.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:blizzard-bangle",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/blizzard-bangle",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/blizzard-bangle",
+          "catalog_slug": "artifact-blizzard-bangle",
+          "title": "Blizzard Bangle",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Blizzard Bangle",
+      "slug": "blizzard-bangle",
+      "immune": [],
+      "effects": [],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Melee attacks deal additional Frost damage.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/cb808c986dbf3d9e525cc5089dc62dd62456eaf22d99a8b7fe72b8cdf2e88561.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:blizzard-bangle",
+    "source_url": "https://www.dungeons.tools/2/enchantments/blizzard-bangle",
+    "content_sha256": "affe263831de2ad2e4493f2a1e0a74768ba5eb371a5e3b51af5e263efcb9d82e",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:blizzard-bangle",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/blizzard-bangle",
+        "content_sha256": "6d3399b9a17c2ae64684322d51314360215f73e62c0e20dfcb817c26fb3c124a",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

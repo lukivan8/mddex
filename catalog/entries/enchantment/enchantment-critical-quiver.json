@@ -1,0 +1,316 @@
+{
+  "slug": "enchantment-critical-quiver",
+  "category": "enchantment",
+  "type": "enchantment",
+  "variation": "Critical Quiver",
+  "image": "images/7076a9f2991cdc7208aa46c97c6123358ebdc8d5650b19dc342c77a234041f4f.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/critical-quiver",
+  "evidence_note": "Wiki completeness baseline; page revision 3793064; checked 2026-09-28T06:25:48.889Z. Preview/community naming is authorized for publication by owner, not a claim of final-build confirmation. \nAutomated 2026-09-28T06:30:04.203Z; evidence: identity,category,type,description,applicable_categories,tier_effects=https://minecraft.wiki/w/Dungeons_II:Critical_Quiver\nOwner-provided Discord correction, received 2026-09-28T20:34:16.705Z: Lyme - Last Jarona [LCTD] reports Critical Quiver applicability as armor and acknowledges spreadsheet categorization errors. This is provisional compiler testimony, not independent wiki confirmation. Wiki Dungeons II:Critical Quiver revision 3793064 states Melee Weapon Ranged Weapon; the reported correction takes precedence for this field. Stable identity retained.\nAutomated 2026-09-28T20:34:37.634Z; evidence: identity-context=https://minecraft.wiki/w/Dungeons_II:Critical_Quiver\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/critical-quiver\nAutomated 2026-09-30T13:01:32.135Z; evidence: game_data=https://www.dungeons.tools/2/enchantments/critical-quiver\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/currencies\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant\nAutomated 2026-10-09T15:01:18.717Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver",
+  "description": "Critical hits restore arrows to your quiver.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "tier_effects": {
+    "1": "Critical hits restore 1 arrows.",
+    "2": "Critical hits restore 3 arrows.",
+    "3": "Critical hits restore 5 arrows."
+  },
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "critical-quiver",
+    "name": "Critical Quiver",
+    "kind": "enchantment",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Critical hits restore arrows to your quiver.",
+    "summary": null,
+    "category": "utility",
+    "slots": [
+      "Boots",
+      "Chest",
+      "Helmet",
+      "Leggings"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "name": null,
+        "text": "Critical hits restore 1 arrows.",
+        "cooldown": null
+      },
+      {
+        "tier": "II",
+        "name": null,
+        "text": "Critical hits restore 3 arrows.",
+        "cooldown": null
+      },
+      {
+        "tier": "III",
+        "name": null,
+        "text": "Critical hits restore 5 arrows.",
+        "cooldown": null
+      }
+    ],
+    "book": {
+      "name": "Critical Quiver",
+      "icon": {
+        "artwork_key": "book.icon"
+      },
+      "sources": [
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift"
+        }
+      ]
+    },
+    "wikily": {
+      "source_key": "enchantments:critical-quiver",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver",
+      "toc": [
+        {
+          "title": "Levels"
+        },
+        {
+          "title": "Enchantment book"
+        }
+      ],
+      "kind": "Utility enchantment",
+      "lead": "Critical Quiver is an utility enchantment that goes on armor items.",
+      "name": "Critical Quiver",
+      "slug": "critical-quiver",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantsmith",
+          "title": "Enchantsmith"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+          "catalog_slug": "location-brave-haven",
+          "title": "Brave Haven"
+        }
+      ],
+      "where": "The Critical Quiver book drops in the loot of The Sift.",
+      "goesOn": "Armor",
+      "levels": [
+        {
+          "title": "Critical Quiver I",
+          "subtitle": "Critical hits restore 1 arrows."
+        },
+        {
+          "title": "Critical Quiver II",
+          "subtitle": "Critical hits restore 3 arrows."
+        },
+        {
+          "title": "Critical Quiver III",
+          "subtitle": "Critical hits restore 5 arrows."
+        }
+      ],
+      "bookNote": "The Critical Quiver enchantment book grants level I. The Enchantsmith (in Brave Haven, Howling Woods, Frozen Highlands and Rainy Plains) applies it to an item and upgrades it to level II and III as the Enchantsmith's level rises; the book is kept and can be used any number of times. Enchanting needs Echo Shards.",
+      "carriers": [],
+      "category": "Utility",
+      "listLine": "Critical hits restore arrows to your quiver.",
+      "kindShort": "Enchantment",
+      "goesOnText": "Goes on: Armor",
+      "peersLabel": "More utility enchantments",
+      "description": "Critical hits restore arrows to your quiver."
+    },
+    "gear_rules": {
+      "$shared": "gear_rules"
+    },
+    "acquisition": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver",
+      "source_text": "The Critical Quiver book drops in the loot of The Sift.",
+      "sources": [
+        {
+          "type": "rift",
+          "name": "Frozen Highlands Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+          "entrance_area": "Frozen Highlands",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Howling Woods Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+          "entrance_area": "Howling Woods",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Honeycomb Fields Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+          "entrance_area": "Honeycomb Fields",
+          "destination": "The Sift"
+        },
+        {
+          "type": "rift",
+          "name": "Rainy Plains Rifts",
+          "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "source_url": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+          "entrance_area": "Rainy Plains",
+          "destination": "The Sift"
+        }
+      ],
+      "caveat": "Drop sources contain only specific places, named quests, dungeons and rifts. Enchantment books drop only in dungeons/rifts, with named quest rewards retained separately by type. Service locations and generic pools are not drop locations; no equal-probability claim."
+    },
+    "quest_context": [],
+    "reference_context": {
+      "$shared": "reference_context.enchantment"
+    },
+    "map_context": {
+      "$shared": "map_context.e20511b5"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/7076a9f2991cdc7208aa46c97c6123358ebdc8d5650b19dc342c77a234041f4f.png",
+    "book.icon": "images/7076a9f2991cdc7208aa46c97c6123358ebdc8d5650b19dc342c77a234041f4f.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "enchantment:critical-quiver",
+    "source_url": "https://www.dungeons.tools/2/enchantments/critical-quiver",
+    "content_sha256": "965030c0bc977ac94ad8a335ef3b4cb84dfca6ef27587bc3e8c026748898d319",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Critical_Quiver"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "enchantments:critical-quiver",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver",
+        "content_sha256": "e356d258a42b7031f8a6c9b7630e453a421853d2f8b6c79490215930696a9427",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "where",
+          "goesOn",
+          "levels",
+          "bookNote",
+          "carriers",
+          "category",
+          "listLine",
+          "kindShort",
+          "goesOnText",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "ae7ea9d40f6bfafeb780aa096f5518865e80ae5ae5847ebf4df58d7ccf8f2f15",
+        "fields": [
+          "reference_context",
+          "map_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    },
+    "owner_corrections": {
+      "drop_sources": {
+        "accepted_at": "2026-10-09",
+        "origin": "Explicit owner instruction in Codex chat",
+        "rule": "Drop tables retain specific places, named quests, dungeons and rifts only. Enchantment book drops are restricted to dungeons/rifts; named quest rewards remain quest rewards. Enchantsmith locations are service context.",
+        "excluded_source_entries": {
+          "acquisition.sources": [
+            {
+              "type": "area",
+              "name": "Brave Haven",
+              "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+              "catalog_slug": "location-brave-haven",
+              "source_url": "https://wikily.gg/minecraft-dungeons-2/enchantments/critical-quiver",
+              "condition": "The Critical Quiver book drops in the loot of The Sift."
+            }
+          ],
+          "book.sources": [
+            {
+              "type": "area",
+              "name": "Singer's Meadow",
+              "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+              "via": null,
+              "source_name": "Enchantment book pool (Singer's Meadow)",
+              "source_type": "books",
+              "catalog_slug": "location-singers-meadow"
+            }
+          ]
+        },
+        "source_disagreement": "Generic pools and linked service/region references are not specific drop evidence. Raw Wikily detail and excluded source entries are preserved for research."
+      }
+    }
+  }
+}

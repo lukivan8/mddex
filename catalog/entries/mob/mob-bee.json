@@ -1,0 +1,108 @@
+{
+  "slug": "mob-bee",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Bee",
+  "image": "images/81ffc2f8f2f05e95b0bbce24e63b9b92d0fc850135675bc83f251fe8dd838eb1.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/bee",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/bee\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "bee",
+    "name": "Bee",
+    "kind": "mob",
+    "mobKind": "hostile",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 17,
+    "speed": 320,
+    "poise": 80,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 17,
+        "speed": 320,
+        "poise": 80,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Honeypot",
+        "health": 500,
+        "speed": 400,
+        "poise": null,
+        "souls": null,
+        "damage": 5,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "icon": "images/81ffc2f8f2f05e95b0bbce24e63b9b92d0fc850135675bc83f251fe8dd838eb1.png",
+    "render": "images/ccb20f341dba08960df203b485ddb314e00f54471a33cbff84a74315fbd6d880.png",
+    "forms.0.render": "images/81ffc2f8f2f05e95b0bbce24e63b9b92d0fc850135675bc83f251fe8dd838eb1.png",
+    "forms.1.render": "images/81ffc2f8f2f05e95b0bbce24e63b9b92d0fc850135675bc83f251fe8dd838eb1.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:bee",
+    "source_url": "https://www.dungeons.tools/2/enemies/bee",
+    "content_sha256": "cd4f075be46e1ae6043e6a620e4c04beefd1e7610f415ba32409fed93374ff68",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

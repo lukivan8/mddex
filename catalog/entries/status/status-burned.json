@@ -1,0 +1,195 @@
+{
+  "slug": "status-burned",
+  "category": "status",
+  "type": "status",
+  "variation": "Burned",
+  "image": "images/1d549354a1f6e11de69788b67f66b015520ff8718d3fc9365ef5bb6eb0c197b9.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/burned",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/burned\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/burned | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Fire damage is being taken over time.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "burned",
+    "name": "Burned",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Fire damage is being taken over time.",
+    "alignment": "negative",
+    "wikily": {
+      "source_key": "status-effects:burned",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/pouch-of-ember",
+          "catalog_slug": "artifact-pouch-of-fire",
+          "title": "Pouch of Ember",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/cinder-scepter",
+          "catalog_slug": "artifact-fire-staff",
+          "title": "Cinder Scepter",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/blaze-bangle",
+          "catalog_slug": "artifact-blaze-bangle",
+          "title": "Blaze Bangle",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/flaming-quiver",
+          "catalog_slug": "artifact-flaming-quiver",
+          "title": "Flaming Quiver",
+          "subtitle": "Artifact"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-burning-blade",
+          "catalog_slug": "melee_weapon-burning-blade",
+          "title": "The Burning Blade",
+          "subtitle": "Melee weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/redstone-wrecker",
+          "catalog_slug": "melee_weapon-redstone-club",
+          "title": "Redstone Wrecker",
+          "subtitle": "Melee weapon"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/enchantments/fire-aspect",
+          "catalog_slug": "enchantment-fire-aspect",
+          "title": "Fire Aspect",
+          "subtitle": "Enchantment"
+        }
+      ],
+      "mobs": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/flame-construct",
+          "catalog_slug": "mob-flame-construct",
+          "title": "Flame Construct",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/monstrous-opus",
+          "catalog_slug": "mob-monstrous-opus",
+          "title": "Monstrous Opus",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube",
+          "catalog_slug": "mob-redstone-cube",
+          "title": "Redstone Cube",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "title": "Redstone Monstrosity",
+          "subtitle": "Boss"
+        }
+      ],
+      "name": "Burned",
+      "slug": "burned",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-cube",
+          "catalog_slug": "mob-redstone-cube",
+          "title": "Redstone Cube",
+          "subtitle": "Mob"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/redstone-monstrosity",
+          "catalog_slug": "mob-redstone-monstrosity",
+          "title": "Redstone Monstrosity",
+          "subtitle": "Boss"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/warden",
+          "catalog_slug": "mob-warden",
+          "title": "Warden",
+          "subtitle": "Mob"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Fire damage",
+          "value": "every 0.5 s"
+        }
+      ],
+      "alignment": "Negative",
+      "appliedBy": [
+        "Mobs",
+        "Gear"
+      ],
+      "description": "Fire damage is being taken over time.",
+      "appliedByText": "4 mobs and 7 gear items"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/1d549354a1f6e11de69788b67f66b015520ff8718d3fc9365ef5bb6eb0c197b9.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:burned",
+    "source_url": "https://www.dungeons.tools/2/enchantments/burned",
+    "content_sha256": "3a9869b25324750e20907f684d5924819236658e6414cc9a044881dbdc3cdc69",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:burned",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/burned",
+        "content_sha256": "8ccef3ea8f1f17fae7b25ec07972dbcb11b2eed00d20a736e8e78471a171e425",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

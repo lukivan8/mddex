@@ -1,0 +1,534 @@
+[
+  {
+    "source_key": "quests:the-lost-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+    "name": "The Lost Merchant",
+    "type": "Core Quest",
+    "giver": "Farmer",
+    "giver_note": null,
+    "area": "Honeycomb Fields",
+    "repeatable": false,
+    "prerequisites": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "title": "The Illagers from the Rift",
+        "subtitle": "Core Quest 2 of 15, given by the Cartographer, in Brave Haven",
+        "quest_key": "quests:the-illagers-from-the-rift"
+      }
+    ],
+    "locations": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+        "catalog_slug": "location-honeycomb-fields",
+        "title": "Honeycomb Fields",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "rewards": {
+      "first_completion": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings and Beekeeper Boots, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots",
+          "subtitle": ""
+        }
+      ],
+      "repeat_completion": [],
+      "all": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings and Beekeeper Boots, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots",
+          "subtitle": ""
+        }
+      ]
+    },
+    "native": {
+      "source_key": "quests:the-lost-merchant",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+      "all": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings and Beekeeper Boots, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots",
+          "subtitle": ""
+        }
+      ],
+      "each": [],
+      "lead": "There are rumors that the Illager High Council has been exploring the Deep Dark caves of Howling Woods. It may be connected to the rifts and how they have obtained their dangerous new powers.\n\nThe Merchant from Brave Haven was last seen heading toward the bridge into Howling Woods. Find the Merchant and make your way into Howling Woods.",
+      "name": "The Lost Merchant",
+      "slug": "the-lost-merchant",
+      "after": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+          "title": "The Silence in Little Howl",
+          "subtitle": "Core Quest 4 of 15, in Brave Haven"
+        }
+      ],
+      "first": [
+        {
+          "title": "2 drops from a list of 4",
+          "subtitle": "Beekeeper Veil, Beekeeper Suit, Beekeeper Leggings and Beekeeper Boots, Rare"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-veil",
+          "catalog_slug": "armor-head-beekeeper-veil",
+          "title": "Beekeeper Veil",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-suit",
+          "catalog_slug": "armor-beekeeper-suit",
+          "title": "Beekeeper Suit",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-leggings",
+          "catalog_slug": "armor-beekeeper-leggings",
+          "title": "Beekeeper Leggings",
+          "subtitle": ""
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/beekeeper-boots",
+          "catalog_slug": "armor-beekeeper-boots",
+          "title": "Beekeeper Boots",
+          "subtitle": ""
+        }
+      ],
+      "giver": "Farmer",
+      "order": 3,
+      "before": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+          "title": "The Illagers from the Rift",
+          "subtitle": "Core Quest 2 of 15, given by the Cartographer, in Brave Haven"
+        }
+      ],
+      "bosses": [],
+      "points": {
+        "frame": [
+          8192,
+          8192
+        ],
+        "groups": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+            "label": "The Lost Merchant",
+            "points": "2810,3658",
+            "category": "Core Quests",
+            "description": "Core Quest, given by the Farmer in Honeycomb Fields."
+          }
+        ]
+      },
+      "repeat": "No",
+      "unlocks": "New Quests, New Area and Brave Haven Content.",
+      "areaText": "Honeycomb Fields",
+      "completed": "The illagers sabotaged the bridge into Howling Woods and even attacked the poor Merchant tasked with repairing it.\n\nAfter finding the Merchant and escorting them back to their stall in Brave Haven, they crafted a new bridge lever. Now you can find out why the Illager High Council is so adamant about keeping you out of Howling Woods. What are they hiding?",
+      "giverNote": "",
+      "mapRegion": "overworld",
+      "typeLabel": "Core Quest",
+      "objectives": [
+        {
+          "title": "Speak to the Villager by the bridge",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the Merchant",
+          "subtitle": ""
+        },
+        {
+          "title": "Rescue the Merchant",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Merchant",
+          "subtitle": ""
+        },
+        {
+          "title": "Recover the Merchant's stolen supplies",
+          "subtitle": ""
+        },
+        {
+          "title": "Meet the Merchant at Honeycomb Farm",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Merchant",
+          "subtitle": ""
+        },
+        {
+          "title": "Travel to Brave Haven",
+          "subtitle": ""
+        },
+        {
+          "title": "Find the Merchant's stall",
+          "subtitle": ""
+        },
+        {
+          "title": "Speak to the Merchant",
+          "subtitle": ""
+        }
+      ],
+      "whereCards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields",
+          "title": "Honeycomb Fields",
+          "subtitle": "Area of the Overworld"
+        }
+      ],
+      "nObjectives": "10",
+      "rewardsNone": "",
+      "ambushReference": "",
+      "completedOrNone": "The illagers sabotaged the bridge into Howling Woods and even attacked the poor Merchant tasked with repairing it.\n\nAfter finding the Merchant and escorting them back to their stall in Brave Haven, they crafted a new bridge lever. Now you can find out why the Illager High Council is so adamant about keeping you out of Howling Woods. What are they hiding?"
+    },
+    "objectives": [
+      {
+        "title": "Speak to the Villager by the bridge",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the Merchant",
+        "subtitle": ""
+      },
+      {
+        "title": "Rescue the Merchant",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Merchant",
+        "subtitle": ""
+      },
+      {
+        "title": "Recover the Merchant's stolen supplies",
+        "subtitle": ""
+      },
+      {
+        "title": "Meet the Merchant at Honeycomb Farm",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Merchant",
+        "subtitle": ""
+      },
+      {
+        "title": "Travel to Brave Haven",
+        "subtitle": ""
+      },
+      {
+        "title": "Find the Merchant's stall",
+        "subtitle": ""
+      },
+      {
+        "title": "Speak to the Merchant",
+        "subtitle": ""
+      }
+    ],
+    "completion": "The illagers sabotaged the bridge into Howling Woods and even attacked the poor Merchant tasked with repairing it.\n\nAfter finding the Merchant and escorting them back to their stall in Brave Haven, they crafted a new bridge lever. Now you can find out why the Illager High Council is so adamant about keeping you out of Howling Woods. What are they hiding?",
+    "unlocks": "New Quests, New Area and Brave Haven Content.",
+    "follow_up_quests": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-silence-in-little-howl",
+        "title": "The Silence in Little Howl",
+        "subtitle": "Core Quest 4 of 15, in Brave Haven",
+        "quest_key": "quests:the-silence-in-little-howl"
+      }
+    ],
+    "order": 3,
+    "bosses": [],
+    "map_region": "overworld",
+    "map_points": {
+      "frame": [
+        8192,
+        8192
+      ],
+      "groups": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-lost-merchant",
+          "label": "The Lost Merchant",
+          "points": "2810,3658",
+          "category": "Core Quests",
+          "description": "Core Quest, given by the Farmer in Honeycomb Fields."
+        }
+      ]
+    },
+    "reward_semantics": "Selection-group candidates are not all guaranteed rewards; first and repeat completion remain distinct.",
+    "recommended_level": 2,
+    "minimum_level": null,
+    "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+    "start_location": {
+      "name": "Honeycomb Fields",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+      "catalog_slug": "location-honeycomb-fields"
+    },
+    "supplemental_evidence": {
+      "key": "the-lost-merchant",
+      "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-lost-merchant",
+      "content_sha256": "15ef5e7cb196d299c2fbe8889e3376a4f30bc75da49266bed8cd60b46d22eb98",
+      "name": "The Lost Merchant",
+      "recommended_level": 2,
+      "level_semantics": "Recommended player level for the quest area; not a minimum-level unlock requirement.",
+      "start_location": {
+        "name": "Honeycomb Fields",
+        "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      "prerequisites": [
+        {
+          "name": "The Illagers from the Rift",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-illagers-from-the-rift"
+        }
+      ],
+      "objectives": [
+        {
+          "order": 1,
+          "text": "Speak to the Villager by the bridge",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 2,
+          "text": "Find the Merchant",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 3,
+          "text": "Rescue the Merchant",
+          "action": "arena",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 4,
+          "text": "Speak to the Merchant",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 5,
+          "text": "Meet the Merchant at Honeycomb Farm",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 6,
+          "text": "Speak to the Merchant",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 7,
+          "text": "Travel to Brave Haven",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 8,
+          "text": "Find the Merchant's stall",
+          "action": "go_to",
+          "count": null,
+          "targets": []
+        },
+        {
+          "order": 9,
+          "text": "Speak to the Merchant",
+          "action": "interact",
+          "count": null,
+          "targets": []
+        }
+      ],
+      "map": {
+        "text": "No objective of this quest has a fixed spot in the game data; it takes place in Honeycomb Fields.",
+        "links": [
+          {
+            "name": "Show Honeycomb Fields on the map",
+            "href": "https://metabot.gg/en/minecraft-dungeons-2/map?m=area:honeycomb-fields"
+          }
+        ]
+      },
+      "source_claim": {
+        "game": "Minecraft Dungeons II",
+        "build": "1.1.1.0",
+        "extraction": "Source claims game-file extraction; upstream independence not established."
+      }
+    },
+    "provenance": {
+      "provider": "wikily.gg",
+      "content_sha256": "d0cc663482b46ed402c869abd0049fdd7d1f07d70bf4a332f2fdffb5c49a0b63",
+      "fields": [
+        "prerequisites",
+        "follow_up_quests",
+        "giver",
+        "locations",
+        "objectives",
+        "unlocks",
+        "rewards",
+        "map_points"
+      ],
+      "supplemental": {
+        "provider": "metabot.gg",
+        "source_url": "https://metabot.gg/en/minecraft-dungeons-2/quests/the-lost-merchant",
+        "content_sha256": "15ef5e7cb196d299c2fbe8889e3376a4f30bc75da49266bed8cd60b46d22eb98",
+        "fields": [
+          "recommended_level",
+          "start_location",
+          "objectives",
+          "map"
+        ],
+        "caveat": "Source-reported area and objective differences retained separately; Wikily remains primary quest evidence."
+      }
+    },
+    "prerequisite_keys": [
+      "quests:the-illagers-from-the-rift"
+    ],
+    "follow_up_keys": [
+      "quests:the-silence-in-little-howl"
+    ],
+    "prerequisite_quests": [
+      {
+        "source_key": "quests:escape-from-squid-coast",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/escape-from-squid-coast",
+        "name": "Escape from Squid Coast",
+        "type": "Core Quest",
+        "giver": "Active from the start",
+        "area": null,
+        "locations": [],
+        "start_location": {
+          "name": "Squid Coast",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+          "catalog_slug": "location-squid-coast"
+        },
+        "recommended_level": null,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [],
+        "follow_up_keys": [
+          "quests:the-illagers-from-the-rift"
+        ]
+      },
+      {
+        "source_key": "quests:the-illagers-from-the-rift",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/quests/the-illagers-from-the-rift",
+        "name": "The Illagers from the Rift",
+        "type": "Core Quest",
+        "giver": "Cartographer",
+        "area": "Brave Haven",
+        "locations": [
+          {
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+            "catalog_slug": "location-brave-haven",
+            "title": "Brave Haven",
+            "subtitle": "Area of the Overworld"
+          }
+        ],
+        "start_location": {
+          "name": "Honeycomb Fields",
+          "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+          "catalog_slug": "location-honeycomb-fields"
+        },
+        "recommended_level": 2,
+        "minimum_level": null,
+        "level_semantics": "Area recommendation, not a level gate. Minimum unlock level is unknown.",
+        "prerequisite_keys": [
+          "quests:escape-from-squid-coast"
+        ],
+        "follow_up_keys": [
+          "quests:keeper-of-the-bees",
+          "quests:the-creeper-candle-conspiracy",
+          "quests:the-lost-merchant"
+        ]
+      }
+    ],
+    "unlock_conditions": {
+      "quest_completion": [
+        "quests:the-illagers-from-the-rift"
+      ],
+      "combination": "single_or_none",
+      "additional_conditions": null,
+      "minimum_level": null,
+      "caveat": "No prerequisite combination, exclusive path or minimum-level gate inferred from the listed source links."
+    },
+    "source_conflicts": [
+      {
+        "quest_key": "quests:the-lost-merchant",
+        "field": "objective_count",
+        "wikily": 10,
+        "metabot": 9,
+        "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+      }
+    ]
+  }
+]

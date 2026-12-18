@@ -1,0 +1,65 @@
+{
+  "slug": "status-stampeding",
+  "category": "status",
+  "type": "status",
+  "variation": "Stampeding",
+  "image": "images/0a78c073ab19ebeafd801cef48eb06cd913755a818a1fcb9df81033a60f7ddcd.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/stampeding",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/stampeding\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Movement speed is slightly increased and running into mobs knocks them back and deals damage.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "stampeding",
+    "name": "Stampeding",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Movement speed is slightly increased and running into mobs knocks them back and deals damage.",
+    "alignment": "positive",
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/0a78c073ab19ebeafd801cef48eb06cd913755a818a1fcb9df81033a60f7ddcd.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:stampeding",
+    "source_url": "https://www.dungeons.tools/2/enchantments/stampeding",
+    "content_sha256": "4b670bfe456c581bf868746a80f7bb1a6b147c9e6561aac59a6c75df483fe81b",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

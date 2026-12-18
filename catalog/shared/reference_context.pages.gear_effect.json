@@ -1,0 +1,416 @@
+[
+  {
+    "kind": "soul-storms",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+    "title": "Soul Storms",
+    "text": "Soul Storms\nSystemsSoul Storms\nSoul Storms begin once The Final Souldown is completed. A storm covers one of 7 areas with more hostile mobs that respawn faster; destroying its Storm Generators quells it. A storm lasts 20 minutes and a new one starts every 40 minutes, the schedule at release. The in-game tutorial says instead that storms appear every hour and last around 40 minutes.\nAreas\n7\nStorm length\n20 min\nStarts every\n40 min\nGenerator spots\n52\nStorm Generator spots\nA Storm Generator spawns at these spots only while a Soul Storm is in the area; its tier is rolled Easy 2 : Medium 2 : Hard 1.\nAreas of the Soul Storms\nHowling Woods\nArea of the Overworld\n\nSinger's Meadow\nArea of The Sift\n\nRainy Plains\nArea of the Overworld\n\nHumbler Huskland\nArea of The Sift\n\nLullaby Hills\nArea of The Sift\n\nFrozen Highlands\nArea of the Overworld\n\nHoneycomb Fields\nArea of the Overworld\n\nStorm Generators\nEasy Storm Generator\nRolled with weight 2 of 5; no Shield Generator\n\nMedium Storm Generator\nRolled with weight 2 of 5; spawns a Shield Generator at a 16% chance, 60 s cooldown\n\nHard Storm Generator\nRolled with weight 1 of 5; spawns a Shield Generator at a 40% chance, 45 s cooldown\n\nStorm Generator\nThis is a Storm Generator. When it is not shielded by a Shield Generator, it is vulnerable. Destroy it to stop the mob onslaught!\n\nShield Generator\nThis is a Shield Generator. It protects Storm Generators. Destroy it to remove the Storm Generator's shields!\n\nExtra effects\nIn Soul Storms, items have a chance to drop with an extra effect! Items from Soul Storm rewards salvage for 2 times as much.\n\nReward chests\nEasy Storm Generator chest\n1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds\n\nMedium Storm Generator chest\n1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds\n\nHard Storm Generator chest\n2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds\n\nSoul Storm reward chest, Low\n2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds\n\nSoul Storm reward chest, Medium\n3 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds\n\nSoul Storm reward chest, High\n4 items; Echo Shards: 4, plus 3 rolls at 33%; Emeralds",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Howling Woods",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Singer's Meadow",
+        "text": "Area of The Sift",
+        "links": [
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Rainy Plains",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Rainy Plains",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Humbler Huskland",
+        "text": "Area of The Sift",
+        "links": [
+          {
+            "name": "Humbler Huskland",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Lullaby Hills",
+        "text": "Area of The Sift",
+        "links": [
+          {
+            "name": "Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Frozen Highlands",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Frozen Highlands",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Easy Storm Generator",
+        "text": "Rolled with weight 2 of 5; no Shield Generator",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Medium Storm Generator",
+        "text": "Rolled with weight 2 of 5; spawns a Shield Generator at a 16% chance, 60 s cooldown",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Hard Storm Generator",
+        "text": "Rolled with weight 1 of 5; spawns a Shield Generator at a 40% chance, 45 s cooldown",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Storm Generator",
+        "text": "This is a Storm Generator. When it is not shielded by a Shield Generator, it is vulnerable. Destroy it to stop the mob onslaught!",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Shield Generator",
+        "text": "This is a Shield Generator. It protects Storm Generators. Destroy it to remove the Storm Generator's shields!",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Extra effects",
+        "text": "In Soul Storms, items have a chance to drop with an extra effect! Items from Soul Storm rewards salvage for 2 times as much.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Easy Storm Generator chest",
+        "text": "1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Medium Storm Generator chest",
+        "text": "1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Hard Storm Generator chest",
+        "text": "2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Soul Storm reward chest, Low",
+        "text": "2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Soul Storm reward chest, Medium",
+        "text": "3 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Soul Storm reward chest, High",
+        "text": "4 items; Echo Shards: 4, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Singer's Meadow",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Final Souldown",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown"
+      },
+      {
+        "name": "Interactive Map",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      },
+      {
+        "name": "Threat Levels",
+        "href": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "rarities",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/rarities",
+    "title": "Rarities",
+    "text": "Rarities\nSystemsRarities\nItems drop as Common, Rare, Special or Unique. Each rarity has its own colour and sets how many gear effects the item rolls; an item holds at most 4 effects.\nCommon\nNo effects.\nRare\n1 rolled effect.\nSpecial\n2 rolled effects.\nUnique\n1 rolled effect plus the item's fixed Unique effect.\nMelee weapons, ranged weapons and armor only; artifacts go up to Special.\nUnique versions\nEvery melee weapon, ranged weapon and armor piece has a named Unique version, 116 in all. When a base item drops with the Unique rarity, it drops as its Unique version, which carries one fixed effect. The Town Merchant never sells Unique items.\nTown Merchant\nThe Town Merchant sells Common items at first. Raising the merchant's level unlocks rare item purchases, then special item purchases.\nSoul Storms and the Blacksmith\nThe game says: \"In Soul Storms, items have a chance to drop with an extra effect!\" Rare, Special and Unique items can get that extra effect; Common items cannot. The Blacksmith re-rolls effects on Rare items from its first level, on Special items from level 2 and on Unique items from level 3.",
+    "tables": [],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Gear effects",
+        "href": "https://wikily.gg/minecraft-dungeons-2/gear-effects"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "name": "Blacksmith",
+        "href": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Inventory and salvage",
+        "href": "https://wikily.gg/minecraft-dungeons-2/inventory-and-salvage"
+      },
+      {
+        "name": "Armor",
+        "href": "https://wikily.gg/minecraft-dungeons-2/armor"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "blacksmith",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith",
+    "title": "Blacksmith",
+    "text": "Blacksmith\nTownBlacksmith\nThe Blacksmith upgrades gear up to an Item Power cap based on Hero Level for Emeralds and re-rolls the effects on gear for Echo Shards. The level, raised with Echo Shards, is shared by all 5 Blacksmiths.\nLevels\n3\nLevel 2\n20 Echo Shards\nLevel 3\n40 Echo Shards\nLocations\n5\nLevels\nLevel 1\nRe-roll effects on Rare items\n\nLevel 2\nYou can re-roll effects on special items. Costs 20 Echo Shards.\n\nLevel 3\nYou can re-roll effects on unique items. Costs 40 Echo Shards.\n\nServices\nUpgrade\nRaises an item's Item Power up to a cap based on Hero Level, for Emeralds. Any gear except talismans.\n\nRe-roll\nRe-rolls an effect for Echo Shards: Rare items from level 1, Special from level 2, Unique from level 3.\n\nRe-rolls are final\nRe-rolling is permanent, it can't be undone\n\nLocations\nBrave Haven\nHere after The Missing Note Blocks\n\nLittle Howl Hamlet, Howling Woods\nHere after The Missing Note Blocks\n\nWoodcutter's Outpost, Howling Woods\nHere after The Missing Note Blocks\n\nFrozen Fortress, Frozen Highlands\nHere after Hiking Frozen Highlands\n\nPuddle Pond, Rainy Plains\nHere after Wading Rainy Plains",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Level 1",
+        "text": "Re-roll effects on Rare items",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Level 2",
+        "text": "You can re-roll effects on special items. Costs 20 Echo Shards.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Level 3",
+        "text": "You can re-roll effects on unique items. Costs 40 Echo Shards.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Upgrade",
+        "text": "Raises an item's Item Power up to a cap based on Hero Level, for Emeralds. Any gear except talismans.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Re-roll",
+        "text": "Re-rolls an effect for Echo Shards: Rare items from level 1, Special from level 2, Unique from level 3.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Re-rolls are final",
+        "text": "Re-rolling is permanent, it can't be undone",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Brave Haven",
+        "text": "Here after The Missing Note Blocks",
+        "links": [
+          {
+            "name": "Brave Haven",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Little Howl Hamlet, Howling Woods",
+        "text": "Here after The Missing Note Blocks",
+        "links": [
+          {
+            "name": "Little Howl Hamlet, Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Woodcutter's Outpost, Howling Woods",
+        "text": "Here after The Missing Note Blocks",
+        "links": [
+          {
+            "name": "Woodcutter's Outpost, Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Frozen Fortress, Frozen Highlands",
+        "text": "Here after Hiking Frozen Highlands",
+        "links": [
+          {
+            "name": "Frozen Fortress, Frozen Highlands",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      },
+      {
+        "name": "Puddle Pond, Rainy Plains",
+        "text": "Here after Wading Rainy Plains",
+        "links": [
+          {
+            "name": "Puddle Pond, Rainy Plains",
+            "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/blacksmith"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Town",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "name": "Brave Haven",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+      },
+      {
+        "name": "Little Howl Hamlet, Howling Woods",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+      },
+      {
+        "name": "Woodcutter's Outpost, Howling Woods",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-missing-note-blocks"
+      },
+      {
+        "name": "Frozen Fortress, Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/hiking-frozen-highlands"
+      },
+      {
+        "name": "Puddle Pond, Rainy Plains",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains"
+      },
+      {
+        "name": "Town Merchant",
+        "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "icon": {
+          "artwork_key": "references.town-merchant.icon"
+        }
+      },
+      {
+        "name": "Enchantsmith",
+        "href": "https://wikily.gg/minecraft-dungeons-2/enchantsmith"
+      },
+      {
+        "name": "Interactive Map",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      }
+    ],
+    "source_reported": true
+  }
+]

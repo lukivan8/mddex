@@ -1,0 +1,991 @@
+[
+  {
+    "kind": "consumables",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/consumables",
+    "title": "Consumables",
+    "text": "Consumables\nGearConsumables\n5 foods that restore health, and TNT that you throw. Foods drop from hostile mobs and chests, and the Picnic Basket artifact gives them too.\nFood\n5 foods\nEach food restores the share of your max health shown. Food drops from hostile mobs and from chests, and the Picnic Basket gives one food or TNT each time it is used.\nFood | Restores |\nPumpkin Pie | 50% of max health |\nApple | 40% of max health |\nCarrot | 30% of max health |\nMelon | 20% of max health |\nPotato | 10% of max health |\nTNT\nThrown with the ranged attack button. TNT has a 3 second fuse and hurts both you and your friends. It drops from hostile mobs, and the Picnic Basket can give it.",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Food",
+              "Restores"
+            ]
+          },
+          {
+            "cells": [
+              "Pumpkin Pie",
+              "50% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Apple",
+              "40% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Carrot",
+              "30% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Melon",
+              "20% of max health"
+            ]
+          },
+          {
+            "cells": [
+              "Potato",
+              "10% of max health"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Gear",
+        "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons"
+      },
+      {
+        "name": "Picnic Basket",
+        "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/picnic-basket",
+        "catalog_slug": "artifact-picnic-basket"
+      },
+      {
+        "name": "Artifacts",
+        "href": "https://wikily.gg/minecraft-dungeons-2/artifacts"
+      },
+      {
+        "name": "Currencies",
+        "href": "https://wikily.gg/minecraft-dungeons-2/currencies"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "multiplayer",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer",
+    "title": "Multiplayer",
+    "text": "Multiplayer\nAdventureMultiplayer\nParties of up to 4 heroes, online or on one device. A hero is created as an Online hero or an Offline hero, and the type cannot be changed later.\nParty size\n4\nEmotes\n8\nOnline and offline heroes\nOnline hero\nPlays solo, with friends online or with friends on one device. An Online hero cannot be played offline.\n\nOffline hero\nPlays offline or with friends on one device. An Offline hero cannot be played online.\n\nType is final\nThe hero type is chosen at creation and cannot be changed. Online games are hosted by a server, not by a player.\n\nWindows\nInternet is required to start the game on Windows platforms.\n\nParty\nParty size\nUp to 4 players.\n\nJoining\nParty code (\"Enter your friend's party code to join their session\"), matchmaking and invites.\n\nParty settings\nOpen for anyone, Open for friends or Invites only. The leader can promote another player to leader and remove players.\n\nCouch co-op\nA second controller joins by pressing its menu button. Keyboard and mouse are disabled while couch co-op is active.\n\nCross-network play\nWith cross-network play on, players on other platforms can be in the same session.\n\nInactive players\nWarned after 29 minutes without moving (\"Keep moving to stay in the game!\") and removed 60 seconds after the warning.\n\nDowned, revive and party wipe\nRevive\nA downed hero can be revived by a party member; a Self Revive is shown when one is available.\n\nSoul Imbalance\nWhile a party member is downed, mobs spawn (1, 2 or 3 per spawn: 30 / 50 / 20 %) and the others lose 2 health and 1 soul per second once they are soul sick. Reviving every party member ends it; defeating its mobs does not.\n\nParty wipe\nWhen every hero is downed, all respawn in Brave Haven; the world resets and defeated mobs respawn.\n\nFast travel vote\nWhen a player starts fast travel, the others see the vote and can opt out; those who stay in travel together.\n\nTeleport to a friend\nIn multiplayer a hero can teleport directly to a party member from the map or the menu.\n\nEmotes\nCome Here\n\nHello\n\nHelp\n\nLaugh\n\nLet's Go\n\nOkay\n\nThank You\n\nWait",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Online hero",
+        "text": "Plays solo, with friends online or with friends on one device. An Online hero cannot be played offline.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Offline hero",
+        "text": "Plays offline or with friends on one device. An Offline hero cannot be played online.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Type is final",
+        "text": "The hero type is chosen at creation and cannot be changed. Online games are hosted by a server, not by a player.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Windows",
+        "text": "Internet is required to start the game on Windows platforms.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Party size",
+        "text": "Up to 4 players.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Joining",
+        "text": "Party code (\"Enter your friend's party code to join their session\"), matchmaking and invites.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Party settings",
+        "text": "Open for anyone, Open for friends or Invites only. The leader can promote another player to leader and remove players.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Couch co-op",
+        "text": "A second controller joins by pressing its menu button. Keyboard and mouse are disabled while couch co-op is active.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Cross-network play",
+        "text": "With cross-network play on, players on other platforms can be in the same session.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Inactive players",
+        "text": "Warned after 29 minutes without moving (\"Keep moving to stay in the game!\") and removed 60 seconds after the warning.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Revive",
+        "text": "A downed hero can be revived by a party member; a Self Revive is shown when one is available.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Soul Imbalance",
+        "text": "While a party member is downed, mobs spawn (1, 2 or 3 per spawn: 30 / 50 / 20 %) and the others lose 2 health and 1 soul per second once they are soul sick. Reviving every party member ends it; defeating its mobs does not.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Party wipe",
+        "text": "When every hero is downed, all respawn in Brave Haven; the world resets and defeated mobs respawn.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Fast travel vote",
+        "text": "When a player starts fast travel, the others see the vote and can opt out; those who stay in travel together.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Teleport to a friend",
+        "text": "In multiplayer a hero can teleport directly to a party member from the map or the menu.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Come Here",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Hello",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Help",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Laugh",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Let's Go",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Okay",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Thank You",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      },
+      {
+        "name": "Wait",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/multiplayer"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Adventure",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      },
+      {
+        "name": "Fast Travel",
+        "href": "https://wikily.gg/minecraft-dungeons-2/fast-travel"
+      },
+      {
+        "name": "Soul Storms",
+        "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "soul-corrupted-mobs",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs",
+    "title": "Soul Corrupted Mobs",
+    "text": "Soul Corrupted Mobs\nMobsSoul Corrupted Mobs\n32 Soul Corrupted forms of mobs. Each page lists the mob it is a form of, the damage types it takes more or less damage from, its attacks and where it appears.\n32\nForms",
+    "tables": [],
+    "cards": [],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs"
+      },
+      {
+        "name": "Soul Corrupted Baby ZombieSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+        "catalog_slug": "mob-soul-corrupted-baby-zombie"
+      },
+      {
+        "name": "Soul Corrupted Cave SpiderSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-cave-spider",
+        "catalog_slug": "mob-soul-corrupted-cave-spider"
+      },
+      {
+        "name": "Soul Corrupted Chicken JockeySoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-chicken-jockey",
+        "catalog_slug": "mob-soul-corrupted-chicken-jockey"
+      },
+      {
+        "name": "Soul Corrupted CreeperSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-creeper",
+        "catalog_slug": "mob-soul-corrupted-creeper"
+      },
+      {
+        "name": "Soul Corrupted DartbackSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-dartback",
+        "catalog_slug": "mob-soul-corrupted-dartback"
+      },
+      {
+        "name": "Soul Corrupted EnchanterSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-enchanter",
+        "catalog_slug": "mob-soul-corrupted-enchanter"
+      },
+      {
+        "name": "Soul Corrupted EndermanSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-enderman",
+        "catalog_slug": "mob-soul-corrupted-enderman"
+      },
+      {
+        "name": "Soul Corrupted EvokerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-evoker",
+        "catalog_slug": "mob-soul-corrupted-evoker"
+      },
+      {
+        "name": "Soul Corrupted FuseflySoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-fusefly",
+        "catalog_slug": "mob-soul-corrupted-fusefly"
+      },
+      {
+        "name": "Soul Corrupted GeomancerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-geomancer",
+        "catalog_slug": "mob-soul-corrupted-geomancer"
+      },
+      {
+        "name": "Soul Corrupted HarmonizerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-harmonizer",
+        "catalog_slug": "mob-soul-corrupted-harmonizer"
+      },
+      {
+        "name": "Soul Corrupted HunterSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-hunter",
+        "catalog_slug": "mob-soul-corrupted-hunter"
+      },
+      {
+        "name": "Soul Corrupted HuskSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-husk",
+        "catalog_slug": "mob-soul-corrupted-husk"
+      },
+      {
+        "name": "Soul Corrupted NesterSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-nester",
+        "catalog_slug": "mob-soul-corrupted-nester"
+      },
+      {
+        "name": "Soul Corrupted PillagerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-pillager",
+        "catalog_slug": "mob-soul-corrupted-pillager"
+      },
+      {
+        "name": "Soul Corrupted PollinatorSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-pollinator",
+        "catalog_slug": "mob-soul-corrupted-pollinator"
+      },
+      {
+        "name": "Soul Corrupted RavagerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-ravager",
+        "catalog_slug": "mob-soul-corrupted-ravager"
+      },
+      {
+        "name": "Soul Corrupted Royal GuardSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-royal-guard",
+        "catalog_slug": "mob-soul-corrupted-royal-guard"
+      },
+      {
+        "name": "Soul Corrupted ScavengerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-scavenger",
+        "catalog_slug": "mob-soul-corrupted-scavenger"
+      },
+      {
+        "name": "Soul Corrupted SeedlingSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-seedling",
+        "catalog_slug": "mob-soul-corrupted-seedling"
+      },
+      {
+        "name": "Soul Corrupted SentinelSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-sentinel",
+        "catalog_slug": "mob-soul-corrupted-sentinel"
+      },
+      {
+        "name": "Soul Corrupted SkeletonSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-skeleton",
+        "catalog_slug": "mob-soul-corrupted-skeleton"
+      },
+      {
+        "name": "Soul Corrupted SlimeSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-slime",
+        "catalog_slug": "mob-soul-corrupted-slime"
+      },
+      {
+        "name": "Soul Corrupted SpiderSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-spider",
+        "catalog_slug": "mob-soul-corrupted-spider"
+      },
+      {
+        "name": "Soul Corrupted Spider JockeySoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-spider-jockey",
+        "catalog_slug": "mob-soul-corrupted-spider-jockey"
+      },
+      {
+        "name": "Soul Corrupted SproutSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-sprout",
+        "catalog_slug": "mob-soul-corrupted-sprout"
+      },
+      {
+        "name": "Soul Corrupted StalkerSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-stalker",
+        "catalog_slug": "mob-soul-corrupted-stalker"
+      },
+      {
+        "name": "Soul Corrupted TrapperSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-trapper",
+        "catalog_slug": "mob-soul-corrupted-trapper"
+      },
+      {
+        "name": "Soul Corrupted VanguardSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-vanguard",
+        "catalog_slug": "mob-soul-corrupted-vanguard"
+      },
+      {
+        "name": "Soul Corrupted VindicatorSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-vindicator",
+        "catalog_slug": "mob-soul-corrupted-vindicator"
+      },
+      {
+        "name": "Soul Corrupted WitchSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-witch",
+        "catalog_slug": "mob-soul-corrupted-witch"
+      },
+      {
+        "name": "Soul Corrupted ZombieSoul Corrupted",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-zombie",
+        "catalog_slug": "mob-soul-corrupted-zombie"
+      },
+      {
+        "name": "Open page",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs/soul-corrupted-baby-zombie",
+        "catalog_slug": "mob-soul-corrupted-baby-zombie"
+      },
+      {
+        "name": "All mobs",
+        "href": "https://wikily.gg/minecraft-dungeons-2/mobs"
+      },
+      {
+        "name": "Soul enchantments",
+        "href": "https://wikily.gg/minecraft-dungeons-2/soul-enchantments"
+      },
+      {
+        "name": "Soul Storms",
+        "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "soul-storms",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+    "title": "Soul Storms",
+    "text": "Soul Storms\nSystemsSoul Storms\nSoul Storms begin once The Final Souldown is completed. A storm covers one of 7 areas with more hostile mobs that respawn faster; destroying its Storm Generators quells it. A storm lasts 20 minutes and a new one starts every 40 minutes, the schedule at release. The in-game tutorial says instead that storms appear every hour and last around 40 minutes.\nAreas\n7\nStorm length\n20 min\nStarts every\n40 min\nGenerator spots\n52\nStorm Generator spots\nA Storm Generator spawns at these spots only while a Soul Storm is in the area; its tier is rolled Easy 2 : Medium 2 : Hard 1.\nAreas of the Soul Storms\nHowling Woods\nArea of the Overworld\n\nSinger's Meadow\nArea of The Sift\n\nRainy Plains\nArea of the Overworld\n\nHumbler Huskland\nArea of The Sift\n\nLullaby Hills\nArea of The Sift\n\nFrozen Highlands\nArea of the Overworld\n\nHoneycomb Fields\nArea of the Overworld\n\nStorm Generators\nEasy Storm Generator\nRolled with weight 2 of 5; no Shield Generator\n\nMedium Storm Generator\nRolled with weight 2 of 5; spawns a Shield Generator at a 16% chance, 60 s cooldown\n\nHard Storm Generator\nRolled with weight 1 of 5; spawns a Shield Generator at a 40% chance, 45 s cooldown\n\nStorm Generator\nThis is a Storm Generator. When it is not shielded by a Shield Generator, it is vulnerable. Destroy it to stop the mob onslaught!\n\nShield Generator\nThis is a Shield Generator. It protects Storm Generators. Destroy it to remove the Storm Generator's shields!\n\nExtra effects\nIn Soul Storms, items have a chance to drop with an extra effect! Items from Soul Storm rewards salvage for 2 times as much.\n\nReward chests\nEasy Storm Generator chest\n1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds\n\nMedium Storm Generator chest\n1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds\n\nHard Storm Generator chest\n2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds\n\nSoul Storm reward chest, Low\n2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds\n\nSoul Storm reward chest, Medium\n3 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds\n\nSoul Storm reward chest, High\n4 items; Echo Shards: 4, plus 3 rolls at 33%; Emeralds",
+    "tables": [],
+    "cards": [
+      {
+        "name": "Howling Woods",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Singer's Meadow",
+        "text": "Area of The Sift",
+        "links": [
+          {
+            "name": "Singer's Meadow",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Rainy Plains",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Rainy Plains",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Humbler Huskland",
+        "text": "Area of The Sift",
+        "links": [
+          {
+            "name": "Humbler Huskland",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Lullaby Hills",
+        "text": "Area of The Sift",
+        "links": [
+          {
+            "name": "Lullaby Hills",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Frozen Highlands",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Frozen Highlands",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "text": "Area of the Overworld",
+        "links": [
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Easy Storm Generator",
+        "text": "Rolled with weight 2 of 5; no Shield Generator",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Medium Storm Generator",
+        "text": "Rolled with weight 2 of 5; spawns a Shield Generator at a 16% chance, 60 s cooldown",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Hard Storm Generator",
+        "text": "Rolled with weight 1 of 5; spawns a Shield Generator at a 40% chance, 45 s cooldown",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Storm Generator",
+        "text": "This is a Storm Generator. When it is not shielded by a Shield Generator, it is vulnerable. Destroy it to stop the mob onslaught!",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Shield Generator",
+        "text": "This is a Shield Generator. It protects Storm Generators. Destroy it to remove the Storm Generator's shields!",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Extra effects",
+        "text": "In Soul Storms, items have a chance to drop with an extra effect! Items from Soul Storm rewards salvage for 2 times as much.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Easy Storm Generator chest",
+        "text": "1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Medium Storm Generator chest",
+        "text": "1 item; Echo Shards: 1, plus 2 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Hard Storm Generator chest",
+        "text": "2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Soul Storm reward chest, Low",
+        "text": "2 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Soul Storm reward chest, Medium",
+        "text": "3 items; Echo Shards: 1, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Soul Storm reward chest, High",
+        "text": "4 items; Echo Shards: 4, plus 3 rolls at 33%; Emeralds",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Singer's Meadow",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/singers-meadow",
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Rainy Plains",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/humbler-huskland",
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/lullaby-hills",
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Frozen Highlands",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+        "catalog_slug": "location-honeycomb-fields"
+      },
+      {
+        "name": "The Final Souldown",
+        "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-final-souldown"
+      },
+      {
+        "name": "Interactive Map",
+        "href": "https://wikily.gg/minecraft-dungeons-2/interactive-map"
+      },
+      {
+        "name": "Threat Levels",
+        "href": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      }
+    ],
+    "source_reported": true
+  },
+  {
+    "kind": "threat-levels",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels",
+    "title": "Threat Levels",
+    "text": "Threat Levels\nSystemsThreat Levels\nThe game has 20 threat levels. When threat rises, the game says \"Mobs are more challenging\" and \"Item drops are better\". Easy, Normal and Hard change the damage you take and deal.\nLevel cap\n100\nThreat levels\n20\nDifficulty\nEasy\nFor players who prefer a casual play. Damage received: Low. Damage dealt: High.\n\nNormal\nA balanced challenge, recommended for most players. If in doubt, start here. Damage received: Default. Damage dealt: Default.\n\nHard\nFor players who like some challenge. Damage received: High. Damage dealt: Low.\n\nDifficulty will be changed for the entire party. Difficulty can't be changed during boss fights.\nThreat Selection in the system menu opens \"Select Threat Level\" with five presets: Very Low, Low, Standard, High and Very High.\nLevelling up\nEvery level up\n1 Enchantment Point, and a higher chance of rare and more powerful items\n\nLevel 5\nA second artifact slot\n\nLevel 10\nA third artifact slot\n\nRarity weights by threat level\nThe relative weight of each item rarity at each threat level. From threat 13 on, Special and Unique share the top weight.\nThreat | Common | Rare | Special | Unique |\n1 | 1 | 0.6 | 0 | 0 |\n2 | 0.9 | 0.7 | 0.1 | 0 |\n3 | 0.8 | 0.8 | 0.2 | 0 |\n4 | 0.7 | 0.9 | 0.3 | 0.1 |\n5 | 0.6 | 1 | 0.4 | 0.2 |\nThreat | Common | Rare | Special | Unique |\n6 | 0.5 | 1 | 0.5 | 0.3 |\n7 | 0.5 | 1 | 0.6 | 0.4 |\n8 | 0.5 | 1 | 0.7 | 0.5 |\n9 | 0.5 | 1 | 0.8 | 0.6 |\n10 | 0.5 | 1 | 0.9 | 0.7 |\nThreat | Common | Rare | Special | Unique |\n11 | 0.5 | 0.9 | 1 | 0.8 |\n12 | 0.5 | 0.8 | 1 | 0.9 |\n13 | 0.5 | 0.7 | 1 | 1 |\n14 | 0.5 | 0.6 | 1 | 1 |\n15 | 0.5 | 0.5 | 1 | 1 |\nThreat | Common | Rare | Special | Unique |\n16 | 0.5 | 0.5 | 1 | 1 |\n17 | 0.5 | 0.5 | 1 | 1 |\n18 | 0.5 | 0.5 | 1 | 1 |\n19 | 0.5 | 0.5 | 1 | 1 |\n20 | 0.5 | 0.5 | 1 | 1 |\nArea threat banners\nVery Low Threat At Current Power\n\nLow Threat At Current Power\n\nStandard Threat At Current Power\n\nHigh Threat At Current Power\n\nVery High Threat At Current Power",
+    "tables": [
+      {
+        "rows": [
+          {
+            "cells": [
+              "Threat",
+              "Common",
+              "Rare",
+              "Special",
+              "Unique"
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "1",
+              "0.6",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "0.9",
+              "0.7",
+              "0.1",
+              "0"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "0.8",
+              "0.8",
+              "0.2",
+              "0"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "0.7",
+              "0.9",
+              "0.3",
+              "0.1"
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "0.6",
+              "1",
+              "0.4",
+              "0.2"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Threat",
+              "Common",
+              "Rare",
+              "Special",
+              "Unique"
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "0.5",
+              "1",
+              "0.5",
+              "0.3"
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "0.5",
+              "1",
+              "0.6",
+              "0.4"
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "0.5",
+              "1",
+              "0.7",
+              "0.5"
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "0.5",
+              "1",
+              "0.8",
+              "0.6"
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "0.5",
+              "1",
+              "0.9",
+              "0.7"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Threat",
+              "Common",
+              "Rare",
+              "Special",
+              "Unique"
+            ]
+          },
+          {
+            "cells": [
+              "11",
+              "0.5",
+              "0.9",
+              "1",
+              "0.8"
+            ]
+          },
+          {
+            "cells": [
+              "12",
+              "0.5",
+              "0.8",
+              "1",
+              "0.9"
+            ]
+          },
+          {
+            "cells": [
+              "13",
+              "0.5",
+              "0.7",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "14",
+              "0.5",
+              "0.6",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "15",
+              "0.5",
+              "0.5",
+              "1",
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "rows": [
+          {
+            "cells": [
+              "Threat",
+              "Common",
+              "Rare",
+              "Special",
+              "Unique"
+            ]
+          },
+          {
+            "cells": [
+              "16",
+              "0.5",
+              "0.5",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "17",
+              "0.5",
+              "0.5",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "18",
+              "0.5",
+              "0.5",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "19",
+              "0.5",
+              "0.5",
+              "1",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "20",
+              "0.5",
+              "0.5",
+              "1",
+              "1"
+            ]
+          }
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "name": "Easy",
+        "text": "For players who prefer a casual play. Damage received: Low. Damage dealt: High.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Normal",
+        "text": "A balanced challenge, recommended for most players. If in doubt, start here. Damage received: Default. Damage dealt: Default.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Hard",
+        "text": "For players who like some challenge. Damage received: High. Damage dealt: Low.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Every level up",
+        "text": "1 Enchantment Point, and a higher chance of rare and more powerful items",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Level 5",
+        "text": "A second artifact slot",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Level 10",
+        "text": "A third artifact slot",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Very Low Threat At Current Power",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Low Threat At Current Power",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Standard Threat At Current Power",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "High Threat At Current Power",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      },
+      {
+        "name": "Very High Threat At Current Power",
+        "text": "",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/threat-levels"
+      }
+    ],
+    "links": [
+      {
+        "name": "Home",
+        "href": "https://wikily.gg/minecraft-dungeons-2"
+      },
+      {
+        "name": "Systems",
+        "href": "https://wikily.gg/minecraft-dungeons-2/hero-level-and-stats"
+      },
+      {
+        "name": "Rarities",
+        "href": "https://wikily.gg/minecraft-dungeons-2/rarities"
+      },
+      {
+        "name": "Soul Storms",
+        "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms"
+      },
+      {
+        "name": "Areas",
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas"
+      }
+    ],
+    "source_reported": true
+  }
+]

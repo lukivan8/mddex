@@ -1,0 +1,833 @@
+[
+  {
+    "id": "rift",
+    "ordinal": 0,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5964.8,
+    "y": 4346.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 2,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6292.5,
+    "y": 4577.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 3,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6005.8,
+    "y": 4848.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 4,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5893.1,
+    "y": 4986.9,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 5,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6558.7,
+    "y": 5079,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 6,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7091.2,
+    "y": 5196.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 7,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7388.2,
+    "y": 5048.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 8,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7514.3,
+    "y": 4496.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 9,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7746.6,
+    "y": 4009,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 10,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 6666.2,
+    "y": 4009,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 11,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5719,
+    "y": 3517.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 12,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7270.4,
+    "y": 4480,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 13,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7383,
+    "y": 3758.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 14,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 5990.4,
+    "y": 3625,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 15,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7285.8,
+    "y": 3445.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 16,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands.",
+    "x": 7260.2,
+    "y": 2857,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/frozen-highlands",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 17,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1489.9,
+    "y": 3829.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 18,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1602.6,
+    "y": 4137,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 19,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2142.7,
+    "y": 4262.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 20,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2534.4,
+    "y": 4638.7,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 21,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2334.7,
+    "y": 4244.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 22,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1786.9,
+    "y": 4080.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 23,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 2795.5,
+    "y": 4357.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 24,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Honeycomb Fields.",
+    "x": 1745.9,
+    "y": 4341.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/honeycomb-fields",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 25,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 3118.1,
+    "y": 3904.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 26,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 3537.9,
+    "y": 4239.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 27,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 3491.8,
+    "y": 4741.1,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 28,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4285.4,
+    "y": 4003.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 29,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4055,
+    "y": 4265,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 30,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4997.1,
+    "y": 3604.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 31,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4433.9,
+    "y": 4285.4,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 32,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 5370.9,
+    "y": 3430.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 33,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4377.6,
+    "y": 4848.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 34,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Howling Woods.",
+    "x": 4623.4,
+    "y": 4705.3,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 35,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4879.4,
+    "y": 2626.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 36,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4869.1,
+    "y": 691.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 37,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5345.3,
+    "y": 412.1999999999998,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 38,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5417,
+    "y": 942.1000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 39,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5455.4,
+    "y": 2345,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 40,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 5173.9,
+    "y": 1239.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 41,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4195.8,
+    "y": 1751,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 42,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4766.7,
+    "y": 1743.3999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 43,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4976.6,
+    "y": 1996.8000000000002,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift",
+    "ordinal": 44,
+    "name": "Rift",
+    "category": "rift",
+    "description": "Rift entrance in Rainy Plains.",
+    "x": 4741.1,
+    "y": 1008.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/rainy-plains",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "rift-howling-woods",
+    "ordinal": 0,
+    "name": "Rift (Howling Woods)",
+    "category": "rift",
+    "description": "Rift entrance in Frozen Highlands, one of the Howling Woods rifts.",
+    "x": 5575.7,
+    "y": 3875.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/rifts/howling-woods",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "the-cleric-s-apprentice",
+    "ordinal": 0,
+    "name": "The Cleric’s Apprentice",
+    "category": "side-quest",
+    "description": "Side Quest, given by the Cleric in Howling Woods.",
+    "x": 3885.1,
+    "y": 3670.5,
+    "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-clerics-apprentice",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    }
+  },
+  {
+    "id": "town-merchant-brave-haven",
+    "ordinal": 0,
+    "name": "Town Merchant (Brave Haven)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after The Lost Merchant.",
+    "x": 498.7,
+    "y": 3824.6000000000004,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-frozen-fortress",
+    "ordinal": 0,
+    "name": "Town Merchant (Frozen Fortress)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after Hiking Frozen Highlands.",
+    "x": 6909.4,
+    "y": 4121.6,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-little-howl-hamlet",
+    "ordinal": 0,
+    "name": "Town Merchant (Little Howl Hamlet)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here from the objective \"Return to the Overworld\" of The Silence in Little Howl on.",
+    "x": 3912.7,
+    "y": 3815.8999999999996,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-puddle-pond",
+    "ordinal": 0,
+    "name": "Town Merchant (Puddle Pond)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after Wading Rainy Plains.",
+    "x": 4448.8,
+    "y": 2573.2,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  },
+  {
+    "id": "town-merchant-woodcutter-s-outpost",
+    "ordinal": 0,
+    "name": "Town Merchant (Woodcutter's Outpost)",
+    "category": "town-merchant",
+    "description": "Purchase items of different rarity levels. Here after The Missing Note Blocks.",
+    "x": 5135.4,
+    "y": 3893.8,
+    "href": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+    "source_url": "https://wikily.gg/minecraft-dungeons-2/interactive-map",
+    "map": "overworld",
+    "coordinate_frame": {
+      "width": 8192,
+      "height": 8192
+    },
+    "icon": {
+      "artwork_key": "references.town-merchant.icon"
+    }
+  }
+]

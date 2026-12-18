@@ -1,0 +1,102 @@
+{
+  "slug": "mob-cow",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Cow",
+  "image": "images/1bc94884a3c3d8d3c3d43dc6680e2018d91524cba98890dea0177d5b235f7527.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/cow",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/cow\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "cow",
+    "name": "Cow",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 500,
+    "speed": 300,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": null,
+    "baseMob": null,
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Cow",
+        "text": "Found in Honeycomb Fields and Howling Woods.",
+        "links": [
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          },
+          {
+            "name": "Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/1bc94884a3c3d8d3c3d43dc6680e2018d91524cba98890dea0177d5b235f7527.png",
+    "render": "images/221c6b4d7a7f493777a607e972c8ec1d14259a6e1389e3b9425a49a4790d9c85.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:cow",
+    "source_url": "https://www.dungeons.tools/2/enemies/cow",
+    "content_sha256": "efbba0ccdd8c570f6c6ec5d29b363e6c74951dacadbfa0bbcfd598b31bab544a",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "048bec48f7ab136284ca373ae1b2005bf6b266f89d32e91c231b1faf999c19b6",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

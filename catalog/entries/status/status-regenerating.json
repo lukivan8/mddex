@@ -1,0 +1,114 @@
+{
+  "slug": "status-regenerating",
+  "category": "status",
+  "type": "status",
+  "variation": "Regenerating",
+  "image": "images/4e146659a15cb285eb0a8b5c129d0898245c2695153048161ea607df9ec77ae8.png",
+  "source_url": "https://www.dungeons.tools/2/enchantments/regenerating",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enchantments/regenerating\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects/regenerating | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/status-effects | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-enchantments",
+  "description": "Health is being gradually restored.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "regenerating",
+    "name": "Regenerating",
+    "kind": "status",
+    "lane": "enchantments",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Health is being gradually restored.",
+    "alignment": "positive",
+    "wikily": {
+      "source_key": "status-effects:regenerating",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/regenerating",
+      "gear": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/artifacts/totem-of-regeneration",
+          "catalog_slug": "artifact-totem-of-regeneration",
+          "title": "Totem of Regeneration",
+          "subtitle": "Artifact"
+        }
+      ],
+      "mobs": [],
+      "name": "Regenerating",
+      "slug": "regenerating",
+      "immune": [],
+      "effects": [
+        {
+          "label": "Health restored",
+          "value": "every 0.2 s"
+        }
+      ],
+      "alignment": "Positive",
+      "appliedBy": [
+        "Gear"
+      ],
+      "description": "Health is being gradually restored.",
+      "appliedByText": "1 gear item"
+    },
+    "reference_context": {
+      "$shared": "reference_context.status"
+    }
+  },
+  "artwork": {
+    "icon": "images/4e146659a15cb285eb0a8b5c129d0898245c2695153048161ea607df9ec77ae8.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "status:regenerating",
+    "source_url": "https://www.dungeons.tools/2/enchantments/regenerating",
+    "content_sha256": "2bbbc2c4fab5be8f7754792bbb90ffd78cd3110d76a8e5fd74a01c36c08bcc5c",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "status-effects:regenerating",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/status-effects/regenerating",
+        "content_sha256": "eb642cdee8f3dea9736f56832158b8f7dfae6fb7e03a46aec8b28ace809cf31d",
+        "fields": [
+          "gear",
+          "mobs",
+          "name",
+          "slug",
+          "immune",
+          "effects",
+          "alignment",
+          "appliedBy",
+          "description",
+          "appliedByText"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a71b69a191394a34ff9034af1d865656f3e9e44c434b98da182973f13592d624",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}

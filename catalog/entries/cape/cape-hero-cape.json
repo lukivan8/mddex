@@ -1,0 +1,108 @@
+{
+  "slug": "cape-hero-cape",
+  "category": "cape",
+  "type": "cape",
+  "variation": "Hero Cape",
+  "image": "images/01ae2c1aa75c416c97d154add9475df200440f291404154b10927ce5b630b6b4.png",
+  "source_url": "https://www.dungeons.tools/2/cosmetics/hero-cape",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/cosmetics/hero-cape\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/capes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/skins\nAutomated 2026-09-30T20:25:08.360Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/companions | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/capes | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/skins\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "The years have only made this trusty cape shine brighter than ever.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "hero-cape",
+    "name": "Hero Cape",
+    "kind": "cape",
+    "lane": "cosmetics",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "The years have only made this trusty cape shine brighter than ever.",
+    "unique": false,
+    "rarities": [],
+    "archetype": null,
+    "weight": null,
+    "element": null,
+    "slot": null,
+    "set": null,
+    "baseSet": null,
+    "family": null,
+    "effects": [],
+    "melee": null,
+    "ranged": null,
+    "artifact": null,
+    "levels": null,
+    "summons": null,
+    "base": null,
+    "uniqueVariant": null,
+    "sources": [],
+    "reference_context": {
+      "$shared": "reference_context.d5f8207d"
+    },
+    "wikily_cards": [
+      {
+        "name": "Hero Cape",
+        "text": "Hero Cape\nThe years have only made this trusty cape shine brighter than ever.",
+        "links": [],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/capes",
+        "kind": "capes"
+      }
+    ],
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/01ae2c1aa75c416c97d154add9475df200440f291404154b10927ce5b630b6b4.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "cape:hero-cape",
+    "source_url": "https://www.dungeons.tools/2/cosmetics/hero-cape",
+    "content_sha256": "469b6195c20d3a82098e76af565601b85fecf285322b9ce62fa6f8c3b064d953",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "5e86b83c3ee2b3c5602af45ac8eb9fe4d52eff45584a7baabea56428939e65bf",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

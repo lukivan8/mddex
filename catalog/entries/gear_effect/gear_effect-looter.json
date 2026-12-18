@@ -1,0 +1,242 @@
+{
+  "slug": "gear_effect-looter",
+  "category": "gear_effect",
+  "type": "utility",
+  "variation": "Looter",
+  "image": "images/758362493990da6bb06e4074973fd13f92f47278b7e40b177bccd438658d59d2.png",
+  "source_url": "https://www.dungeons.tools/2/effects/looter",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/looter\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/looter\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/looter | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Grants a 20% chance to get additional loot drops.",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "looter",
+    "name": "Looter",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Grants a 20% chance to get additional loot drops.",
+    "category": "utility",
+    "gear": [
+      "weapon"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Grants a 20% chance to get additional loot drops."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Grants a 40% chance to get additional loot drops."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Grants a 60% chance to get additional loot drops."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Grants a 80% chance to get additional loot drops."
+      },
+      {
+        "tier": "I",
+        "talisman": true,
+        "text": "Grants a 2% chance to get additional loot drops."
+      },
+      {
+        "tier": "II",
+        "talisman": true,
+        "text": "Grants a 4% chance to get additional loot drops."
+      },
+      {
+        "tier": "III",
+        "talisman": true,
+        "text": "Grants a 7% chance to get additional loot drops."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "Monarch Crown",
+        "href": "https://www.dungeons.tools/2/armor/monarch-crown",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "armor-monarch-crown"
+      },
+      {
+        "name": "Lucky Clover",
+        "href": "https://www.dungeons.tools/2/artifacts/lucky-clover",
+        "kind": "talisman",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "talisman-lucky-clover"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:looter",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/looter",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        },
+        {
+          "title": "On talismans"
+        }
+      ],
+      "kind": "Utility effect",
+      "lead": "Looter is an utility gear effect (Tiers I, II, III).",
+      "name": "Looter",
+      "slug": "looter",
+      "links": [],
+      "tiers": [
+        {
+          "title": "Looter I",
+          "subtitle": "Grants a 20% chance to get additional loot drops."
+        },
+        {
+          "title": "Looter II",
+          "subtitle": "Grants a 40% chance to get additional loot drops."
+        },
+        {
+          "title": "Looter III",
+          "subtitle": "Grants a 60% chance to get additional loot drops."
+        }
+      ],
+      "where": "Can roll on every melee weapon and every ranged weapon.",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/monarch-crown",
+          "catalog_slug": "armor-monarch-crown",
+          "title": "Monarch Crown",
+          "subtitle": "Grants a 80% chance to get additional loot drops."
+        }
+      ],
+      "category": "Utility",
+      "listLine": "Grants a 20% chance to get additional loot drops.",
+      "kindShort": "Effect",
+      "talismans": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/lucky-clover",
+          "catalog_slug": "talisman-lucky-clover",
+          "title": "Lucky Clover level I",
+          "subtitle": "Grants a 2% chance to get additional loot drops."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/lucky-clover",
+          "catalog_slug": "talisman-lucky-clover",
+          "title": "Lucky Clover level II",
+          "subtitle": "Grants a 4% chance to get additional loot drops."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/talismans/lucky-clover",
+          "catalog_slug": "talisman-lucky-clover",
+          "title": "Lucky Clover level III",
+          "subtitle": "Grants a 7% chance to get additional loot drops."
+        }
+      ],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More utility effects",
+      "description": "Grants a 20% chance to get additional loot drops."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/758362493990da6bb06e4074973fd13f92f47278b7e40b177bccd438658d59d2.png",
+    "carriers.0.icon": "images/2e71f32d5b72d0ae6d0466d54ee2d9ced6a906280cae2690c872e9a7240138fa.png",
+    "carriers.1.icon": "images/e63a4d037dab49944488df38a29c4aaed55914015fc1094a7381aa69832732b3.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:looter",
+    "source_url": "https://www.dungeons.tools/2/effects/looter",
+    "content_sha256": "2b0fb60d587624c04c095abe41929648414687d66c662fdcbc764723b0e4cad6",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:looter",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/looter",
+        "content_sha256": "52ee117b2854374f01b1eb6e74957feabaa4f47e145de957aa8103c2ef41a551",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

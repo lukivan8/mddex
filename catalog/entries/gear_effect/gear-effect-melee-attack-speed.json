@@ -1,0 +1,261 @@
+{
+  "slug": "gear-effect-melee-attack-speed",
+  "category": "gear_effect",
+  "type": "attack",
+  "variation": "Swiftness",
+  "image": "images/eb9e32140d7da7dc41e398ba32cedb6fa94d4deb465fde0c7ee530c34c516608.png",
+  "source_url": "https://www.dungeons.tools/2/effects/swiftness",
+  "evidence_note": "Provisional gear effect listed on Minecraft Wiki, revision 3794672. Descriptive catalog name; group is an editorial build-planning classification, not a confirmed game-menu grouping or an equipment-roll restriction. X% is a variable item value; no default, min/max, stacking rule or item compatibility is inferred. No verified isolated gear-effect PNG found; color square is an intentional fallback, not game artwork.\nAutomated 2026-09-28T18:11:12.702Z; evidence: identity,description=https://minecraft.wiki/w/Dungeons_II:Effect\nAutomated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/effects/swiftness\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/swiftness\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/gear-effects/swiftness | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/rarities | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/blacksmith\nAutomated 2026-10-09T03:38:26.514Z; evidence: game_data,artwork,provenance=https://wikily.gg/minecraft-dungeons-2/town-merchant",
+  "description": "Increases melee attack speed by 10%.",
+  "applicable_categories": [
+    "armor"
+  ],
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "swiftness",
+    "name": "Swiftness",
+    "kind": "effect",
+    "lane": "effects",
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": null,
+    "description": "Increases melee attack speed by 10%.",
+    "category": "offensive",
+    "gear": [
+      "armor"
+    ],
+    "tiers": [
+      {
+        "tier": "I",
+        "talisman": false,
+        "text": "Increases melee attack speed by 10%."
+      },
+      {
+        "tier": "II",
+        "talisman": false,
+        "text": "Increases melee attack speed by 15%."
+      },
+      {
+        "tier": "III",
+        "talisman": false,
+        "text": "Increases melee attack speed by 20%."
+      },
+      {
+        "tier": "unique",
+        "talisman": false,
+        "text": "Increases melee attack speed by 30%."
+      }
+    ],
+    "carriers": [
+      {
+        "name": "The Thousand Cuts",
+        "href": "https://www.dungeons.tools/2/weapons/the-thousand-cuts",
+        "kind": "melee",
+        "icon": {
+          "artwork_key": "carriers.0.icon"
+        },
+        "catalog_slug": "melee_weapon-the-thousand-cuts"
+      },
+      {
+        "name": "Sage Wraps",
+        "href": "https://www.dungeons.tools/2/armor/sage-wraps",
+        "kind": "armor",
+        "icon": {
+          "artwork_key": "carriers.1.icon"
+        },
+        "catalog_slug": "armor-sage-wraps"
+      }
+    ],
+    "wikily": {
+      "source_key": "gear-effects:swiftness",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/swiftness",
+      "toc": [
+        {
+          "title": "Tiers"
+        },
+        {
+          "title": "Gear that rolls it"
+        },
+        {
+          "title": "Fixed effect of Unique items"
+        }
+      ],
+      "kind": "Attack effect",
+      "lead": "Swiftness is an attack gear effect (Tiers I, II, III).",
+      "name": "Swiftness",
+      "slug": "swiftness",
+      "links": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-boots",
+          "catalog_slug": "armor-feet-nomad-boots",
+          "title": "Nomad Boots"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-chestplate",
+          "catalog_slug": "armor-torso-nomad-chestplate",
+          "title": "Nomad Chestplate"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-hood",
+          "catalog_slug": "armor-nomad-hood",
+          "title": "Nomad Hood"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/nomad-leggings",
+          "catalog_slug": "armor-legs-nomad-leggings",
+          "title": "Nomad Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-mask",
+          "catalog_slug": "armor-head-disciple-mask",
+          "title": "Disciple mask"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-robe",
+          "catalog_slug": "armor-disciple-robe",
+          "title": "Disciple Robe"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-leggings",
+          "catalog_slug": "armor-disciple-leggings",
+          "title": "Disciple Leggings"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/disciple-wraps",
+          "catalog_slug": "armor-disciple-wraps",
+          "title": "Disciple Wraps"
+        }
+      ],
+      "tiers": [
+        {
+          "title": "Swiftness I",
+          "subtitle": "Increases melee attack speed by 10%."
+        },
+        {
+          "title": "Swiftness II",
+          "subtitle": "Increases melee attack speed by 15%."
+        },
+        {
+          "title": "Swiftness III",
+          "subtitle": "Increases melee attack speed by 20%."
+        }
+      ],
+      "where": "Can roll on 16 armor pieces (Nomad Boots, Nomad Chestplate, Nomad Hood, Nomad Leggings, Disciple mask, Disciple Robe, Disciple Leggings and Disciple Wraps and their Unique versions).",
+      "uniques": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/the-thousand-cuts",
+          "catalog_slug": "melee_weapon-the-thousand-cuts",
+          "title": "The Thousand Cuts",
+          "subtitle": "Increases melee attack speed by 30%."
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/armor/sage-wraps",
+          "catalog_slug": "armor-sage-wraps",
+          "title": "Sage Wraps",
+          "subtitle": "Increases melee attack speed by 30%."
+        }
+      ],
+      "category": "Attack",
+      "listLine": "Increases melee attack speed by 10%.",
+      "kindShort": "Effect",
+      "talismans": [],
+      "tierCount": "Tiers I, II, III",
+      "peersLabel": "More attack effects",
+      "description": "Increases melee attack speed by 10%."
+    },
+    "reference_context": {
+      "$shared": "reference_context.gear_effect"
+    },
+    "reference_artwork": {
+      "town-merchant": {
+        "artwork_key": "references.town-merchant.icon"
+      }
+    }
+  },
+  "artwork": {
+    "icon": "images/eb9e32140d7da7dc41e398ba32cedb6fa94d4deb465fde0c7ee530c34c516608.png",
+    "carriers.0.icon": "images/ae23e3141fb345470262c2ba77dcc734b4512c9b1c07f242284a7aaaec08f58b.png",
+    "carriers.1.icon": "images/2fd7c263defe86fa086da55420fb6e0eee380765fd2880664eed401b98c75e27.png",
+    "references.town-merchant.icon": "images/6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "effect:swiftness",
+    "source_url": "https://www.dungeons.tools/2/effects/swiftness",
+    "content_sha256": "65ba580567b975858c05b59c54b7f522ba9528b7cd99b01a32450a26e32748ff",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [
+      "Melee attack speed"
+    ],
+    "prior_descriptions": [
+      "Increases melee attack speed by X%"
+    ],
+    "prior_reference_urls": [
+      "https://minecraft.wiki/w/Dungeons_II:Effect"
+    ],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "gear-effects:swiftness",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/gear-effects/swiftness",
+        "content_sha256": "460e263ca7d2fe235c39b03f1af62718e023556e2eca5c89a60d6dc8935804a9",
+        "fields": [
+          "toc",
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "links",
+          "tiers",
+          "where",
+          "uniques",
+          "category",
+          "listLine",
+          "kindShort",
+          "talismans",
+          "tierCount",
+          "peersLabel",
+          "description"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "a254957d3b292ee0fcff37350a5be1d33da7ae3cb245d1e0d6483b42123a651b",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    },
+    "supplemental_artwork": {
+      "references.town-merchant.icon": {
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/town-merchant",
+        "source_image_url": "https://media.wikily.gg/527a1a4a-6e1f-4fa4-b5fe-7a54e77b2bdd/2026-09-29/ab032178-2cd3-41df-bdd6-2e8300b0b8b3-town-merchant.png",
+        "output_sha256": "6661bcab0b91bbcdbb8b560da297f7951834be5a9c899d8c02a692ebb7102bc5",
+        "kind": "native-source-icon",
+        "owner_authorized": true,
+        "edited": false
+      }
+    }
+  }
+}

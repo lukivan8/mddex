@@ -1,0 +1,316 @@
+[
+  {
+    "quest_key": "quests:the-illagers-from-the-rift",
+    "field": "objective_count",
+    "wikily": 20,
+    "metabot": 22,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-illagers-from-the-rift",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+        "catalog_slug": "location-brave-haven",
+        "title": "Brave Haven",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "Honeycomb Fields",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/honeycomb-fields",
+      "catalog_slug": "location-honeycomb-fields"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:the-silence-in-little-howl",
+    "field": "objective_count",
+    "wikily": 17,
+    "metabot": 20,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-silence-in-little-howl",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+        "catalog_slug": "location-brave-haven",
+        "title": "Brave Haven",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:the-missing-note-blocks",
+    "field": "objective_count",
+    "wikily": 15,
+    "metabot": 12,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-missing-note-blocks",
+    "field": "location_role",
+    "wikily": [],
+    "metabot": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:hiking-frozen-highlands",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+        "catalog_slug": "location-rainy-plains",
+        "title": "Rainy Plains",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "Frozen Fortress",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+      "catalog_slug": null
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:returning-the-note-blocks",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+        "catalog_slug": "location-frozen-highlands",
+        "title": "Frozen Highlands",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "The Deep Dark",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/the-deep-dark",
+      "catalog_slug": "location-the-deep-dark"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:wading-rainy-plains",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+        "catalog_slug": "location-brave-haven",
+        "title": "Brave Haven",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "Rainy Plains",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+      "catalog_slug": "location-rainy-plains"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:escape-from-squid-coast",
+    "field": "location_role",
+    "wikily": [],
+    "metabot": {
+      "name": "Squid Coast",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/squid-coast",
+      "catalog_slug": "location-squid-coast"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:corruption-in-the-woods",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/brave-haven",
+        "catalog_slug": "location-brave-haven",
+        "title": "Brave Haven",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:wrath-of-the-sculkers",
+    "field": "objective_count",
+    "wikily": 18,
+    "metabot": 16,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-final-souldown",
+    "field": "objective_count",
+    "wikily": 33,
+    "metabot": 32,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-prime-enchanter-revived",
+    "field": "location_role",
+    "wikily": [
+      {
+        "href": "https://wikily.gg/minecraft-dungeons-2/areas/frozen-highlands",
+        "catalog_slug": "location-frozen-highlands",
+        "title": "Frozen Highlands",
+        "subtitle": "Area of the Overworld"
+      }
+    ],
+    "metabot": {
+      "name": "Frozen Fortress",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/frozen-fortress",
+      "catalog_slug": null
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:the-twisted-warden-revived",
+    "field": "location_role",
+    "wikily": [],
+    "metabot": {
+      "name": "Howling Woods",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/howling-woods",
+      "catalog_slug": "location-howling-woods"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:the-copper-monstrosity-revived",
+    "field": "location_role",
+    "wikily": [],
+    "metabot": {
+      "name": "Rainy Plains",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/rainy-plains",
+      "catalog_slug": "location-rainy-plains"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:the-lost-merchant",
+    "field": "objective_count",
+    "wikily": 10,
+    "metabot": 9,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:a-monstrosity-in-the-meadow",
+    "field": "objective_count",
+    "wikily": 8,
+    "metabot": 6,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-final-souldown-encore",
+    "field": "location_role",
+    "wikily": [],
+    "metabot": {
+      "name": "Lullaby Hills",
+      "href": "https://metabot.gg/en/minecraft-dungeons-2/locations/lullaby-hills",
+      "catalog_slug": "location-lullaby-hills"
+    },
+    "caveat": "Source location may describe giver, start or quest area; retain claims separately."
+  },
+  {
+    "quest_key": "quests:part-of-the-pack",
+    "field": "objective_count",
+    "wikily": 12,
+    "metabot": 10,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:illager-intelligence",
+    "field": "objective_count",
+    "wikily": 10,
+    "metabot": 5,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:the-fight-at-the-end-of-the-tunnel",
+    "field": "objective_count",
+    "wikily": 14,
+    "metabot": 13,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:rage-of-the-sifters",
+    "field": "objective_count",
+    "wikily": 8,
+    "metabot": 7,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:wobble-run",
+    "field": "objective_count",
+    "wikily": 15,
+    "metabot": 11,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:keeper-of-the-bees",
+    "field": "objective_count",
+    "wikily": 17,
+    "metabot": 16,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:wildflower-warrior",
+    "field": "objective_count",
+    "wikily": 16,
+    "metabot": 13,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:illegal-illager-trials",
+    "field": "objective_count",
+    "wikily": 9,
+    "metabot": 10,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:breaking-camps",
+    "field": "objective_count",
+    "wikily": 4,
+    "metabot": 2,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:a-dip-in-ichor-springs",
+    "field": "objective_count",
+    "wikily": 7,
+    "metabot": 4,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:a-friend-till-the-end",
+    "field": "objective_count",
+    "wikily": 7,
+    "metabot": 6,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  },
+  {
+    "quest_key": "quests:lonesome-in-lullaby-hills",
+    "field": "objective_count",
+    "wikily": 5,
+    "metabot": 3,
+    "caveat": "Keep ordered source objective lists separate; do not merge by step index."
+  }
+]

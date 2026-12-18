@@ -1,0 +1,620 @@
+{
+  "slug": "mob-copper-monstrosity",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Copper Monstrosity",
+  "image": "images/d634923f478ce0d98fa1f23d61c8a82c31af658d0ba15c6241eeba4f71aad47c.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/copper-monstrosity",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/copper-monstrosity\nAutomated 2026-09-30T19:43:25.010Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity\nAutomated 2026-09-30T20:20:55.972Z; evidence: identity,game_data,provenance=https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels\nAutomated 2026-10-08T18:52:43.356Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/quests | game_data,provenance=https://metabot.gg/en/minecraft-dungeons-2/quests",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "copper-monstrosity",
+    "name": "Copper Monstrosity",
+    "kind": "mob",
+    "mobKind": "boss",
+    "lane": "enemies",
+    "fights": [
+      {
+        "kind": "story",
+        "quest": "Wading Rainy Plains",
+        "questId": "CA07",
+        "step": 7571,
+        "place": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "regions": [],
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "kind": "side",
+        "quest": "Breaking Camps",
+        "questId": "CAa1_S03_A",
+        "step": 3028,
+        "place": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "regions": [],
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "kind": "rematch",
+        "quest": "The Copper Monstrosity Revived",
+        "questId": "CA07_BR",
+        "step": 1663,
+        "place": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "regions": [],
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "kind": "soul-storm",
+        "quest": null,
+        "questId": null,
+        "step": null,
+        "place": null,
+        "href": null,
+        "regions": [
+          {
+            "name": "Howling Woods",
+            "href": "https://www.dungeons.tools/2/locations/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          },
+          {
+            "name": "Singer's Meadow",
+            "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+            "catalog_slug": "location-singers-meadow"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          },
+          {
+            "name": "Humbler Huskland",
+            "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+            "catalog_slug": "location-humbler-huskland"
+          },
+          {
+            "name": "Lullaby Hills",
+            "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+            "catalog_slug": "location-lullaby-hills"
+          },
+          {
+            "name": "Frozen Highlands",
+            "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+            "catalog_slug": "location-frozen-highlands"
+          },
+          {
+            "name": "Honeycomb Fields",
+            "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+            "catalog_slug": "location-honeycomb-fields"
+          }
+        ]
+      }
+    ],
+    "minions": [
+      {
+        "name": "Copper Cube",
+        "href": "https://www.dungeons.tools/2/enemies/copper-cube",
+        "icon": {
+          "artwork_key": "minions.0.icon"
+        },
+        "catalog_slug": "mob-copper-cube"
+      }
+    ],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 2400,
+    "speed": 400,
+    "poise": 1200,
+    "souls": 200,
+    "attacks": [
+      {
+        "attack": "Melee attack",
+        "damage": 30,
+        "splash": null,
+        "element": "soul",
+        "cooldown": 10
+      },
+      {
+        "attack": "Ranged attack",
+        "damage": 30,
+        "splash": null,
+        "element": null,
+        "cooldown": 10
+      },
+      {
+        "attack": "Charge",
+        "damage": 25,
+        "splash": null,
+        "element": null,
+        "cooldown": 6
+      }
+    ],
+    "resist": [
+      {
+        "type": "Poison",
+        "multiplier": 1.5
+      },
+      {
+        "type": "Lightning",
+        "multiplier": 0.65
+      }
+    ],
+    "forms": [
+      {
+        "label": "Base",
+        "health": 2400,
+        "speed": 400,
+        "poise": 1200,
+        "souls": 200,
+        "damage": 30,
+        "resist": [
+          {
+            "type": "Poison",
+            "multiplier": 1.5
+          },
+          {
+            "type": "Lightning",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Soul Storm",
+        "health": 700,
+        "speed": 400,
+        "poise": 700,
+        "souls": 200,
+        "damage": 30,
+        "resist": [
+          {
+            "type": "Poison",
+            "multiplier": 1.5
+          },
+          {
+            "type": "Lightning",
+            "multiplier": 0.65
+          }
+        ],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      }
+    ],
+    "baseMob": null,
+    "areas": [
+      {
+        "name": "Rainy Plains",
+        "href": "https://www.dungeons.tools/2/locations/rainy-plains",
+        "icon": {
+          "artwork_key": "areas.0.icon"
+        },
+        "catalog_slug": "location-rainy-plains"
+      },
+      {
+        "name": "Humbler Huskland",
+        "href": "https://www.dungeons.tools/2/locations/humbler-huskland",
+        "icon": {
+          "artwork_key": "areas.1.icon"
+        },
+        "catalog_slug": "location-humbler-huskland"
+      },
+      {
+        "name": "Howling Woods",
+        "href": "https://www.dungeons.tools/2/locations/howling-woods",
+        "icon": {
+          "artwork_key": "areas.2.icon"
+        },
+        "catalog_slug": "location-howling-woods"
+      },
+      {
+        "name": "Singer's Meadow",
+        "href": "https://www.dungeons.tools/2/locations/singers-meadow",
+        "icon": {
+          "artwork_key": "areas.3.icon"
+        },
+        "catalog_slug": "location-singers-meadow"
+      },
+      {
+        "name": "Lullaby Hills",
+        "href": "https://www.dungeons.tools/2/locations/lullaby-hills",
+        "icon": {
+          "artwork_key": "areas.4.icon"
+        },
+        "catalog_slug": "location-lullaby-hills"
+      },
+      {
+        "name": "Frozen Highlands",
+        "href": "https://www.dungeons.tools/2/locations/frozen-highlands",
+        "icon": {
+          "artwork_key": "areas.5.icon"
+        },
+        "catalog_slug": "location-frozen-highlands"
+      },
+      {
+        "name": "Honeycomb Fields",
+        "href": "https://www.dungeons.tools/2/locations/honeycomb-fields",
+        "icon": {
+          "artwork_key": "areas.6.icon"
+        },
+        "catalog_slug": "location-honeycomb-fields"
+      }
+    ],
+    "drops": [],
+    "affixes": null,
+    "wikily": {
+      "source_key": "mobs:copper-monstrosity",
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+      "kind": "Boss",
+      "lead": "Takes x1.5 Poison damage. Takes only x0.65 Lightning damage. Fought as a boss in The Supreme Evoker's Tower.",
+      "name": "Copper Monstrosity",
+      "slug": "copper-monstrosity",
+      "drops": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "group": "Mob",
+      "looks": [],
+      "damage": [
+        {
+          "type": "Poison",
+          "taken": "x1.5",
+          "effect": "Takes more damage"
+        },
+        {
+          "type": "Lightning",
+          "taken": "x0.65",
+          "effect": "Takes less damage"
+        }
+      ],
+      "extras": "yes",
+      "immune": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/chained",
+          "catalog_slug": "status-chained",
+          "title": "Chained",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/vined",
+          "catalog_slug": "status-vined",
+          "title": "Vined",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/webbed",
+          "catalog_slug": "status-webbed",
+          "title": "Webbed",
+          "subtitle": "Cannot be applied to it"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Zapped",
+          "subtitle": "Cannot be applied to it"
+        }
+      ],
+      "places": {
+        "$shared": "wikily.places.d00fac53"
+      },
+      "quests": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps",
+          "title": "Breaking Camps",
+          "subtitle": "Side Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+          "title": "Wading Rainy Plains",
+          "subtitle": "Core Quest"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "title": "The Copper Monstrosity Revived",
+          "subtitle": "Side Quest"
+        }
+      ],
+      "weakTo": [
+        "Poison"
+      ],
+      "attacks": [
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Melee damage. Not every form has it."
+        },
+        {
+          "chips": [
+            "Ranged",
+            "Lightning",
+            "Melee",
+            "Zapped"
+          ],
+          "title": "Ranged attack",
+          "subtitle": "Ranged and Lightning damage, 3 projectiles in a 45 degree spread, leaves a trail along its path that deals Melee damage and applies Zapped."
+        },
+        {
+          "chips": [
+            "Melee"
+          ],
+          "title": "Charge",
+          "subtitle": "Melee damage. Not every form has it."
+        },
+        {
+          "chips": [
+            "Soul"
+          ],
+          "title": "Melee attack",
+          "subtitle": "Soul damage."
+        },
+        {
+          "chips": [
+            "Zapped"
+          ],
+          "title": "Area attack",
+          "subtitle": "Applies Zapped. Not every form has it."
+        },
+        {
+          "chips": [
+            "Melee",
+            "Lightning",
+            "Zapped"
+          ],
+          "title": "Area attack",
+          "subtitle": "Places hazards on the ground that deal Melee and Lightning damage and apply Zapped."
+        }
+      ],
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "related": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-cube",
+          "catalog_slug": "mob-copper-cube",
+          "title": "Copper Cube",
+          "subtitle": "Summoned by it in battle"
+        }
+      ],
+      "rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller",
+          "subtitle": "First-clear reward of The Copper Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/paragon",
+          "catalog_slug": "ranged_weapon-paragon",
+          "title": "Paragon",
+          "subtitle": "First-clear reward of Breaking Camps"
+        }
+      ],
+      "groupTag": "Mob",
+      "soulNote": "",
+      "statuses": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/status-effects/zapped",
+          "catalog_slug": "status-zapped",
+          "title": "Zapped",
+          "subtitle": "Applied by its attacks"
+        }
+      ],
+      "weakText": "Poison x1.5",
+      "bossWhere": "The Supreme Evoker's Tower and Humbler Huskland",
+      "placeLinks": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/breaking-camps",
+          "title": "Breaking Camps"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/wading-rainy-plains",
+          "title": "Wading Rainy Plains"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/quests/the-copper-monstrosity-revived",
+          "title": "The Copper Monstrosity Revived"
+        }
+      ],
+      "regionText": "Overworld and The Sift",
+      "resistText": "Lightning x0.65",
+      "appliesText": "Zapped",
+      "regionChips": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "Overworld"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/areas",
+          "title": "The Sift"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/soul-storms",
+          "title": "Soul Storms"
+        }
+      ],
+      "damagePlates": [
+        {
+          "chips": [
+            "Takes more damage"
+          ],
+          "title": "x1.5",
+          "subtitle": "Poison damage"
+        },
+        {
+          "chips": [
+            "Takes less damage"
+          ],
+          "title": "x0.65",
+          "subtitle": "Lightning damage"
+        }
+      ]
+    },
+    "spawn_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+      "regions": [
+        "Overworld",
+        "The Sift"
+      ],
+      "places": {
+        "$shared": "wikily.places.d00fac53"
+      },
+      "conditions": "The Supreme Evoker's Tower and Humbler Huskland",
+      "instances": []
+    },
+    "drop_conditions": {
+      "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+      "guaranteed": [
+        {
+          "title": "A gear item",
+          "subtitle": "One piece of gear is guaranteed"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/currencies",
+          "title": "Echo Shards",
+          "subtitle": "Currency"
+        }
+      ],
+      "quest_rewards": [
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/melee-weapons/stormcaller",
+          "catalog_slug": "melee_weapon-stormcaller",
+          "title": "Stormcaller",
+          "subtitle": "First-clear reward of The Copper Monstrosity Revived"
+        },
+        {
+          "href": "https://wikily.gg/minecraft-dungeons-2/ranged-weapons/paragon",
+          "catalog_slug": "ranged_weapon-paragon",
+          "title": "Paragon",
+          "subtitle": "First-clear reward of Breaking Camps"
+        }
+      ],
+      "caveat": "Quest rewards are not unconditional mob drops."
+    },
+    "quest_context": {
+      "$shared": "quest_context.9ae88410"
+    },
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    }
+  },
+  "artwork": {
+    "minions.0.icon": "images/31c31cc777e641be9901e40796ee4bcd81de7b48eab6172d2dc6898158129302.png",
+    "icon": "images/d634923f478ce0d98fa1f23d61c8a82c31af658d0ba15c6241eeba4f71aad47c.png",
+    "render": "images/5bf1eb8db5af43a8505f1e38b41d90ed7db9b575a5ec40f6f931959fbbc19cf5.png",
+    "forms.0.render": "images/d634923f478ce0d98fa1f23d61c8a82c31af658d0ba15c6241eeba4f71aad47c.png",
+    "forms.1.render": "images/d634923f478ce0d98fa1f23d61c8a82c31af658d0ba15c6241eeba4f71aad47c.png",
+    "areas.0.icon": "images/9d05194f9789d0863fe45df9bf987c1c4425dcdc95dea5b8e7959fc65b6dc01d.png",
+    "areas.1.icon": "images/81f4387670b67511eb86b017d0d5372516de30589fb5b34066c921e607b92985.png",
+    "areas.2.icon": "images/247b754e7c8fe1e4f68977b8f97c0446a4ab98c8c74bb4e5712165c5de64c700.png",
+    "areas.3.icon": "images/7145542ee6105ef6ff4864a942f7bcf5633947264489d13b97aab24925351ab3.png",
+    "areas.4.icon": "images/05780d3b68f403a0828f598e682877a461b2462e3e5fc3090bd34861706cbc88.png",
+    "areas.5.icon": "images/cd6deca382338f45ccbb3fd69776b71e6ba1af57e7b20e60ed5cdcaac7006e27.png",
+    "areas.6.icon": "images/8e5f99c6f9828334712e3e553166e7f546333276b16ebc184da825887dc8cd05.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:copper-monstrosity",
+    "source_url": "https://www.dungeons.tools/2/enemies/copper-monstrosity",
+    "content_sha256": "ef075999978adf102260202cefbbdef560b07abe9cb5f93f4a0fba6471b75861",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily": {
+        "provider": "wikily.gg",
+        "source_key": "mobs:copper-monstrosity",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/mobs/copper-monstrosity",
+        "content_sha256": "fb93334e75a8fbbb8ce565cdc100c7ef7d88aa890e89e61d5e348fe14b8fc54c",
+        "fields": [
+          "kind",
+          "lead",
+          "name",
+          "slug",
+          "drops",
+          "group",
+          "looks",
+          "damage",
+          "extras",
+          "immune",
+          "places",
+          "quests",
+          "weakTo",
+          "attacks",
+          "regions",
+          "related",
+          "rewards",
+          "groupTag",
+          "soulNote",
+          "statuses",
+          "weakText",
+          "bossWhere",
+          "placeLinks",
+          "regionText",
+          "resistText",
+          "appliesText",
+          "regionChips",
+          "damagePlates"
+        ],
+        "build_claim": "Not disclosed in retrieved Wikily catalog pages/API",
+        "extraction_claim": "Owner identifies this as a larger datamine; exact extraction method and upstream independence not established by retrieved pages",
+        "automatic": true
+      },
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "bf89b317be991a804aa891fd00ccbce446daf30083193f5f12d8c9b0a13df31c",
+        "fields": [
+          "reference_context"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      },
+      "quest_graph": {
+        "provider": "wikily.gg",
+        "supplemental_provider": "metabot.gg",
+        "content_sha256": "228752e2898008616c19dbb2e6b6ea2b83573474d0dc8d02c14f3a76acaf3add",
+        "fields": [
+          "quest_context"
+        ],
+        "caveats": [
+          "Metabot levels are area recommendations, not required unlock levels.",
+          "Location roles and source conflicts are retained separately.",
+          "Supporting source quest identities do not alter canonical launch membership."
+        ]
+      }
+    }
+  }
+}

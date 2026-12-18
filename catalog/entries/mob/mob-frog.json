@@ -1,0 +1,146 @@
+{
+  "slug": "mob-frog",
+  "category": "mob",
+  "type": "mob",
+  "variation": "Frog",
+  "image": "images/d7f1293471d9ea2052cca107155df89945d4cd04f365b27da7da46ab7454af0e.png",
+  "source_url": "https://www.dungeons.tools/2/enemies/frog",
+  "evidence_note": "Automated 2026-09-29T13:15:12.269Z; evidence: identity,category,type,description,game_data,artwork=https://www.dungeons.tools/2/enemies/frog\nAutomated 2026-09-30T20:20:55.972Z; evidence: game_data,provenance=https://wikily.gg/minecraft-dungeons-2/consumables | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/multiplayer | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-corrupted-mobs | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/soul-storms | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/threat-levels | game_data,provenance=https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+  "game_data": {
+    "schema_version": 1,
+    "availability": "available",
+    "slug": "frog",
+    "name": "Frog",
+    "kind": "mob",
+    "mobKind": "passive",
+    "lane": "enemies",
+    "fights": [],
+    "minions": [],
+    "summonedBy": null,
+    "icon": {
+      "artwork_key": "icon"
+    },
+    "render": {
+      "artwork_key": "render"
+    },
+    "description": null,
+    "health": 120,
+    "speed": 60,
+    "poise": null,
+    "souls": null,
+    "attacks": [],
+    "resist": [],
+    "forms": [
+      {
+        "label": "Cold",
+        "health": 120,
+        "speed": 60,
+        "poise": null,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.0.render"
+        }
+      },
+      {
+        "label": "Warm",
+        "health": 120,
+        "speed": 60,
+        "poise": null,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.1.render"
+        }
+      },
+      {
+        "label": "Base",
+        "health": 120,
+        "speed": 60,
+        "poise": null,
+        "souls": null,
+        "damage": null,
+        "resist": [],
+        "render": {
+          "artwork_key": "forms.2.render"
+        }
+      }
+    ],
+    "baseMob": {
+      "name": "Frog",
+      "href": "https://www.dungeons.tools/2/enemies/frog",
+      "catalog_slug": "mob-frog"
+    },
+    "areas": [],
+    "drops": [],
+    "affixes": null,
+    "reference_context": {
+      "$shared": "reference_context.mob"
+    },
+    "wikily_cards": [
+      {
+        "name": "Frog",
+        "text": "Found in Howling Woods and Rainy Plains.",
+        "links": [
+          {
+            "name": "Howling Woods",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/howling-woods",
+            "catalog_slug": "location-howling-woods"
+          },
+          {
+            "name": "Rainy Plains",
+            "href": "https://wikily.gg/minecraft-dungeons-2/areas/rainy-plains",
+            "catalog_slug": "location-rainy-plains"
+          }
+        ],
+        "source_url": "https://wikily.gg/minecraft-dungeons-2/passive-mobs",
+        "kind": "passive-mobs"
+      }
+    ]
+  },
+  "artwork": {
+    "icon": "images/d7f1293471d9ea2052cca107155df89945d4cd04f365b27da7da46ab7454af0e.png",
+    "render": "images/8eda624c22ea7aa5a4befb1e829f36d014653312bcdc193412e4d0ea9baa2b8a.png",
+    "forms.0.render": "images/d7f1293471d9ea2052cca107155df89945d4cd04f365b27da7da46ab7454af0e.png",
+    "forms.1.render": "images/b7ee1874fc12889b5757a0a298cb23a8bd19c3633190d35a387ddf825f3c1feb.png",
+    "forms.2.render": "images/28ade02d76a96cbe2b4a75e51666147e6254218ac62b694cdb0a868a379d2165.png"
+  },
+  "provenance": {
+    "provider": "dungeons.tools",
+    "source_key": "mob:frog",
+    "source_url": "https://www.dungeons.tools/2/enemies/frog",
+    "content_sha256": "d4ddb7c879e917d1cdb28f48c21b147f40a91c3bb8af05cdd95e3ad15fedb222",
+    "game": "Minecraft Dungeons II",
+    "build_claim": "Steam build 25041023 (source-reported, not independently extracted)",
+    "extraction_claim": "Launch-file datamining reported by source",
+    "automatic": true,
+    "fields": [
+      "identity",
+      "category",
+      "type",
+      "description",
+      "game_data",
+      "artwork"
+    ],
+    "aliases": [],
+    "prior_descriptions": [],
+    "prior_reference_urls": [],
+    "primary_evidence_provider": "wikily.gg",
+    "supplemental_sources": {
+      "wikily_detail": {
+        "provider": "wikily.gg",
+        "source_url": "https://wikily.gg/minecraft-dungeons-2",
+        "content_sha256": "9f0388a0fb5218388b32845d2a18019eedcf716514b188025d5593834afc377e",
+        "fields": [
+          "reference_context",
+          "wikily_cards"
+        ],
+        "exact_build": null,
+        "extraction_method": null,
+        "automatic": true
+      }
+    }
+  }
+}
