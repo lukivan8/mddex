@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://github.com/lukivan8/mddex/actions/workflows/ci.yml"><img src="https://github.com/lukivan8/mddex/actions/workflows/ci.yml/badge.svg" alt="Verify"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0e7490" alt="License: MIT"></a>
-  <a href="catalog/README.md"><img src="https://img.shields.io/badge/catalog-591%20entries-0e7490" alt="Catalog: 591 entries"></a>
   <img src="https://img.shields.io/badge/storage-local--first-0e7490" alt="Local-first">
 </p>
 
@@ -21,7 +20,7 @@
 ## What is inside
 
 - **Build maker.** Equip melee, ranged, armor, artifacts, enchantments, and gear effects with live eligibility rules, soul/cooldown costs, and stacked summary stats.
-- **Item catalog & dossiers.** Browse **591 entries** (weapons, armor, artifacts, talismans, enchantments, effects, mobs, locations, cosmetics) with power scaling, drop sources, and side-by-side weapon comparison.
+- **Item catalog & dossiers.** Browse weapons, armor, artifacts, talismans, enchantments, effects, mobs, locations, and cosmetics with power scaling, drop sources, and side-by-side weapon comparison.
 - **Resources & trackers.** Track collected gear, plan farm routes, follow the quest dependency graph, and explore Soul Storm routes and melee charts.
 - **Share & community.** Export builds as compact share links or publish them to the community board.
 - **In-repo catalog.** Every item, mob, location, and image lives as plain JSON and WebP/PNG files under `catalog/` — no CMS or database account needed to edit game data.
