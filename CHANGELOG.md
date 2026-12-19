@@ -1,5 +1,16 @@
 # Changelog
 
+## The Humblers Awaken — 2026-12-19 (`2026.12.19-the-humblers-awaken`)
+
+- Adopt **DLC + Date** versioning (`<dlc-slug>-YYYY-MM-DD` tags, `YYYY.M.D-<dlc-slug>` SemVer-compatible package versions, optional `.2`/`.3` same-day revisions) via `npm run release:version`, establishing this release as the starting point for **The Humblers Awaken** DLC.
+- Add **The Humblers Awaken (v1.2.2.0)** DLC catalog entries and verified game facts, plus Gilded and Refined slot support, trial slot visibility toggles, duplicate enchantment blocking, rhombus/square mobile slot layout, and cumulative item tracker cycling fixes.
+- Migrate the catalog into the repository (`catalog/`) with deterministic validation/publishing, open-source contributor tooling, transparent brand/PWA icons, and upgraded CI workflows.
+- Local saves, sharing formats, and D1 migrations remain compatible; no production migration is required.
+
+### Release validation
+
+`npm run doctor`, `npm run check` (356 unit tests in 55 files; catalog check: 643 entries, 767 images, version `fc7d54abdba422a7`), `npm run build`, and `git diff --check` pass. Browser E2E suite was not re-run for this versioning/docs release commit. No production migration is required.
+
 ## 2.4.1 — 2026-10-21
 
 - Remove visible builder guides/FAQ, generated catalog introductions and Q&A, About sections, and duplicate catalog link directories.

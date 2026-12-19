@@ -6,7 +6,21 @@ The npm package is private; versioning identifies application snapshots, not an 
 
 Inspect `git status`, branch, remote and the current diff. Preserve unrelated work. For an explicitly authorized full-workspace release, include reviewed existing changes; otherwise stage only the requested files. Fetch the remote before selecting the base. Do not force-push or silently reset work to resolve divergence.
 
-Choose patch for compatible fixes/docs, minor for compatible features, major for intentionally incompatible persisted/link/API contracts. Keep `package.json`, root/package entries in `package-lock.json`, README release setup and `CHANGELOG.md` consistent. Prefer `npm version <version> --no-git-tag-version` so the release commit includes all reviewed files. Do not use `npm publish`.
+### DLC + Date versioning mode
+
+Starting with **The Humblers Awaken**, MDDEX uses **latest DLC + date** versioning (historical releases through `v2.4.1` used SemVer):
+
+- **Git tag & GitHub Release tag:** `<dlc-slug>-YYYY-MM-DD` (append `.2`, `.3`, … for additional releases on the same date), e.g. `the-humblers-awaken-2026-12-19`.
+- **Package version (`package.json` & `package-lock.json`):** SemVer-compatible `YYYY.M.D-<dlc-slug>` (no leading zeros on month/day; append `.2`, `.3`, … for same-day revisions), e.g. `2026.12.19-the-humblers-awaken`.
+- **Release title & changelog heading:** `<DLC Name> — YYYY-MM-DD` (with ``(`<packageVersion>`)`` in `CHANGELOG.md`).
+
+Use the helper to inspect, preview, or apply a version so `package.json`, `package-lock.json`, the git tag, and `CHANGELOG.md` stay consistent:
+
+```sh
+npm run release:version -- --dlc "The Humblers Awaken" --date 2026-12-19 --apply
+```
+
+Add `--next-rev` if cutting another release on the same date for the same DLC. Do not use `npm publish`.
 
 ## Validate before committing
 
@@ -28,7 +42,7 @@ If there are new migrations, review their ordering and apply them through `npm r
 
 Review staged filenames and diff for secrets, private state, accidental generated output and unrelated changes. Use explicit path staging or an audited path list; never force-add ignored credentials/backups. Generated route source output can be committed; `dist`, `.wrangler`, test results and analytics reports stay ignored.
 
-Commit the complete release with a descriptive message. Create an annotated `v<version>` tag at that commit for an authorized versioned release; never move an existing published tag. Push the selected branch and that tag by exact name. When the user authorized a main release, no second permission request is needed. Otherwise preparation stops before an unrequested production push.
+Commit the complete release with a descriptive message. Create an annotated `<dlc-slug>-YYYY-MM-DD` tag (or `<dlc-slug>-YYYY-MM-DD.<rev>` for same-day revisions, as printed by `npm run release:version`) at that commit for an authorized versioned release; never move an existing published tag. Push the selected branch and that tag by exact name. When the user authorized a main release, no second permission request is needed. Otherwise preparation stops before an unrequested production push.
 
 On a failed push, inspect divergence/authentication and preserve the commit. Do not retry blindly or force. On successful push, record the commit SHA and remote branch/tag. Check GitHub Actions and Cloudflare build/deployment status when accessible. A Git push is not deployment success. A successful CI run is not proof of a Cloudflare deployment either.
 

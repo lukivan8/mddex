@@ -1,6 +1,6 @@
 {
   "name": "mddex",
-  "version": "2.4.1",
+  "version": "2026.12.19-the-humblers-awaken",
   "description": "Local-first Minecraft Dungeons 2 build maker and equipment catalog",
   "scripts": {
     "dev": "node scripts/dev.mjs",
@@ -28,7 +28,8 @@
     "doctor": "node scripts/doctor.mjs",
     "screenshot": "node scripts/screenshot.mjs",
     "submit": "node scripts/submit.mjs",
-    "review-level": "node tools/review/classify.mjs"
+    "review-level": "node tools/review/classify.mjs",
+    "release:version": "node tools/release/version.mjs"
   },
   "keywords": [],
   "author": "Ivan Lukov",

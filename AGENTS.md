@@ -62,4 +62,4 @@ Anyone may copy the project and run their own version; see [docs/run-your-own.md
 
 ## Maintainer-only work
 
-Releasing the app, publishing the catalog, analytics and brand assets are the maintainer's tasks: [docs/maintaining.md](docs/maintaining.md) and the `mddex-release`, `mddex-analytics`, `mddex-assets` skills. Do not do these for a contributor.
+Releasing the app, publishing the catalog, analytics and brand assets are the maintainer's tasks: [docs/maintaining.md](docs/maintaining.md), [docs/release.md](docs/release.md), and the `mddex-release`, `mddex-analytics`, `mddex-assets` skills. Releases use **DLC + Date** versioning (`<dlc-slug>-YYYY-MM-DD` tags and `YYYY.M.D-<dlc-slug>` package versions via `npm run release:version`). Do not do these for a contributor.
