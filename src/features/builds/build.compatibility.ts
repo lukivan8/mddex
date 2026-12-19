@@ -2,6 +2,7 @@ import { uniqueEffect } from "./build.unique";
 import type { CatalogItem } from "../catalog/catalog.types";
 import { availableTiers } from "./build.tiers";
 import {
+  isGearSlot,
   supportsEffects,
   type BuildSlot,
   type BuildTarget,
@@ -143,6 +144,11 @@ export function incompatibleModifiers(
             `${modifier.variation} does not fit ${equipment.variation}.`,
           );
       });
+    }
+    if (isGearSlot(slot) && gear.enchantments[1] && gear.effects[2]) {
+      issues.push(
+        `${equipment.variation} cannot be both Gilded and Refined.`,
+      );
     }
   }
   return issues;

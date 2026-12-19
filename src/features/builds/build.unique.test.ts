@@ -42,7 +42,7 @@ const effectTarget = { kind: "effect", slot: "melee", index: 0 } as const;
 
 it("automatically equips the unique effect and prevents replacing, removing or duplicating it", () => {
   const build = compose(emptyBuild(), target, weapon, catalog);
-  expect(build.slots.melee?.effects).toEqual(["fire", null, null, null]);
+  expect(build.slots.melee?.effects).toEqual(["fire", null, null]);
   for (const replacement of [null, manual])
     expect(() => compose(build, effectTarget, replacement, catalog)).toThrow(
       "locked",
@@ -54,20 +54,15 @@ it("automatically equips the unique effect and prevents replacing, removing or d
     compose(build, { ...effectTarget, index: 1 }, effect, catalog),
   ).toThrow("locked");
   const selected = composeSelection(build, effectTarget, manual, catalog);
-  expect(selected.slots.melee?.effects).toEqual([
-    "fire",
-    "damage",
-    null,
-    null,
-  ]);
+  expect(selected.slots.melee?.effects).toEqual(["fire", "damage", null]);
   expect(
     composeSelection(selected, effectTarget, null, catalog).slots.melee
       ?.effects,
-  ).toEqual(["fire", null, null, null]);
+  ).toEqual(["fire", null, null]);
   expect(
     composeSelection(selected, effectTarget, manual, catalog).slots.melee
       ?.effects,
-  ).toEqual(["fire", null, null, null]);
+  ).toEqual(["fire", null, null]);
 });
 
 it("replaces only the innate effect when changing unique equipment and removes it on ordinary equipment", () => {
@@ -79,13 +74,13 @@ it("replaces only the innate effect when changing unique equipment and removes i
   let build = compose(emptyBuild(), target, weapon, catalog);
   build = composeSelection(build, effectTarget, manual, catalog);
   build = compose(build, target, other, catalog);
-  expect(build.slots.melee?.effects).toEqual(["ice", "damage", null, null]);
+  expect(build.slots.melee?.effects).toEqual(["ice", "damage", null]);
   const expanded = new Map(catalog).set(other.slug, other);
   build = compose(build, target, ordinary, expanded);
-  expect(build.slots.melee?.effects).toEqual([null, "damage", null, null]);
+  expect(build.slots.melee?.effects).toEqual([null, "damage", null]);
   expect(
     compose(build, effectTarget, effect, expanded).slots.melee?.effects,
-  ).toEqual(["fire", "damage", null, null]);
+  ).toEqual(["fire", "damage", null]);
   expect(compose(build, target, null, expanded).slots.melee).toBeNull();
 });
 
@@ -97,12 +92,7 @@ it("repairs saved and shared builds, retaining a selected effect without mutatin
     effects: ["damage", "fire"],
   };
   const normalized = withUniqueEffects(original, catalog);
-  expect(normalized.slots.melee?.effects).toEqual([
-    "fire",
-    "damage",
-    null,
-    null,
-  ]);
+  expect(normalized.slots.melee?.effects).toEqual(["fire", "damage", null]);
   expect(normalized.slots.melee?.enchantments).toEqual(["enchant"]);
   expect(original.slots.melee?.effects).toEqual(["damage", "fire"]);
   expect(withUniqueEffects(normalized, catalog)).toBe(normalized);
@@ -138,7 +128,7 @@ it("retains published unique effects without a canonical catalog link in the boa
   const lookup = uniqueEffectCatalog([unlinked]);
   const build = compose(emptyBuild(), target, unlinked, lookup);
   const slug = "unique-effect:unique-sword";
-  expect(build.slots.melee?.effects).toEqual([slug, null, null, null]);
+  expect(build.slots.melee?.effects).toEqual([slug, null, null]);
   expect(lookup.get(slug)?.variation).toBe("Shadowclaw");
   expect(buildSummary(build, lookup)[0].entries[0].item?.description).toBe(
     "Grants Shadowcloaking.",

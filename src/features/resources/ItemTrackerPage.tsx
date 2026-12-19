@@ -37,7 +37,6 @@ import {
   trackerPreviewMarks,
   setTrackerMark,
   cycleTrackerItem,
-  soulMark,
   upgradeTrackerSave,
   type TrackerCategory,
   type TrackerMark,
@@ -386,7 +385,7 @@ export function ItemTrackerPage({
               Item tracker<span className="accent">.</span>
             </h1>
             <p className="muted">
-              Keep track of your collection, from common gear to unique, soul,
+              Keep track of your collection, from common gear to unique,
               refined, and gilded variants.
             </p>
           </div>
@@ -568,12 +567,6 @@ export function ItemTrackerPage({
                       scope="col"
                     >
                       {labels[mark]}
-                      {soul && (mark === "special" || mark === "unique") && (
-                        <div className="tracker-subheading">
-                          <span>Normal</span>
-                          <span>Soul</span>
-                        </div>
-                      )}
                     </th>
                   ))}
                   {paired && (
@@ -586,13 +579,6 @@ export function ItemTrackerPage({
                           scope="col"
                         >
                           {labels[mark]}
-                          {soul &&
-                            (mark === "special" || mark === "unique") && (
-                              <div className="tracker-subheading">
-                                <span>Normal</span>
-                                <span>Soul</span>
-                              </div>
-                            )}
                         </th>
                       ))}
                     </>
@@ -609,9 +595,6 @@ export function ItemTrackerPage({
                       <td key={mark}>
                         <div className="tracker-rarity-checks">
                           {checkbox(family.base, mark)}
-                          {soul &&
-                            mark === "special" &&
-                            checkbox(family.base, soulMark(mark))}
                         </div>
                       </td>
                     ))}
@@ -627,9 +610,6 @@ export function ItemTrackerPage({
                           <td key={mark}>
                             <div className="tracker-rarity-checks">
                               {checkbox(family.unique, mark)}
-                              {soul &&
-                                mark === "unique" &&
-                                checkbox(family.unique, soulMark(mark))}
                             </div>
                           </td>
                         ))}
@@ -645,9 +625,6 @@ export function ItemTrackerPage({
                     <td key={mark}>
                       <div className="tracker-rarity-checks">
                         <span>{columnTotal(mark, false)}</span>
-                        {soul && (mark === "special" || mark === "unique") && (
-                          <span>{columnTotal(soulMark(mark), false)}</span>
-                        )}
                       </div>
                     </td>
                   ))}
@@ -658,9 +635,6 @@ export function ItemTrackerPage({
                         <td key={mark}>
                           <div className="tracker-rarity-checks">
                             <span>{columnTotal(mark, true)}</span>
-                            {soul && mark === "unique" && (
-                              <span>{columnTotal("soul_unique", true)}</span>
-                            )}
                           </div>
                         </td>
                       ))}

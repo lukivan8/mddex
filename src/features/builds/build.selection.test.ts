@@ -72,19 +72,11 @@ describe("group selection", () => {
         item("weapon", "melee_weapon"),
       );
       const original = structuredClone(build);
-      const slugs =
-        target.kind === "effect"
-          ? ["one", "two", "three", "four"]
-          : ["one", "two", "three"];
+      const slugs = ["one", "two", "three"];
       for (const slug of slugs)
         build = composeSelection(build, target, item(slug, category));
       if (target.kind === "effect")
-        expect(build.slots.melee?.effects).toEqual([
-          "four",
-          "one",
-          "two",
-          "three",
-        ]);
+        expect(build.slots.melee?.effects).toEqual(["three", "one", "two"]);
       else expect(build.slots[target.slot]?.itemSlug).toBe("one");
       expect(() =>
         composeSelection(build, target, item("five", category)),

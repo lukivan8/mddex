@@ -40,17 +40,11 @@ it("pairs base gear with uniques without tracking the base's unique rarity twice
     "common",
     "rare",
     "special",
-    "soul_special",
     "refined",
     "gilded",
   ]);
-  expect(trackerMarks(unique)).toEqual([
-    "unique",
-    "soul_unique",
-    "refined",
-    "gilded",
-  ]);
-  expect(familyKeys(families[0])).toHaveLength(10);
+  expect(trackerMarks(unique)).toEqual(["unique", "refined", "gilded"]);
+  expect(familyKeys(families[0])).toHaveLength(8);
 });
 it("keeps unpaired uniques and excludes unavailable items and reference definitions", () => {
   const hidden = {
@@ -118,11 +112,11 @@ it("selects lower rarities and deselects only the chosen rarity", () => {
   ).toEqual(new Set(["sword:common", "sword:rare", "sword:special"]));
 });
 
-it("soul variants satisfy Special or Unique and migrate older soul saves", () => {
-  const selected = setTrackerMark(new Set(), base, "soul_special", true);
+it("refined variants satisfy Special or Unique and migrate older soul saves", () => {
+  const selected = setTrackerMark(new Set(), base, "refined", true);
   expect(selected).toEqual(
     new Set(
-      ["common", "rare", "special", "soul_special"].map(
+      ["common", "rare", "special", "refined"].map(
         (mark) => `${base.slug}:${mark}`,
       ),
     ),
@@ -131,21 +125,21 @@ it("soul variants satisfy Special or Unique and migrate older soul saves", () =>
     new Set([
       markKey(base, "common"),
       markKey(base, "special"),
-      markKey(base, "soul_special"),
+      markKey(base, "refined"),
     ]),
   );
-  expect(trackerPreviewMarks(base, "soul_special")).toEqual([
+  expect(trackerPreviewMarks(base, "refined")).toEqual([
     "common",
     "rare",
     "special",
-    "soul_special",
+    "refined",
   ]);
-  const uniqueSelected = setTrackerMark(new Set(), unique, "soul_unique", true);
+  const uniqueSelected = setTrackerMark(new Set(), unique, "refined", true);
   expect(uniqueSelected).toEqual(
-    new Set([markKey(unique, "unique"), markKey(unique, "soul_unique")]),
+    new Set([markKey(unique, "unique"), markKey(unique, "refined")]),
   );
   expect(setTrackerMark(uniqueSelected, unique, "unique", false)).toEqual(
-    new Set([markKey(unique, "soul_unique")]),
+    new Set([markKey(unique, "refined")]),
   );
   const migrated = upgradeTrackerSave(
     new Set([markKey(base, "soul"), markKey(unique, "soul")]),
@@ -157,18 +151,19 @@ it("soul variants satisfy Special or Unique and migrate older soul saves", () =>
       JSON.stringify({ version: 2, collected: [markKey(base, "soul_rare")] }),
     ),
   ).toEqual(selected);
+  expect(
+    parseTrackerSave(
+      JSON.stringify({
+        version: 2,
+        collected: [markKey(base, "soul_special"), markKey(unique, "soul_unique")],
+      }),
+    ),
+  ).toEqual(new Set([markKey(base, "refined"), markKey(unique, "refined")]));
 });
 
 it("cycles cards through cumulative rarities then clears only that item", () => {
   let saved = new Set([markKey(unique, "unique")]);
-  const baseOrder = [
-    "common",
-    "rare",
-    "special",
-    "soul_special",
-    "refined",
-    "gilded",
-  ] as const;
+  const baseOrder = ["common", "rare", "special", "refined", "gilded"] as const;
   for (const [step, mark] of baseOrder.entries()) {
     saved = cycleTrackerItem(saved, base);
     for (const expected of baseOrder.slice(0, step + 1)) {
@@ -181,7 +176,7 @@ it("cycles cards through cumulative rarities then clears only that item", () => 
   expect(
     trackerMarks(base).every((mark) => !saved.has(markKey(base, mark))),
   ).toBe(true);
-  const uniqueOrder = ["unique", "soul_unique", "refined", "gilded"] as const;
+  const uniqueOrder = ["unique", "refined", "gilded"] as const;
   for (const [step, mark] of uniqueOrder.slice(1).entries()) {
     saved = cycleTrackerItem(saved, unique);
     for (const expected of uniqueOrder.slice(0, step + 2)) {
@@ -212,11 +207,11 @@ it("tracks enchantments individually with one collected mark", () => {
 });
 
 it("preserves individually unchecked tiers in saves and soul upgrades", () => {
-  let checked = setTrackerMark(new Set(), base, "soul_special", true);
+  let checked = setTrackerMark(new Set(), base, "refined", true);
   checked = setTrackerMark(checked, base, "common", false);
   checked = setTrackerMark(checked, base, "rare", false);
   expect(checked).toEqual(
-    new Set([markKey(base, "special"), markKey(base, "soul_special")]),
+    new Set([markKey(base, "special"), markKey(base, "refined")]),
   );
   const restored = parseTrackerSave(
     JSON.stringify({ version: 2, collected: [...checked] }),
@@ -240,17 +235,15 @@ it("auto-selects earlier tiers only for an empty item, then changes individual c
   expect(initial.has(markKey(base, "rare"))).toBe(true);
   let dirty = setTrackerMark(initial, base, "common", false);
   dirty = setTrackerMark(dirty, base, "rare", false);
-  dirty = setTrackerMark(dirty, base, "soul_special", true);
+  dirty = setTrackerMark(dirty, base, "refined", true);
   expect(dirty).toEqual(
     new Set([
       markKey(unique, "unique"),
       markKey(base, "special"),
-      markKey(base, "soul_special"),
+      markKey(base, "refined"),
     ]),
   );
-  expect(trackerPreviewMarks(base, "soul_special", dirty)).toEqual([
-    "soul_special",
-  ]);
+  expect(trackerPreviewMarks(base, "refined", dirty)).toEqual(["refined"]);
   dirty = setTrackerMark(dirty, base, "rare", true);
   expect(dirty.has(markKey(base, "rare"))).toBe(true);
   expect(dirty.has(markKey(base, "common"))).toBe(false);

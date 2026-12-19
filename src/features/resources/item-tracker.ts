@@ -43,8 +43,6 @@ export function trackerMarks(item: CatalogItem): TrackerMark[] {
         (mark) => !listed.length || listed.includes(mark),
       ) as TrackerMark[]);
   if (["melee_weapon", "ranged_weapon", "armor"].includes(item.category)) {
-    if (unique) marks.push("soul_unique");
-    else if (marks.includes("special")) marks.push("soul_special");
     marks.push("refined", "gilded");
   } else if (item.category === "artifact") {
     marks.push("refined");
@@ -118,17 +116,25 @@ export function parseTrackerSave(raw: string | null): Set<string> {
     const separator = key.lastIndexOf(":");
     const slug = key.slice(0, separator);
     let mark = key.slice(separator + 1) as TrackerMark;
-    const legacySoul = mark === "soul_common" || mark === "soul_rare";
+    const legacySoul =
+      mark === "soul_common" ||
+      mark === "soul_rare" ||
+      mark === "soul_special" ||
+      mark === "soul_unique";
+    const legacyLowSoul = mark === "soul_common" || mark === "soul_rare";
+    const originalMark = mark;
     if (legacySoul) {
       collected.delete(key);
-      mark = "soul_special";
-      collected.add(`${slug}:${mark}`);
+      mark = "refined";
+      collected.add(`${slug}:refined`);
     }
-    if (value.version === 2 && !legacySoul) continue;
+    if (value.version === 2 && !legacyLowSoul) continue;
     const included =
-      mark === "soul_special"
+      originalMark === "soul_common" ||
+      originalMark === "soul_rare" ||
+      originalMark === "soul_special"
         ? RARITY_ORDER
-        : mark === "soul_unique"
+        : originalMark === "soul_unique"
           ? ["unique"]
           : RARITY_ORDER.slice(0, Math.max(0, RARITY_ORDER.indexOf(mark)));
     for (const previous of included) collected.add(`${slug}:${previous}`);
@@ -150,19 +156,32 @@ const RARITY_ORDER: TrackerMark[] = ["common", "rare", "special"];
 export function soulMark(mark: TrackerMark): TrackerMark {
   return `soul_${mark}` as TrackerMark;
 }
-/** Older generic soul checks become the eligible Special or Unique soul variant. */
+/** Older soul-storm checks become the unified Refined variant. */
 export function upgradeTrackerSave(
   collected: ReadonlySet<string>,
   catalog: CatalogItem[],
 ): Set<string> {
   let next = new Set(collected);
   for (const item of catalog) {
-    const legacy = ["soul", "soul_common", "soul_rare"] as const;
+    const legacy = [
+      "soul",
+      "soul_common",
+      "soul_rare",
+      "soul_special",
+      "soul_unique",
+    ] as const;
     const hasLegacy = legacy.some((mark) => next.has(markKey(item, mark)));
-    const soul = trackerMarks(item).find((mark) => mark.startsWith("soul_"));
-    if (soul && hasLegacy) {
+    if (hasLegacy && trackerMarks(item).includes("refined")) {
+      const hasGenericOrLow =
+        next.has(markKey(item, "soul")) ||
+        next.has(markKey(item, "soul_common")) ||
+        next.has(markKey(item, "soul_rare"));
       for (const mark of legacy) next.delete(markKey(item, mark));
-      next = setTrackerMark(next, item, soul, true);
+      if (hasGenericOrLow) {
+        next = setTrackerMark(next, item, "refined", true);
+      } else {
+        next.add(markKey(item, "refined"));
+      }
     }
   }
   return next;
@@ -178,13 +197,13 @@ export function trackerPreviewMarks(
   )
     return trackerMarks(item).includes(mark) ? [mark] : [];
   const included =
-    mark === "soul_special"
-      ? [...RARITY_ORDER, mark]
-      : mark === "soul_unique"
-        ? ["unique" as const, mark]
-        : RARITY_ORDER.includes(mark)
-          ? RARITY_ORDER.slice(0, RARITY_ORDER.indexOf(mark) + 1)
-          : [mark];
+    mark === "refined"
+      ? item.game_data?.unique === true
+        ? (["unique", "refined"] as TrackerMark[])
+        : ([...RARITY_ORDER, "refined"] as TrackerMark[])
+      : RARITY_ORDER.includes(mark)
+        ? RARITY_ORDER.slice(0, RARITY_ORDER.indexOf(mark) + 1)
+        : [mark];
   return included.filter((entry) => trackerMarks(item).includes(entry));
 }
 export function setTrackerMark(

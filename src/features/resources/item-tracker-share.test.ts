@@ -1,14 +1,14 @@
 import { expect, it } from "vitest";
 import { readTrackerShare, trackerShareToken } from "./item-tracker-share";
-it("round-trips a compact collection snapshot without catalog-order dependencies", async () => {
-  const marks = new Set([
-    "sword:special",
-    "sword:soul_special",
-    "unique:soul_unique",
-  ]);
+it("round-trips a compact collection snapshot and migrates legacy soul marks", async () => {
+  const marks = new Set(["sword:special", "sword:refined", "unique:refined"]);
   const token = await trackerShareToken(marks);
   expect(token).toMatch(/^[\w-]+$/);
   expect(await readTrackerShare(token)).toEqual(marks);
+  const legacyToken = await trackerShareToken(
+    new Set(["sword:special", "sword:soul_special", "unique:soul_unique"]),
+  );
+  expect(await readTrackerShare(legacyToken)).toEqual(marks);
 });
 it("rejects malformed and oversized shared collections", async () => {
   await expect(readTrackerShare("!")).rejects.toThrow();
