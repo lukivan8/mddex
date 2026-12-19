@@ -1,4 +1,5 @@
 import { DiscordIcon } from "./DiscordIcon";
+import { GitHubIcon } from "./GitHubIcon";
 import { CoffeeButton } from "./CoffeeButton";
 
 export function AppFooter() {
@@ -20,6 +21,16 @@ export function AppFooter() {
         </p>
       </div>
       <div className="footer-contact-actions">
+        <a
+          className="footer-github"
+          href="https://github.com/lukivan8/mddex"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="MDDEX is open source (MIT)"
+        >
+          <GitHubIcon size={18} />
+          GitHub
+        </a>
         <span className="footer-discord" title="Contact on Discord">
           <DiscordIcon size={18} />
           <span className="sr-only">Discord: </span>
