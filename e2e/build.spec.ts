@@ -507,13 +507,13 @@ test("effect and equipment groups supports toggling, limits, filtering and persi
     .getByRole("button", { name: "Equip Battle Hammer", exact: true })
     .click();
   const effects = page.getByRole("button", {
-    name: /^Melee weapon effect \d:/,
+    name: /^Melee weapon (?:refined )?effect \d:/,
   });
   await expect(effects).toHaveCount(3);
   for (const category of ["gear_effect", "talisman"]) {
     const isEffect = category === "gear_effect";
-    const limit = isEffect ? 4 : 3;
-    const fillNumbers = isEffect ? [1, 2, 3, 4] : [1, 2, 3];
+    const limit = 3;
+    const fillNumbers = [1, 2, 3];
     const overflowNumber = limit + 1;
     await page
       .getByRole("button", {
@@ -599,7 +599,7 @@ test("effect and equipment groups supports toggling, limits, filtering and persi
     })
     .click();
   await expect(
-    page.getByText("4 / 4 selected.", { exact: false }),
+    page.getByText("3 / 3 selected.", { exact: false }),
   ).toBeVisible();
 });
 
@@ -775,7 +775,9 @@ test("one enchantment and effects have separate selectors and persist", async ({
     page.getByRole("button", { name: /enchantment [123]: Empty enchantment/ }),
   ).toHaveCount(6);
   await expect(
-    page.getByRole("button", { name: /effect [123]: Empty effect/ }),
+    page.getByRole("button", {
+      name: /(?:refined )?effect [123]: Empty (?:refined )?effect/,
+    }),
   ).toHaveCount(27);
   await page
     .getByRole("button", { name: "Equip Battle Hammer", exact: true })
@@ -800,7 +802,7 @@ test("one enchantment and effects have separate selectors and persist", async ({
     .click();
   await expect(
     page.getByRole("heading", {
-      name: "Choose up to 4 Effects for Battle Hammer",
+      name: "Choose up to 3 Effects for Battle Hammer",
       exact: true,
     }),
   ).toBeVisible();
@@ -814,7 +816,6 @@ test("one enchantment and effects have separate selectors and persist", async ({
     [1, 9],
     [2, 12],
     [3, 12],
-    [4, 12],
   ]) {
     await page
       .getByRole("button", {
@@ -830,7 +831,7 @@ test("one enchantment and effects have separate selectors and persist", async ({
   await expect(page.getByLabel("Build enchantment cost")).toBeVisible();
   await page.getByRole("radio", { name: "Catalog", exact: true }).click();
   await expect(
-    page.getByRole("button", { name: "Add effect gear_effect 5", exact: true }),
+    page.getByRole("button", { name: "Add effect gear_effect 4", exact: true }),
   ).toBeDisabled();
   await page.getByRole("radio", { name: "Defense", exact: true }).click();
   await expect(
@@ -846,7 +847,7 @@ test("one enchantment and effects have separate selectors and persist", async ({
   for (const number of [1, 2, 3])
     await expect(
       page.getByRole("button", {
-        name: `Melee weapon effect ${number}: gear_effect ${number}`,
+        name: `Melee weapon ${number === 3 ? "refined " : ""}effect ${number}: gear_effect ${number}`,
         exact: true,
       }),
     ).toBeVisible();
@@ -1014,7 +1015,7 @@ test("bottom bar whitespace opens item selection while modifiers keep their acti
     .click();
   await expect(
     page.getByRole("heading", {
-      name: "Choose up to 4 Effects for Battle Hammer",
+      name: "Choose up to 3 Effects for Battle Hammer",
       exact: true,
     }),
   ).toBeVisible();
@@ -1277,7 +1278,7 @@ test("unique equipment automatically locks its effect while the remaining effect
   await page.keyboard.press("Enter");
   await expect(
     page.getByRole("heading", {
-      name: "Choose up to 4 Effects for Unique Sword",
+      name: "Choose up to 3 Effects for Unique Sword",
       exact: true,
     }),
   ).toBeVisible();
@@ -1295,7 +1296,7 @@ test("unique equipment automatically locks its effect while the remaining effect
   await expect(fixedResult).toBeDisabled();
   await page
     .getByRole("heading", {
-      name: "Choose up to 4 Effects for Unique Sword",
+      name: "Choose up to 3 Effects for Unique Sword",
       exact: true,
     })
     .click();
@@ -1406,7 +1407,7 @@ test("old shared unique builds acquire their locked effect and save it locally",
         .map((row) => row.data)
         .find((row) => row.name === name)?.slots.melee?.effects;
     }, build.name),
-  ).toEqual(["gear_effect-1", "gear_effect-3", null, null]);
+  ).toEqual(["gear_effect-1", "gear_effect-3", null]);
 });
 
 for (const mobile of [false, true]) {
