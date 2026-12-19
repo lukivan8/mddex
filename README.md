@@ -9,6 +9,7 @@
   <a href="https://github.com/lukivan8/mddex/actions/workflows/ci.yml"><img src="https://github.com/lukivan8/mddex/actions/workflows/ci.yml/badge.svg" alt="Verify"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0e7490" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/storage-local--first-0e7490" alt="Local-first">
+  <a href="https://github.com/lukivan8/mddex/stargazers"><img src="https://img.shields.io/github/stars/lukivan8/mddex?style=flat&color=0e7490" alt="GitHub stars"></a>
 </p>
 
 # MDDEX
@@ -16,6 +17,17 @@
 **A free, open-source build maker and item catalog for Minecraft Dungeons 2.** Plan loadouts, compare melee and ranged movesets, track item collection and quests, and share builds with a link. Builds and tracker progress stay in your browser; only share links and community posts use the server.
 
 **You do not need to know how to code to contribute:** describe what you want to an AI coding agent and it handles the setup, edits, checks, and pull request for you.
+
+## Support MDDEX
+
+MDDEX is free, has no ads, and is maintained in spare time.
+
+- **Star the repository.** If MDDEX is useful to you, a ⭐ at the top of this page helps other players and contributors find it.
+- **Support the maintainer.** Donations help cover hosting and the time spent keeping the catalog current.
+
+<p>
+  <a href="https://www.buymeacoffee.com/lukivan8"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=lukivan8&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height="50"></a>
+</p>
 
 ## What is inside
 
