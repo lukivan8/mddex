@@ -1,5 +1,9 @@
 import { z } from "zod";
-import { buildSchema, BUILD_SLOTS } from "../builds/build.types";
+import {
+  buildSchema,
+  BUILD_SLOTS,
+  normalizeLegacyEffectCounts,
+} from "../builds/build.types";
 
 export const inlineSchema = z.object({
   text: z.string().max(12_000),
@@ -42,18 +46,21 @@ export const tagsSchema = z
     ...new Map(tags.map((tag) => [tag.toLocaleLowerCase(), tag])).values(),
   ]);
 export const communityDraftSchema = z.object({
-  build: buildSchema
-    .refine(
-      (build) => JSON.stringify(build).length <= 36_000,
-      "Build is too large",
-    )
-    .refine(
-      (build) =>
-        [build, ...(build.variants ?? [])].some((variant) =>
-          BUILD_SLOTS.some((slot) => variant.slots[slot]),
-        ),
-      "Equip at least one item before posting",
-    ),
+  build: z.preprocess(
+    normalizeLegacyEffectCounts,
+    buildSchema
+      .refine(
+        (build) => JSON.stringify(build).length <= 36_000,
+        "Build is too large",
+      )
+      .refine(
+        (build) =>
+          [build, ...(build.variants ?? [])].some((variant) =>
+            BUILD_SLOTS.some((slot) => variant.slots[slot]),
+          ),
+        "Equip at least one item before posting",
+      ),
+  ),
   name: z.string().trim().min(1).max(80),
   tags: tagsSchema,
   description: descriptionSchema.refine(

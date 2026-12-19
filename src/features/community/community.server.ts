@@ -126,7 +126,15 @@ export async function communityApi(
           .bind(q, q, tag, tag, Math.floor(offset))
           .all<Row>();
         return reply({
-          builds: result.results.slice(0, 24).map(publicBuild),
+          // One unreadable row must not take the whole list down.
+          builds: result.results.slice(0, 24).flatMap((row) => {
+            try {
+              return [publicBuild(row)];
+            } catch (error) {
+              console.error("Skipping unreadable community build", row.id, error);
+              return [];
+            }
+          }),
           hasMore: result.results.length > 24,
         });
       }

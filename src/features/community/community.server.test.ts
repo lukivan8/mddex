@@ -787,3 +787,61 @@ it("publishes, reads and edits all variants, including equipment only in a varia
     "winter-touch",
   );
 });
+it("still lists and opens builds posted with the earlier four-slot effect layout", async () => {
+  const legacyId = await post();
+  const healthyId = await post();
+  const legacy = emptyBuild("Kickboxing") as unknown as {
+    slots: Record<string, unknown>;
+  };
+  legacy.slots.melee = {
+    itemSlug: "sword",
+    enchantments: ["surge", null],
+    effects: ["first", "second", "third", null],
+    effectTiers: [null, "III", "III", null],
+  };
+  legacy.slots.artifact1 = {
+    itemSlug: "beacon",
+    enchantments: [],
+    effects: ["first", null, "third", "fourth"],
+    effectTiers: ["III", null, "II", "I"],
+  };
+  database
+    .prepare("UPDATE community_builds SET build_json = ? WHERE id = ?")
+    .run(JSON.stringify(legacy), legacyId);
+  const list = await communityApi(request(), env);
+  expect(list.status).toBe(200);
+  const { builds } = (await list.json()) as {
+    builds: {
+      id: string;
+      build: {
+        slots: Record<
+          string,
+          { effects: (string | null)[]; effectTiers?: (string | null)[] }
+        >;
+      };
+    }[];
+  };
+  expect(builds.map((build) => build.id).sort()).toEqual(
+    [legacyId, healthyId].sort(),
+  );
+  const opened = builds.find((build) => build.id === legacyId)!.build.slots;
+  expect(opened.melee.effects).toEqual(["first", "second", "third"]);
+  expect(opened.melee.effectTiers).toEqual([null, "III", "III"]);
+  expect(opened.artifact1.effects).toEqual(["first", "fourth", "third"]);
+  expect(opened.artifact1.effectTiers).toEqual(["III", "I", "II"]);
+  expect((await communityApi(request(`/${legacyId}`), env)).status).toBe(200);
+});
+it("keeps listing other builds when one stored build is unreadable", async () => {
+  const brokenId = await post();
+  const healthyId = await post();
+  database
+    .prepare("UPDATE community_builds SET build_json = ? WHERE id = ?")
+    .run('{"slots":"broken"}', brokenId);
+  const errors = vi.spyOn(console, "error").mockImplementation(() => {});
+  const list = await communityApi(request(), env);
+  expect(list.status).toBe(200);
+  const { builds } = (await list.json()) as { builds: { id: string }[] };
+  expect(builds.map((build) => build.id)).toEqual([healthyId]);
+  expect(errors).toHaveBeenCalled();
+  errors.mockRestore();
+});

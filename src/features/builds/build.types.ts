@@ -93,3 +93,65 @@ export const supportsEffects = (slot: BuildSlot) =>
 
 export const supportsItemPower = (slot: BuildSlot) =>
   !slot.startsWith("talisman");
+
+/**
+ * Gear briefly had 4 effect slots. Builds saved or posted then keep working:
+ * the 4th effect moves into the first empty slot of the current 3.
+ * Returns the same value when nothing needs to change.
+ */
+export function normalizeLegacyEffectCounts(build: unknown): unknown {
+  const isObject = (value: unknown): value is Record<string, unknown> =>
+    !!value && typeof value === "object" && !Array.isArray(value);
+  const normalizeGear = (gear: unknown): unknown => {
+    if (!isObject(gear) || !Array.isArray(gear.effects)) return gear;
+    const effects = gear.effects as unknown[];
+    const tiers = Array.isArray(gear.effectTiers)
+      ? (gear.effectTiers as unknown[])
+      : undefined;
+    if (effects.length <= EFFECT_COUNT && (tiers?.length ?? 0) <= EFFECT_COUNT)
+      return gear;
+    const nextEffects = effects.slice(0, EFFECT_COUNT);
+    const nextTiers = tiers?.slice(0, EFFECT_COUNT);
+    for (let index = EFFECT_COUNT; index < effects.length; index++) {
+      const extra = effects[index];
+      if (!extra) continue;
+      const empty = nextEffects.findIndex((effect) => !effect);
+      if (empty === -1) continue;
+      nextEffects[empty] = extra;
+      if (nextTiers) nextTiers[empty] = tiers?.[index] ?? null;
+    }
+    return {
+      ...gear,
+      effects: nextEffects,
+      ...(nextTiers ? { effectTiers: nextTiers } : {}),
+    };
+  };
+  const normalizeSlots = (slots: unknown): unknown => {
+    if (!isObject(slots)) return slots;
+    let changed = false;
+    const next: Record<string, unknown> = {};
+    for (const [slot, gear] of Object.entries(slots)) {
+      next[slot] = normalizeGear(gear);
+      if (next[slot] !== gear) changed = true;
+    }
+    return changed ? next : slots;
+  };
+  if (!isObject(build)) return build;
+  const slots = normalizeSlots(build.slots);
+  const variants = Array.isArray(build.variants)
+    ? build.variants.map((variant: unknown) => {
+        if (!isObject(variant)) return variant;
+        const variantSlots = normalizeSlots(variant.slots);
+        return variantSlots === variant.slots
+          ? variant
+          : { ...variant, slots: variantSlots };
+      })
+    : build.variants;
+  const variantsChanged =
+    Array.isArray(build.variants) &&
+    (variants as unknown[]).some(
+      (variant, index) => variant !== (build.variants as unknown[])[index],
+    );
+  if (slots === build.slots && !variantsChanged) return build;
+  return { ...build, slots, ...(variantsChanged ? { variants } : {}) };
+}
