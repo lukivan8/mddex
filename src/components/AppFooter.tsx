@@ -1,6 +1,5 @@
 import { DiscordIcon } from "./DiscordIcon";
 import { GitHubIcon } from "./GitHubIcon";
-import { CoffeeButton } from "./CoffeeButton";
 
 export function AppFooter() {
   return (
@@ -36,7 +35,6 @@ export function AppFooter() {
           <span className="sr-only">Discord: </span>
           lukivan8
         </span>
-        <CoffeeButton />
       </div>
     </footer>
   );

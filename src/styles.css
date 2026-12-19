@@ -1294,51 +1294,6 @@ h1 {
 .footer {
   flex-wrap: wrap;
 }
-.coffee-button {
-  display: inline-flex;
-  flex-shrink: 0;
-  height: 50px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  border-radius: 8px;
-  overflow: hidden;
-  transition: opacity 150ms ease;
-}
-.coffee-button:hover {
-  opacity: 0.9;
-}
-.coffee-button:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
-}
-.footer .coffee-button img {
-  display: block;
-  width: auto;
-  height: 50px;
-}
-.coffee-dialog {
-  padding: 0;
-  gap: 0;
-  overflow: hidden;
-}
-.coffee-dialog-header {
-  padding: 16px 24px;
-}
-.coffee-widget {
-  display: block;
-  width: 100%;
-  height: min(620px, 65dvh);
-  border: 0;
-  background: white;
-}
-.coffee-page-link {
-  display: block;
-  padding: 12px 16px;
-  color: var(--accent);
-  text-align: center;
-  font-size: 12px;
-}
 
 .results-toolbar {
   justify-content: flex-end;

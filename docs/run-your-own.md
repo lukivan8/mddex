@@ -28,6 +28,6 @@ The site runs on [Cloudflare Workers](https://workers.cloudflare.com); the free 
 5. **Deploy**: `npm run deploy`.
 6. Optional: community builds need email verification through [Resend](https://resend.com) — `npx wrangler secret put RESEND_API_KEY`. Without it, publishing community builds stays disabled; everything else works.
 
-Also update the site address in `src/features/seo/metadata.ts` and `public/robots.txt`, the name and logo if you want your own identity, and the support link in `src/components/CoffeeButton.tsx`.
+Also update the site address in `src/features/seo/metadata.ts` and `public/robots.txt`, the name and logo if you want your own identity, and the support and repository links in `README.md` and `src/components/AppFooter.tsx`.
 
 Changes you make in your copy that would help everyone are welcome back as pull requests.
