@@ -11,6 +11,7 @@ import {
   isGearSlot,
   supportsEffects,
   EFFECT_COUNT,
+  normalizeLegacyEffectCounts,
 } from "./build.types";
 type LocalStorageAdapter = Pick<Storage, "getItem" | "setItem" | "removeItem">;
 export const LEGACY_BUILDS_STORAGE_KEY = "mddex.builds.v1";
@@ -82,26 +83,6 @@ function migrateBuilds(storage: LocalStorageAdapter) {
   }
   storage.setItem(BUILDS_STORAGE_KEY, migrated);
 }
-function compactEffectList(
-  effects: (string | null)[],
-  effectTiers?: (string | null)[],
-) {
-  if (effects.length <= EFFECT_COUNT && (!effectTiers || effectTiers.length <= EFFECT_COUNT)) {
-    return null;
-  }
-  const nextEffects = effects.slice(0, EFFECT_COUNT);
-  const nextTiers = effectTiers ? effectTiers.slice(0, EFFECT_COUNT) : undefined;
-  for (let index = EFFECT_COUNT; index < effects.length; index++) {
-    const extra = effects[index];
-    if (!extra) continue;
-    const empty = nextEffects.indexOf(null);
-    if (empty !== -1) {
-      nextEffects[empty] = extra;
-      if (nextTiers) nextTiers[empty] = effectTiers?.[index] ?? null;
-    }
-  }
-  return { effects: nextEffects, effectTiers: nextTiers };
-}
 function normalizeSavedEffectCounts(storage: LocalStorageAdapter) {
   const raw = storage.getItem(BUILDS_STORAGE_KEY);
   if (raw === null) return;
@@ -109,37 +90,14 @@ function normalizeSavedEffectCounts(storage: LocalStorageAdapter) {
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return;
     let changed = false;
-    const normalizeSlots = (slots: unknown) => {
-      if (!slots || typeof slots !== "object" || Array.isArray(slots)) return;
-      for (const equipped of Object.values(slots as Record<string, unknown>)) {
-        if (!equipped || typeof equipped !== "object" || Array.isArray(equipped))
-          continue;
-        const gear = equipped as {
-          effects?: (string | null)[];
-          effectTiers?: (string | null)[];
-        };
-        if (!Array.isArray(gear.effects)) continue;
-        const compacted = compactEffectList(gear.effects, gear.effectTiers);
-        if (compacted) {
-          gear.effects = compacted.effects;
-          if (compacted.effectTiers) gear.effectTiers = compacted.effectTiers;
-          changed = true;
-        }
-      }
-    };
     for (const record of Object.values(parsed as Record<string, unknown>)) {
       if (!record || typeof record !== "object" || Array.isArray(record))
         continue;
-      const data = (record as { data?: { slots?: unknown; variants?: unknown[] } })
-        .data;
-      if (!data) continue;
-      normalizeSlots(data.slots);
-      if (Array.isArray(data.variants)) {
-        for (const variant of data.variants) {
-          if (variant && typeof variant === "object" && "slots" in variant) {
-            normalizeSlots((variant as { slots?: unknown }).slots);
-          }
-        }
+      const holder = record as { data?: unknown };
+      const normalized = normalizeLegacyEffectCounts(holder.data);
+      if (normalized !== holder.data) {
+        holder.data = normalized;
+        changed = true;
       }
     }
     if (changed) storage.setItem(BUILDS_STORAGE_KEY, JSON.stringify(parsed));
