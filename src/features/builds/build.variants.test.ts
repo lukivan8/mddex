@@ -16,7 +16,7 @@ function seeded() {
     itemSlug: "hammer",
     power: 100,
     enchantments: ["fire", null],
-    effects: ["attack", null, null, null],
+    effects: ["attack", null, null],
     effectTiers: ["III"],
     enchantmentTier: "II",
   };

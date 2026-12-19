@@ -980,7 +980,8 @@ function BuildWorkspace({
                   <div>
                     <strong>Refined effect slot</strong>
                     <p className="muted">
-                      Extra Daily/Weekly Trial effect on gear and artifacts.
+                      Extra Soul Storm or Daily Trial effect on gear and
+                      artifacts.
                     </p>
                   </div>
                   <ToggleButton

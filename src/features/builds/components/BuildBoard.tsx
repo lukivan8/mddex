@@ -36,7 +36,7 @@ function GearSlotCard({
   const visibleEnchantments =
     showGilded || !!equipped?.enchantments[1] ? ENCHANTMENT_COUNT : 1;
   const visibleEffects =
-    showRefined || !!equipped?.effects[3] ? EFFECT_COUNT : 3;
+    showRefined || !!equipped?.effects[2] ? EFFECT_COUNT : 2;
   const tierFor = (slug?: string | null, tier?: ModifierTier | null) => {
     const modifier = slug ? catalog.get(slug) : undefined;
     return modifier ? selectedTier(modifier, tier)?.tier : undefined;
@@ -151,7 +151,7 @@ function GearSlotCard({
                   readOnly={readOnly}
                   catalogPending={catalogPending}
                   locked={index === 0 && !!fixed}
-                  refined={index === 3}
+                  refined={index === 2}
                   tier={
                     index === 0 && fixed
                       ? typeof fixed.game_data?.fixed_tier === "string"

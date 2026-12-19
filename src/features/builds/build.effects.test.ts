@@ -65,12 +65,12 @@ describe("gear modifiers", () => {
     expect(migrated.slots.melee).toEqual({
       itemSlug: "weapon",
       enchantments: ["enchant"],
-      effects: ["first", null, "third", null],
+      effects: ["first", null, "third"],
     });
     expect(migrated.slots.artifact1).toEqual({
       itemSlug: "artifact",
       enchantments: [],
-      effects: ["one", "two", "three", null],
+      effects: ["one", "two", "three"],
     });
     expect(local.getItem(PREVIOUS_BUILDS_STORAGE_KEY)).toBe(original);
     await db.builds.cleanup();
@@ -89,7 +89,7 @@ describe("gear modifiers", () => {
     expect(local.getItem(PREVIOUS_BUILDS_STORAGE_KEY)).toBe("broken");
     expect(local.getItem(BUILDS_STORAGE_KEY)).toBeNull();
   });
-  it("allows two enchantments (standard + gilded) and four effects (including refined) independently; clears with the item", () => {
+  it("allows two enchantments (standard + gilded) and three effects (including refined) independently; clears with the item", () => {
     let build = compose(emptyBuild(), { kind: "item", slot: "melee" }, weapon);
     const enchantment = { ...effect("enchant"), category: "enchantment" };
     const gilded = { ...effect("gilded-enchant"), category: "enchantment" };
@@ -103,17 +103,27 @@ describe("gear modifiers", () => {
       { kind: "enchantment", slot: "melee", index: 1 },
       gilded,
     );
-    for (const slug of ["a", "b", "c", "d"])
+    for (const slug of ["a", "b", "c"])
       build = composeSelection(
         build,
         { kind: "effect", slot: "melee", index: 0 },
         effect(slug),
       );
-    expect(build.slots.melee?.effects).toEqual(["a", "b", "c", "d"]);
+    expect(build.slots.melee?.effects).toEqual(["a", "b", "c"]);
     expect(build.slots.melee?.enchantments).toEqual([
       "enchant",
       "gilded-enchant",
     ]);
+    expect(
+      incompatibleModifiers(
+        build,
+        new Map([
+          [weapon.slug, weapon],
+          [enchantment.slug, enchantment],
+          [gilded.slug, gilded],
+        ]),
+      ),
+    ).toEqual(["Weapon cannot be both Gilded and Refined."]);
     expect(() =>
       compose(
         build,
@@ -130,6 +140,7 @@ describe("gear modifiers", () => {
     ).toThrow("already equipped");
     const duplicated = structuredClone(build);
     duplicated.slots.melee!.enchantments = ["enchant", "enchant"];
+    duplicated.slots.melee!.effects = ["a", "b", null];
     expect(
       incompatibleModifiers(
         duplicated,
@@ -147,15 +158,15 @@ describe("gear modifiers", () => {
       ),
     ).toThrow();
     expect(() =>
-      compose(build, { kind: "effect", slot: "melee", index: 4 }, effect("e")),
+      compose(build, { kind: "effect", slot: "melee", index: 3 }, effect("d")),
     ).toThrow();
     expect(() =>
       composeSelection(
         build,
         { kind: "effect", slot: "melee", index: 0 },
-        effect("e"),
+        effect("d"),
       ),
-    ).toThrow("All 4 slots");
+    ).toThrow("All 3 slots");
     expect(
       compose(build, { kind: "item", slot: "melee" }, null).slots.melee,
     ).toBeNull();
@@ -221,7 +232,7 @@ describe("gear modifiers", () => {
     expect(db.builds.get(build.id)?.slots.melee).toEqual({
       itemSlug: "weapon",
       enchantments: ["second"],
-      effects: [null, null, null, null],
+      effects: [null, null, null],
     });
     expect(local.getItem(LEGACY_BUILDS_STORAGE_KEY)).toBe(original);
     expect(local.getItem(BUILDS_STORAGE_KEY)).not.toBeNull();
@@ -259,5 +270,35 @@ describe("gear modifiers", () => {
     expect(() => createBuildCollections(local)).toThrow("preserved");
     expect(local.getItem(BUILDS_STORAGE_KEY)).toBeNull();
     expect(local.getItem(LEGACY_BUILDS_STORAGE_KEY)).toBe("broken");
+  });
+  it("compacts saved v3 builds that stored a fourth effect slot into three slots", async () => {
+    const local = storage();
+    const build = emptyBuild("Four-slot save");
+    const saved = {
+      ...build,
+      slots: {
+        ...build.slots,
+        melee: {
+          itemSlug: "weapon",
+          enchantments: ["enchant", null],
+          effects: ["first", null, "third", "fourth"],
+          effectTiers: ["I", null, "II", "III"],
+        },
+      },
+    };
+    local.setItem(
+      BUILDS_STORAGE_KEY,
+      JSON.stringify({ ["s:" + build.id]: { versionKey: "v3", data: saved } }),
+    );
+    const db = createBuildCollections(local);
+    await db.builds.preload();
+    expect(db.builds.get(build.id)?.slots.melee).toEqual({
+      itemSlug: "weapon",
+      enchantments: ["enchant", null],
+      effects: ["first", "fourth", "third"],
+      effectTiers: ["I", "III", "II"],
+    });
+    await db.builds.cleanup();
+    await db.preferences.cleanup();
   });
 });

@@ -462,9 +462,11 @@
 .tracker-catalog-grid .item-card:has(.tracker-unique:checked) {
   --collected-color: #f5b544;
 }
-.tracker-catalog-grid .item-card:has(.tracker-soul_special:checked),
-.tracker-catalog-grid .item-card:has(.tracker-soul_unique:checked) {
-  --collected-color: #c5a5f0;
+.tracker-catalog-grid .item-card:has(.tracker-refined:checked) {
+  --collected-color: #4dd0e1;
+}
+.tracker-catalog-grid .item-card:has(.tracker-gilded:checked) {
+  --collected-color: #f5b544;
 }
 .tracker-catalog-grid .item-card:has(.tracker-check:checked) {
   box-shadow: inset 0 0 22px

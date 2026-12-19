@@ -127,8 +127,8 @@ describe("published gear eligibility", () => {
       replacement,
       map,
     );
-    expect(next.slots.torso?.effects).toEqual([null, effect.slug, null, null]);
-    expect(next.slots.torso?.effectTiers).toEqual([null, "II", null, null]);
+    expect(next.slots.torso?.effects).toEqual([null, effect.slug, null]);
+    expect(next.slots.torso?.effectTiers).toEqual([null, "II", null]);
     expect(next.slots.torso?.enchantments).toEqual([null, null]);
     expect(next.slots.torso?.enchantmentTier).toBeNull();
   });

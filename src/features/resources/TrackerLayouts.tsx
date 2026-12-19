@@ -57,22 +57,12 @@ export function TrackerLayouts({
     );
   }
   function marks(item: CatalogItem) {
-    return trackerMarks(item)
-      .filter((mark) => !mark.startsWith("soul_"))
-      .map((mark) => (
-        <div className="tracker-layout-mark" key={mark}>
-          <span>{labels[mark]}</span>
-          <div className="tracker-rarity-checks">
-            {checkbox(item, mark)}
-            {trackerMarks(item).includes(`soul_${mark}` as TrackerMark) && (
-              <div className="tracker-layout-soul">
-                <span>Soul</span>
-                {checkbox(item, `soul_${mark}` as TrackerMark)}
-              </div>
-            )}
-          </div>
-        </div>
-      ));
+    return trackerMarks(item).map((mark) => (
+      <div className="tracker-layout-mark" key={mark}>
+        <span>{labels[mark]}</span>
+        <div className="tracker-rarity-checks">{checkbox(item, mark)}</div>
+      </div>
+    ));
   }
   if (layout === "cards")
     return (
@@ -171,14 +161,6 @@ export function TrackerLayouts({
                     <span>{labels[mark]}</span>
                     {checkbox(item, mark)}
                   </div>
-                  {trackerMarks(item).includes(
-                    `soul_${mark}` as TrackerMark,
-                  ) && (
-                    <div className="tracker-layout-soul">
-                      <span>Soul</span>
-                      {checkbox(item, `soul_${mark}` as TrackerMark)}
-                    </div>
-                  )}
                 </div>
               </article>
             ))}
