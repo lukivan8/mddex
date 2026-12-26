@@ -1258,7 +1258,6 @@ h1 {
   border-color: color-mix(in oklch, var(--accent) 55%, var(--border));
   color: var(--accent);
 }
-.build-view-actions > .build-share-control,
 .build-view-actions > button,
 .build-panel-switcher {
   flex-shrink: 0;
@@ -1878,25 +1877,54 @@ h1 {
   }
 }
 
-.build-share-control {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.share-error {
-  color: var(--muted);
-  font-size: 12px;
-}
-@media (max-width: 520px) {
-  .build-share-control {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
-  }
-}
-.build-share-control button,
 .build-view-actions > button {
   min-height: 36px;
+}
+
+.build-image-modal .modal__dialog {
+  max-height: 92dvh;
+  display: flex;
+  flex-direction: column;
+}
+.build-image-modal .modal__body {
+  overflow-y: auto;
+}
+.build-image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 62dvh;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+}
+.build-image-modal .modal__footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.build-image-modal .modal__footer:has(> :nth-child(4)) {
+  grid-template-columns: 1fr 1fr;
+}
+.build-image-modal .modal__footer button {
+  width: 100%;
+  min-height: 44px;
+}
+/* Keep the toolbar on one row on phones: icon only. */
+@media (max-width: 520px) {
+  .build-image-modal .modal__footer {
+    grid-template-columns: 1fr 1fr;
+  }
+  .build-image-modal .modal__footer > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .build-view-actions {
+    column-gap: 8px;
+  }
+  .build-share-compact > span {
+    display: none;
+  }
+  .build-share-compact {
+    width: 44px;
+    padding: 0;
+  }
 }
 
 .build-introduction {
@@ -2156,7 +2184,6 @@ h1 {
   .build-view-actions {
     align-items: flex-start;
   }
-  .build-view-actions > .build-share-control button,
   .build-view-actions > button {
     min-height: 44px;
   }

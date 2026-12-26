@@ -1,5 +1,6 @@
 import type { CatalogItem } from "../catalog/catalog.types";
 import { categoryLabel } from "../catalog/catalog.helpers";
+import { loadImage } from "../../lib/load-image";
 import {
   TRACKER_CATEGORIES,
   familyKeys,
@@ -8,26 +9,6 @@ import {
   trackerMarks,
   trackerProgress,
 } from "./item-tracker";
-
-function loadImage(url: string | null): Promise<HTMLImageElement | undefined> {
-  if (!url) return Promise.resolve(undefined);
-  return new Promise((resolve) => {
-    const image = new Image();
-    image.crossOrigin = "anonymous";
-    const finish = (loaded?: HTMLImageElement) => {
-      clearTimeout(timer);
-      image.onload = image.onerror = null;
-      resolve(loaded);
-    };
-    const timer = setTimeout(() => {
-      image.src = "";
-      finish();
-    }, 12000);
-    image.onload = () => finish(image);
-    image.onerror = () => finish();
-    image.src = url;
-  });
-}
 
 /** Render each owned item once; rarity and soul checkboxes remain in the totals. */
 export async function createTrackerImage(

@@ -5,6 +5,10 @@ import serverEntry, {
 } from "@tanstack/react-start/server-entry";
 import { env } from "cloudflare:workers";
 import { sharingApi } from "./features/sharing/sharing.server";
+import {
+  isLinkPreviewRequest,
+  withSharePreview,
+} from "./features/sharing/share-preview.server";
 import { collectAnalytics } from "./features/analytics/analytics.server";
 import { loadCatalog } from "./features/catalog/catalog.loader";
 import { catalogSitemap } from "./features/seo/sitemap";
@@ -37,6 +41,11 @@ export default createServerEntry({
     if (path === "/api/analytics") {
       return collectAnalytics(request, env.PRODUCT_ANALYTICS);
     }
+    // Only chat and social crawlers pay for the build lookup; visitors do not.
+    if (isLinkPreviewRequest(request))
+      return Promise.resolve(serverEntry.fetch(request, options)).then(
+        (response) => withSharePreview(request, response, env.BUILD_DB),
+      );
     return serverEntry.fetch(request, options);
   },
 });
