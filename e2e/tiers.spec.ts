@@ -179,6 +179,7 @@ test("inline tiers select in one click, update full slots, default rows to max, 
   await expect(
     page.getByRole("button", { name: "Link copied", exact: true }),
   ).toBeVisible();
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
   const link = await page.evaluate(() => navigator.clipboard.readText());
   await page.goto(link);
   await expect(
@@ -574,6 +575,7 @@ test("talismans use their own I II III values and contribute to the additive sum
   await expect(
     page.getByRole("button", { name: "Link copied", exact: true }),
   ).toBeVisible();
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
   const link = await page.evaluate(() => navigator.clipboard.readText());
   await page.goto(link);
   await expect(summary).toContainText("Increases Soul capacity by 40%.");

@@ -692,7 +692,7 @@ function BuildWorkspace({
       </p>
       <div className="build-view-controls">
         <div className="build-view-actions">
-          {sharedBuild ? (
+          {sharedBuild && (
             <Button
               variant="secondary"
               size="sm"
@@ -703,9 +703,14 @@ function BuildWorkspace({
             >
               {savingShared ? "Saving…" : "Save locally"}
             </Button>
-          ) : (
-            <ShareBuildButton build={rootBuild!} />
           )}
+          <ShareBuildButton
+            compact={!!sharedBuild}
+            rootBuild={rootBuild!}
+            build={build}
+            variantIndex={variantId ? variantIndex : undefined}
+            catalog={catalogMap}
+          />
 
           <div className="build-variants-row">
             <BuildVariants

@@ -125,16 +125,15 @@ test("only sharing stores snapshots; repeated shares reuse a confirmed link offl
   // Let the former background preparation interval elapse.
   await page.waitForTimeout(700);
   expect(writes).toBe(0);
-  await page.getByRole("button", { name: "Share build", exact: true }).click();
-  await expect(
-    page.getByRole("button", { name: "Link copied", exact: true }),
-  ).toBeVisible();
+  const share = page.getByRole("button", { name: "Share build", exact: true });
+  const copied = page.getByRole("button", { name: "Link copied", exact: true });
+  await share.click();
+  await expect(copied).toBeVisible();
   expect(writes).toBe(1);
   await page.context().setOffline(true);
-  await page.getByRole("button", { name: "Link copied", exact: true }).click();
-  await expect(
-    page.getByRole("button", { name: "Link copied", exact: true }),
-  ).toBeVisible();
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
+  await share.click();
+  await expect(copied).toBeVisible();
   expect(writes).toBe(1);
   const link = await page.evaluate(() => navigator.clipboard.readText());
   expect(link).toMatch(/\/build\?share=[A-Za-z0-9_-]{22}$/);
@@ -179,15 +178,15 @@ test("pending shares wait for commit; failures copy a self-contained fallback", 
   await page.goto("/build");
   await page.getByRole("button", { name: "Equip Sword", exact: true }).click();
   await page.getByRole("button", { name: "Share build", exact: true }).click();
-  await expect(
-    page.getByRole("status").filter({ hasText: "Sharing…" }),
-  ).toBeVisible();
+  const copyLink = page.getByRole("button", { name: "Copy link", exact: true });
+  await expect(copyLink).toBeDisabled();
   release();
   await expect(
     page.getByRole("button", { name: "Link copied", exact: true }),
   ).toBeVisible();
   const link = await page.evaluate(() => navigator.clipboard.readText());
   expect(link).toMatch(/\/build#build=1\./);
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
   await page.goto(link);
   await expect(
     page.getByRole("button", { name: "Save locally", exact: true }),
@@ -195,4 +194,60 @@ test("pending shares wait for commit; failures copy a self-contained fallback", 
   await expect(
     page.getByRole("button", { name: "Choose Melee weapon", exact: true }),
   ).toContainText("Sword");
+});
+
+test("a build can be saved as an image of the same size on any screen", async ({
+  page,
+}) => {
+  await mockCatalog(page);
+  await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/build");
+  const open = page.getByRole("button", { name: "Share build", exact: true });
+  await open.click();
+  await expect(
+    page.getByText("Add equipment to get a build image."),
+  ).toBeVisible();
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
+  await page
+    .getByRole("button", { name: "Choose Melee weapon", exact: true })
+    .click();
+  await page.getByRole("button", { name: "Equip Sword", exact: true }).click();
+  await open.click();
+  const preview = page.getByRole("img", { name: "Build image preview" });
+  await expect(preview).toBeVisible();
+  expect(
+    await preview.evaluate((image: HTMLImageElement) => image.naturalWidth),
+  ).toBe(1080);
+  const download = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Save image", exact: true }).click();
+  expect((await download).suggestedFilename()).toMatch(/^mddex-.+\.png$/);
+  await page.getByRole("button", { name: "Copy image", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Copied!" })).toBeVisible();
+  await page.getByRole("button", { name: "Copy link", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "Link copied", exact: true }),
+  ).toBeVisible();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(
+    /\/build\?share=[A-Za-z0-9_-]{22}$/,
+  );
+});
+
+test("sharing still works when the browser blocks automatic copying", async ({
+  page,
+}) => {
+  await mockCatalog(page);
+  await page.addInitScript(() => {
+    navigator.clipboard.write = () => Promise.reject(new Error("Blocked"));
+  });
+  await page.goto("/build");
+  await page.getByRole("button", { name: "Equip Sword", exact: true }).click();
+  await page.getByRole("button", { name: "Share build", exact: true }).click();
+  await expect(
+    page.getByRole("img", { name: "Build image preview" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Copy link", exact: true }),
+  ).toBeEnabled();
+  await expect(page.getByRole("dialog").getByRole("alert")).toHaveCount(0);
 });

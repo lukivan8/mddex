@@ -119,8 +119,8 @@ test("shared builds switch variants and save the complete set locally", async ({
   );
   await page.getByRole("button", { name: "Save locally", exact: true }).click();
   await expect(
-    page.getByRole("button", { name: "Share build", exact: true }),
-  ).toBeVisible();
+    page.getByRole("button", { name: "Save locally", exact: true }),
+  ).toHaveCount(0);
   await page.reload();
   await page
     .getByRole("radio", { name: "Variant I: Grinding", exact: true })

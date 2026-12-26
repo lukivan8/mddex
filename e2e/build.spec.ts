@@ -1114,6 +1114,7 @@ test("shared links open as editable builds and save locally without overwriting 
   await expect(
     page.getByRole("button", { name: "Link copied", exact: true }),
   ).toBeVisible();
+  await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
   await expect(page.getByRole("dialog")).toHaveCount(0);
   const link = await page.evaluate(() => navigator.clipboard.readText());
   expect(link).toMatch(
@@ -1145,7 +1146,7 @@ test("shared links open as editable builds and save locally without overwriting 
   await expect(page.getByRole("dialog")).toHaveCount(0);
   await expect(
     page.getByRole("button", { name: "Share build", exact: true }),
-  ).toHaveCount(0);
+  ).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Loadout name" })).toHaveValue(
     "Shared 🔥 build",
   );
