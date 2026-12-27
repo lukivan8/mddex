@@ -4,6 +4,10 @@ test("the logo switches between the games and stays on the same page", async ({ 
   await page.goto("/mcd1/catalog");
   const logo = page.getByRole("button", { name: /Choose game/ });
   const nav = page.getByRole("navigation", { name: "Main navigation" });
+  // Only the icons of the current game, so the browser has nothing to choose between.
+  const icons = page.locator('link[rel="icon"]');
+  await expect(icons).toHaveCount(1);
+  await expect(icons).toHaveAttribute("href", "/favicon-mcd1-48x48.png");
   await expect(nav.getByRole("link")).toHaveText(["Build", "Catalog"]);
   await expect(page.getByRole("link", { name: "Community builds" })).toHaveCount(0);
   // The page is drawn on the server first; the menu answers once it is live.
@@ -18,9 +22,13 @@ test("the logo switches between the games and stays on the same page", async ({ 
   await page.getByRole("link", { name: "Dungeons 2" }).click();
   await expect(page).toHaveURL(/\/collection$/);
   await expect(nav.getByRole("link")).toHaveText(["Build", "Catalog", "Mobs", "Resources"]);
+  await expect(icons).toHaveCount(2);
+  await expect(page.locator('link[href*="icon-mcd1"]')).toHaveCount(0);
   await logo.click();
   await page.getByRole("link", { name: "Dungeons 1" }).click();
   await expect(page).toHaveURL(/\/mcd1\/catalog$/);
+  await expect(icons).toHaveCount(1);
+  await expect(icons).toHaveAttribute("href", "/favicon-mcd1-48x48.png");
   await nav.getByRole("link", { name: "Build" }).click();
   await expect(page.getByRole("heading", { name: "Minecraft Dungeons 1 build maker" })).toBeVisible();
 });

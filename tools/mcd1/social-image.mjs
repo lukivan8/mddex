@@ -1,4 +1,5 @@
-// Draws public/og-image-mcd1.png, the picture chats show under links to the Dungeons 1 pages.
+// Draws public/og-image-mcd1.png, the picture chats show under links to the Dungeons 1 pages,
+// and the tab and home screen icons of those pages.
 // Same layout as public/og-image.png. Needs the app running (its font) and Playwright Chromium.
 //   npm run dev, then node tools/mcd1/social-image.mjs
 /* global document */
@@ -26,4 +27,12 @@ await page.evaluate((svg) => {
 await page.evaluate(() => document.fonts.ready);
 await page.waitForTimeout(500);
 await page.screenshot({ path: join(root, "public/og-image-mcd1.png") });
+for (const [name, size, art, background] of [
+  ["favicon-mcd1-48x48.png", 48, 48, "transparent"],
+  ["apple-touch-icon-mcd1.png", 180, 132, "#050c0f"],
+]) {
+  await page.setViewportSize({ width: size, height: size });
+  await page.setContent(`<body style="margin:0;height:100vh;display:grid;place-items:center;background:${background}"><div style="width:${art}px;height:${art}px">${golem}</div>`);
+  await page.screenshot({ path: join(root, "public", name), omitBackground: true });
+}
 await browser.close();

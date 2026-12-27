@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { z } from "zod";
-import { MCD1_ICON } from "../components/game";
 import { Mcd1CatalogPage } from "../features/mcd1/Mcd1CatalogPage";
 import { MCD1_SOCIAL_IMAGE, pageMetadata } from "../features/seo/metadata";
 const searchSchema = z.object({
@@ -22,7 +21,7 @@ export const Route = createFileRoute("/mcd1/catalog")({
       path: "/mcd1/catalog",
       image: MCD1_SOCIAL_IMAGE,
     });
-    return { meta, links: [...links, { rel: "icon", type: "image/svg+xml", href: MCD1_ICON }] };
+    return { meta, links };
   },
   component: Mcd1CatalogPage,
 });

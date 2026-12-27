@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { MCD1_ICON } from "../components/game";
 import { Mcd1BuildPage } from "../features/mcd1/Mcd1BuildPage";
 import { MCD1_SOCIAL_IMAGE, pageMetadata } from "../features/seo/metadata";
 export const Route = createFileRoute("/mcd1/build")({
@@ -24,7 +23,7 @@ export const Route = createFileRoute("/mcd1/build")({
       noindex: !!match.search.b,
       image: MCD1_SOCIAL_IMAGE,
     });
-    return { meta, links: [...links, { rel: "icon", type: "image/svg+xml", href: MCD1_ICON }] };
+    return { meta, links };
   },
   component: Mcd1BuildPage,
 });
