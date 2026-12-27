@@ -106,7 +106,7 @@ function main() {
   else url = run("gh", ["pr", "create", "--repo", upstream, "--base", "main", "--head", head, "--title", title, "--body-file", descriptionFile]).out.split("\n").pop();
 
   console.log(`\nDone. The proposed change is here:\n  ${url}\n`);
-  console.log("What happens next: for first-time contributors, automatic checks wait for the maintainer to approve running them; once started they take about 15 minutes, then the maintainer reviews the change.");
+  console.log("What happens next: for first-time contributors, automatic checks wait for the maintainer to approve running them; once started they take a few minutes, then the maintainer reviews the change.");
   console.log(review.level === "careful" ? "Because sensitive parts are touched, expect a slower, more thorough review." : "If the checks pass and the change makes sense, the maintainer merges it.");
   try { execFileSync("gh", ["pr", "checks", url, "--repo", upstream], { stdio: "ignore" }); } catch { /* checks may not have started yet */ }
 }

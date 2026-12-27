@@ -12,7 +12,7 @@ npm run verify
 git diff --check
 ```
 
-`npm run verify` runs the doctor, `npm run check` (types, lint, unit tests, catalog validation), the Chromium browser tests with one worker and the production build. It is the same sequence the GitHub checks run.
+`npm run verify` runs the doctor, `npm run check` (types, lint, unit tests, catalog validation), the production build, all Chromium browser tests against that build, and the hydration-sensitive ones again on the dev server. GitHub runs the same checks, split across parallel jobs.
 
 Playwright manages local D1/server on 3100 and uses fixtures. Resolve a port conflict without killing unrelated processes. Do not connect mutation tests to production or send email. If a test fails, inspect its saved error context and rerun that test once with one worker; distinguish the initial failure from the rerun and fix reproducible product defects. Do not bypass failed assertions.
 

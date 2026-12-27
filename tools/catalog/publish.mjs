@@ -62,11 +62,13 @@ const same = (remote, bytes) => remote !== null && remote.length === bytes.lengt
 const remotePointer = await client.get("latest.json");
 if (same(remotePointer, latestBytes)) console.log("The pointer already names this release; verifying every object.");
 let uploaded = 0, reused = 0;
+const verified = new Set();
 // Images are content-addressed and immutable: reuse matching bytes, never overwrite different ones.
 await concurrently(objects.filter((object) => object.contentType.startsWith("image/")), async (object) => {
   const existing = await client.get(object.key);
   if (existing !== null) {
     if (!same(existing, object.bytes)) throw new Error(`Existing image differs from its content hash: ${object.key}`);
+    verified.add(object.key);
     reused++;
     return;
   }
@@ -76,8 +78,10 @@ await concurrently(objects.filter((object) => object.contentType.startsWith("ima
 console.log(`Images: ${uploaded} uploaded, ${reused} already present.`);
 const json = objects.filter((object) => !object.contentType.startsWith("image/"));
 await concurrently(json, (object) => client.put(object.key, object.bytes, object.contentType, immutable));
-// Read every object back before the pointer moves; a partial release is never made live.
-await concurrently(objects, async (object) => {
+// Every object is read from the bucket before the pointer moves; a partial release is never
+// made live. Reused images were already downloaded and hashed above, and this run did not
+// write them, so only what was just uploaded needs reading back (requests are rate limited).
+await concurrently(objects.filter((object) => !verified.has(object.key)), async (object) => {
   if (!same(await client.get(object.key), object.bytes)) throw new Error(`Readback mismatch: ${object.key}`);
 });
 console.log(`Verified ${objects.length} objects; updating latest.json.`);

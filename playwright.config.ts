@@ -1,4 +1,9 @@
 import { defineConfig, devices } from "@playwright/test";
+// The dev server by default; `npm run test:e2e:build` tests the production build in dist/.
+const server =
+  process.env.E2E_SERVER === "preview"
+    ? "npx vite preview"
+    : "VITE_ANALYTICS_DEBUG=true npx vite dev";
 export default defineConfig({
   testDir: "./e2e",
   fullyParallel: true,
@@ -9,8 +14,7 @@ export default defineConfig({
     trace: "retain-on-failure",
   },
   webServer: {
-    command:
-      "npm run db:migrate:local && VITE_ANALYTICS_DEBUG=true npx vite dev --port 3100 --strictPort",
+    command: `npm run db:migrate:local && ${server} --port 3100 --strictPort`,
     url: "http://localhost:3100",
     reuseExistingServer: !process.env.CI,
   },

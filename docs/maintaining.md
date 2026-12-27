@@ -6,7 +6,7 @@ For the maintainer. Contributors do not need this page.
 
 These are not stored in the repository and must be set in GitHub's settings:
 
-- **Branch protection on `main`**: require a pull request, require the `Verify` check, require review from code owners, block force pushes.
+- **Branch protection on `main`**: require a pull request, require the `verify` check (it passes only when every job in `ci.yml` passed), require review from code owners, block force pushes.
 - **Actions → General**: require approval for workflows from first-time contributors.
 - **Environment `catalog-production`**: add yourself as required reviewer and add the secrets `CLOUDFLARE_API_TOKEN` (R2 object read and write on the catalog bucket only) and `CLOUDFLARE_ACCOUNT_ID`, and the variable `CATALOG_BUCKET`.
 - **Security → Private vulnerability reporting**: enable.
