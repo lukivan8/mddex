@@ -2,7 +2,7 @@ import { useGame } from "./game";
 
 const ICONS = {
   1: [
-    { rel: "icon", href: "/favicon-mcd1-48x48.png", type: "image/png", sizes: "48x48" },
+    { rel: "icon", href: "/favicon-mcd1.png", type: "image/png", sizes: "48x48" },
     { rel: "apple-touch-icon", href: "/apple-touch-icon-mcd1.png", sizes: "180x180" },
   ],
   2: [

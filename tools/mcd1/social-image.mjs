@@ -28,7 +28,7 @@ await page.evaluate(() => document.fonts.ready);
 await page.waitForTimeout(500);
 await page.screenshot({ path: join(root, "public/og-image-mcd1.png") });
 for (const [name, size, art, background] of [
-  ["favicon-mcd1-48x48.png", 48, 48, "transparent"],
+  ["favicon-mcd1.png", 48, 48, "transparent"],
   ["apple-touch-icon-mcd1.png", 180, 132, "#050c0f"],
 ]) {
   await page.setViewportSize({ width: size, height: size });
