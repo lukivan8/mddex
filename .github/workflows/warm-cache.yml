@@ -1,0 +1,21 @@
+name: Warm CI cache
+# Pull requests can only read caches saved on main or by themselves. This saves the
+# dependencies on main so every new pull request starts with them installed.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: warm-cache-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  warm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          save: "true"

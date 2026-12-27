@@ -13,7 +13,7 @@
     {
       "name": "Automation, publishing and project rules",
       "why": "These files control checks, publishing, dependencies and the rules contributors and agents follow.",
-      "paths": [".github/**", "tools/review/**", "tools/catalog/publish.mjs", "tools/catalog/r2.mjs", "scripts/submit.mjs", "package.json", "package-lock.json", ".nvmrc", "AGENTS.md", "CLAUDE.md", ".agents/**", ".claude/**", "LICENSE", "NOTICE.md"]
+      "paths": [".github/**", "tools/review/**", "tools/catalog/publish.mjs", "tools/catalog/r2.mjs", "scripts/submit.mjs", "scripts/check.mjs", "playwright.config.ts", "package.json", "package-lock.json", ".nvmrc", "AGENTS.md", "CLAUDE.md", ".agents/**", ".claude/**", "LICENSE", "NOTICE.md"]
     }
   ]
 }

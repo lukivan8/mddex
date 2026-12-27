@@ -27,8 +27,7 @@ Add `--next-rev` if cutting another release on the same date for the same DLC. D
 ```sh
 npm run doctor
 npm run check
-CI=true npm run test:e2e -- --workers=1
-npm run build
+CI=true npm run test:e2e:build -- --workers=2
 git diff --check
 ```
 

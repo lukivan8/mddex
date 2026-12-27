@@ -1,0 +1,41 @@
+name: Set up MDDEX
+description: Pinned Node, node_modules and Chromium, from cache when nothing about them changed.
+inputs:
+  save:
+    description: Save the cache on a miss. Only one job per run should do this.
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version-file: .nvmrc
+        package-manager-cache: false
+    # Exact key, no restore-keys: a partial match is never used. package.json is part of
+    # the key so `npm ci` still gets to reject a package.json that disagrees with the lockfile.
+    - id: cache
+      uses: actions/cache/restore@v6
+      with:
+        path: |
+          node_modules
+          ~/.cache/ms-playwright
+        key: deps-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('.nvmrc', 'package.json', 'package-lock.json') }}
+    - if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        npm ci --no-audit --no-fund
+        npx playwright install chromium
+    # Before any project code runs, so the cache holds only what was installed.
+    - if: inputs.save == 'true' && steps.cache.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v6
+      with:
+        path: |
+          node_modules
+          ~/.cache/ms-playwright
+        key: ${{ steps.cache.outputs.cache-primary-key }}
+    # The runner image already has Chromium's libraries; use apt only if that changes.
+    - shell: bash
+      run: |
+        browser=$(find ~/.cache/ms-playwright -name chrome-headless-shell -type f -print -quit)
+        test -n "$browser"
+        if ldd "$browser" | grep 'not found'; then npx playwright install-deps chromium; fi

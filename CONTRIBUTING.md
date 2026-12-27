@@ -27,7 +27,7 @@ AI-written contributions are welcome and held to the same rules. Say which agent
 | Command | Covers | Time |
 | --- | --- | --- |
 | `npm run check` | TypeScript, ESLint, unit tests, catalog validation | about a minute |
-| `npm run verify` | The above plus setup doctor, Chromium browser tests and the production build — what GitHub runs | about 10 minutes |
+| `npm run verify` | The above plus setup doctor, the production build and Chromium browser tests against it — what GitHub runs, there split across parallel jobs | a few minutes |
 
 Browser tests use prepared test data on port 3100, never the live site. To run one file: `CI=true npx playwright test e2e/build.spec.ts --workers=1` (first time: `npx playwright install chromium`).
 

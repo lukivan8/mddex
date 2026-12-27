@@ -58,11 +58,13 @@ for (const mobile of [false, true]) {
     page,
   }) => {
     const hydrationErrors: string[] = [];
+    // Production React reports hydration failures by number only.
+    const hydration = /hydrat|react error #(418|419|421|422|423|425)\b/i;
     page.on("pageerror", (error) => {
-      if (/hydrat/i.test(error.message)) hydrationErrors.push(error.message);
+      if (hydration.test(error.message)) hydrationErrors.push(error.message);
     });
     page.on("console", (message) => {
-      if (message.type() === "error" && /hydrat/i.test(message.text()))
+      if (message.type() === "error" && hydration.test(message.text()))
         hydrationErrors.push(message.text());
     });
     if (mobile) await page.setViewportSize({ width: 390, height: 844 });

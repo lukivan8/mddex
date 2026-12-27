@@ -26,7 +26,7 @@ Follow `AGENTS.md`. This skill covers the parts people get stuck on.
 3. If it stops:
    - **Checks failed** — fix the cause and run it again. Never remove or loosen the check.
    - **Not signed in to GitHub** — ask the person to run `gh auth login` in the terminal, choose GitHub.com, HTTPS and "Login with a web browser". If they have no account, they create a free one at github.com first. If `gh` is missing, install it from https://cli.github.com.
-4. Give them the link it prints. Explain: for first-time contributors, automatic checks wait for the maintainer to approve running them; once started they take about 15 minutes, then the maintainer reviews the change and they will get GitHub emails about it.
+4. Give them the link it prints. Explain: for first-time contributors, automatic checks wait for the maintainer to approve running them; once started they take a few minutes, then the maintainer reviews the change and they will get GitHub emails about it.
 
 ## After submitting
 
