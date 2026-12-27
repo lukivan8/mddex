@@ -1,11 +1,6 @@
 import { claimDisplayName, communityProfile } from "./community.profile.server";
 import { z } from "zod";
-import {
-  communityBuildSchema,
-  communityDraftSchema,
-  communityPostSchema,
-  descriptionText,
-} from "./community.schema";
+import { communitySchemas, descriptionText } from "./community.schema";
 
 export type CommunityEnv = Pick<Env, "BUILD_DB" | "SHARE_RATE_LIMITER"> & {
   RESEND_API_KEY?: string;
@@ -26,11 +21,20 @@ type Row = {
 };
 const publicColumns =
   "id, name, build_json, tags_json, description_json, display_name, discord, created_at, updated_at";
+/**
+ * Both games share the table. Only Dungeons 1 builds have "gear"; the Dungeons 2
+ * schema drops that key, so the stored build itself says which game it is for.
+ */
+const gameOf = (build: unknown): 1 | 2 =>
+  !!build && typeof build === "object" && "gear" in build ? 1 : 2;
+const GAME_SQL =
+  "CASE WHEN json_type(build_json, '$.gear') IS NULL THEN 2 ELSE 1 END";
 function publicBuild(row: Row) {
-  return communityBuildSchema.parse({
+  const build: unknown = JSON.parse(row.build_json);
+  return communitySchemas[gameOf(build)].stored.parse({
     id: row.id,
     name: row.name,
-    build: JSON.parse(row.build_json),
+    build,
     tags: JSON.parse(row.tags_json),
     description: JSON.parse(row.description_json),
     displayName: row.display_name,
@@ -92,6 +96,8 @@ export async function communityApi(
     .filter(Boolean);
   const [id, action] = parts;
   const now = Math.floor(Date.now() / 1000);
+  // Pages of the first game ask for it; everything else means Dungeons 2.
+  const game = url.searchParams.get("game") === "1" ? 1 : 2;
   if (
     parts.length > 2 ||
     (id && id !== "tags" && id !== "auth" && !z.uuid().safeParse(id).success)
@@ -121,9 +127,9 @@ export async function communityApi(
         );
         const result = await db
           .prepare(
-            `SELECT ${publicColumns} FROM community_builds WHERE state = 'published' AND (? = '' OR instr(lower(name || ' ' || display_name || ' ' || description_text || ' ' || tags_json), lower(?)) > 0) AND (? = '' OR EXISTS (SELECT 1 FROM json_each(tags_json) WHERE lower(value) = lower(?))) ORDER BY created_at DESC, id DESC LIMIT 25 OFFSET ?`,
+            `SELECT ${publicColumns} FROM community_builds WHERE state = 'published' AND ${GAME_SQL} = ? AND (? = '' OR instr(lower(name || ' ' || display_name || ' ' || description_text || ' ' || tags_json), lower(?)) > 0) AND (? = '' OR EXISTS (SELECT 1 FROM json_each(tags_json) WHERE lower(value) = lower(?))) ORDER BY created_at DESC, id DESC LIMIT 25 OFFSET ?`,
           )
-          .bind(q, q, tag, tag, Math.floor(offset))
+          .bind(game, q, q, tag, tag, Math.floor(offset))
           .all<Row>();
         return reply({
           // One unreadable row must not take the whole list down.
@@ -141,8 +147,9 @@ export async function communityApi(
       if (id === "tags" && !action) {
         const result = await db
           .prepare(
-            "SELECT value AS tag, COUNT(*) AS uses FROM community_builds, json_each(tags_json) WHERE state = 'published' GROUP BY lower(value) ORDER BY uses DESC, lower(value) LIMIT 500",
+            `SELECT value AS tag, COUNT(*) AS uses FROM community_builds, json_each(tags_json) WHERE state = 'published' AND ${GAME_SQL} = ? GROUP BY lower(value) ORDER BY uses DESC, lower(value) LIMIT 500`,
           )
+          .bind(game)
           .all<{ tag: string }>();
         return reply({ tags: result.results.map((row) => row.tag) });
       }
@@ -155,9 +162,9 @@ export async function communityApi(
         );
       const row = await db
         .prepare(
-          `SELECT ${publicColumns} FROM community_builds WHERE id = ? AND state = 'published'`,
+          `SELECT ${publicColumns} FROM community_builds WHERE id = ? AND state = 'published' AND ${GAME_SQL} = ?`,
         )
-        .bind(id)
+        .bind(id, game)
         .first<Row>();
       return row
         ? reply(publicBuild(row))
@@ -214,8 +221,10 @@ export async function communityApi(
         { error: "Confirm your email before editing this build." },
         401,
       );
+    const inputGame = gameOf((input as { build?: unknown } | null)?.build);
+    const schemas = communitySchemas[inputGame];
     const parsed = (
-      request.method === "PUT" ? communityDraftSchema : communityPostSchema
+      request.method === "PUT" ? schemas.draft : schemas.post
     ).safeParse(input);
     if (!parsed.success)
       return reply(
@@ -251,13 +260,14 @@ export async function communityApi(
     if (request.method === "PUT") {
       const updated = await db
         .prepare(
-          "UPDATE community_builds SET name = ?, build_json = ?, tags_json = ?, description_json = ?, description_text = ?, display_name = ?, discord = ?, updated_at = ? WHERE id = ? AND state = 'published' RETURNING id",
+          // A post stays with its game, so it cannot vanish from one gallery into the other.
+          `UPDATE community_builds SET name = ?, build_json = ?, tags_json = ?, description_json = ?, description_text = ?, display_name = ?, discord = ?, updated_at = ? WHERE id = ? AND state = 'published' AND ${GAME_SQL} = ? RETURNING id`,
         )
-        .bind(...values, now, id)
+        .bind(...values, now, id, inputGame)
         .first();
       return updated ? reply({ id }) : reply({ error: "Build not found" }, 404);
     }
-    const post = communityPostSchema.parse(input);
+    const post = schemas.post.parse(input);
     if (!session || session.email !== post.email)
       return reply(
         { error: "Confirm your email before publishing this build." },

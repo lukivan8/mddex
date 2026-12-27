@@ -1,16 +1,15 @@
-import { z } from "zod";
 import data from "./mcd1.catalog.json";
+import { mcd1MaxPower, type Mcd1PowerScale } from "./mcd1.power";
 import {
-  MCD1_MAX_POWER,
-  mcd1MaxPower,
-  type Mcd1PowerScale,
-} from "./mcd1.power";
-
-/** Builds for the first Minecraft Dungeons. Separate from the MCD2 build model on purpose. */
-export const MCD1_GEAR_SLOTS = ["melee", "ranged", "armor"] as const;
-export type Mcd1GearSlot = (typeof MCD1_GEAR_SLOTS)[number];
-export const MCD1_ENCHANTMENT_COUNT = 3;
-export const MCD1_ARTIFACT_COUNT = 3;
+  MCD1_ARTIFACT_COUNT,
+  MCD1_GEAR_SLOTS,
+  type Mcd1Build,
+  type Mcd1Gear,
+  type Mcd1GearSlot,
+  type Mcd1Pick,
+  type Mcd1Tier,
+} from "./mcd1.schema";
+export * from "./mcd1.schema";
 
 export type Mcd1Item = {
   /** Permanent number, used in shared links. */
@@ -67,41 +66,10 @@ export const mcd1Item = (slug?: string | null) =>
 export const mcd1Enchantment = (slot: Mcd1GearSlot, slug?: string | null) =>
   slug ? enchantmentsByKey.get(`${slot}/${slug}`) : undefined;
 
-const tierSchema = z.union([z.literal(1), z.literal(2), z.literal(3)]);
-export type Mcd1Tier = z.infer<typeof tierSchema>;
 export const MCD1_TIERS: readonly Mcd1Tier[] = [1, 2, 3];
 export const mcd1Numeral = (tier: Mcd1Tier) => "I".repeat(tier);
-const pickSchema = z.object({ slug: z.string().min(1).max(80), tier: tierSchema });
-export type Mcd1Pick = z.infer<typeof pickSchema>;
 const noArtifacts = () =>
   Array.from({ length: MCD1_ARTIFACT_COUNT }, () => null);
-const powerSchema = z.number().int().min(1).max(MCD1_MAX_POWER);
-const gearSchema = z.object({
-  item: z.string().min(1).max(80),
-  /** Optional: a build is complete without it. */
-  power: powerSchema.optional(),
-  enchantments: z.array(pickSchema.nullable()).length(MCD1_ENCHANTMENT_COUNT),
-  gilded: pickSchema.nullable(),
-});
-export type Mcd1Gear = z.infer<typeof gearSchema>;
-export const mcd1BuildSchema = z.object({
-  id: z.string().min(1),
-  name: z.string().max(80),
-  updatedAt: z.string().default(() => new Date().toISOString()),
-  gear: z.object({
-    melee: gearSchema.nullable(),
-    armor: gearSchema.nullable(),
-    ranged: gearSchema.nullable(),
-  }),
-  artifacts: z
-    .array(z.string().min(1).max(80).nullable())
-    .length(MCD1_ARTIFACT_COUNT),
-  artifactPower: z
-    .array(powerSchema.nullable())
-    .length(MCD1_ARTIFACT_COUNT)
-    .default(() => noArtifacts()),
-});
-export type Mcd1Build = z.infer<typeof mcd1BuildSchema>;
 
 export type Mcd1Target =
   | { kind: "gear"; slot: Mcd1GearSlot }
@@ -117,6 +85,10 @@ export const emptyMcd1Build = (id: string, name = ""): Mcd1Build => ({
   artifacts: noArtifacts(),
   artifactPower: noArtifacts(),
 });
+
+export const mcd1FilledSlots = (build: Mcd1Build) =>
+  MCD1_GEAR_SLOTS.filter((slot) => build.gear[slot]).length +
+  build.artifacts.filter(Boolean).length;
 
 /** Every pick on the item except the one at `position`. */
 function otherPicks(gear: Mcd1Gear, position: number | "gilded") {
@@ -350,8 +322,20 @@ export function mcd1TierEffect(enchantment: Mcd1Enchantment, tier: Mcd1Tier) {
   return `${value} ${text}`.trim();
 }
 
-/** Drops items and enchantments the catalog does not know. */
+/** Drops items and enchantments the catalog does not know, in every variant. */
 export function cleanMcd1Build(build: Mcd1Build): Mcd1Build {
+  const clean = cleanEquipment(build);
+  if (build.variants?.length)
+    clean.variants = build.variants.map(({ id, name, ...equipment }) => {
+      const { gear, artifacts, artifactPower } = cleanEquipment({
+        ...build,
+        ...equipment,
+      });
+      return { id, name, gear, artifacts, artifactPower };
+    });
+  return clean;
+}
+function cleanEquipment(build: Mcd1Build): Mcd1Build {
   const clean = emptyMcd1Build(build.id, build.name);
   for (const slot of MCD1_GEAR_SLOTS) {
     const gear = build.gear[slot];

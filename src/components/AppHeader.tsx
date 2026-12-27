@@ -8,9 +8,8 @@ import { useGame } from "./game";
 import { GameMenu } from "./GameMenu";
 
 const COMMUNITY = {
-  id: "community",
-  to: "/community",
-  label: "Community builds",
+  1: { id: "community", to: "/mcd1/community", label: "Community builds" },
+  2: { id: "community", to: "/community", label: "Community builds" },
 } as const;
 /** Only pages a game really has, so no link leads to the other game. */
 const PAGES = {
@@ -67,15 +66,13 @@ export function AppHeader({
           ))}
         </nav>
         {children}
-        {game === 2 && (
-          <Link
-            to="/community"
-            className="nav-link community-nav-link"
-            aria-current={active === "community" ? "page" : undefined}
-          >
-            Community builds
-          </Link>
-        )}
+        <Link
+          to={COMMUNITY[game].to}
+          className="nav-link community-nav-link"
+          aria-current={active === "community" ? "page" : undefined}
+        >
+          Community builds
+        </Link>
         <Button
           ref={menuButton}
           isIconOnly
@@ -102,7 +99,7 @@ export function AppHeader({
         hidden={!menuOpen}
       >
         <ul>
-          {[...PAGES[game], ...(game === 2 ? [COMMUNITY] : [])].map(
+          {[...PAGES[game], COMMUNITY[game]].map(
             ({ id, label, ...page }) => (
               <li key={id}>
                 <Link

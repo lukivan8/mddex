@@ -2,8 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Mcd1BuildPage } from "../features/mcd1/Mcd1BuildPage";
 import { MCD1_SOCIAL_IMAGE, pageMetadata } from "../features/seo/metadata";
 export const Route = createFileRoute("/mcd1/build")({
-  validateSearch: (search: Record<string, unknown>): { b?: string } =>
-    typeof search.b === "string" && search.b ? { b: search.b } : {},
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { b?: string; community?: "post" } => ({
+    ...(typeof search.b === "string" && search.b ? { b: search.b } : {}),
+    ...(search.community === "post" ? { community: "post" } : {}),
+  }),
   loaderDeps: ({ search }) => ({ b: search.b }),
   // Loaded on demand: other pages should not carry the MCD1 catalog.
   loader: async ({ deps: { b } }) =>

@@ -9,7 +9,7 @@ test("the logo switches between the games and stays on the same page", async ({ 
   await expect(icons).toHaveCount(1);
   await expect(icons).toHaveAttribute("href", "/favicon-mcd1.png");
   await expect(nav.getByRole("link")).toHaveText(["Build", "Catalog"]);
-  await expect(page.getByRole("link", { name: "Community builds" })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: "Community builds" })).toHaveAttribute("href", "/mcd1/community");
   // The page is drawn on the server first; the menu answers once it is live.
   await expect(async () => {
     await logo.click();
@@ -93,5 +93,5 @@ test("fits a phone", async ({ page }) => {
     await page.getByRole("button", { name: "Open navigation menu" }).click({ timeout: 500 });
     await expect(page.getByRole("button", { name: "Close navigation menu" })).toBeVisible({ timeout: 500 });
   }).toPass();
-  await expect(page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link")).toHaveText(["Build", "Catalog"]);
+  await expect(page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link")).toHaveText(["Build", "Catalog", "Community builds"]);
 });

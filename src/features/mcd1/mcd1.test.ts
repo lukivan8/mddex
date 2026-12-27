@@ -19,6 +19,13 @@ import {
   setMcd1ItemPower,
 } from "./mcd1.build";
 import { decodeMcd1Link, describeMcd1Link, encodeMcd1Link } from "./mcd1.link";
+import {
+  addMcd1Variant,
+  removeMcd1Variant,
+  selectMcd1Variant,
+  updateMcd1Variant,
+} from "./mcd1.variants";
+import { mcd1ImageSections } from "./Mcd1Sharing";
 import { mcd1Entry, mcd1ComboDamage, mcd1ComboTime, mcd1ItemDetails } from "./mcd1.details";
 import { mcd1Catalog, mcd1CatalogEntry, mcd1CategoryTotals, mcd1EnchantmentEntries } from "./mcd1.catalog";
 import { mcd1Survival } from "./mcd1.survival";
@@ -156,6 +163,45 @@ describe("MCD1 links", () => {
   it("still opens a published code", () => {
     // Never change this code: if it fails, links people already shared are broken.
     expect(decodeMcd1Link("E5L7GcAEUSgAQkAAAAAAAN4AAE9sZCBsaW5rxg")).toMatchObject({ name: "Old link", gear: { melee: { item: "hawkbrand", power: 251, enchantments: [{ slug: "sharpness", tier: 3 }, null, { slug: "leeching", tier: 1 }], gilded: { slug: "looting", tier: 2 } }, armor: { item: "wolf-armor" }, ranged: null }, artifacts: [null, "harvester", null] });
+  });
+});
+
+describe("MCD1 variants", () => {
+  const withVariant = () => {
+    const { build, variant } = addMcd1Variant(setMcd1ItemPower(melee("hawkbrand"), "melee", 100));
+    return { id: variant.id, build: updateMcd1Variant(build, variant.id, (old) => ({ ...equipMcd1Gear(old, "melee", "claymore"), name: "Bosses" })) };
+  };
+  it("copies the loadout on screen, then keeps edits apart", () => {
+    const added = addMcd1Variant(melee("hawkbrand"));
+    expect(added.variant).toMatchObject({ name: "", gear: { melee: { item: "hawkbrand" } } });
+    const { build, id } = withVariant();
+    expect(selectMcd1Variant(build)).toMatchObject({ name: "Тест", gear: { melee: { item: "hawkbrand" } } });
+    expect(selectMcd1Variant(build, id)).toMatchObject({ name: "Bosses", gear: { melee: { item: "claymore", power: 100 } } });
+    expect(updateMcd1Variant(build, undefined, (old) => ({ ...old, name: "Base" }))).toMatchObject({ name: "Base", variants: [{ name: "Bosses" }] });
+    expect(removeMcd1Variant(build, id).variants).toEqual([]);
+  });
+  it("allows eight, in a link that opens every one", () => {
+    let { build } = withVariant();
+    while (build.variants!.length < 7) build = addMcd1Variant(build).build;
+    expect(() => addMcd1Variant(build)).toThrow("up to 8");
+    build = { ...build, name: "ж".repeat(80), variants: build.variants!.map((entry) => ({ ...entry, name: "ж".repeat(80) })) };
+    const opened = decodeMcd1Link(encodeMcd1Link(build));
+    expect(opened).toMatchObject({ name: build.name, gear: build.gear });
+    expect(opened.variants!.map(({ name, gear }) => ({ name, gear }))).toEqual(build.variants!.map(({ name, gear }) => ({ name, gear })));
+    expect(new Set(opened.variants!.map(({ id }) => id)).size).toBe(7);
+  });
+  it("still opens a published code with variants", () => {
+    // Never change this code: if it fails, links people already shared are broken.
+    expect(decodeMcd1Link("InJMgAAAAAAAAAAAAABFMgAAAAAAAAAAAAAA0KLQtdGB0YIKQm9zc2Vztg")).toMatchObject({ name: "Тест", gear: { melee: { item: "hawkbrand", power: 100 } }, variants: [{ name: "Bosses", gear: { melee: { item: "claymore", power: 100 } } }] });
+  });
+  it("draws only the variant it is given, without empty slots", () => {
+    const { build, id } = withVariant();
+    const gear = enchantMcd1Gear(selectMcd1Variant(build, id), "melee", "gilded", { slug: "looting", tier: 2 });
+    expect(mcd1ImageSections(gear)).toMatchObject([
+      { label: "Weapons", cards: [{ name: "Claymore", power: 100, modifiers: [{ name: "Looting", tier: "II", tone: "special" }] }] },
+    ]);
+    const full = setMcd1Artifact(equipMcd1Gear(gear, "armor", "wolf-armor"), 1, "harvester");
+    expect(mcd1ImageSections(full).map(({ label, half }) => [label, !!half])).toEqual([["Weapons", false], ["Armor", true], ["Artifacts", true]]);
   });
 });
 

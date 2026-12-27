@@ -52,6 +52,35 @@
   font-size: 10px;
   line-height: 12px;
 }
+/* Community pages: the look of the builder, with the built-in enchantment set apart. */
+.community-board.mcd1-board .modifier-button.enchantment {
+  margin-right: 0;
+  background: none;
+}
+.community-board.mcd1-board .modifier-button.enchantment::after {
+  content: none;
+}
+.community-board.mcd1-board .modifier-button.enchantment + .unique-effect {
+  margin-left: 10px;
+}
+.community-board.mcd1-board .gear-modifiers {
+  gap: 6px;
+}
+/* Four enchantments and a built-in one stay in a single row on phones. */
+@media (max-width: 640px) {
+  .community-board.mcd1-board .gear-modifiers {
+    gap: 4px;
+  }
+  .community-board.mcd1-board .modifier-button.enchantment {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+  }
+  .community-board.mcd1-board .modifier-button.enchantment + .unique-effect {
+    margin-left: 6px;
+  }
+}
 .mcd1-slot {
   position: relative;
   display: flex;

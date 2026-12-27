@@ -7,26 +7,36 @@ import {
   ToggleButton,
   ToggleButtonGroup,
 } from "@heroui/react";
-import { getRouteApi } from "@tanstack/react-router";
-import { FolderOpen, Link as LinkIcon, Plus } from "lucide-react";
+import { buttonVariants } from "@heroui/styles";
+import { getRouteApi, Link } from "@tanstack/react-router";
+import { FolderOpen, Plus } from "lucide-react";
 import { AppFooter } from "../../components/AppFooter";
 import { AppHeader } from "../../components/AppHeader";
 import { BuildSwitcher } from "../builds/components/BuildSwitcher";
+import { BuildVariants } from "../builds/components/BuildVariants";
+import { variantNumeral } from "../builds/build.variants";
 import { Loadout } from "./Mcd1Loadout";
 import { Picker, targetTitle } from "./Mcd1Picker";
+import { Mcd1ShareButton } from "./Mcd1Sharing";
 import { Summary } from "./Mcd1Summary";
 import {
-  MCD1_GEAR_SLOTS,
   mcd1BuildIssues,
+  mcd1FilledSlots,
   nextMcd1Target,
   type Mcd1Build,
   type Mcd1Target,
 } from "./mcd1.build";
-import { decodeMcd1Link, encodeMcd1Link } from "./mcd1.link";
+import { decodeMcd1Link } from "./mcd1.link";
 import {
   activeMcd1Build,
   type Mcd1Snapshot,
 } from "./mcd1.store";
+import {
+  addMcd1Variant,
+  removeMcd1Variant,
+  selectMcd1Variant,
+  updateMcd1Variant,
+} from "./mcd1.variants";
 import { getMcd1Store, useMcd1Saved } from "./mcd1.saved";
 import { Mcd1Credit } from "./Mcd1Credit";
 import "./mcd1.css";
@@ -50,7 +60,7 @@ const route = getRouteApi("/mcd1/build");
 
 export function Mcd1BuildPage() {
   const snapshot = useMcd1Saved();
-  const { b: code } = route.useSearch();
+  const { b: code, community } = route.useSearch();
   return (
     <>
       <AppHeader active="build" />
@@ -58,6 +68,19 @@ export function Mcd1BuildPage() {
         <header className="build-introduction">
           <h1>Minecraft Dungeons 1 build maker</h1>
         </header>
+        {community === "post" && (
+          <div className="community-builder-return">
+            <span className="muted">
+              Equip your loadout, then share it with the community.
+            </span>
+            <Link
+              to="/mcd1/community/new"
+              className={buttonVariants({ variant: "secondary" })}
+            >
+              Continue to posting →
+            </Link>
+          </div>
+        )}
         {snapshot ? (
           <Workspace key={code} snapshot={snapshot} code={code} />
         ) : (
@@ -77,17 +100,20 @@ export function Mcd1BuildPage() {
 }
 
 const START: Mcd1Target = { kind: "gear", slot: "melee" };
-const filledSlots = (build: Mcd1Build) =>
-  MCD1_GEAR_SLOTS.filter((slot) => build.gear[slot]).length +
-  build.artifacts.filter(Boolean).length;
-
 function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }) {
   const navigate = route.useNavigate();
   const link = useMemo(() => readShared(code), [code]);
   // A shared build can be changed on screen; it is saved only when asked.
   const [shared, setShared] = useState(link.build);
   const own = activeMcd1Build(snapshot.saved);
-  const build = shared ?? own;
+  const root = shared ?? own;
+  const [selection, setSelection] = useState<{ buildId: string; id?: string }>();
+  const variantIndex =
+    selection?.buildId === root.id
+      ? (root.variants?.findIndex(({ id }) => id === selection.id) ?? -1) + 1
+      : 0;
+  const variantId = variantIndex ? selection?.id : undefined;
+  const build = selectMcd1Variant(root, variantId);
   const mobile = useSyncExternalStore(
     subscribeMobile,
     () => window.matchMedia("(max-width: 900px)").matches,
@@ -108,10 +134,12 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
     return () => clearTimeout(timer);
   }, [message]);
 
-  const change = (update: (build: Mcd1Build) => Mcd1Build) => {
+  const changeRoot = (update: (build: Mcd1Build) => Mcd1Build) => {
     if (shared) setShared(update(shared));
     else getMcd1Store().update(own.id, update);
   };
+  const change = (update: (build: Mcd1Build) => Mcd1Build) =>
+    changeRoot((old) => updateMcd1Variant(old, variantId, update));
   const choose = (next: Mcd1Target) => {
     setMoved(false);
     setTarget(next);
@@ -137,18 +165,13 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
     if (code) leaveShared();
     reset();
   };
-  const copyLink = async () => {
-    const url = `${window.location.origin}/mcd1/build?b=${encodeMcd1Link(build)}`;
-    try {
-      await navigator.clipboard.writeText(url);
-      setMessage("Link copied");
-    } catch {
-      setMessage(`Could not copy. The link is: ${url}`);
-    }
+  const chooseVariant = (id?: string) => {
+    setSelection({ buildId: root.id, id });
+    reset();
   };
   const issues = mcd1BuildIssues(build);
   const title = targetTitle(build, target);
-  const targetKey = `${build.id}:${JSON.stringify(target)}`;
+  const targetKey = `${build.id}:${variantId ?? "base"}:${JSON.stringify(target)}`;
   const pickerVisible = mobile ? sheet : panel === "catalog";
   const visibleTarget = pickerVisible ? target : undefined;
   const picker = (
@@ -191,9 +214,31 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
               </Button>
             </>
           )}
-          <Button size="sm" variant="secondary" onPress={() => void copyLink()}>
-            <LinkIcon size={14} /> Copy link
-          </Button>
+          <Mcd1ShareButton
+            compact={!!shared}
+            root={root}
+            build={build}
+            variantIndex={variantId ? variantIndex : undefined}
+          />
+          <div className="build-variants-row">
+            <BuildVariants
+              build={root}
+              selectedId={variantId}
+              onSelect={chooseVariant}
+              onAdd={() => {
+                const added = addMcd1Variant(root, variantId);
+                changeRoot(() => added.build);
+                chooseVariant(added.variant.id);
+                setMessage("Variant added");
+              }}
+              onRemove={() => {
+                if (variantId)
+                  changeRoot((old) => removeMcd1Variant(old, variantId));
+                chooseVariant();
+                setMessage("Variant deleted");
+              }}
+            />
+          </div>
           <span role="status" className="muted">
             {message || (shared ? "Shared build" : "")}
           </span>
@@ -227,7 +272,11 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
                 <Input
                   className="build-name"
                   maxLength={80}
-                  placeholder="Untitled loadout"
+                  placeholder={
+                    variantId
+                      ? `Variant ${variantNumeral(variantIndex)} name`
+                      : "Untitled loadout"
+                  }
                 />
               </TextField>
             </div>
@@ -262,6 +311,7 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
             </div>
           )}
           <Loadout
+            key={variantId ?? "base"}
             build={build}
             target={visibleTarget}
             onTarget={choose}
@@ -299,7 +349,7 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
         onClose={() => setSwitcher(false)}
         builds={snapshot.saved.builds}
         activeId={build.id}
-        describeSlots={(saved) => `${filledSlots(saved)} / 6 slots`}
+        describeSlots={(saved) => `${mcd1FilledSlots(saved)} / 6 slots`}
         onSwitch={(id) => {
           getMcd1Store().select(id);
           if (code) leaveShared();

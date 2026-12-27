@@ -65,9 +65,15 @@ test("keeps, warns about and shares a build", async ({ page, context }) => {
   await page.reload();
   await expect(page.getByRole("button", { name: "Melee enchantment 1: Critical Hit II", exact: true })).toBeVisible();
 
-  await page.getByRole("button", { name: "Copy link" }).click();
-  await expect(page.getByText("Link copied")).toBeVisible();
+  await page.getByRole("button", { name: "Share build" }).click();
+  const dialog = page.getByRole("dialog", { name: "Share build" });
+  await expect(dialog.getByRole("button", { name: "Link copied" })).toBeVisible();
   const link = await page.evaluate(() => navigator.clipboard.readText());
+  await expect(dialog.getByRole("img", { name: "Build image preview" })).toBeVisible();
+  const download = page.waitForEvent("download");
+  await dialog.getByRole("button", { name: "Save image" }).click();
+  expect((await download).suggestedFilename()).toBe("mddex-crit-sword.png");
+  await page.keyboard.press("Escape");
   await page.getByRole("button", { name: "New loadout" }).click();
   await expect(page.getByRole("button", { name: "Choose Melee", exact: true })).toBeVisible();
   expect(link).toMatch(/\/mcd1\/build\?b=[\w-]{20,60}$/);
@@ -121,4 +127,73 @@ test("moves between slots on a phone", async ({ page }) => {
   await expect(sheet).toBeHidden();
   await expect(page.getByRole("button", { name: "Armor enchantment 1: Acrobat III", exact: true })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test("keeps variants apart, on this device and in the link", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/mcd1/build");
+  const name = page.getByRole("textbox", { name: "Loadout name" });
+  await name.fill("Farming");
+  await page.getByRole("button", { name: "Equip Sword", exact: true }).click();
+  await page.getByRole("button", { name: "Add variant" }).click();
+  await expect(name).toHaveValue("");
+  await expect(name).toHaveAttribute("placeholder", "Variant II name");
+  // It starts as a copy of the loadout on screen.
+  await expect(page.getByRole("button", { name: "Choose Melee: Sword" })).toBeVisible();
+  await name.fill("Boss fights");
+  await page.getByRole("button", { name: "Equip Hawkbrand" }).click();
+  await page.getByRole("radio", { name: "Variant I: Farming" }).click();
+  await expect(page.getByRole("button", { name: "Choose Melee: Sword" })).toBeVisible();
+  await page.getByRole("button", { name: "Share build" }).click();
+  await expect(page.getByRole("button", { name: "Link copied" })).toBeVisible();
+  const link = await page.evaluate(() => navigator.clipboard.readText());
+  await page.goto(link);
+  await page.getByRole("radio", { name: "Variant II: Boss fights" }).click();
+  await expect(page.getByRole("button", { name: "Choose Melee: Hawkbrand" })).toBeVisible();
+  await page.getByRole("button", { name: "Back to my builds" }).click();
+  await page.reload();
+  await page.getByRole("radio", { name: "Variant II: Boss fights" }).click();
+  await expect(name).toHaveValue("Boss fights");
+  await page.getByRole("button", { name: "Delete variant" }).click();
+  await page.getByRole("dialog", { name: "Delete variant?" }).getByRole("button", { name: "Delete variant" }).click();
+  await expect(name).toHaveValue("Farming");
+  await expect(page.getByRole("radio", { name: /Variant II/ })).toHaveCount(0);
+});
+
+test("draws a full build as a square image", async ({ page }) => {
+  const worn = (item: string) => ({
+    item,
+    enchantments: [null, null, null],
+    gilded: { slug: "prospector", tier: 3 },
+  });
+  const saved = {
+    id: "full",
+    name: "Full",
+    updatedAt: "2026-01-01T00:00:00.000Z",
+    gear: {
+      melee: { ...worn("hawkbrand"), enchantments: ["sharpness", "leeching", "looting"].map((slug) => ({ slug, tier: 3 })) },
+      ranged: worn("harp-crossbow"),
+      armor: { ...worn("wolf-armor"), enchantments: ["cool-down", "deflect", "protection"].map((slug) => ({ slug, tier: 3 })) },
+    },
+    artifacts: ["harvester", "gong-of-weakening", "iron-hide-amulet"],
+    artifactPower: [null, null, null],
+  };
+  await page.addInitScript(
+    (value) => localStorage.setItem("mddex.mcd1.builds.v1", value),
+    JSON.stringify({ activeId: "full", builds: [saved] }),
+  );
+  await page.goto("/mcd1/build");
+  const size = async () => {
+    await page.getByRole("button", { name: "Share build" }).click();
+    const image = page.getByRole("img", { name: "Build image preview" });
+    await expect(image).toHaveJSProperty("complete", true);
+    return image.evaluate((node: HTMLImageElement) => [node.naturalWidth, node.naturalHeight]);
+  };
+  expect(await size()).toEqual([1080, 1080]);
+  await page.keyboard.press("Escape");
+  // Too little for a square: the image ends with the last card.
+  await page.getByRole("button", { name: "Clear Armor" }).click();
+  const [width, height] = await size();
+  expect(width).toBe(1080);
+  expect(height).toBeLessThan(1000);
 });

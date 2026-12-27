@@ -12,18 +12,24 @@ import {
   type Mcd1Pick,
   type Mcd1Tier,
 } from "./mcd1.build";
+import { MAX_BUILD_VARIANTS } from "../builds/build.types";
 import { MCD1_MAX_POWER } from "./mcd1.power";
 
 /**
  * The whole build in about 40 characters, so a link needs no server and never
  * expires: permanent catalog numbers packed into bits, then the name.
- * Changing the layout needs a new VERSION; old links must keep opening.
+ * Changing the layout needs a new version; old links must keep opening.
+ * Version 1 is one loadout. Version 2 adds the number of variants after it, then
+ * every loadout in turn, and ends with one line of name for each.
  */
 const VERSION = 1;
+const VARIANTS_VERSION = 2;
+const VARIANT_COUNT_BITS = 3;
 const ITEM_BITS = 10;
 const ENCHANTMENT_BITS = 8;
 const POWER_BITS = 9;
-const MAX_LENGTH = 512;
+/** Eight full loadouts with the longest names still fit. */
+const MAX_LENGTH = 4096;
 const itemsById = new Map(mcd1Items.map((item) => [item.id, item.slug]));
 const enchantmentsById = new Map(mcd1Enchantments.map((entry) => [entry.id, entry.slug]));
 
@@ -44,21 +50,28 @@ export function encodeMcd1Link(build: Mcd1Build): string {
     if (power) write(power, POWER_BITS);
     return true;
   };
-  write(VERSION, 4);
-  for (const slot of MCD1_GEAR_SLOTS) {
-    const gear = build.gear[slot];
-    if (!writeItem(gear?.item, gear?.power) || !gear) continue;
-    for (const pick of [...gear.enchantments, gear.gilded]) {
-      const id = mcd1Enchantment(slot, pick?.slug)?.id ?? 0;
-      write(id, ENCHANTMENT_BITS);
-      if (id && pick) write(pick.tier, 2);
+  const variants = build.variants ?? [];
+  write(variants.length ? VARIANTS_VERSION : VERSION, 4);
+  if (variants.length) write(variants.length, VARIANT_COUNT_BITS);
+  for (const { gear: worn, artifacts, artifactPower } of [build, ...variants]) {
+    for (const slot of MCD1_GEAR_SLOTS) {
+      const gear = worn[slot];
+      if (!writeItem(gear?.item, gear?.power) || !gear) continue;
+      for (const pick of [...gear.enchantments, gear.gilded]) {
+        const id = mcd1Enchantment(slot, pick?.slug)?.id ?? 0;
+        write(id, ENCHANTMENT_BITS);
+        if (id && pick) write(pick.tier, 2);
+      }
     }
+    artifacts.forEach((slug, index) => writeItem(slug, artifactPower[index]));
   }
-  build.artifacts.forEach((slug, index) => writeItem(slug, build.artifactPower[index]));
+  const names = variants.length
+    ? [build, ...variants].map(({ name }) => name.replace(/\s+/g, " ").trim()).join("\n")
+    : build.name.trim();
   bits = bits.padEnd(Math.ceil(bits.length / 8) * 8, "0");
   const body = new Uint8Array([
     ...bits.match(/.{8}/g)!.map((byte) => parseInt(byte, 2)),
-    ...new TextEncoder().encode(build.name.trim()),
+    ...new TextEncoder().encode(names),
   ]);
   return btoa(String.fromCharCode(...body, checksum(body)))
     .replaceAll("+", "-")
@@ -96,26 +109,45 @@ export function decodeMcd1Link(code: string): Mcd1Build {
       const slug = enchantmentsById.get(id);
       return slug ? { slug, tier: tier as Mcd1Tier } : null;
     };
-    if (read(4) !== VERSION) throw new Error();
-    const build = emptyMcd1Build("shared");
-    for (const slot of MCD1_GEAR_SLOTS) {
-      const found = readItem();
-      if (!found) continue;
-      build.gear[slot] = {
-        item: found.item,
-        ...(found.power ? { power: found.power } : {}),
-        enchantments: Array.from({ length: MCD1_ENCHANTMENT_COUNT }, readPick),
-        gilded: readPick(),
-      };
-    }
-    for (let index = 0; index < MCD1_ARTIFACT_COUNT; index++) {
-      const found = readItem();
-      build.artifacts[index] = found?.item ?? null;
-      build.artifactPower[index] = found?.power ?? null;
-    }
-    build.name = new TextDecoder("utf-8", { fatal: true })
-      .decode(body.subarray(Math.ceil(at / 8)))
-      .slice(0, 80);
+    const readLoadout = (): Mcd1Build => {
+      const build = emptyMcd1Build("shared");
+      for (const slot of MCD1_GEAR_SLOTS) {
+        const found = readItem();
+        if (!found) continue;
+        build.gear[slot] = {
+          item: found.item,
+          ...(found.power ? { power: found.power } : {}),
+          enchantments: Array.from({ length: MCD1_ENCHANTMENT_COUNT }, readPick),
+          gilded: readPick(),
+        };
+      }
+      for (let index = 0; index < MCD1_ARTIFACT_COUNT; index++) {
+        const found = readItem();
+        build.artifacts[index] = found?.item ?? null;
+        build.artifactPower[index] = found?.power ?? null;
+      }
+      return build;
+    };
+    const version = read(4);
+    if (version !== VERSION && version !== VARIANTS_VERSION) throw new Error();
+    const count = version === VARIANTS_VERSION ? read(VARIANT_COUNT_BITS) : 0;
+    if (count >= MAX_BUILD_VARIANTS) throw new Error();
+    const [build, ...variants] = Array.from({ length: count + 1 }, readLoadout);
+    if (!build) throw new Error();
+    const text = new TextDecoder("utf-8", { fatal: true }).decode(
+      body.subarray(Math.ceil(at / 8)),
+    );
+    const names = count ? text.split("\n") : [text];
+    if (names.length !== count + 1) throw new Error();
+    build.name = names[0]!.slice(0, 80);
+    if (count)
+      build.variants = variants.map(({ gear, artifacts, artifactPower }, index) => ({
+        id: `variant-${index + 2}`,
+        name: names[index + 1]!.slice(0, 80),
+        gear,
+        artifacts,
+        artifactPower,
+      }));
     return cleanMcd1Build(build);
   } catch {
     throw new Error("This build link is not valid.");

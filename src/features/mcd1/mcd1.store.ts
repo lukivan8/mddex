@@ -95,6 +95,7 @@ export function createMcd1Store(storage: () => Store) {
         activeId: build.id,
         builds: [...saved.builds, build],
       }));
+      return build;
     },
     /** Deleting the last build leaves a new empty one. */
     remove: (id: string) =>

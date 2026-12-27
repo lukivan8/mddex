@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { MCD2_COMMUNITY } from "../features/community/community.mcd2";
 import { CommunityBuildPage } from "../features/community/CommunityBuildPage";
 import { pageMetadata } from "../features/seo/metadata";
 export const Route = createFileRoute("/community/$buildId")({
@@ -13,5 +14,5 @@ export const Route = createFileRoute("/community/$buildId")({
   component: CommunityBuildRoute,
 });
 function CommunityBuildRoute() {
-  return <CommunityBuildPage buildId={Route.useParams().buildId} />;
+  return <CommunityBuildPage community={MCD2_COMMUNITY} buildId={Route.useParams().buildId} />;
 }
