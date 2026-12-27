@@ -4,13 +4,37 @@ import { Button } from "@heroui/react";
 import { Menu, X } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { warmIdentity } from "../features/sharing/identity.browser";
+import { useGame } from "./game";
+import { GameMenu } from "./GameMenu";
+
+const COMMUNITY = {
+  id: "community",
+  to: "/community",
+  label: "Community builds",
+} as const;
+/** Only pages a game really has, so no link leads to the other game. */
+const PAGES = {
+  1: [
+    { id: "build", to: "/mcd1/build", label: "Build" },
+    { id: "collection", to: "/mcd1/catalog", label: "Catalog" },
+  ],
+  2: [
+    { id: "build", to: "/build", label: "Build" },
+    { id: "collection", to: "/collection", label: "Catalog" },
+    { id: "mobs", to: "/mobs", search: { q: undefined }, label: "Mobs" },
+    { id: "resources", to: "/resources", label: "Resources" },
+  ],
+} as const;
+const trackBuild = () => trackEvent("build_navigation");
+
 export function AppHeader({
   active,
   children,
 }: {
-  active: "collection" | "build" | "mobs" | "community" | "resources";
+  active?: "collection" | "build" | "mobs" | "community" | "resources";
   children?: ReactNode;
 }) {
+  const game = useGame();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuId = useId();
   const menuButton = useRef<HTMLButtonElement>(null);
@@ -28,56 +52,30 @@ export function AppHeader({
       }}
     >
       <div className="shell header-inner">
-        <Link to="/build" className="brand" aria-label="MDDEX builds">
-          <img
-            src="/mddex-logo.webp"
-            srcSet="/mddex-logo.webp 1x, /mddex-logo@2x.webp 2x"
-            width={48}
-            height={48}
-            alt=""
-          />
-          <span>MDDEX</span>
-        </Link>
+        <GameMenu game={game} onCatalog={active === "collection"} />
         <nav className="desktop-navigation" aria-label="Main navigation">
-          <Link
-            to="/build"
-            onClick={() => trackEvent("build_navigation")}
-            className="nav-link"
-            aria-current={active === "build" ? "page" : undefined}
-          >
-            Build
-          </Link>
-          <Link
-            to="/collection"
-            className="nav-link"
-            aria-current={active === "collection" ? "page" : undefined}
-          >
-            Catalog
-          </Link>
-          <Link
-            to="/mobs"
-            search={{ q: undefined }}
-            className="nav-link"
-            aria-current={active === "mobs" ? "page" : undefined}
-          >
-            Mobs
-          </Link>
-          <Link
-            to="/resources"
-            className="nav-link"
-            aria-current={active === "resources" ? "page" : undefined}
-          >
-            Resources
-          </Link>
+          {PAGES[game].map(({ id, label, ...page }) => (
+            <Link
+              key={id}
+              {...page}
+              onClick={id === "build" && game === 2 ? trackBuild : undefined}
+              className="nav-link"
+              aria-current={active === id ? "page" : undefined}
+            >
+              {label}
+            </Link>
+          ))}
         </nav>
         {children}
-        <Link
-          to="/community"
-          className="nav-link community-nav-link"
-          aria-current={active === "community" ? "page" : undefined}
-        >
-          Community builds
-        </Link>
+        {game === 2 && (
+          <Link
+            to="/community"
+            className="nav-link community-nav-link"
+            aria-current={active === "community" ? "page" : undefined}
+          >
+            Community builds
+          </Link>
+        )}
         <Button
           ref={menuButton}
           isIconOnly
@@ -104,60 +102,23 @@ export function AppHeader({
         hidden={!menuOpen}
       >
         <ul>
-          <li>
-            <Link
-              to="/build"
-              className="nav-link"
-              aria-current={active === "build" ? "page" : undefined}
-              onClick={() => {
-                trackEvent("build_navigation");
-                setMenuOpen(false);
-              }}
-            >
-              Build
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/collection"
-              className="nav-link"
-              aria-current={active === "collection" ? "page" : undefined}
-              onClick={() => setMenuOpen(false)}
-            >
-              Catalog
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/mobs"
-              search={{ q: undefined }}
-              className="nav-link"
-              aria-current={active === "mobs" ? "page" : undefined}
-              onClick={() => setMenuOpen(false)}
-            >
-              Mobs
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/resources"
-              className="nav-link"
-              aria-current={active === "resources" ? "page" : undefined}
-              onClick={() => setMenuOpen(false)}
-            >
-              Resources
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/community"
-              className="nav-link"
-              aria-current={active === "community" ? "page" : undefined}
-              onClick={() => setMenuOpen(false)}
-            >
-              Community builds
-            </Link>
-          </li>
+          {[...PAGES[game], ...(game === 2 ? [COMMUNITY] : [])].map(
+            ({ id, label, ...page }) => (
+              <li key={id}>
+                <Link
+                  {...page}
+                  className="nav-link"
+                  aria-current={active === id ? "page" : undefined}
+                  onClick={() => {
+                    if (id === "build" && game === 2) trackBuild();
+                    setMenuOpen(false);
+                  }}
+                >
+                  {label}
+                </Link>
+              </li>
+            ),
+          )}
         </ul>
       </nav>
     </header>

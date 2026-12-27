@@ -5,8 +5,10 @@ import "./power.css";
 export function PowerInput({
   power,
   onChange,
+  max = MAX_POWER,
 }: {
   power: number;
+  max?: number;
   onChange: (power: number) => void;
 }) {
   const [draft, setDraft] = useState(String(power));
@@ -17,7 +19,7 @@ export function PowerInput({
       <input
         type="number"
         min={1}
-        max={MAX_POWER}
+        max={max}
         step={1}
         inputMode="numeric"
         value={draft}
@@ -26,7 +28,8 @@ export function PowerInput({
           setDraft(next);
           if (/^\d+$/.test(next)) {
             const parsed = parsePower(next);
-            if (String(parsed) === next && parsed !== power) onChange(parsed);
+            if (String(parsed) === next && parsed <= max && parsed !== power)
+              onChange(parsed);
           }
         }}
         onBlur={() => setDraft(String(power))}

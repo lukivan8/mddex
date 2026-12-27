@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { Button, Modal } from "@heroui/react";
 import { Plus, Check, Copy, Trash2 } from "lucide-react";
-import { filledSlots } from "../build.selectors";
-import type { Build } from "../build.types";
-export function BuildSwitcher({
+type SavedBuild = { id: string; name: string; updatedAt: string };
+export function BuildSwitcher<T extends SavedBuild>({
   open,
   onClose,
   builds,
@@ -12,17 +11,20 @@ export function BuildSwitcher({
   onNew,
   onDuplicate,
   onDelete,
+  describeSlots,
 }: {
   open: boolean;
   onClose: () => void;
-  builds: Build[];
+  builds: T[];
   activeId: string;
   onSwitch: (id: string) => void;
   onNew: () => void;
   onDuplicate: (id: string) => Promise<void>;
   onDelete: (id: string) => Promise<void>;
+  /** For example "3 / 12 slots". */
+  describeSlots: (build: T) => string;
 }) {
-  const [deleting, setDeleting] = useState<Build>();
+  const [deleting, setDeleting] = useState<T>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   return (
@@ -107,7 +109,7 @@ export function BuildSwitcher({
                             {build.name.trim() || "Untitled loadout"}
                           </strong>
                           <small>
-                            {filledSlots(build)} / 12 slots · Edited{" "}
+                            {describeSlots(build)} · Edited{" "}
                             {new Date(build.updatedAt).toLocaleDateString()}
                           </small>
                         </span>

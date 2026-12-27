@@ -1,18 +1,13 @@
 import { DiscordIcon } from "./DiscordIcon";
 import { GitHubIcon } from "./GitHubIcon";
+import { useGame } from "./game";
+import { GameLogo } from "./GameLogo";
 
 export function AppFooter() {
   return (
     <footer className="shell footer">
       <div className="footer-brand">
-        <img
-          className="footer-logo"
-          src="/mddex-logo.webp"
-          srcSet="/mddex-logo.webp 1x, /mddex-logo@2x.webp 2x"
-          width={48}
-          height={48}
-          alt="MDDEX"
-        />
+        <GameLogo game={useGame()} className="footer-logo" />
         <p>
           Independent fan-made tool.
           <br />

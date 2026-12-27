@@ -37,7 +37,7 @@ import {
   composeItemPower,
   setWorkspace,
 } from "./build.service";
-import { activeBuild } from "./build.selectors";
+import { activeBuild, filledSlots } from "./build.selectors";
 import {
   uniqueEffect,
   uniqueEffectCatalog,
@@ -922,6 +922,7 @@ function BuildWorkspace({
         onClose={() => setSwitcher(false)}
         builds={builds}
         activeId={build.id}
+        describeSlots={(saved) => `${filledSlots(saved)} / 12 slots`}
         onSwitch={(id) => {
           persist(() => setWorkspace(db, { activeId: id }), "build_switched");
           closeShared();
