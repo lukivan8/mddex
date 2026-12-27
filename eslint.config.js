@@ -13,6 +13,7 @@ export default tseslint.config(
       ".tanstack/**",
       "src/routeTree.gen.ts",
       "test-results/**",
+      "playwright-report/**",
     ],
   },
   js.configs.recommended,

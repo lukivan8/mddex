@@ -832,20 +832,25 @@ it("still lists and opens builds posted with the earlier four-slot effect layout
   expect(opened.artifact1.effectTiers).toEqual(["III", "I", "II"]);
   expect((await communityApi(request(`/${legacyId}`), env)).status).toBe(200);
 });
-it("keeps listing other builds when one stored build is unreadable", async () => {
-  const brokenId = await post();
-  const healthyId = await post();
-  database
-    .prepare("UPDATE community_builds SET build_json = ? WHERE id = ?")
-    .run('{"slots":"broken"}', brokenId);
-  const errors = vi.spyOn(console, "error").mockImplementation(() => {});
-  const list = await communityApi(request(), env);
-  expect(list.status).toBe(200);
-  const { builds } = (await list.json()) as { builds: { id: string }[] };
-  expect(builds.map((build) => build.id)).toEqual([healthyId]);
-  expect(errors).toHaveBeenCalled();
-  errors.mockRestore();
-});
+it.each(['{"slots":"broken"}', '{"slots":'])(
+  "keeps listing other builds when one stored build is unreadable: %s",
+  async (broken) => {
+    const brokenId = await post();
+    const healthyId = await post();
+    database
+      .prepare("UPDATE community_builds SET build_json = ? WHERE id = ?")
+      .run(broken, brokenId);
+    const errors = vi.spyOn(console, "error").mockImplementation(() => {});
+    const list = await communityApi(request(), env);
+    expect(list.status).toBe(200);
+    const { builds } = (await list.json()) as { builds: { id: string }[] };
+    expect(builds.map((build) => build.id)).toEqual([healthyId]);
+    expect(errors).toHaveBeenCalled();
+    for (const path of ["?game=1", "/tags"])
+      expect((await communityApi(request(path), env)).status).toBe(200);
+    errors.mockRestore();
+  },
+);
 it("keeps the builds of the two games apart everywhere", async () => {
   const id2 = await post();
   const cookie = savedCookie!;

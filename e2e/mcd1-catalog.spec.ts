@@ -95,3 +95,53 @@ test("fits a phone", async ({ page }) => {
   }).toPass();
   await expect(page.getByRole("navigation", { name: "Mobile navigation" }).getByRole("link")).toHaveText(["Build", "Catalog", "Community builds"]);
 });
+
+test("leaves the Dungeons 2 cards as they are after switching games", async ({ page }) => {
+  await page.route("**/latest.json", (route) =>
+    route.fulfill({ json: { catalogVersion: "styles", manifest: "releases/styles/manifest.json" } }),
+  );
+  await page.route("**/catalog.json", (route) =>
+    route.fulfill({
+      json: [{ slug: "hammer", category: "melee_weapon", type: "hammers", variation: "Battle Hammer", image: null }],
+    }),
+  );
+  await page.goto("/mcd1/catalog");
+  await expect(page.locator(".item-top").first()).toHaveCSS("padding-right", "76px");
+  // The page is drawn on the server first; the menu answers once it is live.
+  await expect(async () => {
+    await page.getByRole("button", { name: /Choose game/ }).click();
+    await expect(page.getByRole("link", { name: "Dungeons 2" })).toBeVisible({ timeout: 500 });
+  }).toPass();
+  await page.getByRole("link", { name: "Dungeons 2" }).click();
+  await expect(page).toHaveURL(/\/collection$/);
+  const top = page.locator(".item-card", { hasText: "Battle Hammer" }).locator(".item-top");
+  await expect(top).toHaveCSS("padding-right", "0px");
+  await expect(top).toHaveCSS("align-items", "center");
+});
+
+test("reports known pages to analytics, and never the build in a link", async ({ page, context }) => {
+  // A share counts once the link is copied.
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  const events: { event: string; path: string }[] = [];
+  await page.route("**/api/analytics", async (route) => {
+    events.push(...route.request().postDataJSON().events);
+    await route.fulfill({ status: 204 });
+  });
+  const views = async () => {
+    await page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
+    return events.filter(({ event }) => event === "page_view").map(({ path }) => path);
+  };
+  await page.goto("/mcd1/catalog/no-such-item");
+  await page.goto("/mcd1/catalog/broadsword");
+  await expect.poll(views).toEqual(["/mcd1/catalog/broadsword"]);
+  await page.goto("/mcd1/build?b=E5L7GcAEUSgAQkAAAAAAAN4AAE9sZCBsaW5rxg");
+  await expect.poll(views).toEqual(["/mcd1/catalog/broadsword", "/mcd1/build"]);
+  await page.getByRole("button", { name: "Share build" }).click();
+  await expect
+    .poll(async () => {
+      await views();
+      return events.some(({ event, path }) => event === "build_shared" && path === "/mcd1/build");
+    })
+    .toBe(true);
+  expect(JSON.stringify(events)).not.toContain("E5L7");
+});

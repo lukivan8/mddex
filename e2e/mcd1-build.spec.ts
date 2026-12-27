@@ -109,6 +109,12 @@ test("shows power only when it is set", async ({ page }) => {
   await page.reload();
   await expect(loadout.getByLabel("Power 263")).toBeVisible();
   await loadout.getByText("Set item power").click();
+  // Passing through a field without a change does not count as an edit.
+  const stored = () => page.evaluate(() => localStorage.getItem("mddex.mcd1.builds.v1"));
+  const before = await stored();
+  await melee.focus();
+  await melee.blur();
+  expect(await stored()).toBe(before);
   await melee.fill("");
   await melee.blur();
   await expect(loadout.getByLabel("Power 263")).toHaveCount(0);

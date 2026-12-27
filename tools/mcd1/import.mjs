@@ -6,6 +6,7 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { EFFECTS } from "./effects.mjs";
+import { keepNumbers } from "./numbers.mjs";
 import { chunks, fail, fileName, headers, infobox, pages, pageUrl, plain, query, slugify } from "./wiki.mjs";
 
 const root = join(import.meta.dirname, "../..");
@@ -195,15 +196,18 @@ for (const { name, slot, builtIn } of items) for (const slug of builtIn)
 const catalogFile = join(root, "src/features/mcd1/mcd1.catalog.json");
 const previous = existsSync(catalogFile) ? JSON.parse(readFileSync(catalogFile, "utf8")) : { items: [], enchantments: [] };
 const nextIds = previous.nextIds ?? { items: 1, enchantments: 1 };
+const retired = {};
 function numbered(kind, list) {
-  const key = (entry) => `${entry.slot}/${entry.slug}`;
-  const known = new Map(previous[kind].map((entry) => [key(entry), entry.id]));
-  return list.map((entry) => ({ id: known.get(key(entry)) ?? nextIds[kind]++, ...entry }));
+  const result = keepNumbers(previous[kind], previous.retired?.[kind], nextIds[kind], list);
+  nextIds[kind] = result.next;
+  retired[kind] = result.retired;
+  for (const [key, id] of Object.entries(result.retired)) console.warn(`! ${kind} ${key} (number ${id}) is gone from the wiki: shared links and saved builds lose it. If it was renamed, move its number to the new name.`);
+  return result.list;
 }
 const finish = ({ file, ...entry }) => ({ ...entry, image: images.get(file) ?? null });
 const lines = (kind, list) => numbered(kind, list).map((entry) => JSON.stringify(finish(entry))).join(",\n");
 const itemLines = lines("items", items), enchantmentLines = lines("enchantments", enchantments);
-writeFileSync(catalogFile, `{\n"nextIds": ${JSON.stringify(nextIds)},\n"items": [\n${itemLines}\n],\n"enchantments": [\n${enchantmentLines}\n]\n}\n`);
+writeFileSync(catalogFile, `{\n"nextIds": ${JSON.stringify(nextIds)},\n"retired": ${JSON.stringify(retired)},\n"items": [\n${itemLines}\n],\n"enchantments": [\n${enchantmentLines}\n]\n}\n`);
 console.log(`${items.length} items, ${enchantments.length} enchantments, ${images.size} images`);
 // Where items drop, for their own pages. Also works alone: node tools/mcd1/sources.mjs
 await import("./sources.mjs");

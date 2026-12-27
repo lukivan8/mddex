@@ -1,3 +1,4 @@
+import { trackEvent } from "../analytics/analytics.browser";
 import type { ImageCard, ImageSection } from "../builds/build.image";
 import {
   buildImageFile,
@@ -118,6 +119,7 @@ export function Mcd1ShareButton({
           link,
         })
       }
+      onShared={() => trackEvent("build_shared")}
     />
   );
 }

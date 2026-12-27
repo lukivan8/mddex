@@ -9,7 +9,12 @@ const savedSchema = z.object({
   builds: z.array(mcd1BuildSchema).min(1),
 });
 export type Mcd1Saved = z.infer<typeof savedSchema>;
-export type Mcd1Snapshot = { saved: Mcd1Saved; error?: string };
+export type Mcd1Snapshot = {
+  saved: Mcd1Saved;
+  error?: string;
+  /** What is stored could not be read, so it must never be overwritten. */
+  unreadable?: boolean;
+};
 
 type Store = Pick<Storage, "getItem" | "setItem">;
 
@@ -37,6 +42,7 @@ export function createMcd1Store(storage: () => Store) {
     } catch {
       snapshot = {
         saved: fallback,
+        unreadable: true,
         error:
           "Saved builds are unreadable. They have been left untouched, so changes here will not be saved.",
       };
@@ -48,21 +54,19 @@ export function createMcd1Store(storage: () => Store) {
     // Read first: another tab may have saved since this one last looked.
     const current = read();
     const saved = change(current.saved);
-    let error = current.error;
-    if (!error) {
-      const text = JSON.stringify(saved);
-      try {
-        storage().setItem(MCD1_STORAGE_KEY, text);
-        raw = text;
-      } catch {
-        return publish({
-          saved,
-          error: "This browser did not save the build. Copy its link to keep it.",
-        });
-      }
-      error = undefined;
+    if (current.unreadable) return publish({ ...current, saved });
+    const text = JSON.stringify(saved);
+    try {
+      // Also after a failed save: there may be room again.
+      storage().setItem(MCD1_STORAGE_KEY, text);
+      raw = text;
+    } catch {
+      return publish({
+        saved,
+        error: "This browser did not save the build. Copy its link to keep it.",
+      });
     }
-    publish({ saved, error });
+    publish({ saved });
   }
   function publish(next: Mcd1Snapshot) {
     snapshot = next;

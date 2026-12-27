@@ -300,6 +300,22 @@ describe("MCD1 saved builds", () => {
     expect(store.read().saved.builds).toHaveLength(2);
     expect(storage.data.get(MCD1_STORAGE_KEY)).toBe("{broken");
   });
+  it("saves again, with everything since, once the browser has room", () => {
+    const storage = memory();
+    let full = true;
+    const store = createMcd1Store(() => ({
+      ...storage,
+      setItem: (key, text) => {
+        if (full) throw new Error("full");
+        storage.setItem(key, text);
+      },
+    }));
+    const { id } = store.add();
+    full = false;
+    store.update(id, (build) => ({ ...build, name: "Kept" }));
+    expect(store.read().error).toBeUndefined();
+    expect(activeMcd1Build(createMcd1Store(() => storage).read().saved).name).toBe("Kept");
+  });
   it("says so when the browser refuses to save", () => {
     const store = createMcd1Store(() => ({ getItem: () => null, setItem: () => { throw new Error("full"); } }));
     store.add();

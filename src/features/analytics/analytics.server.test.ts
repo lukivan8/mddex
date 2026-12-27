@@ -55,12 +55,23 @@ describe("analytics ingestion", () => {
       "melee_weapon",
     ]);
   });
+  it.each(["/mcd1/build", "/mcd1/catalog", "/mcd1/catalog/masters-katana"])(
+    "accepts the Dungeons 1 page %s",
+    async (path) => {
+      const dataset = { writeDataPoint: vi.fn() };
+      const page = request({ ...payload, path });
+      expect((await collectAnalytics(page, dataset)).status).toBe(204);
+      expect(dataset.writeDataPoint.mock.calls[0][0].blobs[3]).toBe(path);
+    },
+  );
   it.each([
     [request(payload, { Origin: "https://other.net" }), 403],
     [request(payload, { "Content-Type": "text/plain" }), 415],
     [request({ ...payload, event: "arbitrary" }), 400],
     [request({ ...payload, path: "/collection?q=private" }), 400],
     [request({ ...payload, path: "/catalog/mobs/private%20name" }), 400],
+    [request({ ...payload, path: "/mcd1/build?b=private" }), 400],
+    [request({ ...payload, path: "/mcd1/catalog/private%20name" }), 400],
     [request({ ...payload, label: "private text" }), 400],
     [request({ ...payload, search: "private" }), 400],
     [request("x".repeat(ANALYTICS_BODY_LIMIT + 1)), 413],

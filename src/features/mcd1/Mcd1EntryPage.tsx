@@ -1,9 +1,10 @@
 import { Button, buttonVariants } from "@heroui/react";
 import { getRouteApi, Link, useRouter } from "@tanstack/react-router";
 import { ArrowLeft, ChevronRight, MapPin, Skull, Swords } from "lucide-react";
-import { Fragment, type ReactNode } from "react";
+import { Fragment, useEffect, type ReactNode } from "react";
 import { AppFooter } from "../../components/AppFooter";
 import { AppHeader } from "../../components/AppHeader";
+import { trackPage } from "../analytics/analytics.browser";
 import { PowerInput } from "../catalog/PowerInput";
 import "../catalog-details/catalog-detail.css";
 import {
@@ -54,6 +55,7 @@ const SOURCE_TITLES = {
 export function Mcd1EntryPage() {
   const { key, details } = route.useLoaderData();
   const found = mcd1CatalogEntry(key);
+  useEffect(() => trackPage(`/mcd1/catalog/${key}`), [key]);
   if (found?.item && details)
     return <ItemPage key={key} item={found.item} details={details} />;
   if (found?.enchantment) return <EnchantmentPage enchantment={found.enchantment} />;

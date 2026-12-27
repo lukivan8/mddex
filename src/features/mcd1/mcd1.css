@@ -183,10 +183,10 @@
 .filter-row .mcd1-item-filters {
   padding: 0 8px;
 }
-.item-card .item-art img {
+.mcd1-catalog .item-card .item-art img {
   image-rendering: pixelated;
 }
-.item-card .item-top {
+.mcd1-catalog .item-card .item-top {
   min-height: 32px;
   align-items: flex-start;
   padding-right: 76px;
@@ -280,7 +280,7 @@
   display: inline-block;
   min-width: 30px;
 }
-.picker-result .picker-description .summary-number {
+.mcd1-picker .picker-description .summary-number {
   font-size: inherit;
   font-weight: 600;
 }

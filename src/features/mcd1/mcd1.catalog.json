@@ -1,5 +1,6 @@
 {
 "nextIds": {"items":270,"enchantments":127},
+"retired": {"items":{},"enchantments":{}},
 "items": [
 {"id":1,"slug":"anchor","name":"Anchor","slot":"melee","family":"Anchor","power":{"kind":"damage","min":47.6,"max":47.6},"unique":false,"event":false,"soul":false,"stats":[14,1,14],"description":"Those strong enough to wield the Anchor in battle follow the tradition of legendary seafaring warriors.","properties":[{"kind":"regular","text":"Slow but powerful"},{"kind":"regular","text":"Absorbs some knockback"},{"kind":"regular","text":"Pulls in enemies"}],"builtIn":["gravity"],"source_url":"https://minecraft.wiki/w/Dungeons:Anchor","image":"/mcd1/anchor-mcd.png"},
 {"id":2,"slug":"encrusted-anchor","name":"Encrusted Anchor","slot":"melee","family":"Anchor","power":{"kind":"damage","min":47.6,"max":47.6},"unique":true,"event":false,"soul":false,"stats":[14,1,14],"description":"This Encrusted Anchor was lost at sea long ago and has become harsh and corrosive during its ages of neglect.","properties":[{"kind":"regular","text":"Slow but powerful"},{"kind":"regular","text":"Absorbs some knockback"},{"kind":"regular","text":"Pulls in enemies"},{"kind":"unique","text":"Inflicts poison"}],"builtIn":["gravity","jungle-poison"],"source_url":"https://minecraft.wiki/w/Dungeons:Encrusted_Anchor","image":"/mcd1/encrusted-anchor-mcd.png"},

@@ -45,7 +45,11 @@ export const analyticsLabels = [
 ] as const;
 export type AnalyticsLabel = (typeof analyticsLabels)[number];
 const pagePath = z.union([
-  z.enum(["/build", "/collection", "/mobs"]),
+  z.enum(["/build", "/collection", "/mobs", "/mcd1/build", "/mcd1/catalog"]),
+  z
+    .string()
+    .regex(/^\/mcd1\/catalog\/[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    .max(160),
   z
     .string()
     .regex(

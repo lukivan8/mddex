@@ -42,6 +42,7 @@ This split does **not** show whether R2 missing-object bursts affect new visitor
 | --- | --- |
 | Traffic | `session_started`, `page_view` for Build, Catalog, Mobs, and loaded item pages (query/hash changes excluded) |
 | Catalog | `catalog_search_used` (once per session), `catalog_category_selected` (allowlisted category or all), `catalog_filter_used` (type or applicability), `catalog_sort_changed` |
+| Dungeons 1 | `session_started`, `page_view` for `/mcd1/build`, `/mcd1/catalog` and known item pages, and `build_shared`. The path tells the games apart; all other build and catalog events are Dungeons 2 only. DAU counts visitors of both games |
 | Mobs | `mobs_search_used` (once per session), `mob_kind_selected` (allowlisted kind), `mob_location_selected`, `mob_sort_changed` |
 | Build | `build_navigation`, `build_create_attempt`, `build_created`, `build_slot_selected`, `build_equip_attempt`, `build_equipped`, `build_save_failed`, `build_slot_cleared`, `build_switched`, `build_deleted`, `build_summary_viewed`, `build_shared`, `shared_build_opened`, `shared_build_saved` |
 
@@ -72,7 +73,7 @@ Analytics Engine [retains data for three months](https://developers.cloudflare.c
 | blob1 | Event name |
 | blob2 | Visitor UUID |
 | blob3 | Session UUID |
-| blob4 | Allowlisted pathname (`/collection`, `/build`, `/mobs`, or a canonical catalog item path) |
+| blob4 | Allowlisted pathname (`/collection`, `/build`, `/mobs`, `/mcd1/build`, `/mcd1/catalog`, or a canonical item path of either game) |
 | blob5 | Session visitor type (`new` or `returning`) |
 | blob6 | Schema version (`v4` for batches with first-seen metadata, `v3` for older/unknown-storage batches; legacy single-event requests retain `v2`) |
 | blob7 | Allowlisted category/filter label, or empty string |

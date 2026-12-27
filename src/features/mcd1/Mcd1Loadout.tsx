@@ -275,10 +275,14 @@ function PowerInput({
         onBlur={(event) => {
           // Text the browser cannot read as a number also gives an empty value.
           if (event.currentTarget.validity.badInput) return setDraft(saved);
-          if (!draft.trim()) return onChange(null);
+          // Only passing through the field is not an edit.
+          if (!draft.trim()) {
+            if (value !== undefined) onChange(null);
+            return;
+          }
           const valid = Math.min(max, Math.max(1, Math.round(Number(draft))));
           setDraft(String(valid));
-          onChange(valid);
+          if (valid !== value) onChange(valid);
         }}
       />
     </label>

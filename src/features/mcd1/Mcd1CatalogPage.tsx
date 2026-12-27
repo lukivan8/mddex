@@ -43,7 +43,7 @@ export function Mcd1CatalogPage() {
   return (
     <>
       <AppHeader active="collection" />
-      <main id="main" className="shell collection-main">
+      <main id="main" className="shell collection-main mcd1-catalog">
         <div className="catalog-body">
           <div className="catalog-heading">
             <div>

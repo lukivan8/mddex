@@ -90,7 +90,7 @@ export function Picker({
       ? undefined
       : mcd1Item(build.gear[target.slot]?.item);
   return (
-    <div ref={root}>
+    <div ref={root} className="mcd1-picker">
       <div className="mcd1-flow" role="group" aria-label="Slots of this item">
         {target.kind === "artifact"
           ? build.artifacts.map((slug, index) => {

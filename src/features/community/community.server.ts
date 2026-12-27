@@ -28,7 +28,8 @@ const publicColumns =
 const gameOf = (build: unknown): 1 | 2 =>
   !!build && typeof build === "object" && "gear" in build ? 1 : 2;
 const GAME_SQL =
-  "CASE WHEN json_type(build_json, '$.gear') IS NULL THEN 2 ELSE 1 END";
+  // json_type fails the whole query on broken JSON, so that is ruled out first.
+  "CASE WHEN json_valid(build_json) AND json_type(build_json, '$.gear') IS NOT NULL THEN 1 ELSE 2 END";
 function publicBuild(row: Row) {
   const build: unknown = JSON.parse(row.build_json);
   return communitySchemas[gameOf(build)].stored.parse({
