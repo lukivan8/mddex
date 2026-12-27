@@ -1,5 +1,15 @@
 export const SITE_URL = "https://mddex.net";
 export const SOCIAL_IMAGE = `${SITE_URL}/og-image.png`;
+const DEFAULT_IMAGE = {
+  url: SOCIAL_IMAGE,
+  alt: "MDDEX — Minecraft Dungeons 2 build maker. Plan your loadout and share your build.",
+  shortAlt: "MDDEX Minecraft Dungeons 2 build maker",
+};
+export const MCD1_SOCIAL_IMAGE = {
+  url: `${SITE_URL}/og-image-mcd1.png`,
+  alt: "MDDEX — Minecraft Dungeons 1 build maker and catalog.",
+  shortAlt: "MDDEX Minecraft Dungeons 1 build maker",
+};
 export const BUILD_TITLE = "Minecraft Dungeons 2 Build Maker | MDDEX";
 export const BUILD_DESCRIPTION =
   "Create and share Minecraft Dungeons 2 builds. Choose weapons, armor, artifacts, talismans, enchantments, and gear effects with the free MDDEX build maker.";
@@ -13,12 +23,15 @@ export function pageMetadata({
   path,
   noindex = false,
   share,
+  image = DEFAULT_IMAGE,
 }: {
   title: string;
   description: string;
   path: string;
   noindex?: boolean;
   share?: string;
+  /** The picture chats show under a link, 1200×630. */
+  image?: typeof DEFAULT_IMAGE;
 }) {
   const canonical = `${SITE_URL}${path}`;
   return {
@@ -42,23 +55,22 @@ export function pageMetadata({
           ? `${canonical}?share=${encodeURIComponent(share)}`
           : canonical,
       },
-      { property: "og:image", content: SOCIAL_IMAGE },
-      { property: "og:image:secure_url", content: SOCIAL_IMAGE },
+      { property: "og:image", content: image.url },
+      { property: "og:image:secure_url", content: image.url },
       { property: "og:image:type", content: "image/png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
       {
         property: "og:image:alt",
-        content:
-          "MDDEX — Minecraft Dungeons 2 build maker. Plan your loadout and share your build.",
+        content: image.alt,
       },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
-      { name: "twitter:image", content: SOCIAL_IMAGE },
+      { name: "twitter:image", content: image.url },
       {
         name: "twitter:image:alt",
-        content: "MDDEX Minecraft Dungeons 2 build maker",
+        content: image.shortAlt,
       },
     ],
     links: [{ rel: "canonical", href: canonical }],

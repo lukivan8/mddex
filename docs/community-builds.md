@@ -6,6 +6,18 @@ database. Local builder loadouts stay in browser storage. The gallery supports
 search, tag filtering, and pagination; each build has a centered read view and can
 be copied into the local builder.
 
+## Two games
+
+Dungeons 1 has the same pages under `/mcd1/community`. The pages are shared and
+take a description of the game (`community.game.ts`): `community.mcd2.tsx` for
+Dungeons 2 and `mcd1/Mcd1Community.tsx` for Dungeons 1.
+
+Posts of both games live in one table without a game column. A Dungeons 1 build has
+a `gear` key and a Dungeons 2 build never does, because its schema drops it, so the
+stored build itself says which game it is for. Reads return Dungeons 2 unless the
+address has `?game=1`; an edit cannot move a post to the other game. Email sessions
+and display names are the same for both games. No migration is needed.
+
 ## Build variants
 
 A build can contain its base loadout (I) and up to seven additional variants.
@@ -21,6 +33,9 @@ the full set, and public equipment and summaries follow the selected variant.
 Copying a community build or saving a shared build preserves every variant.
 Single-loadout links still use version 1; version 2 wraps a bounded list of
 version 1 loadouts. Older version 1 links remain supported.
+
+Dungeons 1 builds have variants with the same rules. Their links work the same way
+but have their own format, described in `mcd1/mcd1.link.ts`.
 
 ## Database
 

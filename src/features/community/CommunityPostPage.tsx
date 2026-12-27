@@ -1,35 +1,30 @@
 import { randomId } from "../../lib/random-id";
 import { DiscordIcon } from "../../components/DiscordIcon";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
-import { useLiveQuery } from "@tanstack/react-db";
 import { Button, Input, Modal, TextField } from "@heroui/react";
 import { ArrowLeft, ArrowRight, Check, Plus, Trash2, X } from "lucide-react";
-import { getBuildCollections, type BuildCollections } from "../builds/build.db";
-import { createBuild, setWorkspace } from "../builds/build.service";
-import type { Build } from "../builds/build.types";
-import { loadSessionCatalog } from "../catalog/catalog.session";
-import type { CatalogItem } from "../catalog/catalog.types";
 import { communityRequest, CommunityRequestError } from "./community.browser";
 import {
   CommunityEmailConfirmation,
   readCommunityProfile,
   saveCommunityProfile,
 } from "./CommunityEmailConfirmation";
+import type {
+  AnyBuild,
+  CommunityDraft,
+  CommunityGame,
+  CommunityPost,
+  LocalBuilds,
+} from "./community.game";
 import {
-  communityBuildSchema,
-  communityDraftSchema,
-  communityPostSchema,
   descriptionSchema,
   tagsSchema,
-  type CommunityBuild,
   type Description,
 } from "./community.schema";
 import { RichDescriptionEditor } from "./RichDescription";
-import { EquipmentPreview } from "./CommunityPage";
 import { z } from "zod";
 
-const draftKey = "mddex.community-draft.v1";
 const formDraftSchema = z.object({
   name: z.string(),
   tags: tagsSchema,
@@ -39,62 +34,38 @@ const formDraftSchema = z.object({
   selectedId: z.string(),
   inheritName: z.boolean().optional(),
 });
-export function CommunityPostPage({ edit }: { edit?: CommunityBuild }) {
-  const [db, setDb] = useState<BuildCollections>();
-  const [error, setError] = useState("");
-
-  useEffect(() => {
-    let active = true;
-    void (async () => {
-      try {
-        const ready = getBuildCollections();
-        await Promise.all([
-          ready.builds.preload(),
-          ready.preferences.preload(),
-        ]);
-        if (active) setDb(ready);
-      } catch (cause) {
-        if (active)
-          setError(
-            cause instanceof Error
-              ? cause.message
-              : "Could not load your local builds",
-          );
-      }
-    })();
-    return () => {
-      active = false;
-    };
-  }, []);
-  if (!db)
-    return (
-      <div className="community-form-page">
-        <Link to="/community" className="community-back">
-          <ArrowLeft size={15} />
-          Community builds
-        </Link>
-        <div className="community-message" role={error ? "alert" : "status"}>
-          {error || "Loading your local builds…"}
+type Props<B extends AnyBuild, C> = {
+  community: CommunityGame<B, C>;
+  edit?: CommunityPost<B>;
+};
+export function CommunityPostPage<B extends AnyBuild, C>(props: Props<B, C>) {
+  const { pages, LocalBuilds } = props.community;
+  return (
+    <LocalBuilds
+      fallback={(error) => (
+        <div className="community-form-page">
+          <Link to={pages.gallery} className="community-back">
+            <ArrowLeft size={15} />
+            Community builds
+          </Link>
+          <div className="community-message" role={error ? "alert" : "status"}>
+            {error || "Loading your local builds…"}
+          </div>
         </div>
-      </div>
-    );
-  return <PostForm db={db} edit={edit} />;
+      )}
+    >
+      {(local) => <PostForm {...props} local={local} />}
+    </LocalBuilds>
+  );
 }
-function PostForm({
-  db,
+function PostForm<B extends AnyBuild, C>({
+  community,
+  local,
   edit,
-}: {
-  db: BuildCollections;
-  edit?: CommunityBuild;
-}) {
-  const { data: localBuilds } = useLiveQuery((query) =>
-    query.from({ build: db.builds }),
-  );
-  const builds = useMemo(
-    () =>
-      [...localBuilds].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)),
-    [localBuilds],
-  );
+}: Props<B, C> & { local: LocalBuilds<B> }) {
+  const { pages, query, draftKey, schemas, useCatalog, Preview } = community;
+  const catalog = useCatalog();
+  const builds = local.list;
   const [restored] = useState(() => {
     if (edit) return undefined;
     try {
@@ -105,18 +76,18 @@ function PostForm({
       return undefined;
     }
   });
-  const activeId = db.preferences.get("workspace")?.activeId;
+  const { activeId } = local;
   const [selectedId, setSelectedId] = useState(
     edit
       ? ""
-      : restored?.inheritName && activeId && db.builds.has(activeId)
+      : restored?.inheritName && activeId && local.get(activeId)
         ? activeId
-        : restored && db.builds.has(restored.selectedId)
+        : restored && local.get(restored.selectedId)
           ? restored.selectedId
-          : (activeId ?? [...db.builds.values()][0]?.id ?? ""),
+          : (activeId ?? ""),
   );
-  const chosen: Build | undefined = selectedId
-    ? db.builds.get(selectedId)
+  const chosen: B | undefined = selectedId
+    ? local.get(selectedId)
     : edit?.build;
   const [name, setName] = useState(
     edit?.name ??
@@ -133,9 +104,7 @@ function PostForm({
   const [confirmationOpen, setConfirmationOpen] = useState(false);
   const [deleteOpen, setDeleteOpen] = useState(false);
   const [pendingDelete, setPendingDelete] = useState(false);
-  const [pendingDraft, setPendingDraft] = useState<
-    z.infer<typeof communityDraftSchema> & { email?: string }
-  >();
+  const [pendingDraft, setPendingDraft] = useState<CommunityDraft<B>>();
   const [displayName, setDisplayName] = useState(
     edit?.displayName ?? restored?.displayName ?? profile?.displayName ?? "",
   );
@@ -145,7 +114,6 @@ function PostForm({
   const [email, setEmail] = useState(profile?.email ?? "");
   const [tagInput, setTagInput] = useState("");
   const [existingTags, setExistingTags] = useState<string[]>([]);
-  const [catalog, setCatalog] = useState<CatalogItem[]>([]);
   const [busy, setBusy] = useState(false);
   const publishingAttempt = useRef<{ fingerprint: string; key: string }>(
     undefined,
@@ -206,18 +174,9 @@ function PostForm({
   }, []);
 
   const navigate = useNavigate();
-  const catalogMap = useMemo(
-    () => new Map(catalog.map((item) => [item.slug, item])),
-    [catalog],
-  );
   useEffect(() => {
     let active = true;
-    void loadSessionCatalog()
-      .then((items) => {
-        if (active) setCatalog(items);
-      })
-      .catch(() => {});
-    void communityRequest("/tags")
+    void communityRequest(`/tags${query}`)
       .then((data) => {
         if (active)
           setExistingTags(
@@ -228,8 +187,8 @@ function PostForm({
     return () => {
       active = false;
     };
-  }, []);
-  const choose = (build: Build, id = build.id) => {
+  }, [query]);
+  const choose = (build: B, id = build.id) => {
     setSelectedId(id);
     setName(build.name);
   };
@@ -271,28 +230,25 @@ function PostForm({
     setError("");
     saveDraft();
     try {
-      const created = createBuild(db, `Loadout ${builds.length + 1}`);
-      await created.transaction.isPersisted.promise;
-      await setWorkspace(db, { activeId: created.build.id }).isPersisted
-        .promise;
+      const created = await local.create(`Loadout ${builds.length + 1}`);
       if (!edit)
         try {
           sessionStorage.setItem(
             draftKey,
             JSON.stringify({
-              name: created.build.name,
+              name: created.name,
               tags,
               description,
               displayName,
               discord,
-              selectedId: created.build.id,
+              selectedId: created.id,
               inheritName: true,
             }),
           );
         } catch {
           /* Optional draft persistence. */
         }
-      await navigate({ to: "/build", search: { community: "post" } });
+      await navigate({ to: pages.builder, search: { community: "post" } });
     } catch (cause) {
       setError(
         cause instanceof Error ? cause.message : "Could not create a build",
@@ -318,9 +274,7 @@ function PostForm({
       discord,
       ...(!edit ? { email } : {}),
     };
-    const parsed = (
-      edit ? communityDraftSchema : communityPostSchema
-    ).safeParse(draft);
+    const parsed = (edit ? schemas.draft : schemas.post).safeParse(draft);
     if (!parsed.success) {
       setError(parsed.error.issues[0]?.message ?? "Check your build details");
       return;
@@ -330,7 +284,7 @@ function PostForm({
     await saveBuild(parsed.data);
   };
   const saveBuild = async (
-    data: z.infer<typeof communityDraftSchema> & { email?: string },
+    data: CommunityDraft<B>,
     confirmedEmail?: string,
   ) => {
     setBusy(true);
@@ -349,7 +303,7 @@ function PostForm({
             .object({ fingerprint: z.string(), key: z.uuid() })
             .parse(
               JSON.parse(
-                sessionStorage.getItem("mddex.community-publish.v1") ?? "null",
+                sessionStorage.getItem(community.publishKey) ?? "null",
               ),
             );
           if (previous.fingerprint === fingerprint) publishKey = previous.key;
@@ -359,7 +313,7 @@ function PostForm({
         publishingAttempt.current = { fingerprint, key: publishKey };
         try {
           sessionStorage.setItem(
-            "mddex.community-publish.v1",
+            community.publishKey,
             JSON.stringify({ fingerprint, key: publishKey }),
           );
         } catch {
@@ -388,7 +342,7 @@ function PostForm({
           /* Optional draft storage. */
         }
       await navigate({
-        to: "/community/$buildId",
+        to: pages.build,
         params: { buildId: result.id },
       });
     } catch (cause) {
@@ -423,7 +377,7 @@ function PostForm({
         method: "POST",
         body: "{}",
       });
-      await navigate({ to: "/community" });
+      await navigate({ to: pages.gallery });
     } catch (cause) {
       if (
         cause instanceof CommunityRequestError &&
@@ -459,7 +413,7 @@ function PostForm({
     <div className="community-form-page">
       <div className="community-form-top">
         <Link
-          to={edit ? "/community/$buildId" : "/community"}
+          to={edit ? pages.build : pages.gallery}
           params={edit ? { buildId: edit.id } : {}}
           className="community-back"
         >
@@ -505,7 +459,7 @@ function PostForm({
                       : ""}
                   </span>
                 </span>
-                <EquipmentPreview build={edit.build} catalog={catalogMap} />
+                <Preview build={edit.build} catalog={catalog} />
                 <span className="community-local-build-check">
                   {selectedId === "" && <Check size={16} />}
                 </span>
@@ -520,14 +474,14 @@ function PostForm({
                 onClick={() => choose(build)}
               >
                 <span className="community-local-build-name">
-                  <strong>{build.name}</strong>
+                  <strong>{build.name || "Untitled loadout"}</strong>
                   {!!build.variants?.length && (
                     <span className="muted">
                       {build.variants.length + 1} variants included
                     </span>
                   )}
                 </span>
-                <EquipmentPreview build={build} catalog={catalogMap} />
+                <Preview build={build} catalog={catalog} />
                 <span className="community-local-build-check">
                   {selectedId === build.id && <Check size={16} />}
                 </span>
@@ -823,17 +777,24 @@ function PostForm({
   );
 }
 
-export function CommunityEditPage({ buildId }: { buildId: string }) {
-  const [post, setPost] = useState<CommunityBuild>();
+export function CommunityEditPage<B extends AnyBuild, C>({
+  community,
+  buildId,
+}: {
+  community: CommunityGame<B, C>;
+  buildId: string;
+}) {
+  const { pages, query, schemas } = community;
+  const [post, setPost] = useState<CommunityPost<B>>();
   const [loading, setLoading] = useState(true);
   const [confirmationOpen, setConfirmationOpen] = useState(false);
   const [error, setError] = useState("");
   const [profile] = useState(readCommunityProfile);
   useEffect(() => {
     let active = true;
-    void communityRequest(`/${buildId}/edit`)
+    void communityRequest(`/${buildId}/edit${query}`)
       .then((data) => {
-        if (active) setPost(communityBuildSchema.parse(data));
+        if (active) setPost(schemas.stored.parse(data));
       })
       .catch((cause) => {
         if (!active) return;
@@ -852,18 +813,18 @@ export function CommunityEditPage({ buildId }: { buildId: string }) {
     return () => {
       active = false;
     };
-  }, [buildId]);
+  }, [buildId, query, schemas]);
   if (loading)
     return (
       <div className="community-message" role="status">
         Checking your edit access…
       </div>
     );
-  if (post) return <CommunityPostPage edit={post} />;
+  if (post) return <CommunityPostPage community={community} edit={post} />;
   return (
     <div className="community-form-page">
       <Link
-        to="/community/$buildId"
+        to={pages.build}
         params={{ buildId }}
         className="community-back"
       >
@@ -889,8 +850,8 @@ export function CommunityEditPage({ buildId }: { buildId: string }) {
           onClose={() => setConfirmationOpen(false)}
           onVerified={async () => {
             setPost(
-              communityBuildSchema.parse(
-                await communityRequest(`/${buildId}/edit`),
+              schemas.stored.parse(
+                await communityRequest(`/${buildId}/edit${query}`),
               ),
             );
             setConfirmationOpen(false);

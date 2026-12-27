@@ -8,6 +8,7 @@ The following are included so the tool can describe the game, and remain the pro
 
 - item, mob, location and effect names, descriptions, statistics and artwork under `catalog/`;
 - game-derived images under `public/` (route maps, cost icons);
+- Minecraft Dungeons (the first game) item data, artwork and icons in `src/features/mcd1/` and `public/mcd1/`, from the [Minecraft Wiki](https://minecraft.wiki/w/Minecraft_Dungeons), adapted under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), which allows non-commercial use only. Every entry links to the wiki page it came from. The game artwork itself belongs to Mojang;
 - reference data credited in the app and in `docs/sources/`, including community-maintained sources such as dungeons.tools and Wikily. Each catalog entry records where its information came from in `source_url` and `provenance`.
 
 If you fork or redistribute MDDEX, the MIT licence gives you rights to the code only. You are responsible for your own use of the game content.

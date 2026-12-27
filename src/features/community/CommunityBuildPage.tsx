@@ -1,259 +1,30 @@
-import { randomId } from "../../lib/random-id";
 import { DiscordIcon } from "../../components/DiscordIcon";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { Button } from "@heroui/react";
-import { ArrowLeft, Copy, Pencil, Sparkles, Square } from "lucide-react";
-import type { CatalogItem } from "../catalog/catalog.types";
-import { loadSessionCatalog } from "../catalog/catalog.session";
-import { normalizeDetailItem } from "../catalog-details/catalog-detail.loader";
-import { itemPath } from "../catalog-details/catalog-detail.model";
-import { getBuildCollections } from "../builds/build.db";
-import { setWorkspace } from "../builds/build.service";
-import {
-  type Build,
-  type BuildSlot,
-  enchantmentTierAt,
-  isGearSlot,
-} from "../builds/build.types";
-import { slotRules } from "../builds/build.compatibility";
-import { selectedTier } from "../builds/build.tiers";
-import {
-  uniqueEffect,
-  uniqueEffectCatalog,
-  withUniqueEffects,
-} from "../builds/build.unique";
-import { ItemArtwork } from "../builds/components/ItemArtwork";
+import { ArrowLeft, Copy, Pencil } from "lucide-react";
 import { BuildVariants } from "../builds/components/BuildVariants";
-import { selectBuildVariant, variantNumeral } from "../builds/build.variants";
-import { BuildSummary } from "../builds/components/BuildSummary";
+import { variantNumeral } from "../builds/build.variants";
 import { communityRequest, CommunityRequestError } from "./community.browser";
 import {
   CommunityEmailConfirmation,
   readCommunityProfile,
 } from "./CommunityEmailConfirmation";
-import { communityBuildSchema, type CommunityBuild } from "./community.schema";
+import type { AnyBuild, CommunityGame, CommunityPost } from "./community.game";
 import { DescriptionContent } from "./RichDescription";
 import { CommunityVideos } from "./CommunityVideos";
 
-const groups = [
-  { label: "Weapons", slots: ["melee", "ranged"], className: "weapon-slots" },
-  {
-    label: "Armor",
-    slots: ["head", "torso", "legs", "feet"],
-    className: "armor-slots",
-  },
-  {
-    label: "Artifacts",
-    slots: ["artifact1", "artifact2", "artifact3"],
-    className: "trinket-slots artifact-slots",
-  },
-  {
-    label: "Talismans",
-    slots: ["talisman1", "talisman2", "talisman3"],
-    className: "trinket-slots",
-  },
-] satisfies { label: string; slots: BuildSlot[]; className: string }[];
-
-function CatalogLink({
-  item,
-  className,
-  children,
-  label,
-  ...props
+export function CommunityBuildPage<B extends AnyBuild, C>({
+  community,
+  buildId,
 }: {
-  item: CatalogItem;
-  className: string;
-  label?: string;
-} & Omit<React.ComponentProps<"a">, "href">) {
-  const path = itemPath(normalizeDetailItem(item)).split("/");
-  // An innate effect without a catalog entry still has a readable tooltip.
-  if (item.slug.startsWith("unique-effect:"))
-    return (
-      <span className={className} aria-label={label} tabIndex={0} title={label}>
-        {children}
-      </span>
-    );
-  return (
-    <Link
-      {...props}
-      role="link"
-      to="/catalog/$category/$slug"
-      params={{ category: path[2], slug: path[3] }}
-      search={{ returnTo: undefined, power: undefined }}
-      className={className}
-      aria-label={label}
-    >
-      {children}
-    </Link>
-  );
-}
-
-export function CommunityEquipment({
-  build,
-  catalog,
-}: {
-  build: Build;
-  catalog: ReadonlyMap<string, CatalogItem>;
+  community: CommunityGame<B, C>;
+  buildId: string;
 }) {
-  const resolved = withUniqueEffects(build, catalog);
-  return (
-    <div className="community-board build-board" aria-label="Build equipment">
-      <div className="community-modifier-legend">
-        <span>
-          <Sparkles size={12} /> Enchantment
-        </span>
-        <span>
-          <Square size={11} /> Effects
-        </span>
-        <span className="community-unique-legend">U · Unique effect</span>
-      </div>
-      {groups.map((group) => (
-        <section key={group.label}>
-          <h2 className="board-section-title">{group.label}</h2>
-          <div className={group.className}>
-            {group.slots.map((slot) => {
-              const gear = resolved.slots[slot];
-              const item = gear ? catalog.get(gear.itemSlug) : undefined;
-              const fixed = uniqueEffect(item);
-              const enchantments =
-                gear && isGearSlot(slot)
-                  ? gear.enchantments.flatMap((slug, index) => {
-                      const enchantment = slug ? catalog.get(slug) : undefined;
-                      return enchantment
-                        ? [
-                            {
-                              item: enchantment,
-                              tier: selectedTier(
-                                enchantment,
-                                enchantmentTierAt(gear, index),
-                                item?.category,
-                              )?.tier,
-                              kind: "enchantment",
-                              unique: false,
-                            },
-                          ]
-                        : [];
-                    })
-                  : [];
-              const modifiers = gear
-                ? [
-                    ...enchantments,
-                    ...gear.effects.flatMap((slug, index) => {
-                      const modifier = slug ? catalog.get(slug) : undefined;
-                      const unique = index === 0 && !!fixed;
-                      return modifier
-                        ? [
-                            {
-                              item: modifier,
-                              tier: unique
-                                ? "unique"
-                                : selectedTier(
-                                    modifier,
-                                    gear.effectTiers?.[index],
-                                    item?.category,
-                                  )?.tier,
-                              kind: "effect",
-                              unique,
-                            },
-                          ]
-                        : [];
-                    }),
-                  ]
-                : [];
-              const tier =
-                item?.category === "talisman"
-                  ? selectedTier(item, gear?.itemTier, item.category)?.tier
-                  : undefined;
-              const content = (
-                <>
-                  <span className="gear-art">
-                    <ItemArtwork item={item} />
-                  </span>
-                  <span className="gear-copy">
-                    <span className="eyebrow">{slotRules[slot].label}</span>
-                    <span className="gear-name">
-                      {item?.variation ??
-                        (gear ? "Unavailable item" : "Empty slot")}
-                      {tier ? ` ${tier}` : ""}
-                    </span>
-                  </span>
-                </>
-              );
-              return (
-                <article className="community-gear gear-slot" key={slot}>
-                  {item ? (
-                    <CatalogLink item={item} className="gear-select">
-                      {content}
-                    </CatalogLink>
-                  ) : (
-                    <div className="gear-select community-empty-gear">
-                      {content}
-                    </div>
-                  )}
-                  {modifiers.length > 0 && (
-                    <div className="gear-modifiers">
-                      {modifiers.map((modifier, index) => {
-                        const label = `${modifier.kind === "enchantment" ? "Enchantment" : modifier.unique ? "Unique effect" : "Effect"}: ${modifier.item.variation}${modifier.tier && modifier.tier !== "unique" ? ` · Tier ${modifier.tier}` : ""}`;
-                        if (modifier.item.slug.startsWith("unique-effect:"))
-                          return (
-                            <span
-                              key={`${modifier.kind}-${index}`}
-                              className="modifier-button effect unique-effect"
-                              title={label}
-                              aria-label={label}
-                              tabIndex={0}
-                            >
-                              <span className="modifier-art">
-                                <ItemArtwork item={modifier.item} />
-                              </span>
-                              <span
-                                className="modifier-tier"
-                                aria-hidden="true"
-                              >
-                                U
-                              </span>
-                            </span>
-                          );
-                        return (
-                          <CatalogLink
-                            key={`${modifier.kind}-${index}`}
-                            item={modifier.item}
-                            label={label}
-                            title={label}
-                            className={`modifier-button ${modifier.kind} ${modifier.unique ? "unique-effect" : ""}`}
-                          >
-                            <span className="modifier-art">
-                              <ItemArtwork item={modifier.item} />
-                            </span>
-                            {modifier.tier && (
-                              <span
-                                className="modifier-tier"
-                                aria-hidden="true"
-                              >
-                                {modifier.tier === "unique"
-                                  ? "U"
-                                  : modifier.tier}
-                              </span>
-                            )}
-                          </CatalogLink>
-                        );
-                      })}
-                    </div>
-                  )}
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      ))}
-    </div>
-  );
-}
-export function CommunityBuildPage({ buildId }: { buildId: string }) {
+  const { pages, query, schemas, useCatalog, Equipment, Summary } = community;
+  const catalog = useCatalog();
   const [variantId, setVariantId] = useState<string>();
-  const [post, setPost] = useState<CommunityBuild>();
-  const [catalog, setCatalog] = useState<CatalogItem[]>([]);
+  const [post, setPost] = useState<CommunityPost<B>>();
   const [error, setError] = useState("");
   const [copying, setCopying] = useState(false);
   const [checkingEdit, setCheckingEdit] = useState(false);
@@ -261,15 +32,14 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
   const [confirmationEmail, setConfirmationEmail] = useState("");
   const [attempt, setAttempt] = useState(0);
   const navigate = useNavigate();
-  const catalogMap = useMemo(() => uniqueEffectCatalog(catalog), [catalog]);
   useEffect(() => {
     let active = true;
     setPost(undefined);
     setVariantId(undefined);
     setError("");
-    void communityRequest(`/${buildId}`)
+    void communityRequest(`/${buildId}${query}`)
       .then((data) => {
-        if (active) setPost(communityBuildSchema.parse(data));
+        if (active) setPost(schemas.stored.parse(data));
       })
       .catch((cause: unknown) => {
         if (active)
@@ -277,22 +47,17 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
             cause instanceof Error ? cause.message : "Could not load build",
           );
       });
-    void loadSessionCatalog()
-      .then((items) => {
-        if (active) setCatalog(items);
-      })
-      .catch(() => {});
     return () => {
       active = false;
     };
-  }, [buildId, attempt]);
+  }, [buildId, attempt, query, schemas]);
   const openEditor = async () => {
     if (checkingEdit) return;
     setCheckingEdit(true);
     setError("");
     try {
-      await communityRequest(`/${buildId}/edit`);
-      await navigate({ to: "/community/$buildId/edit", params: { buildId } });
+      await communityRequest(`/${buildId}/edit${query}`);
+      await navigate({ to: pages.edit, params: { buildId } });
     } catch (cause) {
       if (cause instanceof CommunityRequestError && cause.status === 401) {
         setConfirmationEmail(readCommunityProfile()?.email ?? "");
@@ -311,19 +76,8 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
     setCopying(true);
     setError("");
     try {
-      const db = getBuildCollections();
-      await Promise.all([db.builds.preload(), db.preferences.preload()]);
-      const now = new Date().toISOString();
-      const copy = {
-        ...structuredClone(post.build),
-        id: randomId(),
-        name: post.name,
-        createdAt: now,
-        updatedAt: now,
-      };
-      await db.builds.insert(copy).isPersisted.promise;
-      await setWorkspace(db, { activeId: copy.id }).isPersisted.promise;
-      await navigate({ to: "/build", search: {} });
+      await community.saveCopy(post.build, post.name);
+      await navigate({ to: pages.builder, search: {} });
     } catch (cause) {
       setError(
         cause instanceof Error
@@ -337,7 +91,7 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
   if (!post)
     return (
       <div className="community-detail">
-        <Link to="/community" className="community-back">
+        <Link to={pages.gallery} className="community-back">
           <ArrowLeft size={15} />
           Community builds
         </Link>
@@ -357,14 +111,14 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
         </div>
       </div>
     );
-  const selectedBuild = selectBuildVariant(post.build, variantId);
+  const selectedBuild = community.selectVariant(post.build, variantId);
   const selectedIndex = variantId
     ? (post.build.variants?.findIndex((entry) => entry.id === variantId) ??
         -1) + 1
     : 0;
   return (
     <article className="community-detail">
-      <Link to="/community" className="community-back">
+      <Link to={pages.gallery} className="community-back">
         <ArrowLeft size={15} />
         Community builds
       </Link>
@@ -419,13 +173,10 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
           {selectedBuild.name || `Variant ${variantNumeral(selectedIndex)}`}
         </h2>
       )}
-      <CommunityEquipment build={selectedBuild} catalog={catalogMap} />
+      <Equipment build={selectedBuild} catalog={catalog} />
       <details className="community-summary">
         <summary>Effects & enchantments summary</summary>
-        <BuildSummary
-          build={withUniqueEffects(selectedBuild, catalogMap)}
-          catalog={catalogMap}
-        />
+        <Summary build={selectedBuild} catalog={catalog} />
       </details>
       <CommunityVideos description={post.description} />
       <section className="community-description">
@@ -456,10 +207,10 @@ export function CommunityBuildPage({ buildId }: { buildId: string }) {
           autoSend={!!confirmationEmail}
           onClose={() => setConfirmationOpen(false)}
           onVerified={async () => {
-            await communityRequest(`/${buildId}/edit`);
+            await communityRequest(`/${buildId}/edit${query}`);
             setConfirmationOpen(false);
             await navigate({
-              to: "/community/$buildId/edit",
+              to: pages.edit,
               params: { buildId },
             });
           }}

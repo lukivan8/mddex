@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { MCD2_COMMUNITY } from "../features/community/community.mcd2";
 import { CommunityPostPage } from "../features/community/CommunityPostPage";
 import { pageMetadata } from "../features/seo/metadata";
 export const Route = createFileRoute("/community/new")({
@@ -9,5 +10,5 @@ export const Route = createFileRoute("/community/new")({
       path: "/community/new",
       noindex: true,
     }),
-  component: CommunityPostPage,
+  component: () => <CommunityPostPage community={MCD2_COMMUNITY} />,
 });

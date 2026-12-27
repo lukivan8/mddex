@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button, Modal, ToggleButton, ToggleButtonGroup } from "@heroui/react";
 import { Plus, Trash2 } from "lucide-react";
-import { MAX_BUILD_VARIANTS, type Build } from "../build.types";
+import { MAX_BUILD_VARIANTS } from "../build.types";
 import { variantNumeral } from "../build.variants";
 
 export function BuildVariants({
@@ -12,7 +12,8 @@ export function BuildVariants({
   onRemove,
   disabled,
 }: {
-  build: Build;
+  /** Of either game: only names are shown here. */
+  build: { name: string; variants?: { id: string; name: string }[] };
   selectedId?: string;
   onSelect: (id: string | undefined) => void;
   onAdd?: () => void;

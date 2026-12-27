@@ -6,6 +6,7 @@ import {
   Scripts,
   Link,
 } from "@tanstack/react-router";
+import { GameIcons } from "../components/GameIcons";
 import { Analytics } from "../features/analytics/Analytics";
 import {
   pageMetadata,
@@ -35,18 +36,6 @@ export const Route = createRootRoute({
           crossOrigin: "anonymous",
         },
         { rel: "stylesheet", href: css },
-        { rel: "icon", href: "/favicon.ico", sizes: "any" },
-        {
-          rel: "icon",
-          href: "/favicon-32x32.png",
-          type: "image/png",
-          sizes: "32x32",
-        },
-        {
-          rel: "apple-touch-icon",
-          href: "/apple-touch-icon.png",
-          sizes: "180x180",
-        },
         { rel: "manifest", href: "/site.webmanifest" },
       ],
       scripts: [
@@ -61,6 +50,7 @@ export const Route = createRootRoute({
     <html lang="en" className="dark" data-theme="dark">
       <head>
         <HeadContent />
+        <GameIcons />
       </head>
       <body>
         <a className="skip-link" href="#main">

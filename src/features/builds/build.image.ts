@@ -27,6 +27,8 @@ export type ImageSection = {
   label: string;
   columns: number;
   cards: ImageCard[];
+  /** Takes half the width; two in a row stand side by side. */
+  half?: boolean;
 };
 
 const SECTIONS: { label: string; columns: number; slots: BuildSlot[] }[] = [
@@ -151,13 +153,22 @@ const COLORS = {
   special: "#f5b544",
 };
 
-/** Draw the loadout at a fixed width, so it looks the same from any device. */
+/** How much taller a row may get to fill a square. */
+const MAX_STRETCH = 60;
+
+/**
+ * Draw the loadout at a fixed width, so it looks the same from any device.
+ * Dungeons 1 has few enough slots for a square; a build with too little to fill one
+ * stays as tall as it needs.
+ */
 export async function createBuildImage({
+  game,
   title,
   subtitle,
   sections,
   link,
 }: {
+  game: 1 | 2;
   title: string;
   subtitle?: string;
   sections: ImageSection[];
@@ -239,9 +250,14 @@ export async function createBuildImage({
   };
 
   // Measure every card first: the canvas is only as tall as the build needs.
-  const layoutCard = (card: ImageCard, width: number, compact: boolean) => {
+  const layoutCard = (
+    card: ImageCard,
+    width: number,
+    compact: boolean,
+    stacked: boolean,
+  ) => {
     const inner = width - PAD * 2;
-    const artSize = compact ? 72 : 96;
+    const artSize = stacked ? 64 : compact ? 72 : 96;
     const nameSize = compact ? 22 : 27;
     const nameLine = nameSize + 6;
     const modifierSize = compact ? 20 : 23;
@@ -275,12 +291,13 @@ export async function createBuildImage({
       (modifiers.length
         ? 12 + modifiers.reduce((sum, entry) => sum + entry.height, 0)
         : 0);
-    const draw = (x: number, y: number, rowHeight: number) => {
+    const draw = (x: number, top: number, rowHeight: number) => {
       ctx.fillStyle = COLORS.surface;
-      ctx.fillRect(x, y, width, rowHeight);
+      ctx.fillRect(x, top, width, rowHeight);
       ctx.strokeStyle = COLORS.border;
       ctx.lineWidth = 2;
-      ctx.strokeRect(x + 1, y + 1, width - 2, rowHeight - 2);
+      ctx.strokeRect(x + 1, top + 1, width - 2, rowHeight - 2);
+      const y = stacked ? top + (rowHeight - height) / 2 : top;
       art(card.image, x + PAD, y + PAD, artSize);
       const textX = x + PAD + artSize + 14;
       const textY = y + PAD + (headHeight - nameHeight) / 2;
@@ -321,12 +338,13 @@ export async function createBuildImage({
               : COLORS.text;
         const content = modifier.height - 8;
         art(modifier.image, x + PAD, rowY + (content - icon) / 2, icon);
-        const top = rowY + (content - modifier.lines.length * modifierLine) / 2;
+        const lineTop =
+          rowY + (content - modifier.lines.length * modifierLine) / 2;
         modifier.lines.forEach((line, index) =>
           text(
             line,
             x + PAD + icon + 12,
-            top + (index + 1) * modifierLine - 7,
+            lineTop + (index + 1) * modifierLine - 7,
             modifierSize,
             color,
           ),
@@ -336,7 +354,7 @@ export async function createBuildImage({
           text(
             modifier.tier,
             x + width - PAD,
-            top + modifierLine - 7,
+            lineTop + modifierLine - 7,
             modifierSize,
             COLORS.muted,
             "600",
@@ -349,41 +367,76 @@ export async function createBuildImage({
     return { height, draw };
   };
 
-  const contentWidth = WIDTH - MARGIN * 2;
-  const titleLines = wrap(title, contentWidth, 2, 48, "600");
-  const headerHeight = 84 + titleLines.length * 56 + (subtitle ? 36 : 0);
-  let height = headerHeight;
-  const blocks = sections.map((section) => {
-    const cardWidth =
-      (contentWidth - GAP * (section.columns - 1)) / section.columns;
-    const cards = section.cards.map((card) =>
-      layoutCard(card, cardWidth, section.columns > 2),
-    );
-    const rows = Array.from(
-      { length: Math.ceil(cards.length / section.columns) },
-      (_, row) => {
-        const entries = cards.slice(
-          row * section.columns,
-          (row + 1) * section.columns,
+  const layout = (width: number) => {
+    const contentWidth = width - MARGIN * 2;
+    const titleLines = wrap(title, contentWidth, 2, 48, "600");
+    const headerHeight = 84 + titleLines.length * 56 + (subtitle ? 36 : 0);
+    const lines: ImageSection[][] = [];
+    for (const section of sections) {
+      const last = lines.at(-1);
+      if (section.half && last?.length === 1 && last[0].half)
+        last.push(section);
+      else lines.push([section]);
+    }
+    let height = headerHeight;
+    const rows = lines.map((line) => {
+      const blocks = line.map((section, index) => {
+        const half = (contentWidth - GAP) / 2;
+        const sectionWidth = section.half ? half : contentWidth;
+        const cardWidth =
+          (sectionWidth - GAP * (section.columns - 1)) / section.columns;
+        const stacked = !!section.half && section.cards.length > 1;
+        const cards = section.cards.map((card) =>
+          layoutCard(card, cardWidth, section.columns > 2 || stacked, stacked),
+        );
+        const cardRows = Array.from(
+          { length: Math.ceil(cards.length / section.columns) },
+          (_, row) => {
+            const entries = cards.slice(
+              row * section.columns,
+              (row + 1) * section.columns,
+            );
+            return {
+              entries,
+              height: Math.max(...entries.map((entry) => entry.height)),
+            };
+          },
         );
         return {
-          entries,
-          height: Math.max(...entries.map((entry) => entry.height)),
+          label: section.label,
+          x: MARGIN + index * (half + GAP),
+          cardWidth,
+          rows: cardRows,
+          height:
+            cardRows.reduce((sum, row) => sum + row.height, 0) +
+            GAP * (cardRows.length - 1),
         };
-      },
-    );
-    const top = height;
-    height += 44 + rows.reduce((sum, row) => sum + row.height + GAP, 0) + 8;
-    return { label: section.label, cardWidth, rows, top };
-  });
-  canvas.width = WIDTH;
-  canvas.height = Math.ceil(height + 76);
+      });
+      const rowHeight = Math.max(...blocks.map((block) => block.height));
+      height += 44 + rowHeight + GAP + 8;
+      return { blocks, height: rowHeight };
+    });
+    return { titleLines, contentWidth, headerHeight, rows, height: height + 76 };
+  };
+  let width = WIDTH;
+  let plan = layout(width);
+  const square =
+    game === 1 && plan.height + MAX_STRETCH * plan.rows.length >= width;
+  if (square && plan.height > width) {
+    // Long names: a little wider, which never makes the text taller.
+    width = Math.ceil(plan.height);
+    plan = layout(width);
+  }
+  const { titleLines, contentWidth, headerHeight, rows } = plan;
+  const stretch = square ? (width - plan.height) / rows.length : 0;
+  canvas.width = width;
+  canvas.height = square ? width : Math.ceil(plan.height);
 
   ctx.fillStyle = COLORS.background;
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   ctx.fillStyle = COLORS.accent;
   ctx.fillRect(0, 0, canvas.width, 8);
-  text("MINECRAFT DUNGEONS 2 BUILD", MARGIN, 60, 20, COLORS.muted);
+  text(`MINECRAFT DUNGEONS ${game} BUILD`, MARGIN, 60, 20, COLORS.muted);
   titleLines.forEach((line, index) =>
     text(line, MARGIN, 116 + index * 56, 48, COLORS.text, "600"),
   );
@@ -395,20 +448,31 @@ export async function createBuildImage({
       24,
       COLORS.accent,
     );
-  for (const block of blocks) {
-    text(block.label.toUpperCase(), MARGIN, block.top + 28, 20, COLORS.muted);
-    let y = block.top + 44;
-    for (const row of block.rows) {
-      row.entries.forEach((entry, index) =>
-        entry.draw(MARGIN + index * (block.cardWidth + GAP), y, row.height),
-      );
-      y += row.height + GAP;
+  let top = headerHeight;
+  for (const row of rows) {
+    const rowHeight = row.height + stretch;
+    for (const block of row.blocks) {
+      text(block.label.toUpperCase(), block.x, top + 28, 20, COLORS.muted);
+      // Sections side by side end on the same line.
+      const extra = (rowHeight - block.height) / block.rows.length;
+      let y = top + 44;
+      for (const cards of block.rows) {
+        cards.entries.forEach((entry, index) =>
+          entry.draw(
+            block.x + index * (block.cardWidth + GAP),
+            y,
+            cards.height + extra,
+          ),
+        );
+        y += cards.height + extra + GAP;
+      }
     }
+    top += 44 + rowHeight + GAP + 8;
   }
   const footer = canvas.height - 40;
   text("MDDEX", MARGIN, footer, 24, COLORS.accent, "600");
   ctx.textAlign = "right";
-  text(link, WIDTH - MARGIN, footer, 22, COLORS.text);
+  text(link, width - MARGIN, footer, 22, COLORS.text);
   return new Promise((resolve, reject) =>
     canvas.toBlob(
       (blob) =>

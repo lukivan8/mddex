@@ -1,0 +1,432 @@
+.mcd1-credit {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 24px 0 0;
+}
+.mcd1-credit a {
+  text-decoration: underline;
+}
+.mcd1-properties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.mcd1-properties .unique {
+  color: #f5b544;
+}
+/* Enchantments are the build here, so their icons are larger than on MCD2 cards. */
+.mcd1-board .modifier-button.enchantment {
+  flex-basis: 58px;
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+}
+.mcd1-board .modifier-button.enchantment::before {
+  inset: 8px;
+}
+.mcd1-board .modifier-button.enchantment .modifier-art,
+.mcd1-board .modifier-button.enchantment .modifier-art img {
+  width: 50px;
+  height: 50px;
+}
+.mcd1-board .modifier-button.effect.unique-effect {
+  flex: 0 0 46px;
+  width: 46px;
+  max-width: none;
+  height: 46px;
+}
+.mcd1-board .modifier-button.effect .modifier-art,
+.mcd1-board .modifier-button.effect .modifier-art img {
+  width: 36px;
+  height: 36px;
+}
+.mcd1-board .modifier-tier {
+  font-size: 10px;
+  line-height: 12px;
+}
+/* Community pages: the look of the builder, with the built-in enchantment set apart. */
+.community-board.mcd1-board .modifier-button.enchantment {
+  margin-right: 0;
+  background: none;
+}
+.community-board.mcd1-board .modifier-button.enchantment::after {
+  content: none;
+}
+.community-board.mcd1-board .modifier-button.enchantment + .unique-effect {
+  margin-left: 10px;
+}
+.community-board.mcd1-board .gear-modifiers {
+  gap: 6px;
+}
+/* Four enchantments and a built-in one stay in a single row on phones. */
+@media (max-width: 640px) {
+  .community-board.mcd1-board .gear-modifiers {
+    gap: 4px;
+  }
+  .community-board.mcd1-board .modifier-button.enchantment {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+  }
+  .community-board.mcd1-board .modifier-button.enchantment + .unique-effect {
+    margin-left: 6px;
+  }
+}
+.mcd1-slot {
+  position: relative;
+  display: flex;
+}
+/* Sits in the empty corner beside the diamond, like the cross of the card itself. */
+.mcd1-slot-clear {
+  position: absolute;
+  z-index: 4;
+  top: -3px;
+  right: -3px;
+  display: none;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  color: var(--muted);
+  cursor: pointer;
+  opacity: 0;
+}
+.mcd1-slot-clear:hover {
+  color: var(--foreground);
+}
+@media (hover: hover) and (pointer: fine) {
+  .mcd1-slot-clear {
+    display: grid;
+  }
+  .mcd1-slot:hover .mcd1-slot-clear,
+  .mcd1-slot-clear:focus-visible {
+    opacity: 1;
+  }
+}
+.mcd1-item-filters {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.mcd1-type + .mcd1-type {
+  margin-top: 14px;
+}
+.mcd1-type-heading {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.mcd1-type-heading h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.mcd1-type-heading .muted {
+  margin-left: 6px;
+  font-size: 11px;
+  font-weight: 400;
+}
+/* The heading carries what a type has in common, so its rows can be short. */
+.mcd1-type .picker-results {
+  gap: 4px;
+}
+.mcd1-type .picker-result {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 12px;
+}
+.mcd1-type .picker-result-copy {
+  display: flex;
+}
+.mcd1-type .picker-art,
+.mcd1-type .picker-art img {
+  width: 40px;
+  height: 40px;
+}
+.mcd1-item-filters label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.mcd1-item-filters input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+.mcd1-card-facts {
+  margin-top: 10px;
+}
+.mcd1-card-facts .mcd1-stats {
+  gap: 8px;
+  font-size: 10px;
+}
+.mcd1-categories .category-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+/* No sort row under the search here, so the gap is set by hand. */
+.mcd1-categories + .toolbar {
+  margin-bottom: 24px;
+}
+.filter-row .mcd1-item-filters {
+  padding: 0 8px;
+}
+.mcd1-catalog .item-card .item-art img {
+  image-rendering: pixelated;
+}
+.mcd1-catalog .item-card .item-top {
+  min-height: 32px;
+  align-items: flex-start;
+  padding-right: 76px;
+}
+/* Item pages share the Dungeons 2 page and only differ where the data does. */
+.mcd1-detail .detail-art img,
+.mcd1-detail .detail-source:not(.mission, .event) > img,
+.mcd1-runes img {
+  image-rendering: pixelated;
+}
+.mcd1-detail .detail-dossier > div > section > .mcd1-stats {
+  font-size: 12px;
+}
+.mcd1-detail .mcd1-effect {
+  margin: 0;
+  font-size: 13px;
+}
+.mcd1-detail .mcd1-credit {
+  margin-bottom: 24px;
+}
+.mcd1-detail .detail-stats {
+  margin-bottom: 22px;
+}
+.mcd1-detail .mcd1-properties {
+  gap: 6px 18px;
+  font-size: 12px;
+}
+.mcd1-detail .detail-source {
+  padding: 12px 8px;
+}
+.mcd1-detail .detail-source:is(.mission, .event) > img {
+  width: 80px;
+  height: 45px;
+  object-fit: cover;
+}
+.mcd1-detail .detail-source:not(.mission, .event) > img {
+  width: 32px;
+  height: 32px;
+}
+.mcd1-runes {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 4px;
+}
+.mcd1-detail .mcd1-runes img {
+  width: 20px;
+  height: 20px;
+}
+.mcd1-detail .detail-actions .button {
+  max-width: 100%;
+}
+@media (max-width: 1100px) {
+  .mcd1-categories .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .item-card .mcd1-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .item-card .mcd1-stat {
+    grid-template-columns: 36px minmax(0, 1fr);
+  }
+}
+.mcd1-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+}
+.mcd1-stat {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  line-height: 1.2;
+}
+.mcd1-stat-bar {
+  height: 6px;
+  background: var(--border);
+}
+.mcd1-stat-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.mcd1-tier {
+  display: inline-block;
+  min-width: 30px;
+}
+.mcd1-picker .picker-description .summary-number {
+  font-size: inherit;
+  font-weight: 600;
+}
+.mcd1-survival {
+  margin: 0;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.mcd1-survival > div {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 0;
+}
+.mcd1-survival > div + div {
+  border-top: 1px solid var(--border);
+}
+.mcd1-survival dt {
+  color: var(--muted);
+}
+.mcd1-survival dd {
+  margin: 0;
+}
+.mcd1-survival ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.mcd1-survival li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+/* The slots of the item being edited, to move between them in one click. */
+.mcd1-flow {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+}
+.build-picker-sheet .mcd1-flow {
+  background: var(--overlay);
+}
+.mcd1-flow > button:last-child:not(.modifier-button) {
+  margin-left: auto;
+}
+.mcd1-flow .mcd1-flow-item {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+}
+.mcd1-flow-item .modifier-art,
+.mcd1-flow-item .modifier-art img {
+  width: 30px;
+  height: 30px;
+}
+.mcd1-flow .modifier-button.enchantment.active .modifier-art {
+  color: var(--accent);
+}
+.mcd1-flow .modifier-button.enchantment.active::before {
+  border-width: 2px;
+}
+
+.mcd1-built-in-icons {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  gap: 4px;
+}
+.mcd1-built-in-icons .picker-unique-icon {
+  position: static;
+}
+.mcd1-reason {
+  color: #f5b544;
+  font-size: 11px;
+}
+.summary-group .mcd1-summary-properties {
+  padding-bottom: 12px;
+}
+
+.mcd1-strength {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.summary-group > .mcd1-strength {
+  padding-bottom: 4px;
+}
+
+@media (max-width: 520px) {
+  .mcd1-flow {
+    gap: 4px;
+  }
+  .mcd1-flow > button:last-child:not(.modifier-button) {
+    padding-inline: 4px;
+    gap: 4px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .mcd1-flow .modifier-button {
+    flex: 0 0 34px;
+    width: 34px;
+    min-width: 34px;
+  }
+}
+/* Full-width weapon cards leave room for the large icons and the built-in one in a single row. */
+@media (max-width: 640px) {
+  .mcd1-board .weapon-slots {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .build-board.mcd1-board .gear-modifiers.with-enchantment:has(.gilded-slot) {
+    flex-flow: row wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .build-board.mcd1-board
+    .gear-modifiers.with-enchantment:has(.gilded-slot)
+    .gear-enchantments {
+    width: auto;
+    padding: 0 8px 0 0;
+    border-right: 1px solid var(--border);
+    border-bottom: 0;
+  }
+  .build-board.mcd1-board
+    .gear-modifiers:has(.gilded-slot)
+    .modifier-button.effect.unique-effect {
+    flex: 0 0 46px;
+    width: 46px;
+    max-width: none;
+    height: 46px;
+  }
+}
+
+/* MCD2 puts artifacts and talismans side by side on phones; here there are only artifacts. */
+@media (max-width: 520px) {
+  .mcd1-board > section:has(> .trinket-slots) {
+    grid-column: 1 / -1;
+  }
+}

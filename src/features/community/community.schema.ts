@@ -4,6 +4,7 @@ import {
   BUILD_SLOTS,
   normalizeLegacyEffectCounts,
 } from "../builds/build.types";
+import { MCD1_GEAR_SLOTS, mcd1BuildSchema } from "../mcd1/mcd1.schema";
 
 export const inlineSchema = z.object({
   text: z.string().max(12_000),
@@ -45,45 +46,64 @@ export const tagsSchema = z
   .transform((tags) => [
     ...new Map(tags.map((tag) => [tag.toLocaleLowerCase(), tag])).values(),
   ]);
-export const communityDraftSchema = z.object({
-  build: z.preprocess(
-    normalizeLegacyEffectCounts,
-    buildSchema
-      .refine(
-        (build) => JSON.stringify(build).length <= 36_000,
-        "Build is too large",
-      )
-      .refine(
+/** Every post is the same around its build, whichever game that is for. */
+const postSchemas = <T extends z.ZodType>(build: T) => {
+  const draft = z.object({
+    build,
+    name: z.string().trim().min(1).max(80),
+    tags: tagsSchema,
+    description: descriptionSchema.refine(
+      (value) => descriptionText(value).trim().length > 0,
+      "Add a description",
+    ),
+    displayName: z.string().trim().min(1).max(40),
+    discord: z.string().trim().max(80).default(""),
+  });
+  const stored = draft.extend({
+    id: z.uuid(),
+    createdAt: z.number(),
+    updatedAt: z.number(),
+  });
+  return {
+    draft,
+    post: draft.extend({
+      email: z
+        .email()
+        .max(254)
+        .transform((email) => email.toLowerCase()),
+    }),
+    stored,
+    list: z.object({ builds: z.array(stored), hasMore: z.boolean() }),
+  };
+};
+const sizeLimit = [
+  (build: unknown) => JSON.stringify(build).length <= 36_000,
+  "Build is too large",
+] as const;
+const NOTHING_EQUIPPED = "Equip at least one item before posting";
+export const communitySchemas = {
+  1: postSchemas(
+    mcd1BuildSchema.refine(...sizeLimit).refine(
+      (build) =>
+        [build, ...(build.variants ?? [])].some(
+          ({ gear, artifacts }) =>
+            MCD1_GEAR_SLOTS.some((slot) => gear[slot]) ||
+            artifacts.some(Boolean),
+        ),
+      NOTHING_EQUIPPED,
+    ),
+  ),
+  2: postSchemas(
+    z.preprocess(
+      normalizeLegacyEffectCounts,
+      buildSchema.refine(...sizeLimit).refine(
         (build) =>
           [build, ...(build.variants ?? [])].some((variant) =>
             BUILD_SLOTS.some((slot) => variant.slots[slot]),
           ),
-        "Equip at least one item before posting",
+        NOTHING_EQUIPPED,
       ),
+    ),
   ),
-  name: z.string().trim().min(1).max(80),
-  tags: tagsSchema,
-  description: descriptionSchema.refine(
-    (value) => descriptionText(value).trim().length > 0,
-    "Add a description",
-  ),
-  displayName: z.string().trim().min(1).max(40),
-  discord: z.string().trim().max(80).default(""),
-});
-export const communityPostSchema = communityDraftSchema.extend({
-  email: z
-    .email()
-    .max(254)
-    .transform((email) => email.toLowerCase()),
-});
-export type CommunityDraft = z.infer<typeof communityDraftSchema>;
-export const communityBuildSchema = communityDraftSchema.extend({
-  id: z.uuid(),
-  createdAt: z.number(),
-  updatedAt: z.number(),
-});
-export type CommunityBuild = z.infer<typeof communityBuildSchema>;
-export const communityListSchema = z.object({
-  builds: z.array(communityBuildSchema),
-  hasMore: z.boolean(),
-});
+};
+export type CommunityBuild = z.infer<(typeof communitySchemas)[2]["stored"]>;

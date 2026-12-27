@@ -291,7 +291,7 @@
 }
 @media (max-width: 580px) {
   .detail-dossier {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .detail-dossier > aside {
     border: 0;

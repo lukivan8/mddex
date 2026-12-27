@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { communityApi, tokenHash, type CommunityEnv } from "./community.server";
 import { addBuildVariant } from "../builds/build.variants";
 import { emptyBuild } from "../builds/build.service";
+import { emptyMcd1Build, equipMcd1Gear } from "../mcd1/mcd1.build";
 
 const origin = "https://mddex.net";
 let database: DatabaseSync;
@@ -831,17 +832,61 @@ it("still lists and opens builds posted with the earlier four-slot effect layout
   expect(opened.artifact1.effectTiers).toEqual(["III", "I", "II"]);
   expect((await communityApi(request(`/${legacyId}`), env)).status).toBe(200);
 });
-it("keeps listing other builds when one stored build is unreadable", async () => {
-  const brokenId = await post();
-  const healthyId = await post();
-  database
-    .prepare("UPDATE community_builds SET build_json = ? WHERE id = ?")
-    .run('{"slots":"broken"}', brokenId);
-  const errors = vi.spyOn(console, "error").mockImplementation(() => {});
-  const list = await communityApi(request(), env);
-  expect(list.status).toBe(200);
-  const { builds } = (await list.json()) as { builds: { id: string }[] };
-  expect(builds.map((build) => build.id)).toEqual([healthyId]);
-  expect(errors).toHaveBeenCalled();
-  errors.mockRestore();
+it.each(['{"slots":"broken"}', '{"slots":'])(
+  "keeps listing other builds when one stored build is unreadable: %s",
+  async (broken) => {
+    const brokenId = await post();
+    const healthyId = await post();
+    database
+      .prepare("UPDATE community_builds SET build_json = ? WHERE id = ?")
+      .run(broken, brokenId);
+    const errors = vi.spyOn(console, "error").mockImplementation(() => {});
+    const list = await communityApi(request(), env);
+    expect(list.status).toBe(200);
+    const { builds } = (await list.json()) as { builds: { id: string }[] };
+    expect(builds.map((build) => build.id)).toEqual([healthyId]);
+    expect(errors).toHaveBeenCalled();
+    for (const path of ["?game=1", "/tags"])
+      expect((await communityApi(request(path), env)).status).toBe(200);
+    errors.mockRestore();
+  },
+);
+it("keeps the builds of the two games apart everywhere", async () => {
+  const id2 = await post();
+  const cookie = savedCookie!;
+  const one = {
+    ...draft(),
+    build: equipMcd1Gear(emptyMcd1Build("local", "x"), "melee", "hawkbrand"),
+    name: "Hawk",
+    tags: ["Souls"],
+  };
+  const created = await communityApi(request("", "POST", one, cookie), env);
+  expect(created.status).toBe(201);
+  const { id: id1 } = (await created.json()) as { id: string };
+  const read = async (path: string) => {
+    const response = await communityApi(request(path, "GET", undefined, cookie), env);
+    return { status: response.status, data: (await response.json()) as unknown };
+  };
+  const ids = async (path: string) =>
+    ((await read(path)).data as { builds: { id: string }[] }).builds.map((build) => build.id);
+  expect(await ids("")).toEqual([id2]);
+  expect(await ids("?game=1")).toEqual([id1]);
+  expect((await read("/tags")).data).toEqual({ tags: ["Ranged", "Solo"] });
+  expect((await read("/tags?game=1")).data).toEqual({ tags: ["Souls"] });
+  expect((await read(`/${id1}?game=1`)).data).toMatchObject({
+    name: "Hawk",
+    build: { name: "Hawk", gear: { melee: { item: "hawkbrand" } } },
+  });
+  expect((await read(`/${id1}/edit?game=1`)).status).toBe(200);
+  expect((await read(`/${id1}`)).status).toBe(404);
+  expect((await read(`/${id2}?game=1`)).status).toBe(404);
+  // An edit cannot move a post to the other game.
+  const edit = { ...one, email: undefined };
+  expect((await communityApi(request(`/${id2}`, "PUT", edit, cookie), env)).status).toBe(404);
+  expect(
+    (await communityApi(request(`/${id1}`, "PUT", { ...edit, name: "Hawk 2" }, cookie), env)).status,
+  ).toBe(200);
+  expect((await read(`/${id1}?game=1`)).data).toMatchObject({ name: "Hawk 2" });
+  const empty = { ...one, build: emptyMcd1Build("local", "x") };
+  expect((await communityApi(request("", "POST", empty, cookie), env)).status).toBe(400);
 });

@@ -55,7 +55,10 @@ test("Build is the main screen and brand destination", async ({ page }) => {
     page.getByRole("radio", { name: "Owned", exact: true }),
   ).toHaveCount(0);
   await page.getByRole("link", { name: "Catalog", exact: true }).click();
-  await page.getByRole("link", { name: "MDDEX builds", exact: true }).click();
+  // The header belongs to the page, so wait for the new one before opening its menu.
+  await expect(page.getByRole("heading", { level: 1, name: "Catalog" })).toBeVisible();
+  await page.getByRole("button", { name: /Choose game/ }).click();
+  await page.getByRole("link", { name: "Dungeons 2", exact: true }).click();
   await expect(page).toHaveURL(/\/build$/);
 });
 test("catalog search and filters persist in the URL without ownership controls or writes", async ({

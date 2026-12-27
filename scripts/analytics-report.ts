@@ -24,7 +24,11 @@ const metrics: Record<string, string> = {
   "Build attempted":
     "blob1 IN ('build_create_attempt', 'build_slot_selected', 'build_equip_attempt')",
   "Build equipped": "blob1 = 'build_equipped'",
-  "Build shared": "blob1 = 'build_shared'",
+  "Build shared": "blob1 = 'build_shared' AND blob4 NOT LIKE '/mcd1/%'",
+  "Dungeons 1 visitors (browsers)": "blob1 = 'page_view' AND blob4 LIKE '/mcd1/%'",
+  "Dungeons 1 build page visited": "blob1 = 'page_view' AND blob4 = '/mcd1/build'",
+  "Dungeons 1 catalog visited": "blob1 = 'page_view' AND blob4 LIKE '/mcd1/catalog%'",
+  "Dungeons 1 build shared": "blob1 = 'build_shared' AND blob4 LIKE '/mcd1/%'",
   "Shared build opened": "blob1 = 'shared_build_opened'",
 };
 async function query(sql: string) {

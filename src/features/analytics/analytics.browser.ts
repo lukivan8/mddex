@@ -142,6 +142,9 @@ function send(
   });
 }
 
+/** Item pages of either game. They report themselves once the item is known to exist. */
+export const isItemPage = (path: string) => /^(\/mcd1)?\/catalog\//.test(path);
+
 export function trackEvent(
   event: AnalyticsEvent,
   once = false,
@@ -155,7 +158,9 @@ export function trackEvent(
       path !== "/collection" &&
       path !== "/build" &&
       path !== "/mobs" &&
-      !path.startsWith("/catalog/")
+      path !== "/mcd1/build" &&
+      path !== "/mcd1/catalog" &&
+      !isItemPage(path)
     )
       return;
     const data = identity();

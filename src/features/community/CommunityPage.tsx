@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, Outlet } from "@tanstack/react-router";
 import { Button, SearchField, Skeleton } from "@heroui/react";
 import { buttonVariants } from "@heroui/styles";
@@ -6,17 +6,9 @@ import { ArrowUpRight, Plus, PackageOpen } from "lucide-react";
 import { FilterSelect } from "../collection/components/FilterToolbar";
 import { AppHeader } from "../../components/AppHeader";
 import { AppFooter } from "../../components/AppFooter";
-import { loadSessionCatalog } from "../catalog/catalog.session";
-import type { CatalogItem } from "../catalog/catalog.types";
-import { ItemArtwork } from "../builds/components/ItemArtwork";
-import { BUILD_SLOTS, type Build } from "../builds/build.types";
-import { slotRules } from "../builds/build.compatibility";
 import { communityRequest } from "./community.browser";
-import {
-  communityListSchema,
-  descriptionText,
-  type CommunityBuild,
-} from "./community.schema";
+import type { AnyBuild, CommunityGame, CommunityPost } from "./community.game";
+import { descriptionText } from "./community.schema";
 
 export function CommunityLayout() {
   return (
@@ -29,41 +21,14 @@ export function CommunityLayout() {
     </>
   );
 }
-export function EquipmentPreview({
-  build,
-  catalog,
+export function CommunityGallery<B extends AnyBuild, C>({
+  community,
 }: {
-  build: Build;
-  catalog: ReadonlyMap<string, CatalogItem>;
+  community: CommunityGame<B, C>;
 }) {
-  return (
-    <div className="community-equipment-preview" aria-label="Equipment preview">
-      {BUILD_SLOTS.map((slot) => {
-        const gear = build.slots[slot];
-        const item = gear ? catalog.get(gear.itemSlug) : undefined;
-        const label = `${slotRules[slot].label}: ${item?.variation ?? (gear ? "Unavailable item" : "Empty slot")}`;
-        return (
-          <span
-            key={slot}
-            className="community-preview-item"
-            title={label}
-            role="img"
-            aria-label={label}
-          >
-            {gear ? (
-              <ItemArtwork item={item} />
-            ) : (
-              <Plus size={16} aria-hidden="true" />
-            )}
-          </span>
-        );
-      })}
-    </div>
-  );
-}
-export function CommunityGallery() {
-  const [builds, setBuilds] = useState<CommunityBuild[]>([]);
-  const [catalog, setCatalog] = useState<CatalogItem[]>([]);
+  const { pages, query: gameQuery, schemas, useCatalog, Preview } = community;
+  const catalog = useCatalog();
+  const [builds, setBuilds] = useState<CommunityPost<B>[]>([]);
   const [tags, setTags] = useState<string[]>([]);
   const [query, setQuery] = useState("");
   const [tag, setTag] = useState("");
@@ -72,18 +37,9 @@ export function CommunityGallery() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [attempt, setAttempt] = useState(0);
-  const catalogMap = useMemo(
-    () => new Map(catalog.map((item) => [item.slug, item])),
-    [catalog],
-  );
   useEffect(() => {
     let active = true;
-    void loadSessionCatalog()
-      .then((items) => {
-        if (active) setCatalog(items);
-      })
-      .catch(() => {});
-    void communityRequest("/tags")
+    void communityRequest(`/tags${gameQuery}`)
       .then((data) => {
         if (
           active &&
@@ -102,7 +58,7 @@ export function CommunityGallery() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [gameQuery]);
   useEffect(() => {
     let active = true;
     const controller = new AbortController();
@@ -110,13 +66,16 @@ export function CommunityGallery() {
       () => {
         setLoading(true);
         setError("");
+        const params = new URLSearchParams(gameQuery);
+        for (const [key, value] of Object.entries({ q: query, tag, offset }))
+          params.set(key, String(value));
         void communityRequest(
-          `?${new URLSearchParams({ q: query, tag, offset: String(offset) })}`,
+          `?${params}`,
           { signal: controller.signal },
         )
           .then((data) => {
             if (!active) return;
-            const parsed = communityListSchema.parse(data);
+            const parsed = schemas.list.parse(data);
             setBuilds(parsed.builds);
             setHasMore(parsed.hasMore);
           })
@@ -139,7 +98,7 @@ export function CommunityGallery() {
       clearTimeout(timer);
       controller.abort();
     };
-  }, [query, tag, offset, attempt]);
+  }, [query, tag, offset, attempt, gameQuery, schemas]);
   return (
     <>
       <div className="community-heading">
@@ -149,7 +108,7 @@ export function CommunityGallery() {
           </h1>
           <p className="muted">Find builds to try out and post your own</p>
         </div>
-        <Link to="/community/new" className={buttonVariants()}>
+        <Link to={pages.post} className={buttonVariants()}>
           <Plus size={16} />
           Post a build
         </Link>
@@ -209,7 +168,7 @@ export function CommunityGallery() {
           {builds.map((build) => (
             <article className="community-card" key={build.id}>
               <Link
-                to="/community/$buildId"
+                to={pages.build}
                 params={{ buildId: build.id }}
                 className="community-card-title"
               >
@@ -217,7 +176,7 @@ export function CommunityGallery() {
                 <ArrowUpRight size={17} aria-hidden="true" />
               </Link>
               <div className="community-byline">by {build.displayName}</div>
-              <EquipmentPreview build={build.build} catalog={catalogMap} />
+              <Preview build={build.build} catalog={catalog} />
               <div className="community-tags">
                 {build.tags.map((value) => (
                   <button
@@ -249,7 +208,7 @@ export function CommunityGallery() {
             <p className="muted">Try another search or tag.</p>
           )}
           {!query && !tag && (
-            <Link to="/community/new" className={buttonVariants()}>
+            <Link to={pages.post} className={buttonVariants()}>
               Post first build
             </Link>
           )}

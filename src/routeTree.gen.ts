@@ -18,6 +18,9 @@ import { Route as MobsRouteImport } from './routes/mobs'
 import { Route as CommunityIndexRouteImport } from './routes/community.index'
 import { Route as CommunityBuildIdRouteImport } from './routes/community.$buildId'
 import { Route as CommunityNewRouteImport } from './routes/community.new'
+import { Route as Mcd1BuildRouteImport } from './routes/mcd1.build'
+import { Route as Mcd1CatalogRouteImport } from './routes/mcd1.catalog'
+import { Route as Mcd1CommunityRouteImport } from './routes/mcd1.community'
 import { Route as ResourcesIndexRouteImport } from './routes/resources.index'
 import { Route as ResourcesItemTrackerRouteImport } from './routes/resources.item-tracker'
 import { Route as ResourcesItemTrackerCardsRouteImport } from './routes/resources.item-tracker-cards'
@@ -30,6 +33,11 @@ import { Route as ResourcesSoulStormRouteImport } from './routes/resources.soul-
 import { Route as ResourcesSoulStormRoutesRouteImport } from './routes/resources.soul-storm-routes'
 import { Route as CatalogCategorySlugRouteImport } from './routes/catalog.$category.$slug'
 import { Route as CommunityBuildIdEditRouteImport } from './routes/community.$buildId_.edit'
+import { Route as Mcd1CatalogSlugRouteImport } from './routes/mcd1.catalog_.$slug'
+import { Route as Mcd1CommunityIndexRouteImport } from './routes/mcd1.community.index'
+import { Route as Mcd1CommunityBuildIdRouteImport } from './routes/mcd1.community.$buildId'
+import { Route as Mcd1CommunityNewRouteImport } from './routes/mcd1.community.new'
+import { Route as Mcd1CommunityBuildIdEditRouteImport } from './routes/mcd1.community.$buildId_.edit'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -75,6 +83,21 @@ const CommunityNewRoute = CommunityNewRouteImport.update({
   id: '/new',
   path: '/new',
   getParentRoute: () => CommunityRoute,
+} as any)
+const Mcd1BuildRoute = Mcd1BuildRouteImport.update({
+  id: '/mcd1/build',
+  path: '/mcd1/build',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Mcd1CatalogRoute = Mcd1CatalogRouteImport.update({
+  id: '/mcd1/catalog',
+  path: '/mcd1/catalog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Mcd1CommunityRoute = Mcd1CommunityRouteImport.update({
+  id: '/mcd1/community',
+  path: '/mcd1/community',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const ResourcesIndexRoute = ResourcesIndexRouteImport.update({
   id: '/resources/',
@@ -140,6 +163,32 @@ const CommunityBuildIdEditRoute = CommunityBuildIdEditRouteImport.update({
   path: '/$buildId/edit',
   getParentRoute: () => CommunityRoute,
 } as any)
+const Mcd1CatalogSlugRoute = Mcd1CatalogSlugRouteImport.update({
+  id: '/mcd1/catalog_/$slug',
+  path: '/mcd1/catalog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Mcd1CommunityIndexRoute = Mcd1CommunityIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => Mcd1CommunityRoute,
+} as any)
+const Mcd1CommunityBuildIdRoute = Mcd1CommunityBuildIdRouteImport.update({
+  id: '/$buildId',
+  path: '/$buildId',
+  getParentRoute: () => Mcd1CommunityRoute,
+} as any)
+const Mcd1CommunityNewRoute = Mcd1CommunityNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => Mcd1CommunityRoute,
+} as any)
+const Mcd1CommunityBuildIdEditRoute =
+  Mcd1CommunityBuildIdEditRouteImport.update({
+    id: '/$buildId_/edit',
+    path: '/$buildId/edit',
+    getParentRoute: () => Mcd1CommunityRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -150,6 +199,9 @@ export interface FileRoutesByFullPath {
   '/mobs': typeof MobsRoute
   '/community/$buildId': typeof CommunityBuildIdRoute
   '/community/new': typeof CommunityNewRoute
+  '/mcd1/build': typeof Mcd1BuildRoute
+  '/mcd1/catalog': typeof Mcd1CatalogRoute
+  '/mcd1/community': typeof Mcd1CommunityRouteWithChildren
   '/resources/item-tracker': typeof ResourcesItemTrackerRoute
   '/resources/item-tracker-cards': typeof ResourcesItemTrackerCardsRoute
   '/resources/item-tracker-list': typeof ResourcesItemTrackerListRoute
@@ -163,6 +215,11 @@ export interface FileRoutesByFullPath {
   '/resources/': typeof ResourcesIndexRoute
   '/catalog/$category/$slug': typeof CatalogCategorySlugRoute
   '/community/$buildId/edit': typeof CommunityBuildIdEditRoute
+  '/mcd1/catalog/$slug': typeof Mcd1CatalogSlugRoute
+  '/mcd1/community/$buildId': typeof Mcd1CommunityBuildIdRoute
+  '/mcd1/community/new': typeof Mcd1CommunityNewRoute
+  '/mcd1/community/': typeof Mcd1CommunityIndexRoute
+  '/mcd1/community/$buildId/edit': typeof Mcd1CommunityBuildIdEditRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -172,6 +229,8 @@ export interface FileRoutesByTo {
   '/mobs': typeof MobsRoute
   '/community/$buildId': typeof CommunityBuildIdRoute
   '/community/new': typeof CommunityNewRoute
+  '/mcd1/build': typeof Mcd1BuildRoute
+  '/mcd1/catalog': typeof Mcd1CatalogRoute
   '/resources/item-tracker': typeof ResourcesItemTrackerRoute
   '/resources/item-tracker-cards': typeof ResourcesItemTrackerCardsRoute
   '/resources/item-tracker-list': typeof ResourcesItemTrackerListRoute
@@ -185,6 +244,11 @@ export interface FileRoutesByTo {
   '/resources': typeof ResourcesIndexRoute
   '/catalog/$category/$slug': typeof CatalogCategorySlugRoute
   '/community/$buildId/edit': typeof CommunityBuildIdEditRoute
+  '/mcd1/catalog/$slug': typeof Mcd1CatalogSlugRoute
+  '/mcd1/community/$buildId': typeof Mcd1CommunityBuildIdRoute
+  '/mcd1/community/new': typeof Mcd1CommunityNewRoute
+  '/mcd1/community': typeof Mcd1CommunityIndexRoute
+  '/mcd1/community/$buildId/edit': typeof Mcd1CommunityBuildIdEditRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -196,6 +260,9 @@ export interface FileRoutesById {
   '/mobs': typeof MobsRoute
   '/community/$buildId': typeof CommunityBuildIdRoute
   '/community/new': typeof CommunityNewRoute
+  '/mcd1/build': typeof Mcd1BuildRoute
+  '/mcd1/catalog': typeof Mcd1CatalogRoute
+  '/mcd1/community': typeof Mcd1CommunityRouteWithChildren
   '/resources/item-tracker': typeof ResourcesItemTrackerRoute
   '/resources/item-tracker-cards': typeof ResourcesItemTrackerCardsRoute
   '/resources/item-tracker-list': typeof ResourcesItemTrackerListRoute
@@ -209,6 +276,11 @@ export interface FileRoutesById {
   '/resources/': typeof ResourcesIndexRoute
   '/catalog/$category/$slug': typeof CatalogCategorySlugRoute
   '/community/$buildId_/edit': typeof CommunityBuildIdEditRoute
+  '/mcd1/catalog_/$slug': typeof Mcd1CatalogSlugRoute
+  '/mcd1/community/$buildId': typeof Mcd1CommunityBuildIdRoute
+  '/mcd1/community/new': typeof Mcd1CommunityNewRoute
+  '/mcd1/community/': typeof Mcd1CommunityIndexRoute
+  '/mcd1/community/$buildId_/edit': typeof Mcd1CommunityBuildIdEditRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -221,6 +293,9 @@ export interface FileRouteTypes {
     | '/mobs'
     | '/community/$buildId'
     | '/community/new'
+    | '/mcd1/build'
+    | '/mcd1/catalog'
+    | '/mcd1/community'
     | '/resources/item-tracker'
     | '/resources/item-tracker-cards'
     | '/resources/item-tracker-list'
@@ -234,6 +309,11 @@ export interface FileRouteTypes {
     | '/resources/'
     | '/catalog/$category/$slug'
     | '/community/$buildId/edit'
+    | '/mcd1/catalog/$slug'
+    | '/mcd1/community/$buildId'
+    | '/mcd1/community/new'
+    | '/mcd1/community/'
+    | '/mcd1/community/$buildId/edit'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -243,6 +323,8 @@ export interface FileRouteTypes {
     | '/mobs'
     | '/community/$buildId'
     | '/community/new'
+    | '/mcd1/build'
+    | '/mcd1/catalog'
     | '/resources/item-tracker'
     | '/resources/item-tracker-cards'
     | '/resources/item-tracker-list'
@@ -256,6 +338,11 @@ export interface FileRouteTypes {
     | '/resources'
     | '/catalog/$category/$slug'
     | '/community/$buildId/edit'
+    | '/mcd1/catalog/$slug'
+    | '/mcd1/community/$buildId'
+    | '/mcd1/community/new'
+    | '/mcd1/community'
+    | '/mcd1/community/$buildId/edit'
   id:
     | '__root__'
     | '/'
@@ -266,6 +353,9 @@ export interface FileRouteTypes {
     | '/mobs'
     | '/community/$buildId'
     | '/community/new'
+    | '/mcd1/build'
+    | '/mcd1/catalog'
+    | '/mcd1/community'
     | '/resources/item-tracker'
     | '/resources/item-tracker-cards'
     | '/resources/item-tracker-list'
@@ -279,6 +369,11 @@ export interface FileRouteTypes {
     | '/resources/'
     | '/catalog/$category/$slug'
     | '/community/$buildId_/edit'
+    | '/mcd1/catalog_/$slug'
+    | '/mcd1/community/$buildId'
+    | '/mcd1/community/new'
+    | '/mcd1/community/'
+    | '/mcd1/community/$buildId_/edit'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -288,6 +383,9 @@ export interface RootRouteChildren {
   CommunityRoute: typeof CommunityRouteWithChildren
   CompareRoute: typeof CompareRoute
   MobsRoute: typeof MobsRoute
+  Mcd1BuildRoute: typeof Mcd1BuildRoute
+  Mcd1CatalogRoute: typeof Mcd1CatalogRoute
+  Mcd1CommunityRoute: typeof Mcd1CommunityRouteWithChildren
   ResourcesItemTrackerRoute: typeof ResourcesItemTrackerRoute
   ResourcesItemTrackerCardsRoute: typeof ResourcesItemTrackerCardsRoute
   ResourcesItemTrackerListRoute: typeof ResourcesItemTrackerListRoute
@@ -299,6 +397,7 @@ export interface RootRouteChildren {
   ResourcesSoulStormRoutesRoute: typeof ResourcesSoulStormRoutesRoute
   ResourcesIndexRoute: typeof ResourcesIndexRoute
   CatalogCategorySlugRoute: typeof CatalogCategorySlugRoute
+  Mcd1CatalogSlugRoute: typeof Mcd1CatalogSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -365,6 +464,27 @@ declare module '@tanstack/react-router' {
       fullPath: '/community/new'
       preLoaderRoute: typeof CommunityNewRouteImport
       parentRoute: typeof CommunityRoute
+    }
+    '/mcd1/build': {
+      id: '/mcd1/build'
+      path: '/mcd1/build'
+      fullPath: '/mcd1/build'
+      preLoaderRoute: typeof Mcd1BuildRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mcd1/catalog': {
+      id: '/mcd1/catalog'
+      path: '/mcd1/catalog'
+      fullPath: '/mcd1/catalog'
+      preLoaderRoute: typeof Mcd1CatalogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mcd1/community': {
+      id: '/mcd1/community'
+      path: '/mcd1/community'
+      fullPath: '/mcd1/community'
+      preLoaderRoute: typeof Mcd1CommunityRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/resources/': {
       id: '/resources/'
@@ -450,6 +570,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CommunityBuildIdEditRouteImport
       parentRoute: typeof CommunityRoute
     }
+    '/mcd1/catalog_/$slug': {
+      id: '/mcd1/catalog_/$slug'
+      path: '/mcd1/catalog/$slug'
+      fullPath: '/mcd1/catalog/$slug'
+      preLoaderRoute: typeof Mcd1CatalogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mcd1/community/': {
+      id: '/mcd1/community/'
+      path: '/'
+      fullPath: '/mcd1/community/'
+      preLoaderRoute: typeof Mcd1CommunityIndexRouteImport
+      parentRoute: typeof Mcd1CommunityRoute
+    }
+    '/mcd1/community/$buildId': {
+      id: '/mcd1/community/$buildId'
+      path: '/$buildId'
+      fullPath: '/mcd1/community/$buildId'
+      preLoaderRoute: typeof Mcd1CommunityBuildIdRouteImport
+      parentRoute: typeof Mcd1CommunityRoute
+    }
+    '/mcd1/community/new': {
+      id: '/mcd1/community/new'
+      path: '/new'
+      fullPath: '/mcd1/community/new'
+      preLoaderRoute: typeof Mcd1CommunityNewRouteImport
+      parentRoute: typeof Mcd1CommunityRoute
+    }
+    '/mcd1/community/$buildId_/edit': {
+      id: '/mcd1/community/$buildId_/edit'
+      path: '/$buildId/edit'
+      fullPath: '/mcd1/community/$buildId/edit'
+      preLoaderRoute: typeof Mcd1CommunityBuildIdEditRouteImport
+      parentRoute: typeof Mcd1CommunityRoute
+    }
   }
 }
 
@@ -471,6 +626,24 @@ const CommunityRouteWithChildren = CommunityRoute._addFileChildren(
   CommunityRouteChildren,
 )
 
+interface Mcd1CommunityRouteChildren {
+  Mcd1CommunityBuildIdRoute: typeof Mcd1CommunityBuildIdRoute
+  Mcd1CommunityNewRoute: typeof Mcd1CommunityNewRoute
+  Mcd1CommunityIndexRoute: typeof Mcd1CommunityIndexRoute
+  Mcd1CommunityBuildIdEditRoute: typeof Mcd1CommunityBuildIdEditRoute
+}
+
+const Mcd1CommunityRouteChildren: Mcd1CommunityRouteChildren = {
+  Mcd1CommunityBuildIdRoute: Mcd1CommunityBuildIdRoute,
+  Mcd1CommunityNewRoute: Mcd1CommunityNewRoute,
+  Mcd1CommunityIndexRoute: Mcd1CommunityIndexRoute,
+  Mcd1CommunityBuildIdEditRoute: Mcd1CommunityBuildIdEditRoute,
+}
+
+const Mcd1CommunityRouteWithChildren = Mcd1CommunityRoute._addFileChildren(
+  Mcd1CommunityRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BuildRoute: BuildRoute,
@@ -478,6 +651,9 @@ const rootRouteChildren: RootRouteChildren = {
   CommunityRoute: CommunityRouteWithChildren,
   CompareRoute: CompareRoute,
   MobsRoute: MobsRoute,
+  Mcd1BuildRoute: Mcd1BuildRoute,
+  Mcd1CatalogRoute: Mcd1CatalogRoute,
+  Mcd1CommunityRoute: Mcd1CommunityRouteWithChildren,
   ResourcesItemTrackerRoute: ResourcesItemTrackerRoute,
   ResourcesItemTrackerCardsRoute: ResourcesItemTrackerCardsRoute,
   ResourcesItemTrackerListRoute: ResourcesItemTrackerListRoute,
@@ -489,6 +665,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResourcesSoulStormRoutesRoute: ResourcesSoulStormRoutesRoute,
   ResourcesIndexRoute: ResourcesIndexRoute,
   CatalogCategorySlugRoute: CatalogCategorySlugRoute,
+  Mcd1CatalogSlugRoute: Mcd1CatalogSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
