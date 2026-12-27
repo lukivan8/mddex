@@ -33,7 +33,7 @@ Merging to `main` deploys: Cloudflare Workers Builds runs `npm run ci:build` and
 2. GitHub → Actions → **Publish catalog** → Run workflow. Leave "dry run" on first: it prints what would be added, removed and changed compared with the live catalog.
 3. Run it again with "dry run" off and approve the `catalog-production` deployment.
 
-The workflow builds the release from `catalog/`, uploads missing images, uploads the release files, reads every object back and compares hashes, and only then moves `latest.json`. A failure before the last step leaves the live catalog untouched. Old releases stay in the bucket; to roll back, revert the catalog change on `main` and publish again.
+The workflow builds the release from `catalog/`, uploads missing images, uploads the release files, checks the size and hash R2 stored for every object (downloading any it cannot confirm that way), and only then moves `latest.json`. A failure before the last step leaves the live catalog untouched. Old releases stay in the bucket; to roll back, revert the catalog change on `main` and publish again.
 
 The site picks up a new catalog without a redeploy.
 

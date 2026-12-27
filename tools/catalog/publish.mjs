@@ -3,8 +3,8 @@
 //   node tools/catalog/publish.mjs --dry-run   show what would be published, change nothing
 //   node tools/catalog/publish.mjs             upload, verify every object, then move the pointer
 // Needs CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN (R2 write) and CATALOG_BUCKET.
-import { buildRelease, loadSource, publicationObjects, sha256, validateRelease } from "./lib.mjs";
-import { concurrently, r2Client } from "./r2.mjs";
+import { buildRelease, loadSource, publicationObjects, validateRelease } from "./lib.mjs";
+import { publishObjects, r2Client } from "./r2.mjs";
 
 const dryRun = process.argv.includes("--dry-run");
 const publicBase = (process.env.CATALOG_PUBLIC_URL || "https://cdn.mddex.net/").replace(/\/?$/, "/");
@@ -56,35 +56,5 @@ console.log(`${dryRun ? "Dry run: would publish" : "Publishing"} ${objects.lengt
 if (dryRun) process.exit(0);
 
 const client = r2Client({ accountId: process.env.CLOUDFLARE_ACCOUNT_ID, bucket: process.env.CATALOG_BUCKET, token: process.env.CLOUDFLARE_API_TOKEN });
-const immutable = "public, max-age=31536000, immutable";
-const same = (remote, bytes) => remote !== null && remote.length === bytes.length && sha256(remote) === sha256(bytes);
-
-const remotePointer = await client.get("latest.json");
-if (same(remotePointer, latestBytes)) console.log("The pointer already names this release; verifying every object.");
-let uploaded = 0, reused = 0;
-const verified = new Set();
-// Images are content-addressed and immutable: reuse matching bytes, never overwrite different ones.
-await concurrently(objects.filter((object) => object.contentType.startsWith("image/")), async (object) => {
-  const existing = await client.get(object.key);
-  if (existing !== null) {
-    if (!same(existing, object.bytes)) throw new Error(`Existing image differs from its content hash: ${object.key}`);
-    verified.add(object.key);
-    reused++;
-    return;
-  }
-  await client.put(object.key, object.bytes, object.contentType, immutable);
-  uploaded++;
-});
-console.log(`Images: ${uploaded} uploaded, ${reused} already present.`);
-const json = objects.filter((object) => !object.contentType.startsWith("image/"));
-await concurrently(json, (object) => client.put(object.key, object.bytes, object.contentType, immutable));
-// Every object is read from the bucket before the pointer moves; a partial release is never
-// made live. Reused images were already downloaded and hashed above, and this run did not
-// write them, so only what was just uploaded needs reading back (requests are rate limited).
-await concurrently(objects.filter((object) => !verified.has(object.key)), async (object) => {
-  if (!same(await client.get(object.key), object.bytes)) throw new Error(`Readback mismatch: ${object.key}`);
-});
-console.log(`Verified ${objects.length} objects; updating latest.json.`);
-await client.put("latest.json", latestBytes, "application/json", "public, max-age=60, must-revalidate");
-if (!same(await client.get("latest.json"), latestBytes)) throw new Error("Pointer readback mismatch");
+await publishObjects({ client, objects, prefixes: ["images/", `releases/${release.version}/`], latestBytes });
 console.log(`Published catalog version ${release.version}.`);
