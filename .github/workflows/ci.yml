@@ -45,6 +45,7 @@ jobs:
 
   # React reports some hydration mismatches only in development, so the tests that watch
   # for them also run against the dev server.
+  # It compiles modules on demand, so these long tests run alone and get more total time.
   browser-dev:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -57,7 +58,7 @@ jobs:
       - if: github.event_name == 'pull_request'
         run: git update-ref refs/remotes/origin/main HEAD^1
       - uses: ./.github/actions/setup
-      - run: npm run test:e2e -- e2e/item-tracker.spec.ts e2e/catalog-smoke.spec.ts --workers=2
+      - run: npm run test:e2e -- e2e/item-tracker.spec.ts e2e/catalog-smoke.spec.ts --workers=1 --timeout=60000
       - uses: actions/upload-artifact@v7
         if: failure()
         with:

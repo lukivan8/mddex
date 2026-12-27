@@ -13,7 +13,7 @@
     "test:e2e": "playwright test",
     "test:e2e:build": "npm run build && E2E_SERVER=preview playwright test",
     "check": "node scripts/check.mjs",
-    "verify": "npm run doctor && npm run check && CI=true npm run test:e2e:build -- --workers=2 && CI=true npm run test:e2e -- e2e/item-tracker.spec.ts e2e/catalog-smoke.spec.ts --workers=2",
+    "verify": "npm run doctor && npm run check && CI=true npm run test:e2e:build -- --workers=2 && CI=true npm run test:e2e -- e2e/item-tracker.spec.ts e2e/catalog-smoke.spec.ts --workers=1 --timeout=60000",
     "catalog:check": "node tools/catalog/build.mjs --check",
     "catalog:build": "node tools/catalog/build.mjs",
     "ci:build": "npm run check && npm run build",
