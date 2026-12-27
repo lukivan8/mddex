@@ -1,5 +1,6 @@
 import {
   MCD1_GEAR_SLOTS,
+  mcd1BuiltInTier,
   mcd1Enchantment,
   mcd1Enchantments,
   mcd1Item,
@@ -115,7 +116,10 @@ export const builtInMcd1 = (item: Mcd1Item) => {
   const { slot } = item;
   return slot === "artifact"
     ? []
-    : item.builtIn.flatMap((slug) => mcd1Enchantment(slot, slug) ?? []);
+    : item.builtIn.flatMap((slug) => {
+        const found = mcd1Enchantment(slot, slug);
+        return found ? { ...found, tier: mcd1BuiltInTier(item, slug) } : [];
+      });
 };
 
 export const MCD1_SLOT_LABELS: Record<Mcd1GearSlot, string> = {

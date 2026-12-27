@@ -1,11 +1,13 @@
 import {
   MCD1_GEAR_SLOTS,
+  mcd1BuiltInTier,
   mcd1Enchantment,
   mcd1Item,
+  mcd1WornItem,
   type Mcd1Build,
   type Mcd1Enchantment,
   type Mcd1Item,
-  type Mcd1Tier,
+  type Mcd1BuiltInTier,
 } from "./mcd1.build";
 
 const HEALING = new Set([
@@ -56,7 +58,7 @@ export function mcd1Survival(build: Mcd1Build): Mcd1Survival {
     list.set(name, { key: name, name, entry });
   for (const slot of MCD1_GEAR_SLOTS) {
     const gear = build.gear[slot];
-    const item = mcd1Item(gear?.item);
+    const item = mcd1WornItem(gear);
     if (!gear || !item) continue;
     for (const { text } of item.properties) {
       const reduction = text.match(/^\+?(\d+)% damage reduction$/i);
@@ -68,9 +70,15 @@ export function mcd1Survival(build: Mcd1Build): Mcd1Survival {
       }
       if (/life steal aura|healing boost/i.test(text)) add(healing, item, text);
       if (/invulnerability when rolling/i.test(text)) add(defence, item, text);
+      // On other armor these two are a built-in enchantment, which is counted below.
+      if (
+        !item.builtIn.length &&
+        /on emerald collection|environmental damage re(sistance|duction)/i.test(text)
+      )
+        add(defence, item, text);
     }
-    const picks: { slug: string; tier: Mcd1Tier }[] = [
-      ...item.builtIn.map((slug) => ({ slug, tier: 1 as const })),
+    const picks: { slug: string; tier: Mcd1BuiltInTier }[] = [
+      ...item.builtIn.map((slug) => ({ slug, tier: mcd1BuiltInTier(item, slug) })),
       ...gear.enchantments.flatMap((pick) => pick ?? []),
       ...(gear.gilded ? [gear.gilded] : []),
     ];

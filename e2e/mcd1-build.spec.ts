@@ -203,3 +203,47 @@ test("draws a full build as a square image", async ({ page }) => {
   expect(width).toBe(1080);
   expect(height).toBeLessThan(1000);
 });
+
+test("sets the random effects of Mystery Armor", async ({ page }) => {
+  await page.goto("/mcd1/build");
+  await page.getByRole("button", { name: "Choose Armor" }).click();
+  const search = page.getByRole("searchbox");
+  await search.fill("mystery");
+  await search.press("Enter");
+  // Both effects come before the enchantments; the drawback is only there when asked for.
+  for (const [title, query] of [
+    ["Choose Effect 1 for Mystery Armor", "damage reduction"],
+    ["Choose Effect 2 for Mystery Armor", "negate"],
+  ]) {
+    await expect(page.getByRole("heading", { name: title })).toBeVisible();
+    await search.fill(query);
+    await search.press("Enter");
+  }
+  await expect(page.getByRole("heading", { name: "Choose Enchantment 1 for Mystery Armor" })).toBeVisible();
+  const loadout = page.getByRole("region", { name: "Active loadout" });
+  await loadout.getByRole("button", { name: "Armor drawback: empty" }).click();
+  await expect(page.getByText("3 compatible drawbacks")).toBeVisible();
+  await page.getByRole("button", { name: "Choose -10% movement speed" }).click();
+  for (const name of [
+    "Armor effect 1: 35% damage reduction",
+    "Armor effect 2: 30% chance to negate hits",
+    "Armor drawback: -10% movement speed",
+  ])
+    await expect(loadout.getByRole("button", { name })).toBeVisible();
+  // The buttons of all eight slots stay inside the picker.
+  const flowFits = () =>
+    page
+      .getByRole("group", { name: "Slots of this item" })
+      .evaluate((node) => node.scrollWidth <= node.clientWidth);
+  expect(await flowFits()).toBe(true);
+  await page.reload();
+  await page.getByRole("radio", { name: "Summary" }).click();
+  const summary = page.getByRole("region", { name: "Build summary" });
+  await expect(summary.getByText("55%")).toBeVisible();
+  await expect(summary.getByRole("region", { name: "Mystery Armor" })).toContainText("-10% movement speed");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await loadout.getByRole("button", { name: "Armor effect 1: 35% damage reduction" }).click();
+  await expect(page.getByRole("heading", { name: "Choose Effect 1 for Mystery Armor" })).toBeVisible();
+  expect(await flowFits()).toBe(true);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});

@@ -430,3 +430,98 @@
     grid-column: 1 / -1;
   }
 }
+/* Mystery Armor: what it rolled is text, so every line is its own button. */
+.mcd1-rolls {
+  display: grid;
+  gap: 4px;
+  padding: 0 10px 10px;
+}
+.mcd1-rolls button {
+  position: relative;
+  z-index: 2;
+  min-height: 32px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-secondary);
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+.mcd1-rolls button:hover,
+.mcd1-rolls button[aria-pressed="true"] {
+  border-color: var(--accent);
+}
+.mcd1-flow-roll {
+  display: grid;
+  place-items: center;
+}
+/* Eight buttons do not fit in one line. */
+.mcd1-flow:has(.mcd1-flow-roll) {
+  flex-wrap: wrap;
+}
+.mcd1-roll-results .picker-result {
+  display: flex;
+  flex-direction: row;
+  min-height: 44px;
+  align-items: center;
+}
+.mcd1-rolled {
+  flex-basis: 100%;
+}
+.mcd1-roll-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 6px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.5;
+}
+/* The same colors as in the shared image (build.image.ts). */
+.mcd1-properties .bonus,
+.mcd1-rolls .bonus,
+.mcd1-flow-roll.bonus,
+.mcd1-roll-list.bonus,
+.mcd1-roll-results.bonus .picker-description {
+  color: #7ed491;
+}
+.mcd1-properties .drawback,
+.mcd1-rolls .drawback,
+.mcd1-flow-roll.drawback,
+.mcd1-roll-list.drawback,
+.mcd1-roll-results.drawback .picker-description {
+  color: #f28b7d;
+}
+.mcd1-roll-list .summary-number,
+.mcd1-roll-results .summary-number {
+  color: inherit;
+}
+/* The bullets the game puts before every trait; rolled effects have the regular one. */
+.mcd1-properties li,
+.mcd1-rolls button:not(.muted),
+.mcd1-roll-list li,
+.mcd1-roll-results .picker-description {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mcd1-properties li::before,
+.mcd1-rolls button:not(.muted)::before,
+.mcd1-roll-list li::before,
+.mcd1-roll-results .picker-description::before {
+  content: "";
+  flex: 0 0 14px;
+  height: 14px;
+  background: url("/mcd1/bullet-regular.png") center / contain no-repeat;
+}
+.mcd1-properties .unique::before {
+  background-image: url("/mcd1/bullet-unique.png");
+}
+.mcd1-properties .soul::before {
+  background-image: url("/mcd1/bullet-soul.png");
+}
+.mcd1-properties .cooldown::before {
+  background-image: url("/mcd1/bullet-cooldown.png");
+}

@@ -5,7 +5,7 @@ import {
   ToggleButton,
   ToggleButtonGroup,
 } from "@heroui/react";
-import { ArrowRight, Check, Plus, X } from "lucide-react";
+import { ArrowRight, Check, Minus, Plus, X } from "lucide-react";
 import {
   Art,
   builtInEnchantments,
@@ -24,13 +24,16 @@ import {
   mcd1EnchantmentCost,
   mcd1EnchantmentIssue,
   mcd1Enchantments,
+  mcd1HasRolls,
   mcd1Item,
   mcd1ItemPower,
   mcd1Items,
   mcd1Numeral,
   mcd1TierEffect,
+  mcd1WornItem,
   nextMcd1Item,
   setMcd1Artifact,
+  setMcd1Roll,
   type Mcd1Build,
   type Mcd1Enchantment,
   type Mcd1Item,
@@ -45,6 +48,14 @@ import {
   mcd1Matcher,
   mcd1UsesSouls,
 } from "./mcd1.search";
+import {
+  MCD1_DRAWBACK,
+  MCD1_ROLL_LABELS,
+  MCD1_ROLLS,
+  mcd1Roll,
+  mcd1RollFits,
+  mcd1RollTone,
+} from "./mcd1.mystery";
 import { mcd1PowerText } from "./mcd1.power";
 
 export function targetTitle(build: Mcd1Build, target: Mcd1Target) {
@@ -52,6 +63,8 @@ export function targetTitle(build: Mcd1Build, target: Mcd1Target) {
   if (target.kind === "gear") return `Choose ${SLOT_LABELS[target.slot]}`;
   const name =
     mcd1Item(build.gear[target.slot]?.item)?.name ?? SLOT_LABELS[target.slot];
+  if (target.kind === "roll")
+    return `Choose ${MCD1_ROLL_LABELS[target.index]} for ${name}`;
   return target.kind === "gilded"
     ? `Choose Gilded Enchantment for ${name}`
     : `Choose Enchantment ${target.index + 1} for ${name}`;
@@ -124,6 +137,30 @@ export function Picker({
                     {slotItem ? <Art item={slotItem} /> : <Plus size={16} />}
                   </span>
                 </button>
+                {mcd1HasRolls(slotItem) &&
+                  MCD1_ROLL_LABELS.map((label, index) => {
+                    const active = target.kind === "roll" && target.index === index;
+                    const roll = mcd1Roll(build.gear.armor?.rolls?.[index]);
+                    return (
+                      <button
+                        key={label}
+                        type="button"
+                        className={`modifier-button mcd1-flow-item mcd1-flow-roll ${active ? "active" : ""} ${roll ? mcd1RollTone(roll) : ""}`}
+                        aria-label={`Go to ${label.toLowerCase()}: ${roll?.text ?? "empty"}`}
+                        aria-pressed={active}
+                        title={roll?.text ?? label}
+                        onClick={() => onTarget({ kind: "roll", slot: "armor", index })}
+                      >
+                        {roll ? (
+                          <Check size={16} aria-hidden="true" />
+                        ) : index === MCD1_DRAWBACK ? (
+                          <Minus size={16} aria-hidden="true" />
+                        ) : (
+                          <Plus size={16} aria-hidden="true" />
+                        )}
+                      </button>
+                    );
+                  })}
                 <EnchantmentSlots
                   build={build}
                   slot={target.slot}
@@ -140,7 +177,9 @@ export function Picker({
           </Button>
         )}
       </div>
-      {target.kind === "enchantment" || target.kind === "gilded" ? (
+      {target.kind === "roll" ? (
+        <RollPicker build={build} index={target.index} onPick={onPick} />
+      ) : target.kind === "enchantment" || target.kind === "gilded" ? (
         <EnchantmentPicker build={build} target={target} onPick={onPick} />
       ) : (
         <ItemPicker build={build} target={target} onPick={onPick} />
@@ -252,7 +291,7 @@ function EnchantmentPicker({
   const position = target.kind === "gilded" ? "gilded" : target.index;
   const chosen = position === "gilded" ? gear.gilded : gear.enchantments[position];
   const matches = mcd1Matcher(query);
-  const soulGear = !!mcd1Item(gear.item)?.soul;
+  const soulGear = !!mcd1WornItem(gear)?.soul;
   const list = mcd1Enchantments
     .filter(
       (entry) =>
@@ -326,6 +365,73 @@ function EnchantmentPicker({
         ))}
       </div>
       {!list.length && <p className="muted">No matching enchantments.</p>}
+    </div>
+  );
+}
+
+function RollPicker({
+  build,
+  index,
+  onPick,
+}: {
+  build: Mcd1Build;
+  index: number;
+  onPick: (update: (build: Mcd1Build) => Mcd1Build, advance: boolean) => void;
+}) {
+  const [query, setQuery] = useState("");
+  const gear = build.gear.armor;
+  if (!mcd1HasRolls(mcd1Item(gear?.item)))
+    return <p className="muted">Only Mystery Armor has random effects.</p>;
+  const chosen = gear?.rolls?.[index];
+  const matches = mcd1Matcher(query);
+  const list = MCD1_ROLLS.filter(
+    (roll) =>
+      mcd1RollFits(roll, index) &&
+      (roll.slug === chosen || !gear?.rolls?.includes(roll.slug)) &&
+      matches(roll.text),
+  );
+  const select = (slug: string | null) =>
+    onPick((old) => setMcd1Roll(old, index, slug), !!slug);
+  return (
+    <div className="catalog-picker">
+      <PickerSearch
+        label="effects"
+        value={query}
+        onChange={setQuery}
+        onEnter={() => {
+          if (list[0]) select(list[0].slug);
+        }}
+      />
+      <PickerMeta
+        count={list.length}
+        noun={index === MCD1_DRAWBACK ? "drawback" : "effect"}
+        query={query}
+        onClear={chosen ? () => select(null) : undefined}
+      />
+      <div
+        className={`picker-results mcd1-roll-results ${index === MCD1_DRAWBACK ? "drawback" : "bonus"}`}
+      >
+        {list.map(({ slug, text }) => (
+          <Button
+            key={slug}
+            variant="ghost"
+            className={`picker-result ${slug === chosen ? "active" : ""}`}
+            aria-label={`Choose ${text}`}
+            aria-pressed={slug === chosen}
+            onPress={() => select(slug)}
+          >
+            <span className="picker-result-copy">
+              <span className="picker-description">
+                <span>
+                  <Numbers text={text} />
+                </span>
+              </span>
+            </span>
+            {slug === chosen && <Check size={15} aria-hidden="true" />}
+          </Button>
+        ))}
+      </div>
+      {!list.length && <p className="muted">No matching effects.</p>}
     </div>
   );
 }
@@ -479,7 +585,7 @@ function ItemRow({
               role="img"
               className="picker-unique-icon"
               aria-label={`Built in: ${entry.name}`}
-              title={`${entry.name}: ${mcd1TierEffect(entry, 1) || entry.description}`}
+              title={`${entry.name}: ${mcd1TierEffect(entry, entry.tier) || entry.description}`}
             >
               <Art item={entry} />
             </span>

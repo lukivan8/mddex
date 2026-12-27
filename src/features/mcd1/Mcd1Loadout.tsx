@@ -12,8 +12,10 @@ import {
   enchantMcd1Gear,
   equipMcd1Gear,
   MCD1_GEAR_SLOTS,
+  mcd1HasRolls,
   mcd1Item,
   mcd1ItemPower,
+  mcd1Numeral,
   mcd1TierEffect,
   setMcd1Artifact,
   setMcd1ItemPower,
@@ -23,6 +25,7 @@ import {
   type Mcd1Place,
   type Mcd1Target,
 } from "./mcd1.build";
+import { MCD1_ROLL_LABELS, mcd1Roll, mcd1RollTone } from "./mcd1.mystery";
 import { mcd1MaxPower } from "./mcd1.power";
 
 type Change = (update: (build: Mcd1Build) => Mcd1Build) => void;
@@ -182,22 +185,43 @@ function GearCard({
                       </span>
                       {!entry.exclusive && (
                         <span className="modifier-tier" aria-hidden="true">
-                          I
+                          {mcd1Numeral(entry.tier)}
                         </span>
                       )}
                     </button>
                   )}
                 />
                 <Tooltip.Content>
-                  {entry.name} · Built in (locked)
+                  {entry.name}
+                  {!entry.exclusive && ` · Tier ${mcd1Numeral(entry.tier)}`} · Built in (locked)
                   <br />
-                  {mcd1TierEffect(entry, 1) || entry.description}
+                  {mcd1TierEffect(entry, entry.tier) || entry.description}
                 </Tooltip.Content>
               </Tooltip>
             ))}
           </div>
         )}
       </div>
+      {slot === "armor" && mcd1HasRolls(item) && (
+        <div className="mcd1-rolls" role="group" aria-label="Random effects">
+          {MCD1_ROLL_LABELS.map((label, index) => {
+            const next: Mcd1Target = { kind: "roll", slot, index };
+            const roll = mcd1Roll(build.gear.armor?.rolls?.[index]);
+            return (
+              <button
+                key={label}
+                type="button"
+                className={roll ? mcd1RollTone(roll) : "muted"}
+                aria-label={`Armor ${label.toLowerCase()}: ${roll?.text ?? "empty"}`}
+                aria-pressed={!!target && sameTarget(target, next)}
+                onClick={() => onTarget(next)}
+              >
+                {roll?.text ?? `+ ${label}`}
+              </button>
+            );
+          })}
+        </div>
+      )}
     </SlotCard>
   );
 }

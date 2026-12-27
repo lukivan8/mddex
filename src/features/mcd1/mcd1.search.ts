@@ -1,4 +1,5 @@
-import { mcd1Enchantment, mcd1Items, type Mcd1Item } from "./mcd1.build";
+import { mcd1Enchantment, mcd1HasRolls, mcd1Items, type Mcd1Item } from "./mcd1.build";
+import { MCD1_ROLLS } from "./mcd1.mystery";
 
 /** Every word of the query has to appear somewhere in the text. */
 export const mcd1Matcher = (query: string) => {
@@ -14,6 +15,7 @@ export const mcd1ItemText = (item: Mcd1Item) => [
   item.slot === "artifact" ? "" : item.family,
   item.soul ? "soul" : "",
   ...item.properties.map(({ text }) => text),
+  ...(mcd1HasRolls(item) ? MCD1_ROLLS.map(({ text }) => text) : []),
   ...item.builtIn.flatMap((slug) =>
     item.slot === "artifact" ? [] : (mcd1Enchantment(item.slot, slug)?.name ?? []),
   ),

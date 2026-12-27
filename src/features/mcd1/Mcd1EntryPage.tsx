@@ -14,6 +14,7 @@ import {
   mcd1EnchantmentCost,
   mcd1Item,
   mcd1Items,
+  mcd1HasRolls,
   mcd1Numeral,
   mcd1TierEffect,
   setMcd1Artifact,
@@ -39,6 +40,7 @@ import { mcd1MaxPower, mcd1PowerText, mcd1Rounded } from "./mcd1.power";
 import { getMcd1Store, useMcd1Saved } from "./mcd1.saved";
 import { activeMcd1Build } from "./mcd1.store";
 import { Mcd1Credit } from "./Mcd1Credit";
+import { MCD1_ROLLS } from "./mcd1.mystery";
 import { Art, builtInEnchantments, Numbers, Properties, Stats } from "./Mcd1Parts";
 import "./mcd1.css";
 
@@ -220,9 +222,12 @@ function ItemPage({ item, details }: { item: Mcd1Item; details: Mcd1ItemDetails 
               <Art item={entry} />
               <div>
                 <small>Built in</small>
-                <h3>{entry.name}</h3>
+                <h3>
+                  {entry.name}
+                  {!entry.exclusive && ` ${mcd1Numeral(entry.tier)}`}
+                </h3>
                 <p>
-                  <Numbers text={mcd1TierEffect(entry, 1) || entry.description} />
+                  <Numbers text={mcd1TierEffect(entry, entry.tier) || entry.description} />
                 </p>
               </div>
             </EntryLink>
@@ -267,10 +272,35 @@ function ItemPage({ item, details }: { item: Mcd1Item; details: Mcd1ItemDetails 
           <Fact label="Runes for ancient hunts">
             <Runes runes={runes} />
           </Fact>
-          {item.soul && <Fact label="Soul enchantments">Accepted</Fact>}
+          {item.soul && (
+            <Fact label="Soul enchantments">
+              {mcd1HasRolls(item) ? "Only with +50% souls gathered" : "Accepted"}
+            </Fact>
+          )}
         </dl>
         <Properties item={item} power={power} all />
       </section>
+      {mcd1HasRolls(item) && (
+        <section>
+          <h2>Random effects</h2>
+          {[false, true].map((drawback) => (
+            <div className="detail-loot-group" key={String(drawback)}>
+              <h3>{drawback ? "Sometimes one drawback" : "Two of these"}</h3>
+              <ul className={`mcd1-roll-list ${drawback ? "drawback" : "bonus"}`}>
+                {MCD1_ROLLS.filter((roll) => !!roll.drawback === drawback).map(
+                  ({ slug, text }) => (
+                    <li key={slug}>
+                      <span>
+                        <Numbers text={text} />
+                      </span>
+                    </li>
+                  ),
+                )}
+              </ul>
+            </div>
+          ))}
+        </section>
+      )}
       {attacks.length > 0 && (
         <section>
           <h2>Moveset</h2>

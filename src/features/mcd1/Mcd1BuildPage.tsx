@@ -330,7 +330,9 @@ function Workspace({ snapshot, code }: { snapshot: Mcd1Snapshot; code?: string }
               CATALOG /{" "}
               {target.kind === "gear" || target.kind === "artifact"
                 ? "EQUIPMENT"
-                : "ENCHANTMENTS"}
+                : target.kind === "roll"
+                  ? "EFFECTS"
+                  : "ENCHANTMENTS"}
             </span>
             <h2 className="picker-title">{title}</h2>
             {picker}

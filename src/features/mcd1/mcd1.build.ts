@@ -1,8 +1,17 @@
 import data from "./mcd1.catalog.json";
 import { mcd1MaxPower, type Mcd1PowerScale } from "./mcd1.power";
 import {
+  cleanMcd1Rolls,
+  MCD1_DRAWBACK,
+  MCD1_MYSTERY_ARMOR,
+  mcd1Roll,
+  mcd1RollFits,
+  mcd1RollTone,
+} from "./mcd1.mystery";
+import {
   MCD1_ARTIFACT_COUNT,
   MCD1_GEAR_SLOTS,
+  MCD1_ROLL_COUNT,
   type Mcd1Build,
   type Mcd1Gear,
   type Mcd1GearSlot,
@@ -10,6 +19,9 @@ import {
   type Mcd1Tier,
 } from "./mcd1.schema";
 export * from "./mcd1.schema";
+
+/** Players pick tiers I to III; some items are built with more, shown as tier V. */
+export type Mcd1BuiltInTier = Mcd1Tier | 5;
 
 export type Mcd1Item = {
   /** Permanent number, used in shared links. */
@@ -27,11 +39,13 @@ export type Mcd1Item = {
   /** Weapons only, on the game's 0–14 scale: power, speed, area (or ammo). */
   stats?: number[];
   description: string;
-  properties: { kind: "regular" | "unique" | "soul" | "cooldown"; text: string }[];
+  properties: { kind: "regular" | "unique" | "soul" | "cooldown" | "bonus" | "drawback"; text: string }[];
   /** Accepts soul enchantments. */
   soul: boolean;
-  /** Slugs of enchantments the item always has, at tier I. */
+  /** Slugs of enchantments the item always has. */
   builtIn: string[];
+  /** Tiers of the built-in enchantments that are not at tier I. */
+  builtInTiers?: Record<string, Mcd1BuiltInTier>;
   image: string;
   source_url: string;
 };
@@ -45,6 +59,8 @@ export type Mcd1Enchantment = {
   description: string;
   tierText: string;
   tiers: string[];
+  /** The number at tier V, which only built-in enchantments reach. */
+  tierFive?: string;
   /** May be picked in more than one slot of the same item. */
   stackable: boolean;
   /** Only fits gear that accepts soul enchantments. */
@@ -66,8 +82,29 @@ export const mcd1Item = (slug?: string | null) =>
 export const mcd1Enchantment = (slot: Mcd1GearSlot, slug?: string | null) =>
   slug ? enchantmentsByKey.get(`${slot}/${slug}`) : undefined;
 
+/** The item as it is worn: Mystery Armor with the effects it rolled. */
+export function mcd1WornItem(gear?: Mcd1Gear | null): Mcd1Item | undefined {
+  const item = mcd1Item(gear?.item);
+  const rolls = gear?.rolls;
+  if (!item || !rolls || !mcd1HasRolls(item)) return item;
+  const found = rolls.flatMap((slug) => mcd1Roll(slug) ?? []);
+  if (!found.length) return item;
+  return {
+    ...item,
+    properties: found.map((roll) => ({ kind: mcd1RollTone(roll), text: roll.text })),
+    // It takes soul enchantments only with the soul effect; until both are known it may have it.
+    soul:
+      rolls.includes("souls-gathered") ||
+      rolls.slice(0, MCD1_DRAWBACK).some((slug) => !slug),
+  };
+}
+export const mcd1HasRolls = (item?: Mcd1Item) => item?.slug === MCD1_MYSTERY_ARMOR;
+
 export const MCD1_TIERS: readonly Mcd1Tier[] = [1, 2, 3];
-export const mcd1Numeral = (tier: Mcd1Tier) => "I".repeat(tier);
+export const mcd1Numeral = (tier: Mcd1BuiltInTier) =>
+  tier === 5 ? "V" : "I".repeat(tier);
+export const mcd1BuiltInTier = (item: Mcd1Item, slug: string): Mcd1BuiltInTier =>
+  item.builtInTiers?.[slug] ?? 1;
 const noArtifacts = () =>
   Array.from({ length: MCD1_ARTIFACT_COUNT }, () => null);
 
@@ -75,7 +112,8 @@ export type Mcd1Target =
   | { kind: "gear"; slot: Mcd1GearSlot }
   | { kind: "artifact"; index: number }
   | { kind: "enchantment"; slot: Mcd1GearSlot; index: number }
-  | { kind: "gilded"; slot: Mcd1GearSlot };
+  | { kind: "gilded"; slot: Mcd1GearSlot }
+  | { kind: "roll"; slot: "armor"; index: number };
 
 export const emptyMcd1Build = (id: string, name = ""): Mcd1Build => ({
   id,
@@ -104,7 +142,7 @@ export function mcd1EnchantmentIssue(
   gear: Mcd1Gear,
   position: number | "gilded",
 ): string | undefined {
-  const item = mcd1Item(gear.item);
+  const item = mcd1WornItem(gear);
   if (!item || item.slot !== enchantment.slot || enchantment.exclusive)
     return "Does not fit this gear";
   if (item.builtIn.includes(enchantment.slug)) return "Already built in";
@@ -133,6 +171,7 @@ export function equipMcd1Gear(
         item,
         enchantments: old?.enchantments ?? [null, null, null],
         gilded: old?.gilded ?? null,
+        ...(old?.rolls && old.item === item ? { rolls: old.rolls } : {}),
       }
     : null;
   return { ...build, gear: { ...build.gear, [slot]: next } };
@@ -192,14 +231,27 @@ export function nextMcd1Target(
   }
   const gear = build.gear[target.slot];
   if (!gear) return undefined;
-  const current =
-    target.kind === "gear"
-      ? -1
-      : FLOW.indexOf(target.kind === "gilded" ? "gilded" : target.index);
-  const next = emptyAfter(FLOW, current, (position) =>
-    Boolean(position === "gilded" ? gear.gilded : gear.enchantments[position]),
+  // Most rolls have no drawback, so the picker does not stop there.
+  const rolls: Mcd1Target[] = mcd1HasRolls(mcd1Item(gear.item))
+    ? [0, 1].map((index) => ({ kind: "roll", slot: "armor", index }))
+    : [];
+  const flow = [
+    ...rolls,
+    ...FLOW.map((position) => mcd1PositionTarget(target.slot, position)),
+  ];
+  const key = JSON.stringify(target);
+  return emptyAfter(
+    flow,
+    flow.findIndex((entry) => JSON.stringify(entry) === key),
+    (entry) =>
+      Boolean(
+        entry.kind === "roll"
+          ? gear.rolls?.[entry.index]
+          : entry.kind === "enchantment"
+            ? gear.enchantments[entry.index]
+            : gear.gilded,
+      ),
   );
-  return next === undefined ? undefined : mcd1PositionTarget(target.slot, next);
 }
 
 /** The item after this one: melee, ranged, armor, artifacts. */
@@ -233,6 +285,26 @@ export function enchantMcd1Gear(
           ),
         };
   return { ...build, gear: { ...build.gear, [slot]: next } };
+}
+
+/** Sets one effect of Mystery Armor; the same effect cannot be there twice. */
+export function setMcd1Roll(
+  build: Mcd1Build,
+  position: number,
+  slug: string | null,
+): Mcd1Build {
+  const gear = build.gear.armor;
+  if (!gear || !mcd1HasRolls(mcd1Item(gear.item))) return build;
+  const old = gear.rolls ?? Array.from({ length: MCD1_ROLL_COUNT }, () => null);
+  if (slug) {
+    const found = mcd1Roll(slug);
+    if (!found || !mcd1RollFits(found, position)) return build;
+    if (old.some((other, index) => other === slug && index !== position)) return build;
+  }
+  const next = { ...gear };
+  delete next.rolls;
+  const rolls = cleanMcd1Rolls(old.map((other, index) => (index === position ? slug : other)));
+  return { ...build, gear: { ...build.gear, armor: { ...next, ...(rolls && { rolls }) } } };
 }
 
 export const setMcd1Artifact = (
@@ -307,9 +379,13 @@ export const mcd1BuildCost = (build: Mcd1Build) =>
   );
 
 /** The wiki writes "X" for the number of a tier, and for damage it does not give. */
-export function mcd1TierEffect(enchantment: Mcd1Enchantment, tier: Mcd1Tier) {
+export function mcd1TierEffect(
+  enchantment: Mcd1Enchantment,
+  tier: Mcd1BuiltInTier,
+) {
   const text = enchantment.tierText.replace(/^#\s*/, "").replace(/\.$/, "");
-  const raw = enchantment.tiers[tier - 1] ?? "";
+  const raw =
+    (tier === 5 ? enchantment.tierFive : enchantment.tiers[tier - 1]) ?? "";
   const multiple = raw.match(/^(\+?)([\d.]*)X$/);
   const value = multiple ? `${multiple[1]}${multiple[2] || 1}× base` : raw;
   if (!value) return text;
@@ -344,11 +420,13 @@ function cleanEquipment(build: Mcd1Build): Mcd1Build {
       const found = mcd1Enchantment(slot, pick?.slug);
       return found && !found.exclusive ? pick : null;
     };
+    const rolls = mcd1HasRolls(mcd1Item(gear.item)) && cleanMcd1Rolls(gear.rolls);
     clean.gear[slot] = {
       item: gear.item,
       ...(gear.power ? { power: gear.power } : {}),
       enchantments: gear.enchantments.map(known),
       gilded: known(gear.gilded),
+      ...(rolls && { rolls }),
     };
   }
   clean.artifacts = build.artifacts.map((slug) =>
