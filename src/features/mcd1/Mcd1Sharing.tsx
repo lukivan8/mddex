@@ -15,6 +15,7 @@ import {
   type Mcd1GearSlot,
 } from "./mcd1.build";
 import { builtInMcd1, MCD1_SLOT_LABELS } from "./mcd1.catalog";
+import { mcd1Roll, mcd1RollTone } from "./mcd1.mystery";
 import { encodeMcd1Link } from "./mcd1.link";
 
 /** What the image shows, laid out like the Dungeons 2 one. */
@@ -32,8 +33,8 @@ export function mcd1ImageSections(build: Mcd1Build): ImageSection[] {
       ];
     });
     const builtIn = builtInMcd1(item).map(
-      ({ name, image, exclusive }) =>
-        ({ name, tier: exclusive ? undefined : "I", image, tone: "special" }) as const,
+      ({ name, image, exclusive, tier }) =>
+        ({ name, tier: exclusive ? undefined : mcd1Numeral(tier), image, tone: "special" }) as const,
     );
     return [
       {
@@ -41,7 +42,14 @@ export function mcd1ImageSections(build: Mcd1Build): ImageSection[] {
         name: item.name,
         power: mcd1ItemPower(build, slot),
         image: item.image,
-        modifiers: [...picks, ...builtIn],
+        modifiers: [
+          ...(gear.rolls ?? []).flatMap((slug) => {
+            const roll = mcd1Roll(slug);
+            return roll ? [{ name: roll.text, tone: mcd1RollTone(roll) } as const] : [];
+          }),
+          ...picks,
+          ...builtIn,
+        ],
       },
     ];
   };

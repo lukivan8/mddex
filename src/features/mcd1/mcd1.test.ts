@@ -1,7 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import {
+  cleanMcd1Build,
   emptyMcd1Build,
+  mcd1BuildSchema,
+  setMcd1Roll,
   enchantMcd1Gear,
   mcd1BuildIssues,
   nextMcd1Item,
@@ -27,7 +30,8 @@ import {
 } from "./mcd1.variants";
 import { mcd1ImageSections } from "./Mcd1Sharing";
 import { mcd1Entry, mcd1ComboDamage, mcd1ComboTime, mcd1ItemDetails } from "./mcd1.details";
-import { mcd1Catalog, mcd1CatalogEntry, mcd1CategoryTotals, mcd1EnchantmentEntries } from "./mcd1.catalog";
+import { builtInMcd1, mcd1Catalog, mcd1CatalogEntry, mcd1CategoryTotals, mcd1EnchantmentEntries } from "./mcd1.catalog";
+import { MCD1_ROLLS } from "./mcd1.mystery";
 import { mcd1Survival } from "./mcd1.survival";
 import {
   mcd1ArmorHealth,
@@ -54,6 +58,31 @@ describe("MCD1 catalog", () => {
       expect(entry.exclusive || (entry.tiers.every(Boolean) && entry.tiers.length === 3), entry.slug).toBe(true);
     const keys = mcd1Enchantments.map((entry) => `${entry.slot}/${entry.slug}`);
     expect(new Set(keys).size).toBe(keys.length);
+  });
+});
+
+describe("MCD1 built-in tiers", () => {
+  const builtIn = (slug: string) =>
+    builtInMcd1(mcd1Item(slug)!).map((entry) => [entry.slug, entry.tier, mcd1TierEffect(entry, entry.tier)]);
+  it("are tier I unless the item says otherwise", () => {
+    expect(builtIn("frost-armor")).toEqual([["chilling", 2, "-40% move and attack speed for nearby mobs"]]);
+    expect(builtIn("nautical-crossbow")).toEqual([["piercing", 3, "Every arrow pierces through mobs"]]);
+    expect(builtIn("guardian-bow")).toEqual([["supercharge", 2, "+30% damage on charged shots, more pushback"]]);
+    for (const { slug } of mcd1Items.filter(({ family }) => family === "Trickbow"))
+      expect(builtIn(slug)[0]).toEqual(["ricochet", 5, "100% chance to bounce off mobs"]);
+    expect(builtIn("the-slicer")).toEqual([["piercing", 1, "Every 3rd arrow pierces through mobs"]]);
+  });
+  it("name an enchantment the item has, with a known effect", () => {
+    for (const item of mcd1Items)
+      for (const [slug, tier] of Object.entries(item.builtInTiers ?? {})) {
+        expect(item.builtIn, item.slug).toContain(slug);
+        const found = item.slot !== "artifact" && mcd1Enchantment(item.slot, slug);
+        expect(found && (tier === 5 ? found.tierFive : found.tiers[tier - 1]), item.slug).toBeTruthy();
+      }
+  });
+  it("show on the shared image", () => {
+    const build = equipMcd1Gear(emptyMcd1Build("a"), "ranged", "trickbow");
+    expect(JSON.stringify(mcd1ImageSections(build))).toContain('"name":"Ricochet","tier":"V"');
   });
 });
 
@@ -163,6 +192,74 @@ describe("MCD1 links", () => {
   it("still opens a published code", () => {
     // Never change this code: if it fails, links people already shared are broken.
     expect(decodeMcd1Link("E5L7GcAEUSgAQkAAAAAAAN4AAE9sZCBsaW5rxg")).toMatchObject({ name: "Old link", gear: { melee: { item: "hawkbrand", power: 251, enchantments: [{ slug: "sharpness", tier: 3 }, null, { slug: "leeching", tier: 1 }], gilded: { slug: "looting", tier: 2 } }, armor: { item: "wolf-armor" }, ranged: null }, artifacts: [null, "harvester", null] });
+  });
+});
+
+describe("Mystery Armor", () => {
+  const mystery = (...slugs: (string | null)[]) =>
+    slugs.reduce(
+      (build, slug, index) => setMcd1Roll(build, index, slug),
+      equipMcd1Gear(emptyMcd1Build("a", "Roll"), "armor", "mystery-armor"),
+    );
+  const rolls = (build: ReturnType<typeof mystery>) => build.gear.armor?.rolls;
+  it("takes two different effects and a drawback, each in its place", () => {
+    const build = mystery("damage-reduction", "negate-hits", "slower");
+    expect(rolls(build)).toEqual(["damage-reduction", "negate-hits", "slower"]);
+    expect(rolls(mystery("slower", "negate-hits", "negate-hits"))).toEqual([null, "negate-hits", null]);
+    expect(rolls(mystery("negate-hits", "negate-hits"))).toEqual(["negate-hits", null, null]);
+    expect(rolls(setMcd1Roll(mystery("negate-hits"), 0, null))).toBeUndefined();
+    expect(rolls(equipMcd1Gear(build, "armor", "mystery-armor"))).toEqual(rolls(build));
+    expect(rolls(equipMcd1Gear(build, "armor", "wolf-armor"))).toBeUndefined();
+  });
+  it("counts what it rolled", () => {
+    expect(mcd1Survival(mystery("damage-reduction", "negate-hits")).always).toBe(55);
+    const { healing, defence } = mcd1Survival(mystery("life-steal-aura", "environmental-reduction"));
+    expect(healing.map(({ name }) => name)).toEqual(["6% life steal aura"]);
+    expect(defence.map(({ name }) => name)).toEqual(["75% environmental damage reduction"]);
+    expect(JSON.stringify(mcd1ImageSections(mystery("faster-roll")))).toContain("50% faster roll");
+    expect(mcd1ImageSections(mystery("faster-roll", null, "slower"))[0]?.cards[0]?.modifiers.map(({ tone }) => tone)).toEqual(["bonus", "drawback"]);
+  });
+  it("accepts soul enchantments unless both effects rule them out", () => {
+    const soul = (build: ReturnType<typeof mystery>) =>
+      mcd1BuildIssues(enchantMcd1Gear(build, "armor", 0, { slug: "soul-speed", tier: 1 })).length === 0 &&
+      !!enchantMcd1Gear(build, "armor", 0, { slug: "soul-speed", tier: 1 }).gear.armor?.enchantments[0];
+    expect(mcd1Enchantment("armor", "soul-speed")?.soul).toBe(true);
+    expect([mystery(), mystery("faster-roll"), mystery("faster-roll", "souls-gathered"), mystery("faster-roll", "arrows")].map(soul)).toEqual([true, true, true, false]);
+  });
+  it("asks for both effects before the enchantments, never for a drawback", () => {
+    expect(nextMcd1Target(mystery(), { kind: "gear", slot: "armor" })).toEqual({ kind: "roll", slot: "armor", index: 0 });
+    const build = mystery("arrows", "faster-roll");
+    expect(nextMcd1Target(build, { kind: "roll", slot: "armor", index: 1 })).toEqual({ kind: "enchantment", slot: "armor", index: 0 });
+  });
+  it("travels in links, alone and in variants, and leaves other links as they were", () => {
+    const build = mystery("damage-reduction", null, "mob-target");
+    const opened = (from: typeof build) => decodeMcd1Link(encodeMcd1Link(from));
+    expect(opened(build)).toEqual({ ...build, id: "shared", updatedAt: expect.any(String) });
+    const added = addMcd1Variant(build);
+    const changed = updateMcd1Variant(added.build, added.variant.id, (old) => setMcd1Roll(old, 0, "pet-bat"));
+    expect(opened(changed).variants?.[0]?.gear.armor?.rolls).toEqual(["pet-bat", null, "mob-target"]);
+    expect(rolls(opened(changed))).toEqual(rolls(build));
+    // Never change this code: it is what a link looked like before the effects existed.
+    expect(encodeMcd1Link(mystery())).toBe("EAAAIsAAAAAAAAAAAFJvbGzH");
+    expect(describeMcd1Link(encodeMcd1Link(build))?.description).toBe("Mystery Armor: 35% damage reduction, Mobs target you more");
+  });
+  it("numbers every roll once and within the link format", () => {
+    const ids = MCD1_ROLLS.map(({ id }) => id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(Math.min(...ids)).toBe(1);
+    expect(Math.max(...ids)).toBeLessThan(64);
+    // The same words as on the armor it is taken from, except the two only Mystery Armor has.
+    const known = new Set(mcd1Items.flatMap(({ properties }) => properties.map(({ text }) => text)));
+    expect(MCD1_ROLLS.filter(({ text }) => !known.has(text)).map(({ slug }) => slug)).toEqual(["environmental-reduction", "slower"]);
+  });
+  it("is found by what it can roll", () => {
+    expect(mcd1Catalog({ category: "armor", q: "roll to teleport" }).items.map(({ slug }) => slug)).toContain("mystery-armor");
+  });
+  it("survives saving, and drops effects the catalog does not know", () => {
+    const parsed = mcd1BuildSchema.parse(JSON.parse(JSON.stringify(mystery("arrows", "pet-bat"))));
+    expect(rolls(parsed)).toEqual(["arrows", "pet-bat", null]);
+    parsed.gear.armor!.rolls = ["nope", "pet-bat", "arrows"];
+    expect(rolls(cleanMcd1Build(parsed))).toEqual([null, "pet-bat", null]);
   });
 });
 

@@ -1,5 +1,17 @@
 # Changelog
 
+## The Humblers Awaken — 2026-12-27 (`2026.12.27-the-humblers-awaken`)
+
+- Add **Minecraft Dungeons 1**: build maker, item catalog and community builds, with a switch between the games in the logo.
+- Set what **Mystery Armor** rolled: two of 30 effects and an optional drawback, bonuses in green and drawbacks in red. They count in the survival numbers and travel with variants, links, images and community builds; soul enchantments fit only when the armor can have +50% souls gathered.
+- Show the real tier of built-in enchantments: Frost Armor has Chilling II, the Nautical Crossbow Piercing III, the Guardian Bow Supercharge II, and trickbows always ricochet (shown as Ricochet V). The Corrupted Pumpkin takes 20 souls per second.
+- Put the game's own bullets before traits: regular, unique, soul and cooldown.
+- Older saved builds and links keep working. Links with Mystery Armor effects use a new link version; all others are unchanged. No production migration is required.
+
+### Release validation
+
+`npm run doctor`, `npm run check` (414 unit tests in 59 files; catalog check: 643 entries, 767 images, version `fc7d54abdba422a7`), `CI=true npm run test:e2e:build -- --workers=2` (175/175 Chromium tests against the production build), and `git diff --check` pass.
+
 ## The Humblers Awaken — 2026-12-19 (`2026.12.19-the-humblers-awaken`)
 
 - Adopt **DLC + Date** versioning (`<dlc-slug>-YYYY-MM-DD` tags, `YYYY.M.D-<dlc-slug>` SemVer-compatible package versions, optional `.2`/`.3` same-day revisions) via `npm run release:version`, establishing this release as the starting point for **The Humblers Awaken** DLC.

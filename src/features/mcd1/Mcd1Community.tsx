@@ -6,7 +6,7 @@ import {
   type CommunityGame,
 } from "../community/community.game";
 import { communitySchemas } from "../community/community.schema";
-import { Art } from "./Mcd1Parts";
+import { Art, Properties } from "./Mcd1Parts";
 import { Summary } from "./Mcd1Summary";
 import {
   cleanMcd1Build,
@@ -16,6 +16,7 @@ import {
   mcd1Item,
   mcd1ItemPower,
   mcd1Numeral,
+  mcd1WornItem,
   type Mcd1Build,
   type Mcd1Enchantment,
   type Mcd1GearSlot,
@@ -156,16 +157,17 @@ function Modifiers({ build, slot }: { build: Mcd1Build; slot: Mcd1GearSlot }) {
       : [];
   });
   const builtIn = builtInMcd1(item);
-  if (!picks.length && !builtIn.length) return null;
+  if (!picks.length && !builtIn.length && !gear.rolls) return null;
   return (
     <div className="gear-modifiers">
+      {gear.rolls && <Properties item={mcd1WornItem(gear)!} className="mcd1-rolled" />}
       {picks}
       {builtIn.map((entry) => (
         <Modifier
           key={entry.slug}
           slot={slot}
           entry={entry}
-          tier={entry.exclusive ? undefined : "I"}
+          tier={entry.exclusive ? undefined : mcd1Numeral(entry.tier)}
           kind="Built in"
         />
       ))}

@@ -13,8 +13,9 @@ import { uniqueEffect } from "./build.unique";
 export type ImageModifier = {
   name: string;
   tier?: string;
+  /** Null draws an empty frame; left out, the name takes the whole line. */
   image?: string | null;
-  tone: "enchantment" | "effect" | "special";
+  tone: "enchantment" | "effect" | "special" | "bonus" | "drawback";
 };
 export type ImageCard = {
   label: string;
@@ -151,6 +152,8 @@ const COLORS = {
   muted: "#95a4aa",
   accent: "#70cde8",
   special: "#f5b544",
+  bonus: "#7ed491",
+  drawback: "#f28b7d",
 };
 
 /** How much taller a row may get to fill a square. */
@@ -273,15 +276,17 @@ export async function createBuildImage({
     const nameHeight = 26 + name.length * nameLine;
     const headHeight = Math.max(artSize, nameHeight);
     const modifiers = card.modifiers.map((modifier) => {
+      const indent = modifier.image === undefined ? 0 : icon + 12;
       const lines = wrap(
         modifier.name,
-        inner - icon - 12 - (modifier.tier ? modifierSize * 2.2 : 0),
+        inner - indent - (modifier.tier ? modifierSize * 2.2 : 0),
         2,
         modifierSize,
       );
       return {
         ...modifier,
         lines,
+        indent,
         height: Math.max(icon, lines.length * modifierLine) + 8,
       };
     });
@@ -331,19 +336,20 @@ export async function createBuildImage({
       let rowY = y + PAD + headHeight + 12;
       for (const modifier of modifiers) {
         const color =
-          modifier.tone === "special"
-            ? COLORS.special
+          modifier.tone === "effect"
+            ? COLORS.text
             : modifier.tone === "enchantment"
               ? COLORS.accent
-              : COLORS.text;
+              : COLORS[modifier.tone];
         const content = modifier.height - 8;
-        art(modifier.image, x + PAD, rowY + (content - icon) / 2, icon);
+        if (modifier.indent)
+          art(modifier.image, x + PAD, rowY + (content - icon) / 2, icon);
         const lineTop =
           rowY + (content - modifier.lines.length * modifierLine) / 2;
         modifier.lines.forEach((line, index) =>
           text(
             line,
-            x + PAD + icon + 12,
+            x + PAD + modifier.indent,
             lineTop + (index + 1) * modifierLine - 7,
             modifierSize,
             color,

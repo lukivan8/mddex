@@ -136,3 +136,30 @@ test("fits a phone", async ({ page }) => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
 });
+
+test("a community build shows and keeps the effects Mystery Armor rolled", async ({ page }) => {
+  await serve(page);
+  const rolled = {
+    ...posted,
+    build: {
+      ...build,
+      variants: undefined,
+      gear: {
+        ...build.gear,
+        armor: {
+          item: "mystery-armor",
+          enchantments: [{ slug: "chilling", tier: 3 }, null, null],
+          gilded: null,
+          rolls: ["damage-reduction", "roll-poison-trap", "slower"],
+        },
+      },
+    },
+  };
+  await page.route(`**/api/community-builds/${posted.id}**`, (route) => route.fulfill({ json: rolled }));
+  await page.goto(`/mcd1/community/${posted.id}`);
+  const equipment = page.getByLabel("Build equipment");
+  for (const text of ["35% damage reduction", "Traps and poisons nearby mobs when rolling", "-10% movement speed"])
+    await expect(equipment.getByText(text)).toBeVisible();
+  await page.getByRole("button", { name: "Open in builder" }).click();
+  await expect(page.getByRole("button", { name: "Armor effect 1: 35% damage reduction" })).toBeVisible();
+});

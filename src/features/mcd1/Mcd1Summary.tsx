@@ -3,15 +3,16 @@ import { Art, Numbers, Properties } from "./Mcd1Parts";
 import {
   MCD1_GEAR_SLOTS,
   mcd1BuildCost,
+  mcd1BuiltInTier,
   mcd1Enchantment,
   mcd1Item,
   mcd1ItemPower,
   mcd1Numeral,
   mcd1TierEffect,
+  mcd1WornItem,
   type Mcd1Build,
+  type Mcd1BuiltInTier,
   type Mcd1Enchantment,
-  type Mcd1Pick,
-  type Mcd1Tier,
 } from "./mcd1.build";
 import { mcd1PowerText } from "./mcd1.power";
 import { mcd1Survival, type Mcd1Source } from "./mcd1.survival";
@@ -20,11 +21,11 @@ export function Summary({ build }: { build: Mcd1Build }) {
   const groups = [
     ...MCD1_GEAR_SLOTS.flatMap((slot) => {
       const gear = build.gear[slot];
-      const item = mcd1Item(gear?.item);
+      const item = mcd1WornItem(gear);
       if (!gear || !item) return [];
-      const picks: { pick: Mcd1Pick; source?: string }[] = [
+      const picks: { pick: { slug: string; tier: Mcd1BuiltInTier }; source?: string }[] = [
         ...item.builtIn.map((slug) => ({
-          pick: { slug, tier: 1 as const },
+          pick: { slug, tier: mcd1BuiltInTier(item, slug) },
           source: "Built in",
         })),
         ...gear.enchantments.flatMap((pick) => (pick ? [{ pick }] : [])),
@@ -33,7 +34,7 @@ export function Summary({ build }: { build: Mcd1Build }) {
       // One row per enchantment, with every place it comes from.
       const entries = new Map<
         string,
-        { found: Mcd1Enchantment; from: { tier: Mcd1Tier; source?: string }[] }
+        { found: Mcd1Enchantment; from: { tier: Mcd1BuiltInTier; source?: string }[] }
       >();
       for (const { pick, source } of picks) {
         const found = mcd1Enchantment(slot, pick.slug);

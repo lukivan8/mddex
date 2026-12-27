@@ -11,6 +11,7 @@ export const MCD1_GEAR_SLOTS = ["melee", "ranged", "armor"] as const;
 export type Mcd1GearSlot = (typeof MCD1_GEAR_SLOTS)[number];
 export const MCD1_ENCHANTMENT_COUNT = 3;
 export const MCD1_ARTIFACT_COUNT = 3;
+export const MCD1_ROLL_COUNT = 3;
 
 const tierSchema = z.union([z.literal(1), z.literal(2), z.literal(3)]);
 export type Mcd1Tier = z.infer<typeof tierSchema>;
@@ -23,6 +24,8 @@ const gearSchema = z.object({
   power: powerSchema.optional(),
   enchantments: z.array(pickSchema.nullable()).length(MCD1_ENCHANTMENT_COUNT),
   gilded: pickSchema.nullable(),
+  /** Mystery Armor only: two effects and a drawback, by slug. */
+  rolls: z.array(z.string().min(1).max(80).nullable()).length(MCD1_ROLL_COUNT).optional(),
 });
 export type Mcd1Gear = z.infer<typeof gearSchema>;
 /** What one loadout wears; every variant has its own. */
